@@ -1,0 +1,89 @@
+{
+  "idioma": "hebreo",
+  "titulo": "Hebreo bíblico",
+  "modulos": [
+    { "id": "m01", "titulo": "Escritura y sonidos", "lecciones": [
+      { "id": "l01", "n": 1, "titulo": "El hebreo bíblico y las primeras letras", "disponible": true },
+      { "id": "l02", "n": 2, "titulo": "Las demás letras y las formas finales", "disponible": true },
+      { "id": "l03", "n": 3, "titulo": "Letras que se confunden y las begadkefat", "disponible": true },
+      { "id": "l04", "n": 4, "titulo": "Las vocales largas", "disponible": true },
+      { "id": "l05", "n": 5, "titulo": "Vocales breves, reducidas y la shevá", "disponible": true },
+      { "id": "l06", "n": 6, "titulo": "Daguesh, mappiq y letras que hacen de vocal", "disponible": true },
+      { "id": "l07", "n": 7, "titulo": "Sílabas, acento y transliteración", "disponible": true },
+      { "id": "l08", "n": 8, "titulo": "Lectura: Génesis 1:1 y el nombre de Dios", "disponible": true }
+    ]},
+    { "id": "m02", "titulo": "El sustantivo", "lecciones": [
+      { "id": "l09", "n": 9, "titulo": "Género y número" },
+      { "id": "l10", "n": 10, "titulo": "El dual, plurales irregulares y אֱלֹהִים" },
+      { "id": "l11", "n": 11, "titulo": "El artículo" },
+      { "id": "l12", "n": 12, "titulo": "Preposiciones inseparables" },
+      { "id": "l13", "n": 13, "titulo": "מִן, otras preposiciones y la nota אֵת" },
+      { "id": "l14", "n": 14, "titulo": "La conjunción וְ · lectura de Salmo 1:1" }
+    ]},
+    { "id": "m03", "titulo": "La frase nominal", "lecciones": [
+      { "id": "l15", "n": 15, "titulo": "El adjetivo" },
+      { "id": "l16", "n": 16, "titulo": "La oración nominal" },
+      { "id": "l17", "n": 17, "titulo": "Pronombres personales" },
+      { "id": "l18", "n": 18, "titulo": "Demostrativos, interrogativos y אֲשֶׁר" },
+      { "id": "l19", "n": 19, "titulo": "Negación y existencia · lectura de Salmo 23:1" }
+    ]},
+    { "id": "m04", "titulo": "Estado constructo y sufijos", "lecciones": [
+      { "id": "l20", "n": 20, "titulo": "El estado constructo" },
+      { "id": "l21", "n": 21, "titulo": "Usos del genitivo y el lamed auctoris" },
+      { "id": "l22", "n": 22, "titulo": "Sufijos en sustantivos singulares" },
+      { "id": "l23", "n": 23, "titulo": "Sufijos en sustantivos plurales" },
+      { "id": "l24", "n": 24, "titulo": "Sufijos en preposiciones · Salmo 119:38" }
+    ]},
+    { "id": "m05", "titulo": "El verbo I: el sistema", "lecciones": [
+      { "id": "l25", "n": 25, "titulo": "La raíz de tres consonantes" },
+      { "id": "l26", "n": 26, "titulo": "Qal perfecto" },
+      { "id": "l27", "n": 27, "titulo": "Qal imperfecto" },
+      { "id": "l28", "n": 28, "titulo": "Aspecto, no tiempo" },
+      { "id": "l29", "n": 29, "titulo": "Verbos estativos y dinámicos" },
+      { "id": "l30", "n": 30, "titulo": "Sufijos de objeto en el verbo" },
+      { "id": "l31", "n": 31, "titulo": "Cómo se escribe un análisis morfológico" }
+    ]},
+    { "id": "m06", "titulo": "Narración, voluntad y formas no finitas", "lecciones": [
+      { "id": "l32", "n": 32, "titulo": "Wayyiqtol: la cadena narrativa" },
+      { "id": "l33", "n": 33, "titulo": "Weqatal" },
+      { "id": "l34", "n": 34, "titulo": "El imperativo" },
+      { "id": "l35", "n": 35, "titulo": "Cohortativo, yusivo y נָא" },
+      { "id": "l36", "n": 36, "titulo": "El infinitivo constructo" },
+      { "id": "l37", "n": 37, "titulo": "Infinitivo absoluto y participio" },
+      { "id": "l38", "n": 38, "titulo": "Lectura: Rut 1:1–3" }
+    ]},
+    { "id": "m07", "titulo": "Los binyanim", "lecciones": [
+      { "id": "l39", "n": 39, "titulo": "Panorama de los siete binyanim" },
+      { "id": "l40", "n": 40, "titulo": "Nifal" },
+      { "id": "l41", "n": 41, "titulo": "Piel" },
+      { "id": "l42", "n": 42, "titulo": "Pual" },
+      { "id": "l43", "n": 43, "titulo": "Hifil · la estrofa He del Salmo 119" },
+      { "id": "l44", "n": 44, "titulo": "Hofal" },
+      { "id": "l45", "n": 45, "titulo": "Hitpael" },
+      { "id": "l46", "n": 46, "titulo": "Una raíz en todos sus binyanim" }
+    ]},
+    { "id": "m08", "titulo": "Verbos débiles", "lecciones": [
+      { "id": "l47", "n": 47, "titulo": "Verbos con guturales" },
+      { "id": "l48", "n": 48, "titulo": "Primera radical nun, yod o waw" },
+      { "id": "l49", "n": 49, "titulo": "Verbos huecos y el polel" },
+      { "id": "l50", "n": 50, "titulo": "Tercera radical he" },
+      { "id": "l51", "n": 51, "titulo": "Geminados y tercera radical álef" },
+      { "id": "l52", "n": 52, "titulo": "Cómo reconstruir una raíz" }
+    ]},
+    { "id": "m09", "titulo": "Herramientas del análisis léxico", "lecciones": [
+      { "id": "l53", "n": 53, "titulo": "Strong, BDB y HALOT" },
+      { "id": "l54", "n": 54, "titulo": "Etiquetas morfológicas (TAHOT)" },
+      { "id": "l55", "n": 55, "titulo": "Acentos, forma pausal, ketiv y qeré" },
+      { "id": "l56", "n": 56, "titulo": "Crítica textual: LXX y Qumrán" },
+      { "id": "l57", "n": 57, "titulo": "Frecuencia, campo semántico y etimología" },
+      { "id": "l58", "n": 58, "titulo": "La poesía hebrea" }
+    ]},
+    { "id": "m10", "titulo": "Lecturas guiadas", "lecciones": [
+      { "id": "l59", "n": 59, "titulo": "Génesis 1:1–5" },
+      { "id": "l60", "n": 60, "titulo": "Jonás 1:1–3" },
+      { "id": "l61", "n": 61, "titulo": "Salmo 23" },
+      { "id": "l62", "n": 62, "titulo": "Salmo 119:33–40" },
+      { "id": "l63", "n": 63, "titulo": "Examen final" }
+    ]}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "l08",
+  "titulo": "Lectura: Génesis 1:1 y el nombre de Dios",
+  "tarjetas": [
+    { "id": "reshit", "frente": "רֵאשִׁית", "atras": "principio, lo primero", "tr": "rēʾšît" },
+    { "id": "bara", "frente": "בָּרָא", "atras": "creó", "tr": "bārāʾ", "nota": "En el AT su sujeto es siempre Dios." },
+    { "id": "et", "frente": "אֵת", "atras": "(marca del objeto directo)", "tr": "ʾēt", "nota": "No se traduce (lección 13)." },
+    { "id": "yhwh", "frente": "יְהוָה", "atras": "YHWH, el SEÑOR", "tr": "YHWH (se lee ʾădōnāy)", "nota": "El nombre propio de Dios. Se lee «Adonay»." },
+    { "id": "adonay", "frente": "אֲדֹנָי", "atras": "Señor", "tr": "ʾădōnāy" },
+    { "id": "yisrael", "frente": "יִשְׂרָאֵל", "atras": "Israel", "tr": "yiśrāʾēl" },
+    { "id": "moshe", "frente": "מֹשֶׁה", "atras": "Moisés", "tr": "mōšeh" },
+    { "id": "dawid", "frente": "דָּוִד", "atras": "David", "tr": "dāwid" },
+    { "id": "abraham", "frente": "אַבְרָהָם", "atras": "Abraham", "tr": "ʾabrāhām" }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Lectura", "titulo": "El primer versículo de la Biblia",
+      "html": "<p>Terminamos el módulo leyendo <b>Génesis 1:1</b> palabra por palabra. Ya tienes todas las herramientas: letras, vocales, shevá, daguesh y transliteración.</p><p>Lee cada palabra en voz alta antes de mirar la transliteración.</p>" },
+    { "tipo": "ejemplo", "ref": "Génesis 1:1", "he": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃", "tr": "bᵉrēʾšît bārāʾ ʾĕlōhîm ʾēt haššāmayim wᵉʾēt hāʾāreṣ", "es": "En el principio creó Dios los cielos y la tierra" },
+    { "tipo": "opcion", "pregunta": "La primera letra de la Biblia hebrea es…", "mostrar": "בְּרֵאשִׁית", "opciones": ["Bet con daguesh suave", "Bet con daguesh fuerte", "Kaf con daguesh suave"], "correcta": 0, "explica": " Es una begadkefat al comienzo de la palabra: daguesh suave, b." },
+    { "tipo": "ejemplo", "etiqueta": "Palabra por palabra", "titulo": "Las siete palabras", "he": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃",
+      "palabras": [
+        ["בְּרֵאשִׁית", "bᵉrēʾšît", "en (el) principio: בְּ «en» + רֵאשִׁית «principio»"],
+        ["בָּרָא", "bārāʾ", "creó"],
+        ["אֱלֹהִים", "ʾĕlōhîm", "Dios"],
+        ["אֵת", "ʾēt", "marca el objeto directo; no se traduce"],
+        ["הַשָּׁמַיִם", "haššāmayim", "los cielos: הַ «el, los» + שָׁמַיִם"],
+        ["וְאֵת", "wᵉʾēt", "y + marca del objeto directo"],
+        ["הָאָרֶץ", "hāʾāreṣ", "la tierra"]
+      ],
+      "nota": "Fíjate en el orden: primero el verbo (<i>bārāʾ</i>) y después el sujeto (<i>ʾĕlōhîm</i>). En la narración hebrea es el orden habitual." },
+    { "tipo": "opcion", "pregunta": "¿Por qué la שׁ de הַשָּׁמַיִם lleva un punto?", "opciones": ["Es un daguesh fuerte: se duplica después del artículo", "Es un daguesh suave de begadkefat", "Es el punto que distingue la Shin de la Sin"], "correcta": 0, "explica": " Por eso se translitera con doble š: haššāmayim. (El punto de arriba a la derecha sí es el que la distingue de la Sin.)" },
+    { "tipo": "opcion", "pregunta": "En הָאָרֶץ el artículo lleva qamets (הָ) en vez de pataj y daguesh. ¿Por qué?", "opciones": ["Porque la א es gutural y no acepta daguesh fuerte", "Porque es un nombre propio", "Porque está en plural"], "correcta": 0, "explica": " Como la א no se puede duplicar, la vocal del artículo se alarga para compensar." },
+    { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "Dos detalles del final del versículo",
+      "html": "<p><b>1. La forma pausal.</b> «Tierra» es normalmente אֶרֶץ <i>ʾereṣ</i>. Al final del versículo aparece como אָרֶץ <i>ʾāreṣ</i>: la vocal se alarga porque ahí la lectura hace una pausa. Es la <b>forma pausal</b>.</p><p><b>2. El sof pasuq.</b> Los dos puntos (׃) al final marcan el fin del versículo.</p><div class='puente'>Si un análisis señala que una palabra «está en pausa» o tiene «forma pausal», se refiere a este alargamiento al final de una frase.</div>" },
+    { "tipo": "texto", "etiqueta": "El nombre de Dios", "titulo": "YHWH y el qeré perpetuo",
+      "html": "<p>El nombre propio de Dios se escribe con cuatro consonantes: <b>יהוה</b> (YHWH). Por reverencia, los judíos dejaron de pronunciarlo y en su lugar leían אֲדֹנָי <i>ʾădōnāy</i>, «Señor».</p><p>Los masoretas escribieron las consonantes יהוה con las vocales de <i>ʾădōnāy</i> para recordar al lector que dijera «Adonay»: יְהוָה. Esto se llama <b>qeré perpetuo</b>: lo que siempre se lee en lugar de lo escrito.</p><ul><li>La forma «<b>Jehová</b>» de la Reina-Valera nació de leer juntas las consonantes de YHWH y las vocales de Adonay.</li><li>Muchas versiones escriben «el <b>SEÑOR</b>» en versalitas.</li><li>La pronunciación original más probable es <b>Yahveh</b> (<i>Yahweh</i>).</li></ul>" },
+    { "tipo": "opcion", "pregunta": "Cuando aparece יְהוָה en el texto, la tradición judía lee…", "opciones": ["ʾădōnāy, «Señor»", "Jehová", "ʾĕlōhîm, «Dios»"], "correcta": 0, "explica": " Es el qeré perpetuo. «Jehová» resulta de mezclar las consonantes de YHWH con las vocales de Adonay." },
+    { "tipo": "tarjetas", "titulo": "Nombres propios y vocabulario", "ids": ["reshit", "bara", "et", "yhwh", "adonay", "yisrael", "moshe", "dawid", "abraham"] },
+    { "tipo": "emparejar", "pregunta": "Une cada palabra de Génesis 1:1 con su sentido.", "pares": [["בְּרֵאשִׁית", "en el principio"], ["בָּרָא", "creó"], ["אֱלֹהִים", "Dios"], ["הַשָּׁמַיִם", "los cielos"], ["הָאָרֶץ", "la tierra"]] },
+    { "tipo": "quiz", "n": 8, "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }
+  ],
+  "cierre": "¡Terminaste el Módulo 1! Ya lees el hebreo con vocales y entiendes la transliteración de los análisis. En el Módulo 2 empiezas con el sustantivo."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "l01",
+  "titulo": "El hebreo bíblico y las primeras letras",
+  "tarjetas": [
+    { "id": "alef", "frente": "א", "atras": "Álef", "tr": "ʾ", "nota": "Muda: sostiene una vocal. En origen era un breve cierre de garganta.", "audio": "אָלֶף" },
+    { "id": "bet", "frente": "ב", "atras": "Bet", "tr": "b", "nota": "Con punto (בּ) suena b; sin punto, v.", "audio": "בֵּית" },
+    { "id": "guimel", "frente": "ג", "atras": "Guímel", "tr": "g", "nota": "Siempre g suave, como en «gato».", "audio": "גִּימֶל" },
+    { "id": "dalet", "frente": "ד", "atras": "Dálet", "tr": "d", "nota": "d. Tiene una pequeña punta arriba a la derecha.", "audio": "דָּלֶת" },
+    { "id": "he", "frente": "ה", "atras": "He", "tr": "h", "nota": "h aspirada suave. Al final de palabra suele ser muda.", "audio": "הֵא" },
+    { "id": "waw", "frente": "ו", "atras": "Waw", "tr": "w", "nota": "w (hoy se pronuncia v). También sirve para escribir las vocales o y u.", "audio": "וָו" },
+    { "id": "zayin", "frente": "ז", "atras": "Záyin", "tr": "z", "nota": "z sonora, como la s de «mismo».", "audio": "זַיִן" },
+    { "id": "jet", "frente": "ח", "atras": "Jet", "tr": "ḥ", "nota": "j suave, de garganta. Se translitera con punto debajo: ḥ.", "audio": "חֵית" },
+    { "id": "tet", "frente": "ט", "atras": "Tet", "tr": "ṭ", "nota": "t. En la antigüedad era una t enfática; se translitera ṭ.", "audio": "טֵית" }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Bienvenida", "titulo": "La lengua del Antiguo Testamento",
+      "html": "<p>Casi todo el Antiguo Testamento se escribió en <b>hebreo</b>. Solo unas pocas secciones están en arameo, una lengua hermana (Daniel 2:4–7:28, Esdras 4:8–6:18 y 7:12–26, Jeremías 10:11).</p><p>El hebreo bíblico se escribe con <b>22 letras, todas consonantes</b>. Durante siglos se copió sin vocales: el lector las ponía de memoria. Entre los siglos VI y X d. C., unos escribas judíos llamados <b>masoretas</b> añadieron puntos y rayas para indicar las vocales y la entonación. Ese es el texto que leemos hoy: el <b>texto masorético</b>.</p><div class='puente'>Cuando un análisis dice «el texto masorético dice…», se refiere a este texto vocalizado por los masoretas.</div>" },
+    { "tipo": "texto", "etiqueta": "Lo primero", "titulo": "De derecha a izquierda",
+      "html": "<p>El hebreo se lee <b>de derecha a izquierda</b>. Por eso una Biblia hebrea se abre por lo que para nosotros sería el final.</p><p>Mira estas tres letras: אבג. La primera es la que está más a la <b>derecha</b> (א) y la última, la de la izquierda (ג).</p><p>No existen mayúsculas ni minúsculas. Cinco letras tienen una forma especial cuando van al final de la palabra; las verás en la próxima lección.</p>" },
+    { "tipo": "opcion", "pregunta": "En la palabra אדם, ¿cuál es la primera letra?", "opciones": ["א, la de la derecha", "ם, la de la izquierda", "ד, la del centro"], "correcta": 0, "explica": " Siempre se empieza por la derecha." },
+    { "tipo": "tarjetas", "titulo": "Álef, Bet, Guímel", "ids": ["alef", "bet", "guimel"],
+      "intro": "Toca 🔊 para escuchar el nombre de cada letra (si tu dispositivo tiene voz en hebreo).",
+      "despues": "Álef es muda: solo «sostiene» la vocal que lleva. Es como la h del español, que se escribe pero no suena." },
+    { "tipo": "tarjetas", "titulo": "Dálet, He, Waw", "ids": ["dalet", "he", "waw"],
+      "despues": "Fíjate en la diferencia entre ד (Dálet) y ה (He): la He tiene una «patita» separada a la izquierda." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se llama esta letra?", "mostrar": "ה", "opciones": ["Dálet", "He", "Waw", "Bet"], "correcta": 1, "explica": " La He tiene la patita izquierda separada; la Dálet no la tiene." },
+    { "tipo": "tarjetas", "titulo": "Záyin, Jet, Tet", "ids": ["zayin", "jet", "tet"],
+      "despues": "Compara ח (Jet) con ה (He): en la Jet las dos patas están unidas al techo." },
+    { "tipo": "opcion", "pregunta": "¿Cuál de estas letras es la Jet?", "opciones": ["ה", "ח", "ד", "ז"], "correcta": 1, "explica": " ח tiene las dos patas pegadas al techo; ה tiene la izquierda separada." },
+    { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "Tres letras con signos especiales",
+      "html": "<p>En la transliteración académica algunas letras llevan signos para no confundirlas:</p><ul><li>א Álef se escribe <b>ʾ</b> (un apóstrofo).</li><li>ח Jet se escribe <b>ḥ</b> (h con punto debajo).</li><li>ט Tet se escribe <b>ṭ</b> (t con punto debajo).</li></ul><div class='puente'>Así, cuando leas <i>ḥesed</i> («misericordia») sabrás que empieza con ח, y <i>ṭôb</i> («bueno»), con ט.</div>" },
+    { "tipo": "emparejar", "pares": [["א", "Álef"], ["ב", "Bet"], ["ג", "Guímel"], ["ד", "Dálet"], ["ה", "He"], ["ח", "Jet"]] },
+    { "tipo": "opcion", "pregunta": "En un análisis lees ḥ. ¿Qué letra hebrea representa?", "opciones": ["ה He", "ח Jet", "ט Tet", "א Álef"], "correcta": 1, "explica": " La h con punto debajo es la Jet." },
+    { "tipo": "quiz", "n": 8, "pregunta": "¿Cómo se llama esta letra?", "preguntaInversa": "¿Cuál es esta letra?" }
+  ],
+  "cierre": "Ya conoces 9 de las 22 letras: א ב ג ד ה ו ז ח ט. Mañana aparecerán en tu repaso."
+}

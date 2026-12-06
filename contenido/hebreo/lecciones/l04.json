@@ -1,0 +1,51 @@
+{
+  "id": "l04",
+  "titulo": "Las vocales largas",
+  "tarjetas": [
+    { "id": "v-qamets", "frente": "מָ", "atras": "Qamets", "tr": "ā", "nota": "Una pequeña T debajo de la letra. Suena a (larga): mā." },
+    { "id": "v-tsere", "frente": "מֵ", "atras": "Tsere", "tr": "ē", "nota": "Dos puntos horizontales debajo. Suena e (larga): mē." },
+    { "id": "v-tsere-yod", "frente": "מֵי", "atras": "Tsere con yod", "tr": "ê", "nota": "Tsere seguido de י, que solo indica la vocal. Suena e: mê." },
+    { "id": "v-jireq-yod", "frente": "מִי", "atras": "Jireq con yod", "tr": "î", "nota": "Un punto debajo seguido de י. Suena i (larga): mî." },
+    { "id": "v-jolem", "frente": "מֹ", "atras": "Jolem", "tr": "ō", "nota": "Un punto arriba a la izquierda. Suena o (larga): mō." },
+    { "id": "v-jolem-waw", "frente": "מוֹ", "atras": "Jolem con waw", "tr": "ô", "nota": "Una ו con punto arriba. Suena o: mô." },
+    { "id": "v-shureq", "frente": "מוּ", "atras": "Shureq", "tr": "û", "nota": "Una ו con punto en el medio. Suena u (larga): mû." },
+    { "id": "yom", "frente": "יוֹם", "atras": "día", "tr": "yôm", "nota": "Aparece unas 2.300 veces en el AT." },
+    { "id": "tob", "frente": "טוֹב", "atras": "bueno", "tr": "ṭôb", "nota": "«Y vio Dios que era bueno» (Génesis 1)." },
+    { "id": "qol", "frente": "קוֹל", "atras": "voz, sonido", "tr": "qôl" },
+    { "id": "ish", "frente": "אִישׁ", "atras": "hombre, varón", "tr": "ʾîš", "nota": "Una de las palabras más frecuentes del AT." },
+    { "id": "ir", "frente": "עִיר", "atras": "ciudad", "tr": "ʿîr" },
+    { "id": "shem", "frente": "שֵׁם", "atras": "nombre", "tr": "šēm" },
+    { "id": "leb", "frente": "לֵב", "atras": "corazón", "tr": "lēb", "nota": "El centro de la persona: mente, voluntad y afectos." },
+    { "id": "tora", "frente": "תּוֹרָה", "atras": "instrucción, ley", "tr": "tôrâ", "nota": "La ה final no suena: solo indica la vocal â." }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "Las vocales de los masoretas",
+      "html": "<p>Las vocales hebreas son <b>puntos y rayas</b> que se escriben debajo, encima o dentro de las consonantes. Su nombre técnico es <i>niqqud</i> («puntuación»).</p><p>La regla de oro: <b>la vocal se pronuncia después de la consonante que la lleva</b>. Así, מָ se lee «ma», no «am».</p><p>En esta lección usamos la letra מ como soporte para ver cada vocal.</p>" },
+    { "tipo": "tabla", "etiqueta": "Vocales largas", "titulo": "Siete signos para empezar", "columnas": ["Signo", "Nombre", "Translit.", "Suena"],
+      "filas": [
+        ["מָ", "Qamets", "ā", "ma"],
+        ["מֵ", "Tsere", "ē", "me"],
+        ["מֵי", "Tsere con yod", "ê", "me"],
+        ["מִי", "Jireq con yod", "î", "mi"],
+        ["מֹ", "Jolem", "ō", "mo"],
+        ["מוֹ", "Jolem con waw", "ô", "mo"],
+        ["מוּ", "Shureq", "û", "mu"]
+      ],
+      "despues": "Fíjate en que ו puede ser consonante (w) o una vocal: וֹ = ô, וּ = û. Lo mismo pasa con י en ִי e ֵי." },
+    { "tipo": "tarjetas", "titulo": "Las vocales una por una", "ids": ["v-qamets", "v-tsere", "v-tsere-yod", "v-jireq-yod", "v-jolem", "v-jolem-waw", "v-shureq"] },
+    { "tipo": "opcion", "pregunta": "¿Cómo se lee esta sílaba?", "mostrar": "לֹ", "opciones": ["lō", "lā", "lē", "lû"], "correcta": 0, "explica": " El punto arriba a la izquierda es el jolem: o." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se lee esta sílaba?", "mostrar": "בִּי", "opciones": ["bā", "bî", "bû", "bē"], "correcta": 1, "explica": " Jireq con yod: î." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se lee esta sílaba?", "mostrar": "שׁוּ", "opciones": ["šô", "śû", "šû", "šā"], "correcta": 2, "explica": " Shin (punto a la derecha) con shureq (ו con punto en el medio): šû." },
+    { "tipo": "texto", "etiqueta": "Primeras palabras", "titulo": "Ya puedes leer palabras",
+      "html": "<p>Con las letras y estas siete vocales ya puedes leer palabras muy frecuentes del Antiguo Testamento. Léelas despacio, de derecha a izquierda, consonante y vocal:</p><p>יוֹם = y + ô + m → <i>yôm</i>, «día».</p><p>שֵׁם = š + ē + m → <i>šēm</i>, «nombre».</p><p>תּוֹרָה = t + ô + r + â → <i>tôrâ</i>, «instrucción, ley». La ה del final no suena: solo marca la vocal.</p>" },
+    { "tipo": "tarjetas", "titulo": "Vocabulario", "ids": ["yom", "tob", "qol", "ish", "ir", "shem", "leb", "tora"] },
+    { "tipo": "ejemplo", "ref": "Génesis 1:5", "he": "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם", "tr": "wayyiqrāʾ ʾĕlōhîm lāʾôr yôm", "es": "Y llamó Dios a la luz Día",
+      "nota": "Todavía no puedes leer todo el versículo, pero busca la última palabra (la de más a la izquierda): יוֹם, «día». La primera palabra, <i>wayyiqrāʾ</i>, es un verbo en la forma narrativa que verás en la lección 32." },
+    { "tipo": "emparejar", "pregunta": "Une cada palabra con su significado.", "pares": [["יוֹם", "día"], ["טוֹב", "bueno"], ["שֵׁם", "nombre"], ["לֵב", "corazón"], ["עִיר", "ciudad"]] },
+    { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "Raya y acento circunflejo",
+      "html": "<p>En la transliteración académica las vocales largas se marcan de dos maneras:</p><ul><li><b>Raya encima</b> (ā, ē, ō): la vocal se escribe solo con un signo: שֵׁם <i>šēm</i>.</li><li><b>Acento circunflejo</b> (â, ê, î, ô, û): la vocal se escribe además con una letra (ה, י o ו): יוֹם <i>yôm</i>, תּוֹרָה <i>tôrâ</i>.</li></ul><div class='puente'>Cuando un análisis escribe <i>tôrâ</i> o <i>ʾîš</i>, el circunflejo te dice que en el hebreo hay una ו, una ה o una י que marca la vocal.</div>" },
+    { "tipo": "opcion", "pregunta": "¿Cuál es la transliteración correcta de אִישׁ?", "opciones": ["ʾîš", "ʿîš", "ʾiš", "ʾîs"], "correcta": 0, "explica": " Álef (ʾ), jireq con yod (î, con circunflejo porque se escribe con י) y Shin (š)." },
+    { "tipo": "quiz", "n": 8, "ids": ["yom", "tob", "qol", "ish", "ir", "shem", "leb", "tora"], "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }
+  ],
+  "cierre": "Ya lees tus primeras palabras hebreas. Ocho palabras nuevas pasan a tu repaso."
+}

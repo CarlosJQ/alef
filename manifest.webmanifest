@@ -1,0 +1,16 @@
+{
+  "name": "Alef · Hebreo bíblico",
+  "short_name": "Alef",
+  "description": "Aprende hebreo bíblico paso a paso: lecciones cortas, ejercicios y repaso diario.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#2f4b7c",
+  "icons": [
+    { "src": "img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

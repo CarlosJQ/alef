@@ -1,0 +1,51 @@
+{
+  "id": "l05",
+  "titulo": "Vocales breves, reducidas y la shevá",
+  "tarjetas": [
+    { "id": "v-pataj", "frente": "מַ", "atras": "Pataj", "tr": "a", "nota": "Una raya horizontal debajo. a breve." },
+    { "id": "v-segol", "frente": "מֶ", "atras": "Segol", "tr": "e", "nota": "Tres puntos en triángulo debajo. e breve." },
+    { "id": "v-jireq", "frente": "מִ", "atras": "Jireq", "tr": "i", "nota": "Un punto debajo, sin yod. i breve." },
+    { "id": "v-qibbuts", "frente": "מֻ", "atras": "Qibbuts", "tr": "u", "nota": "Tres puntos en diagonal debajo. u breve." },
+    { "id": "v-sheva", "frente": "מְ", "atras": "Shevá", "tr": "ᵉ o nada", "nota": "Dos puntos verticales. Sonora: e muy breve (ᵉ). Muda: sin vocal." },
+    { "id": "v-jatef-pataj", "frente": "מֲ", "atras": "Jatef pataj", "tr": "ă", "nota": "Shevá + pataj. a muy breve." },
+    { "id": "v-jatef-segol", "frente": "מֱ", "atras": "Jatef segol", "tr": "ĕ", "nota": "Shevá + segol. e muy breve." },
+    { "id": "v-jatef-qamets", "frente": "מֳ", "atras": "Jatef qamets", "tr": "ŏ", "nota": "Shevá + qamets. o muy breve." },
+    { "id": "melek", "frente": "מֶלֶךְ", "atras": "rey", "tr": "melek", "nota": "La ךְ final lleva shevá muda." },
+    { "id": "erets", "frente": "אֶרֶץ", "atras": "tierra, país", "tr": "ʾereṣ" },
+    { "id": "bayit", "frente": "בַּיִת", "atras": "casa", "tr": "bayit" },
+    { "id": "yad", "frente": "יָד", "atras": "mano", "tr": "yād" },
+    { "id": "ben", "frente": "בֵּן", "atras": "hijo", "tr": "bēn" },
+    { "id": "dabar", "frente": "דָּבָר", "atras": "palabra, asunto", "tr": "dābār" },
+    { "id": "elohim", "frente": "אֱלֹהִים", "atras": "Dios", "tr": "ʾĕlōhîm", "nota": "Forma plural usada para el Dios único (lección 10)." },
+    { "id": "ebed", "frente": "עֶבֶד", "atras": "siervo", "tr": "ʿebed", "nota": "801 veces en el AT (análisis del Sal 119:38)." },
+    { "id": "asher", "frente": "אֲשֶׁר", "atras": "que, el cual", "tr": "ʾăšer", "nota": "Partícula relativa (lección 18)." },
+    { "id": "kol-ctr", "frente": "כָּל־", "atras": "todo, todos", "tr": "kol", "nota": "Aquí el signo ָ es qamets jatuf: se lee o breve." }
+  ],
+  "pasos": [
+    { "tipo": "tabla", "etiqueta": "Vocales breves", "titulo": "Cinco vocales breves", "columnas": ["Signo", "Nombre", "Translit.", "Suena"],
+      "filas": [
+        ["מַ", "Pataj", "a", "ma"],
+        ["מֶ", "Segol", "e", "me"],
+        ["מִ", "Jireq", "i", "mi"],
+        ["מָ", "Qamets jatuf", "o", "mo"],
+        ["מֻ", "Qibbuts", "u", "mu"]
+      ],
+      "despues": "El qamets jatuf tiene <b>el mismo signo</b> que el qamets (ā). Se lee o cuando está en una sílaba cerrada y sin acento. El caso más común es כָּל־ <i>kol</i>, «todo»." },
+    { "tipo": "tarjetas", "titulo": "Las breves", "ids": ["v-pataj", "v-segol", "v-jireq", "v-qibbuts"] },
+    { "tipo": "opcion", "pregunta": "¿Cómo se lee esta palabra?", "mostrar": "מֶלֶךְ", "opciones": ["melek", "malak", "mōlek", "milik"], "correcta": 0, "explica": " Segol (e) bajo מ y bajo ל: melek, «rey»." },
+    { "tipo": "texto", "etiqueta": "Concepto clave", "titulo": "La shevá",
+      "html": "<p>La <b>shevá</b> son dos puntos verticales debajo de la letra (מְ). Puede ser de dos clases:</p><ul><li><b>Sonora</b>: una e muy breve, casi imperceptible. Se translitera con una <b>e pequeña elevada: ᵉ</b>. Es sonora al comienzo de la palabra (בְּרֵאשִׁית <i>bᵉrēʾšît</i>) y cuando sigue a otra shevá.</li><li><b>Muda</b>: no suena; solo indica que la sílaba termina en esa consonante. מִדְבָּר <i>mid-bār</i>, «desierto».</li></ul><p>Al final de palabra la shevá es siempre muda, como en מֶלֶךְ.</p>" },
+    { "tipo": "opcion", "pregunta": "En בְּרֵאשִׁית, la shevá bajo la primera letra es…", "opciones": ["sonora: bᵉ-", "muda: b-"], "correcta": 0, "explica": " Al comienzo de palabra la shevá siempre es sonora." },
+    { "tipo": "opcion", "pregunta": "En מִדְבָּר («desierto»), la shevá bajo la ד es…", "opciones": ["sonora: mi-dᵉ-bār", "muda: mid-bār"], "correcta": 1, "explica": " Cierra la sílaba mid-. Por eso la siguiente begadkefat (בּ) lleva daguesh suave." },
+    { "tipo": "texto", "etiqueta": "Vocales reducidas", "titulo": "Las jatef",
+      "html": "<p>Las letras guturales (א ה ח ע) no aceptan bien la shevá sonora simple. En su lugar llevan una <b>shevá compuesta</b> o <i>jatef</i>: una shevá junto a una vocal breve.</p><ul><li>מֲ jatef pataj = <b>ă</b> → אֲשֶׁר <i>ʾăšer</i>, «que»</li><li>מֱ jatef segol = <b>ĕ</b> → אֱלֹהִים <i>ʾĕlōhîm</i>, «Dios»</li><li>מֳ jatef qamets = <b>ŏ</b> → חֳלִי <i>ḥŏlî</i>, «enfermedad»</li></ul><p>En la transliteración se escriben con una pequeña curva encima (ă ĕ ŏ).</p>" },
+    { "tipo": "tarjetas", "titulo": "La shevá y las jatef", "ids": ["v-sheva", "v-jatef-pataj", "v-jatef-segol", "v-jatef-qamets"] },
+    { "tipo": "ejemplo", "etiqueta": "Puente con los análisis", "titulo": "Descifra una palabra de tus análisis", "ref": "Salmo 119:38", "he": "לְעַבְדְּךָ", "tr": "lᵉʿabdᵉkā", "es": "a tu siervo",
+      "palabras": [["לְ", "lᵉ", "shevá sonora: inicio de palabra"], ["עַבְ", "ʿab", "pataj; la shevá bajo ב es muda y cierra la sílaba"], ["דְּ", "dᵉ", "shevá sonora: viene después de otra shevá"], ["ךָ", "kā", "Kaf final con qamets"]],
+      "nota": "Ahora entiendes la ᵉ pequeña de los análisis: marca la shevá sonora. Y el daguesh de דּ aparece porque la sílaba anterior (ʿab) es cerrada." },
+    { "tipo": "tarjetas", "titulo": "Vocabulario", "ids": ["melek", "erets", "bayit", "yad", "ben", "dabar", "elohim", "ebed", "asher", "kol-ctr"] },
+    { "tipo": "opcion", "pregunta": "¿Cuál es la transliteración de אֱלֹהִים?", "opciones": ["ʾĕlōhîm", "ʾelohim", "ʿĕlōhîm", "ʾălōhîm"], "correcta": 0, "explica": " Álef con jatef segol (ʾĕ), Lámed con jolem (lō), He con jireq-yod (hî), Mem final (m)." },
+    { "tipo": "quiz", "n": 8, "ids": ["melek", "erets", "bayit", "yad", "ben", "dabar", "elohim", "ebed", "asher"], "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }
+  ],
+  "cierre": "Con la shevá ya conoces todo el sistema vocálico. Desde ahora la ᵉ, ă, ĕ y ŏ de los análisis tienen sentido."
+}

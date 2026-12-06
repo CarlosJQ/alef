@@ -1,0 +1,36 @@
+{
+  "id": "l06",
+  "titulo": "Daguesh, mappiq y letras que hacen de vocal",
+  "tarjetas": [
+    { "id": "hashamayim", "frente": "הַשָּׁמַיִם", "atras": "los cielos", "tr": "haššāmayim", "nota": "Daguesh fuerte en שּׁ: la consonante se duplica (šš)." },
+    { "id": "lah", "frente": "לָהּ", "atras": "a ella, para ella", "tr": "lāh", "nota": "Mappiq: el punto en la ה final indica que se pronuncia." },
+    { "id": "shamayim", "frente": "שָׁמַיִם", "atras": "cielos", "tr": "šāmayim" },
+    { "id": "mayim", "frente": "מַיִם", "atras": "aguas", "tr": "mayim" },
+    { "id": "atta", "frente": "אַתָּה", "atras": "tú (masculino)", "tr": "ʾattâ", "nota": "Daguesh fuerte en תּ: tt." },
+    { "id": "ki", "frente": "כִּי", "atras": "porque, que", "tr": "kî", "nota": "Una de las conjunciones más frecuentes." },
+    { "id": "kol", "frente": "כֹּל", "atras": "todo", "tr": "kōl", "nota": "Forma independiente; unida con maqqef es כָּל־ kol." },
+    { "id": "nefesh", "frente": "נֶפֶשׁ", "atras": "alma, vida, persona", "tr": "nepeš" },
+    { "id": "jesed", "frente": "חֶסֶד", "atras": "misericordia, amor leal", "tr": "ḥesed", "nota": "El amor fiel de Dios a su pacto." },
+    { "id": "lo", "frente": "לֹא", "atras": "no", "tr": "lōʾ" },
+    { "id": "ab", "frente": "אָב", "atras": "padre", "tr": "ʾāb" }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Un punto, dos funciones", "titulo": "Daguesh suave y daguesh fuerte",
+      "html": "<p>El punto dentro de una letra se llama <b>daguesh</b>. Hay dos clases y se ven igual:</p><ul><li><b>Daguesh suave</b> (<i>lene</i>): solo en las begadkefat (ב ג ד כ פ ת), al comienzo de palabra o después de una sílaba cerrada. Cambia el sonido: בּ b, כּ k, פּ p.</li><li><b>Daguesh fuerte</b> (<i>forte</i>): puede ir en casi cualquier letra y la <b>duplica</b>. אַתָּה se lee <i>ʾat-tâ</i>.</li></ul><p><b>Cómo distinguirlos:</b> si la letra con punto va <b>después de una vocal</b>, el daguesh es fuerte. Si va al comienzo de palabra o después de una shevá muda, es suave.</p>" },
+    { "tipo": "opcion", "pregunta": "En אַתָּה («tú»), el punto en la ת es…", "opciones": ["daguesh fuerte: tt", "daguesh suave: t"], "correcta": 0, "explica": " Va después de una vocal (pataj), así que duplica la letra: ʾattâ." },
+    { "tipo": "opcion", "pregunta": "En בְּרֵאשִׁית, el punto en la primera ב es…", "opciones": ["daguesh fuerte: bb", "daguesh suave: b"], "correcta": 1, "explica": " Una begadkefat al comienzo de palabra lleva daguesh suave." },
+    { "tipo": "ejemplo", "titulo": "El daguesh fuerte en Génesis 1:1", "ref": "Génesis 1:1", "he": "הַשָּׁמַיִם", "tr": "haššāmayim", "es": "los cielos",
+      "nota": "Después del artículo הַ la primera letra se duplica: <i>haš-šā-ma-yim</i>. En la transliteración la consonante doble se escribe dos veces (šš)." },
+    { "tipo": "texto", "etiqueta": "Detalle", "titulo": "Las letras que no se duplican",
+      "html": "<p>Las guturales (א ה ח ע) y la ר <b>no aceptan daguesh fuerte</b>. Cuando deberían duplicarse, la vocal anterior suele alargarse para compensar.</p><p>Por eso «la tierra» es הָאָרֶץ (<i>hāʾāreṣ</i>, con qamets en el artículo) y no הַאָּרֶץ. Lo estudiarás con el artículo en la lección 11.</p>" },
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "El mappiq",
+      "html": "<p>Normalmente una ה al final de palabra no suena: solo indica la vocal (תּוֹרָה <i>tôrâ</i>). Si lleva un punto dentro (הּ), ese punto se llama <b>mappiq</b> y la ה <b>sí se pronuncia</b> como consonante.</p><p>לָהּ <i>lāh</i> = «a ella». Es frecuente en el sufijo «su (de ella)».</p>" },
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "Letras que hacen de vocal",
+      "html": "<p>Antes de los masoretas, los escribas ya usaban tres consonantes para indicar algunas vocales: <b>ה, ו, י</b>. Se llaman <i>matres lectionis</i>, «madres de la lectura».</p><p>Una misma palabra puede escribirse con ellas o sin ellas:</p><ul><li><b>Escritura plena</b>: con la letra vocal. דָּוִיד <i>dāwîd</i> (así en Crónicas).</li><li><b>Escritura defectiva</b>: sin ella. דָּוִד <i>dāwid</i> (así en Samuel y Reyes).</li></ul><div class='puente'>Cuando un análisis habla de un «plural defectivo» o de «escritura plena», se refiere a esto: si la palabra lleva o no la י o la ו que marca la vocal.</div>" },
+    { "tipo": "opcion", "pregunta": "¿Cuál de estas dos formas es la escritura plena?", "opciones": ["דָּוִיד", "דָּוִד"], "correcta": 0, "explica": " Lleva la י que marca la vocal î." },
+    { "tipo": "tarjetas", "titulo": "Vocabulario", "ids": ["shamayim", "mayim", "atta", "ki", "kol", "nefesh", "jesed", "lo", "ab"] },
+    { "tipo": "emparejar", "pregunta": "Une cada palabra con su significado.", "pares": [["חֶסֶד", "misericordia"], ["נֶפֶשׁ", "alma, vida"], ["אַתָּה", "tú"], ["לֹא", "no"], ["אָב", "padre"], ["מַיִם", "aguas"]] },
+    { "tipo": "quiz", "n": 8, "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }
+  ],
+  "cierre": "Ya distingues el daguesh suave del fuerte, reconoces el mappiq y sabes qué es la escritura plena o defectiva."
+}

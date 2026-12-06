@@ -1,0 +1,49 @@
+{
+  "id": "l03",
+  "titulo": "Letras que se confunden y las begadkefat",
+  "tarjetas": [
+    { "id": "bet-daguesh", "frente": "בּ", "atras": "Bet con daguesh", "tr": "b", "nota": "Con punto, b. Sin punto (ב), v.", "audio": "בּ" },
+    { "id": "kaf-daguesh", "frente": "כּ", "atras": "Kaf con daguesh", "tr": "k", "nota": "Con punto, k. Sin punto (כ), j suave.", "audio": "כּ" },
+    { "id": "pe-daguesh", "frente": "פּ", "atras": "Pe con daguesh", "tr": "p", "nota": "Con punto, p. Sin punto (פ), f.", "audio": "פּ" },
+    { "id": "bet", "frente": "ב", "atras": "Bet", "tr": "b", "nota": "Con punto (בּ) suena b; sin punto, v.", "audio": "בֵּית" },
+    { "id": "kaf", "frente": "כ", "atras": "Kaf", "tr": "k", "nota": "Con punto (כּ) suena k; sin punto, j suave.", "audio": "כַּף" },
+    { "id": "dalet", "frente": "ד", "atras": "Dálet", "tr": "d", "nota": "d. Tiene una pequeña punta arriba a la derecha.", "audio": "דָּלֶת" },
+    { "id": "resh", "frente": "ר", "atras": "Resh", "tr": "r", "nota": "r suave. Esquina redondeada (la Dálet tiene esquina en punta).", "audio": "רֵישׁ" },
+    { "id": "he", "frente": "ה", "atras": "He", "tr": "h", "nota": "h aspirada suave. Al final de palabra suele ser muda.", "audio": "הֵא" },
+    { "id": "jet", "frente": "ח", "atras": "Jet", "tr": "ḥ", "nota": "j suave, de garganta. Se translitera con punto debajo: ḥ.", "audio": "חֵית" },
+    { "id": "tav", "frente": "ת", "atras": "Tav", "tr": "t", "nota": "t. Última letra del alefato.", "audio": "תָּו" },
+    { "id": "samej", "frente": "ס", "atras": "Sámej", "tr": "s", "nota": "s. Es redonda y cerrada.", "audio": "סָמֶךְ" },
+    { "id": "mem-final", "frente": "ם", "atras": "Mem final", "tr": "m", "nota": "Forma de מ al final de palabra; es un cuadrado cerrado.", "audio": "מֵם סוֹפִית" },
+    { "id": "waw", "frente": "ו", "atras": "Waw", "tr": "w", "nota": "w (hoy se pronuncia v). También sirve para escribir las vocales o y u.", "audio": "וָו" },
+    { "id": "zayin", "frente": "ז", "atras": "Záyin", "tr": "z", "nota": "z sonora, como la s de «mismo».", "audio": "זַיִן" },
+    { "id": "nun-final", "frente": "ן", "atras": "Nun final", "tr": "n", "nota": "Forma de נ al final de palabra; un palo largo que baja.", "audio": "נוּן סוֹפִית" },
+    { "id": "ayin", "frente": "ע", "atras": "Áyin", "tr": "ʿ", "nota": "Consonante gutural; en la pronunciación común es muda. Se translitera ʿ.", "audio": "עַיִן" },
+    { "id": "tsade", "frente": "צ", "atras": "Tsade", "tr": "ṣ", "nota": "ts, como en «tsunami». Se translitera ṣ.", "audio": "צָדִי" }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Mirar con atención", "titulo": "Letras que se parecen",
+      "html": "<p>Al principio, varias letras parecen iguales. La diferencia suele estar en un detalle pequeño: una esquina, una patita, un largo. Vale la pena detenerse en ellos ahora para no arrastrar confusiones.</p>" },
+    { "tipo": "tabla", "etiqueta": "Comparar", "titulo": "Las parejas difíciles", "columnas": ["Letras", "Cómo distinguirlas"],
+      "filas": [
+        ["ב · כ", "Bet tiene una base que sobresale a la derecha; Kaf es redondeada abajo."],
+        ["ד · ר", "Dálet tiene esquina en punta; Resh, esquina redonda."],
+        ["ה · ח · ת", "He: pata izquierda separada. Jet: ambas patas unidas. Tav: pie a la izquierda."],
+        ["ו · ז · ן", "Waw: gancho simple. Záyin: cabeza en forma de T. Nun final: baja bajo la línea."],
+        ["ס · ם", "Sámej es redondeada; Mem final es cuadrada."],
+        ["ע · צ", "Áyin: dos brazos que se juntan abajo a la izquierda. Tsade: un brazo y base plana."]
+      ] },
+    { "tipo": "opcion", "pregunta": "¿Cómo se llama esta letra?", "mostrar": "ר", "opciones": ["Dálet", "Resh", "Kaf final", "Waw"], "correcta": 1, "explica": " Esquina redonda: Resh." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se llama esta letra?", "mostrar": "ת", "opciones": ["He", "Jet", "Tav", "Dálet"], "correcta": 2, "explica": " La Tav tiene un pie a la izquierda." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se llama esta letra?", "mostrar": "ס", "opciones": ["Mem final", "Tet", "Sámej", "Áyin"], "correcta": 2, "explica": " Redondeada y cerrada: Sámej." },
+    { "tipo": "opcion", "pregunta": "¿Cómo se llama esta letra?", "mostrar": "ז", "opciones": ["Waw", "Záyin", "Nun final", "Yod"], "correcta": 1, "explica": " La Záyin tiene la cabeza en forma de T." },
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "Las begadkefat",
+      "html": "<p>Seis letras pueden llevar un punto en su interior llamado <b>daguesh suave</b>: ב ג ד כ פ ת. Juntas forman la palabra para memorizar <b>begadkefat</b>.</p><p>En la Antigüedad las seis tenían dos sonidos: uno «duro» (con punto) y otro «suave» (sin punto). Hoy la diferencia se oye solo en tres:</p><ul><li>בּ <b>b</b> · ב <b>v</b></li><li>כּ <b>k</b> · כ <b>j</b></li><li>פּ <b>p</b> · פ <b>f</b></li></ul><p>Las begadkefat llevan daguesh suave cuando empiezan una palabra o cuando van después de una sílaba cerrada. Lo verás con más detalle en la lección 6.</p>" },
+    { "tipo": "tarjetas", "titulo": "Con punto y sin punto", "ids": ["bet-daguesh", "bet", "kaf-daguesh", "kaf", "pe-daguesh"] },
+    { "tipo": "emparejar", "pregunta": "Une cada letra con su sonido.", "pares": [["בּ", "b"], ["ב", "v"], ["כּ", "k"], ["כ", "j"], ["פּ", "p"], ["פ", "f"]] },
+    { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "¿Por qué los análisis no lo marcan?",
+      "html": "<p>Algunos sistemas de transliteración marcan el sonido suave con una raya: ḇ, ḡ, ḏ, ḵ, p̄, ṯ. Otros, como el de tus análisis, escriben siempre la letra simple.</p><div class='puente'>En <i>lᵉʿabdᵉkā</i> («a tu siervo», Sal 119:38), la última consonante es una Kaf sin punto: se pronuncia «-ja», aunque se escriba <i>k</i>.</div>" },
+    { "tipo": "opcion", "pregunta": "¿Cómo suena esta letra?", "mostrar": "פ", "opciones": ["p", "f", "b", "v"], "correcta": 1, "explica": " Sin daguesh, la Pe suena f." },
+    { "tipo": "quiz", "n": 10, "pregunta": "¿Qué letra es esta?", "preguntaInversa": "¿Cuál es esta letra?" }
+  ],
+  "cierre": "Las confusiones entre letras parecidas son normales al principio. El repaso diario te ayudará a fijarlas."
+}

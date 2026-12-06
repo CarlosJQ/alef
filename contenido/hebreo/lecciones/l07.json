@@ -1,0 +1,52 @@
+{
+  "id": "l07",
+  "titulo": "Sílabas, acento y transliteración",
+  "tarjetas": [
+    { "id": "edut", "frente": "עֵדוּת", "atras": "testimonio", "tr": "ʿēdût", "nota": "Uno de los términos para la Palabra en el Salmo 119." },
+    { "id": "mitswa", "frente": "מִצְוָה", "atras": "mandamiento", "tr": "miṣwâ" },
+    { "id": "piqqudim", "frente": "פִּקּוּדִים", "atras": "preceptos", "tr": "piqqûdîm", "nota": "La qq refleja el daguesh fuerte." },
+    { "id": "mishpat", "frente": "מִשְׁפָּט", "atras": "juicio, decisión justa", "tr": "mišpāṭ" },
+    { "id": "joq", "frente": "חֹק", "atras": "estatuto", "tr": "ḥōq", "nota": "Plural: חֻקִּים ḥuqqîm." },
+    { "id": "derek", "frente": "דֶּרֶךְ", "atras": "camino", "tr": "derek", "nota": "Acento en la penúltima: DE-rek." },
+    { "id": "imra", "frente": "אִמְרָה", "atras": "dicho, promesa", "tr": "ʾimrâ", "nota": "36 veces en el AT, 26 en Salmos." },
+    { "id": "shalom", "frente": "שָׁלוֹם", "atras": "paz, bienestar", "tr": "šālôm" },
+    { "id": "adam", "frente": "אָדָם", "atras": "hombre, ser humano", "tr": "ʾādām" }
+  ],
+  "pasos": [
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "Cómo se divide una palabra",
+      "html": "<p>En hebreo <b>cada sílaba empieza con una consonante</b> y tiene una sola vocal. Hay dos tipos:</p><ul><li><b>Abierta</b>: termina en vocal. דָּ-בָר → <i>dā</i> es abierta.</li><li><b>Cerrada</b>: termina en consonante. מִשְׁ-פָּט → <i>miš</i> y <i>pāṭ</i> son cerradas.</li></ul><p>La shevá sonora no forma sílaba propia: se pronuncia unida a la siguiente (<i>bᵉ-rē-šît</i>).</p>" },
+    { "tipo": "opcion", "pregunta": "¿Cómo se divide מִשְׁפָּט?", "opciones": ["miš-pāṭ", "mi-šᵉ-pāṭ", "m-iš-pāṭ"], "correcta": 0, "explica": " La shevá bajo ש es muda: cierra la sílaba miš." },
+    { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "¿Dónde va el acento?",
+      "html": "<p>La mayoría de las palabras hebreas llevan el acento en la <b>última sílaba</b>: <i>dā-BĀR</i>, <i>šā-LÔM</i>, <i>ʾĕ-lō-HÎM</i>.</p><p>Un grupo importante lo lleva en la <b>penúltima</b>: los sustantivos llamados <b>segolados</b>, que suelen tener dos segol: <i>ME-lek</i>, <i>DE-rek</i>, <i>NE-peš</i>, <i>ḤE-sed</i>.</p><p>En el texto masorético cada palabra lleva un <b>acento</b> (un pequeño signo arriba o abajo) que marca la sílaba tónica. Los estudiarás en la lección 55.</p>" },
+    { "tipo": "opcion", "pregunta": "¿Qué sílaba lleva el acento en חֶסֶד (ḥesed)?", "opciones": ["ḤE-sed (penúltima)", "ḥe-SED (última)"], "correcta": 0, "explica": " Es un sustantivo segolado: acento en la penúltima." },
+    { "tipo": "tabla", "etiqueta": "Referencia", "titulo": "Transliteración académica: consonantes", "columnas": ["Signo", "Letra", "Ejemplo de tus análisis"],
+      "filas": [
+        ["ʾ", "א Álef", "ʾimrâ, ʾăšer"],
+        ["ʿ", "ע Áyin", "ʿebed, ʿēdût"],
+        ["ḥ", "ח Jet", "ḥesed, ḥuqqîm"],
+        ["ṭ", "ט Tet", "mišpāṭ, ṭôb"],
+        ["ṣ", "צ Tsade", "miṣwâ"],
+        ["q", "ק Qof", "qûm, piqqûdîm"],
+        ["š / ś", "שׁ Shin / שׂ Sin", "šālôm / yiśrāʾēl"],
+        ["w / y", "ו Waw / י Yod", "miṣwâ / yôm"]
+      ],
+      "despues": "Truco: <b>ʾ</b> (Álef) parece un apóstrofo que se abre a la derecha, y <b>ʿ</b> (Áyin), uno que se abre a la izquierda, como una pequeña c." },
+    { "tipo": "tabla", "etiqueta": "Referencia", "titulo": "Transliteración académica: vocales", "columnas": ["Marca", "Qué indica", "Ejemplo"],
+      "filas": [
+        ["ā ē ō", "Vocal larga escrita solo con signo", "dābār, šēm"],
+        ["â ê î ô û", "Vocal larga escrita con ה, י o ו", "tôrâ, ʾîš, ʿēdût"],
+        ["a e i o u", "Vocal breve", "melek, mišpāṭ"],
+        ["ă ĕ ŏ", "Jatef (shevá compuesta)", "ʾăšer, ʾĕlōhîm"],
+        ["ᵉ", "Shevá sonora", "lᵉʿabdᵉkā"],
+        ["letra doble", "Daguesh fuerte", "piqqûdîm, haššāmayim"]
+      ] },
+    { "tipo": "opcion", "pregunta": "En piqqûdîm, ¿qué indica la doble q?", "opciones": ["Un daguesh fuerte en la ק", "Que hay dos letras ק escritas", "Una vocal larga"], "correcta": 0, "explica": " En hebreo hay una sola ק, con daguesh fuerte: פִּקּוּדִים." },
+    { "tipo": "opcion", "pregunta": "En un análisis lees ʿēdût. ¿Con qué letra empieza en hebreo?", "opciones": ["ע Áyin", "א Álef", "ה He"], "correcta": 0, "explica": " ʿ es Áyin: עֵדוּת." },
+    { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "Los términos del Salmo 119",
+      "html": "<p>Tus análisis del Salmo 119 citan los términos que el salmista usa para la Palabra de Dios. Ahora puedes leerlos en hebreo:</p><p>תּוֹרָה <i>tôrâ</i> · עֵדוּת <i>ʿēdût</i> · פִּקּוּדִים <i>piqqûdîm</i> · חֻקִּים <i>ḥuqqîm</i> · מִצְוָה <i>miṣwâ</i> · מִשְׁפָּט <i>mišpāṭ</i> · דֶּרֶךְ <i>derek</i> · דָּבָר <i>dābār</i> · אִמְרָה <i>ʾimrâ</i></p><div class='puente'>Un análisis dice: «Imperativo hifil, segunda persona masculina singular, de <i>qûm</i> (קוּם)». Ya puedes leer <i>qûm</i>: ק + וּ (û con circunflejo porque se escribe con ו) + ם. Lo de «imperativo hifil» llegará en los módulos 6 y 7.</div>" },
+    { "tipo": "tarjetas", "titulo": "Vocabulario del Salmo 119", "ids": ["edut", "mitswa", "piqqudim", "mishpat", "joq", "derek", "imra", "shalom", "adam"] },
+    { "tipo": "emparejar", "pregunta": "Une cada transliteración con su palabra hebrea.", "pares": [["tôrâ", "תּוֹרָה"], ["ʿēdût", "עֵדוּת"], ["miṣwâ", "מִצְוָה"], ["mišpāṭ", "מִשְׁפָּט"], ["ʾimrâ", "אִמְרָה"]] },
+    { "tipo": "quiz", "n": 8, "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }
+  ],
+  "cierre": "La transliteración de los análisis ya no es un código secreto: cada signo te dice qué letra y qué vocal hay en el hebreo."
+}

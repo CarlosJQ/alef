@@ -7,7 +7,7 @@ Uso: python3 herramientas/cotejar.py CARPETA_CON_TAHOT [l09 l10 ...]
 """
 import glob, json, os, re, sys, unicodedata
 
-LIBROS = {'1 Crónicas': '1Ch', '2 Crónicas': '2Ch', 'Génesis':'Gen','Éxodo':'Exo','Levítico':'Lev','Números':'Num','Deuteronomio':'Deu','Josué':'Jos','Jueces':'Jdg',
+LIBROS = {'Malaquías':'Mal','Ezequiel':'Ezk','Daniel':'Dan','Joel':'Jol','Amós':'Amo','Habacuc':'Hab','Sofonías':'Zep','Zacarías':'Zec','Lamentaciones':'Lam','1 Crónicas': '1Ch', '2 Crónicas': '2Ch', 'Génesis':'Gen','Éxodo':'Exo','Levítico':'Lev','Números':'Num','Deuteronomio':'Deu','Josué':'Jos','Jueces':'Jdg',
  'Rut':'Rut','Nehemías':'Neh','1 Samuel':'1Sa','2 Samuel':'2Sa','1 Reyes':'1Ki','2 Reyes':'2Ki','Isaías':'Isa','Jeremías':'Jer','Oseas':'Hos',
  'Jonás':'Jon','Miqueas':'Mic','Salmo':'Psa','Proverbios':'Pro','Job':'Job','Eclesiastés':'Ecc','Cantares':'Sng'}
 

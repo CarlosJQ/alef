@@ -1,0 +1,343 @@
+{
+ "id": "l50",
+ "titulo": "Tercera radical he",
+ "tarjetas": [
+  {
+   "id": "e-yihye",
+   "frente": "יִהְיֶה",
+   "atras": "será",
+   "tr": "yihyeh",
+   "nota": "De היה. Forma corta: יְהִי, «sea»."
+  },
+  {
+   "id": "e-asa",
+   "frente": "עָשָׂה",
+   "atras": "hacer",
+   "tr": "ʿāśâ",
+   "nota": "Imperfecto: יַעֲשֶׂה."
+  },
+  {
+   "id": "e-wayyaas",
+   "frente": "וַיַּעַשׂ",
+   "atras": "e hizo",
+   "tr": "wayyaʿaś",
+   "nota": "La ה ha desaparecido."
+  },
+  {
+   "id": "e-laasot",
+   "frente": "לַעֲשׂוֹת",
+   "atras": "para hacer",
+   "tr": "laʿăśôt",
+   "nota": "Infinitivo: termina en ־וֹת."
+  },
+  {
+   "id": "e-bana",
+   "frente": "בָּנָה",
+   "atras": "edificar, construir",
+   "tr": "bānâ",
+   "nota": "Wayyiqtol: וַיִּבֶן."
+  },
+  {
+   "id": "e-wayyar",
+   "frente": "וַיַּרְא",
+   "atras": "y vio",
+   "tr": "wayyarʾ",
+   "nota": "De ראה."
+  },
+  {
+   "id": "e-ala",
+   "frente": "עָלָה",
+   "atras": "subir",
+   "tr": "ʿālâ",
+   "nota": "Wayyiqtol: וַיַּעַל."
+  },
+  {
+   "id": "e-gala",
+   "frente": "גָּלָה",
+   "atras": "descubrir; ir al exilio",
+   "tr": "gālâ",
+   "nota": "Dos sentidos principales."
+  },
+  {
+   "id": "e-gal",
+   "frente": "גַּל־עֵינַי",
+   "atras": "abre mis ojos",
+   "tr": "gal ʿênay",
+   "nota": "Imperativo corto de גלה (Salmo 119:18)."
+  },
+  {
+   "id": "e-hikka",
+   "frente": "הִכָּה",
+   "atras": "hirió, golpeó",
+   "tr": "hikkâ",
+   "nota": "Hifil de נכה. Wayyiqtol: וַיַּךְ."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Una ה que no es consonante",
+   "html": "<p>Muchos verbos comunes terminan en <b>ה</b>: היה «ser», עשׂה «hacer», ראה «ver», בנה «edificar», עלה «subir».</p><p>Esa ה no se pronuncia: es una <b>letra de lectura</b> que marca la vocal final. Por eso desaparece en cuanto llega una terminación.</p><p>En el origen, la última radical era casi siempre una <b>י</b>, y a veces reaparece: עָשִׂיתָ, «hiciste».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las terminaciones",
+   "titulo": "La vocal final dice la conjugación",
+   "columnas": [
+    "Forma",
+    "Final",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "־ָה",
+     "בָּנָה edificó"
+    ],
+    [
+     "Imperfecto",
+     "־ֶה",
+     "יִבְנֶה edificará"
+    ],
+    [
+     "Participio",
+     "־ֶה",
+     "עֹשֶׂה el que hace"
+    ],
+    [
+     "Imperativo",
+     "־ֵה",
+     "רְאֵה mira"
+    ],
+    [
+     "Infinitivo",
+     "־וֹת",
+     "עֲשׂוֹת hacer"
+    ],
+    [
+     "Con «yo / tú»",
+     "־ִי־",
+     "רָאִיתִי vi"
+    ]
+   ],
+   "despues": "La regla sirve para todos los binyanim: צִוָּה y יְצַוֶּה, «mandó» y «mandará»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué conjugación indica el final ־וֹת en עֲשׂוֹת?",
+   "opciones": [
+    "Infinitivo constructo",
+    "Plural femenino",
+    "Perfecto"
+   ],
+   "correcta": 0,
+   "explica": "En los verbos con ה final, ־וֹת es el infinitivo: «hacer»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "ראה",
+    "ראת",
+    "ירא",
+    "רית"
+   ],
+   "correcta": 0,
+   "explica": "La י ocupa el lugar de la ה ante la terminación ־תִי.",
+   "mostrar": "רָאִיתִי"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 127:1",
+   "he": "אִם־יְהוָה לֹא־יִבְנֶה בַיִת שָׁוְא עָמְלוּ בוֹנָיו בּוֹ",
+   "tr": "ʾim YHWH lōʾ yibneh bayit šāwᵉʾ ʿāmᵉlû bônāyw bô",
+   "es": "Si Jehová no edificare la casa, en vano trabajan los que la edifican",
+   "palabras": [
+    [
+     "אִם־יְהוָה לֹא־יִבְנֶה",
+     "ʾim YHWH lōʾ yibneh",
+     "si Yahveh no edifica: qal imperfecto"
+    ],
+    [
+     "בַיִת",
+     "bayit",
+     "(una) casa"
+    ],
+    [
+     "שָׁוְא",
+     "šāwᵉʾ",
+     "en vano, inútilmente"
+    ],
+    [
+     "עָמְלוּ",
+     "ʿāmᵉlû",
+     "se fatigaron"
+    ],
+    [
+     "בוֹנָיו",
+     "bônāyw",
+     "sus edificadores: participio de בנה"
+    ],
+    [
+     "בּוֹ",
+     "bô",
+     "en ella"
+    ]
+   ],
+   "titulo": "El que edifica y los que edifican"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Formas cortas: la ה cae",
+   "html": "<p>En el <b>yusivo</b> y en el <b>wayyiqtol</b>, estos verbos pierden el final entero. Se llaman formas <b>apocopadas</b>, «cortadas»:</p><ul><li>יִהְיֶה «será» → יְהִי «sea» → וַיְהִי «y fue»</li><li>יַעֲשֶׂה «hará» → וַיַּעַשׂ «e hizo»</li><li>יִרְאֶה «verá» → וַיַּרְא «y vio»</li><li>יִבְנֶה «edificará» → וַיִּבֶן «y edificó»</li></ul><p>Son de las formas más frecuentes de los relatos, y a primera vista parecen tener solo dos radicales.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué raíz es וַיַּעַשׂ, «e hizo»?",
+   "opciones": [
+    "עשׂה",
+    "עושׂ",
+    "יעשׂ"
+   ],
+   "correcta": 0,
+   "explica": "Wayyiqtol apocopado: perdió la ה final."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma corta con su raíz.",
+   "pares": [
+    [
+     "וַיְהִי",
+     "היה"
+    ],
+    [
+     "וַיַּרְא",
+     "ראה"
+    ],
+    [
+     "וַיִּבֶן",
+     "בנה"
+    ],
+    [
+     "וַיַּעַל",
+     "עלה"
+    ],
+    [
+     "וַיְצַו",
+     "צוה"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "e-yihye",
+    "e-asa",
+    "e-wayyaas",
+    "e-laasot",
+    "e-bana",
+    "e-wayyar",
+    "e-ala",
+    "e-gala",
+    "e-gal",
+    "e-hikka"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Dios «edificó» a la mujer",
+   "html": "<p>Génesis 2:22 no usa «hacer» ni «crear», sino וַיִּבֶן, de <b>בנה</b>: «y <b>edificó</b> Yahveh Dios la costilla… en mujer». La Reina-Valera traduce «hizo una mujer».</p><p>Es el verbo con que se construyen casas y altares. Sugiere una obra cuidadosa; pero no conviene cargarlo de más: el texto no explica por qué lo elige.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:18",
+   "he": "גַּל־עֵינַי וְאַבִּיטָה נִפְלָאוֹת מִתּוֹרָתֶךָ",
+   "tr": "gal ʿênay wᵉʾabbîṭâ niplāʾôt mittôrātekā",
+   "es": "Abre mis ojos, y miraré las maravillas de tu ley",
+   "palabras": [
+    [
+     "גַּל",
+     "gal",
+     "descubre, quita el velo: piel imperativo corto de גלה"
+    ],
+    [
+     "עֵינַי",
+     "ʿênay",
+     "mis ojos"
+    ],
+    [
+     "וְאַבִּיטָה",
+     "wᵉʾabbîṭâ",
+     "y contemplaré: hifil cohortativo de נבט"
+    ],
+    [
+     "נִפְלָאוֹת",
+     "niplāʾôt",
+     "maravillas: participio nifal"
+    ],
+    [
+     "מִתּוֹרָתֶךָ",
+     "mittôrātekā",
+     "de tu ley"
+    ]
+   ],
+   "titulo": "Dos letras: «quita el velo»"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "El problema no está en la ley",
+   "html": "<p>גלה en piel es «<b>descubrir</b>, quitar lo que cubre». El salmista no pide maravillas nuevas: ya están en la ley. Pide que se le quite el velo a <b>sus ojos</b>.</p><p>Observa también וְאַבִּיטָה: la raíz es <b>נבט</b>, con la נ asimilada, como aprendiste en la lección 48.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 119:18, ¿qué se pide descubrir?",
+   "opciones": [
+    "Los ojos del salmista",
+    "La ley",
+    "Un secreto nuevo"
+   ],
+   "correcta": 0,
+   "explica": "gal ʿênay: «descubre mis ojos»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:126",
+   "he": "עֵת לַעֲשׂוֹת לַיהוָה הֵפֵרוּ תּוֹרָתֶךָ",
+   "tr": "ʿēt laʿăśôt laYHWH hēpērû tôrātekā",
+   "es": "Tiempo es de actuar, oh Jehová, porque han invalidado tu ley",
+   "nota": "לַעֲשׂוֹת es el infinitivo de עשׂה con לְ. La frase es muy breve, «tiempo de actuar <b>para Yahveh</b>», y admite dos lecturas: es hora de que <b>Yahveh actúe</b>, o es hora de <b>actuar por Yahveh</b>. La mayoría de las versiones prefiere la primera, que encaja con el tono de súplica de la estrofa.",
+   "titulo": "¿Quién debe actuar?",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cuando el análisis dice «apocopado»",
+   "html": "<p>Que una forma sea corta puede tener consecuencias: en estos verbos, el <b>yusivo</b> («sea») y el <b>imperfecto</b> («será») se distinguen a simple vista. יְהִי es un deseo o una orden; יִהְיֶה, un futuro.</p><div class='puente'>En los verbos fuertes, las dos formas suelen ser idénticas en qal, y es el contexto el que decide. En los de ה final, la propia forma te lo dice. Si un análisis afirma «es yusivo», aquí puedes comprobarlo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué distingue יְהִי de יִהְיֶה?",
+   "opciones": [
+    "Yusivo «sea» frente a imperfecto «será»",
+    "Masculino frente a femenino",
+    "Qal frente a piel"
+   ],
+   "correcta": 0,
+   "explica": "La forma corta es la del deseo o la orden."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Si al final de un verbo falta algo, prueba con una ה. Acabas de abrir la puerta de «ser, hacer, ver, edificar y subir»."
+}

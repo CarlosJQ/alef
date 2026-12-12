@@ -1,0 +1,308 @@
+{
+ "id": "l47",
+ "titulo": "Verbos con guturales",
+ "tarjetas": [
+  {
+   "id": "g-amad",
+   "frente": "עָמַד",
+   "atras": "estar de pie, permanecer",
+   "tr": "ʿāmad",
+   "nota": "Primera radical gutural."
+  },
+  {
+   "id": "g-abad",
+   "frente": "עָבַד",
+   "atras": "servir, trabajar",
+   "tr": "ʿābad",
+   "nota": "De ahí עֶבֶד, «siervo»."
+  },
+  {
+   "id": "g-bajar",
+   "frente": "בָּחַר",
+   "atras": "escoger",
+   "tr": "bāḥar",
+   "nota": "Segunda radical gutural."
+  },
+  {
+   "id": "g-shalaj",
+   "frente": "שָׁלַח",
+   "atras": "enviar",
+   "tr": "šālaḥ",
+   "nota": "Tercera radical gutural."
+  },
+  {
+   "id": "g-shomea",
+   "frente": "שֹׁמֵעַ",
+   "atras": "el que oye",
+   "tr": "šōmēaʿ",
+   "nota": "Con pataj furtiva ante la ע final."
+  },
+  {
+   "id": "g-yomar",
+   "frente": "יֹאמַר",
+   "atras": "dirá",
+   "tr": "yōʾmar",
+   "nota": "Imperfecto de אמר: la א enmudece."
+  },
+  {
+   "id": "g-yokal",
+   "frente": "יֹאכַל",
+   "atras": "comerá",
+   "tr": "yōʾkal",
+   "nota": "Imperfecto de אכל."
+  },
+  {
+   "id": "g-tobed",
+   "frente": "תֹּאבֵד",
+   "atras": "perecerá (ella)",
+   "tr": "tōʾbēd",
+   "nota": "De אבד (Salmo 1:6: «la senda de los malos perecerá»)."
+  },
+  {
+   "id": "g-yaamod",
+   "frente": "יַעֲמֹד",
+   "atras": "estará de pie, permanecerá",
+   "tr": "yaʿămōd",
+   "nota": "Imperfecto de עמד."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 8",
+   "titulo": "Cuando la raíz no se ve entera",
+   "html": "<p>Ya conoces el sistema completo del verbo. Falta el problema más práctico: muchas veces, al buscar una palabra en el léxico, <b>no encuentras tres consonantes</b>, o ves otras distintas.</p><p>Un verbo <b>fuerte</b> conserva sus tres radicales en todas las formas, como שׁמר. Un verbo <b>débil</b> tiene alguna radical que cambia, se asimila o desaparece.</p><p>Los verbos más comunes de la Biblia son débiles: decir, ser, hacer, venir, dar, ir, ver.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "El mapa",
+   "titulo": "Las familias de verbos débiles",
+   "columnas": [
+    "Familia",
+    "Qué ocurre",
+    "Lección"
+   ],
+   "filas": [
+    [
+     "Con gutural",
+     "cambian las vocales",
+     "47"
+    ],
+    [
+     "1ª radical נ",
+     "la נ se asimila",
+     "48"
+    ],
+    [
+     "1ª radical י",
+     "la י desaparece o cambia",
+     "48"
+    ],
+    [
+     "Huecos",
+     "la del medio es vocal",
+     "49"
+    ],
+    [
+     "3ª radical ה",
+     "la ה cae o cambia",
+     "50"
+    ],
+    [
+     "Geminados",
+     "2ª y 3ª iguales",
+     "51"
+    ],
+    [
+     "3ª radical א",
+     "la א enmudece",
+     "51"
+    ]
+   ],
+   "despues": "Las gramáticas los nombran con las letras de פעל: «pe-nun» es primera radical nun; «ayin-waw», segunda waw; «lamed-he», tercera he."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es un verbo débil?",
+   "opciones": [
+    "Uno con alguna radical que cambia o desaparece",
+    "Uno que expresa poca fuerza",
+    "Uno que aparece pocas veces"
+   ],
+   "correcta": 0,
+   "explica": "Se llama «débil» por el comportamiento de sus letras, no por su significado."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Las guturales tienen tres costumbres",
+   "html": "<p>Empezamos por los más amables: con <b>guturales</b> (א ה ח ע) las tres consonantes siguen ahí. Solo cambian las vocales:</p><ul><li><b>Prefieren la vocal a</b>: שָׁמַע → יִשְׁמַע, no <i>yišmōʿ</i>.</li><li><b>Prefieren sheva compuesto</b> (ḥatef) al sheva simple: יַעֲמֹד.</li><li><b>No admiten daguesh</b>: la vocal anterior suele alargarse. La ר comparte esta regla: בֵּרַךְ.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Comparar",
+   "titulo": "Fuerte y gutural, lado a lado",
+   "columnas": [
+    "Posición",
+    "Forma",
+    "Qué cambió"
+   ],
+   "filas": [
+    [
+     "Verbo fuerte",
+     "יִשְׁמֹר",
+     "nada: es el modelo"
+    ],
+    [
+     "1ª gutural",
+     "יַעֲמֹד",
+     "prefijo con a y ḥatef"
+    ],
+    [
+     "2ª gutural",
+     "יִבְחַר",
+     "vocal a, no o"
+    ],
+    [
+     "3ª gutural",
+     "יִשְׁלַח",
+     "vocal a, no o"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "עמד",
+    "יעם",
+    "עוד",
+    "מוד"
+   ],
+   "correcta": 0,
+   "explica": "La י es prefijo; quedan ע, מ, ד.",
+   "mostrar": "יַעֲמֹד"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué יִשְׁמַע tiene a y no o, como יִשְׁמֹר?",
+   "opciones": [
+    "Porque la ע prefiere la vocal a",
+    "Porque es piel",
+    "Porque está en pasado"
+   ],
+   "correcta": 0,
+   "explica": "La tercera radical gutural atrae la vocal a."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "g-amad",
+    "g-abad",
+    "g-bajar",
+    "g-shalaj",
+    "g-shomea",
+    "g-yomar",
+    "g-yokal",
+    "g-tobed",
+    "g-yaamod"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Josué 24:15",
+   "he": "וְאָנֹכִי וּבֵיתִי נַעֲבֹד אֶת־יְהוָה",
+   "tr": "wᵉʾānōkî ûbêtî naʿăbōd ʾet YHWH",
+   "es": "pero yo y mi casa serviremos a Jehová",
+   "palabras": [
+    [
+     "וְאָנֹכִי",
+     "wᵉʾānōkî",
+     "pero yo (con contraste)"
+    ],
+    [
+     "וּבֵיתִי",
+     "ûbêtî",
+     "y mi casa, mi familia"
+    ],
+    [
+     "נַעֲבֹד",
+     "naʿăbōd",
+     "serviremos: qal imperfecto 1cp de עבד"
+    ],
+    [
+     "אֶת־יְהוָה",
+     "ʾet YHWH",
+     "a Yahveh"
+    ]
+   ],
+   "titulo": "«Serviremos»"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "La נ de נַעֲבֹד es…",
+   "opciones": [
+    "El prefijo «nosotros»",
+    "La señal del nifal",
+    "Una radical"
+   ],
+   "correcta": 0,
+   "explica": "naʿăbōd: «serviremos», qal. Las radicales son ע, ב, ד."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un grupo especial",
+   "titulo": "Los que empiezan con א",
+   "html": "<p>En cinco verbos, la <b>א</b> de la primera radical <b>enmudece</b> en el imperfecto y la vocal del prefijo pasa a <b>ō</b>. Los más útiles:</p><ul><li>אָמַר «dijo» → יֹאמַר «dirá»</li><li>אָכַל «comió» → יֹאכַל «comerá»</li><li>אבד «perecer» → תֹּאבֵד «perecerá»</li></ul><p>De ahí viene וַיֹּאמֶר, «y dijo», que aparece más de 1900 veces en esa forma exacta.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 33:9",
+   "he": "כִּי הוּא אָמַר וַיֶּהִי הוּא־צִוָּה וַיַּעֲמֹד",
+   "tr": "kî hûʾ ʾāmar wayyehî hûʾ ṣiwwâ wayyaʿămōd",
+   "es": "Porque él dijo, y fue hecho; él mandó, y existió",
+   "nota": "וַיַּעֲמֹד es literalmente «<b>y se puso en pie</b>». Dios da la orden y la creación se presenta, como un siervo que se levanta al oír la voz de su señor. La Reina-Valera lo resume: «y existió»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:30",
+   "he": "דֶּרֶךְ־אֱמוּנָה בָחָרְתִּי",
+   "tr": "derek ʾĕmûnâ bāḥārtî",
+   "es": "Escogí el camino de la verdad",
+   "nota": "בָחָרְתִּי: qal perfecto 1cs de בחר. La forma corriente es בָּחַרְתִּי; aquí la vocal se alargó porque hay una pausa en el verso (<b>forma pausal</b>). Y אֱמוּנָה es más que «verdad»: <b>fidelidad, firmeza</b>, de la raíz de «amén»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Samuel 3:10",
+   "he": "דַּבֵּר כִּי שֹׁמֵעַ עַבְדֶּךָ",
+   "tr": "dabbēr kî šōmēaʿ ʿabdekā",
+   "es": "Habla, porque tu siervo oye",
+   "nota": "Un piel, דַּבֵּר, y un participio qal, שֹׁמֵעַ. Samuel no dice «te oiré» ni «te he oído», sino «tu siervo <b>está oyendo</b>». La pequeña <b>a</b> antes de la ע es la pataj furtiva: se escribe bajo la ע, pero se lee antes."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Reconocer sin memorizar tablas",
+   "html": "<p>No necesitas aprender todas las variantes. Para leer un análisis basta con una idea: <b>si hay gutural, espera una vocal a o un ḥatef donde el modelo tendría otra cosa</b>.</p><div class='puente'>El binyan y la conjugación siguen siendo los mismos. יַעֲמֹד se etiqueta HVqi3ms, igual que יִשְׁמֹר. La etiqueta no informa de la debilidad: describe la función, no la ortografía.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué etiqueta tiene יַעֲמֹד?",
+   "opciones": [
+    "HVqi3ms: qal imperfecto",
+    "HVhi3ms: hifil imperfecto",
+    "HVNp3ms: nifal perfecto"
+   ],
+   "correcta": 0,
+   "explica": "La a del prefijo se debe a la gutural, no al hifil."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Las guturales cambian las vocales, pero no esconden la raíz. Ahora vienen las que sí la esconden."
+}

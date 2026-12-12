@@ -63,12 +63,12 @@
       { "id": "l46", "n": 46, "titulo": "Una raíz en todos sus binyanim", "disponible": true }
     ]},
     { "id": "m08", "titulo": "Verbos débiles", "lecciones": [
-      { "id": "l47", "n": 47, "titulo": "Verbos con guturales" },
-      { "id": "l48", "n": 48, "titulo": "Primera radical nun, yod o waw" },
-      { "id": "l49", "n": 49, "titulo": "Verbos huecos y el polel" },
-      { "id": "l50", "n": 50, "titulo": "Tercera radical he" },
-      { "id": "l51", "n": 51, "titulo": "Geminados y tercera radical álef" },
-      { "id": "l52", "n": 52, "titulo": "Cómo reconstruir una raíz" }
+      { "id": "l47", "n": 47, "titulo": "Verbos con guturales", "disponible": true },
+      { "id": "l48", "n": 48, "titulo": "Primera radical nun, yod o waw", "disponible": true },
+      { "id": "l49", "n": 49, "titulo": "Verbos huecos y el polel", "disponible": true },
+      { "id": "l50", "n": 50, "titulo": "Tercera radical he", "disponible": true },
+      { "id": "l51", "n": 51, "titulo": "Geminados y tercera radical álef", "disponible": true },
+      { "id": "l52", "n": 52, "titulo": "Cómo reconstruir una raíz", "disponible": true }
     ]},
     { "id": "m09", "titulo": "Herramientas del análisis léxico", "lecciones": [
       { "id": "l53", "n": 53, "titulo": "Strong, BDB y HALOT" },

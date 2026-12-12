@@ -1,0 +1,323 @@
+{
+ "id": "l51",
+ "titulo": "Geminados y tercera radical álef",
+ "tarjetas": [
+  {
+   "id": "m-sabab",
+   "frente": "סָבַב",
+   "atras": "rodear, dar vueltas",
+   "tr": "sābab",
+   "nota": "Raíz geminada: סבב."
+  },
+  {
+   "id": "m-janneni",
+   "frente": "חָנֵּנִי",
+   "atras": "ten misericordia de mí",
+   "tr": "ḥonnēnî",
+   "nota": "De חנן. La qamets se lee o."
+  },
+  {
+   "id": "m-arur",
+   "frente": "אָרוּר",
+   "atras": "maldito",
+   "tr": "ʾārûr",
+   "nota": "Participio pasivo de ארר."
+  },
+  {
+   "id": "m-hejel",
+   "frente": "הֵחֵל",
+   "atras": "comenzó",
+   "tr": "hēḥēl",
+   "nota": "Hifil de חלל."
+  },
+  {
+   "id": "m-tam",
+   "frente": "תַּם",
+   "atras": "se acabó, se completó",
+   "tr": "tam",
+   "nota": "De תמם, la raíz de תָּמִים."
+  },
+  {
+   "id": "m-matsa",
+   "frente": "מָצָא",
+   "atras": "hallar, encontrar",
+   "tr": "māṣāʾ",
+   "nota": "Tercera radical א."
+  },
+  {
+   "id": "m-jata",
+   "frente": "חָטָא",
+   "atras": "pecar, errar",
+   "tr": "ḥāṭāʾ",
+   "nota": "De ahí חַטָּאת, «pecado»."
+  },
+  {
+   "id": "m-qara",
+   "frente": "קָרָא",
+   "atras": "llamar, proclamar, leer",
+   "tr": "qārāʾ"
+  },
+  {
+   "id": "m-qaroti",
+   "frente": "קָרָאתִי",
+   "atras": "llamé, clamé",
+   "tr": "qārāʾtî",
+   "nota": "La א no se pronuncia."
+  },
+  {
+   "id": "m-yimtsa",
+   "frente": "יִמְצָא",
+   "atras": "hallará",
+   "tr": "yimṣāʾ",
+   "nota": "Vocal ā ante la א muda."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La misma letra dos veces",
+   "html": "<p>En los verbos <b>geminados</b>, la segunda y la tercera radical son <b>iguales</b>: סבב «rodear», חנן «tener misericordia», תמם «completarse», ארר «maldecir».</p><p>En muchas formas las dos letras se funden en <b>una sola con daguesh</b>: סבב → סַבּוּנִי, «me rodearon». Si no hay ninguna terminación detrás, hasta el daguesh se pierde: תַּם, «se acabó».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Ejemplos",
+   "titulo": "La letra doble, visible y escondida",
+   "columnas": [
+    "Raíz",
+    "Se ven las dos",
+    "Se funden"
+   ],
+   "filas": [
+    [
+     "סבב",
+     "סָבַב rodeó",
+     "סֹבּוּ rodead"
+    ],
+    [
+     "חנן",
+     "חָנַן favoreció",
+     "חָנֵּנִי ten misericordia de mí"
+    ],
+    [
+     "תמם",
+     "תָּמִים íntegro",
+     "תַּמּוּ se acabaron"
+    ]
+   ],
+   "despues": "Pista: un daguesh en la <b>última consonante visible</b> de la raíz, justo antes de la terminación."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "תמם",
+    "תום",
+    "נתם",
+    "תמה"
+   ],
+   "correcta": 0,
+   "explica": "La מּ con daguesh esconde dos: ת־מ־מ.",
+   "mostrar": "תַּמּוּ"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 118:11",
+   "he": "סַבּוּנִי גַם־סְבָבוּנִי בְּשֵׁם יְהוָה כִּי אֲמִילַם",
+   "tr": "sabbûnî gam sᵉbābûnî bᵉšēm YHWH kî ʾămîlam",
+   "es": "Me rodearon y me asediaron; mas en el nombre de Jehová yo las destruiré",
+   "nota": "Un regalo para esta lección: el mismo verbo, la misma persona y las <b>dos formas posibles</b>, una fundida (סַבּוּנִי) y otra completa (סְבָבוּנִי). La repetición imita el cerco: «me rodearon, sí, me rodearon».",
+   "titulo": "Las dos formas juntas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:58",
+   "he": "חָנֵּנִי כְּאִמְרָתֶךָ",
+   "tr": "ḥonnēnî kᵉʾimrātekā",
+   "es": "Ten misericordia de mí según tu palabra",
+   "palabras": [
+    [
+     "חָנֵּנִי",
+     "ḥonnēnî",
+     "ten misericordia de mí: qal imperativo de חנן + «me»"
+    ],
+    [
+     "כְּאִמְרָתֶךָ",
+     "kᵉʾimrātekā",
+     "conforme a tu palabra"
+    ]
+   ],
+   "titulo": "La oración de la gracia"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "חנן y חֵן: gracia",
+   "html": "<p>De la raíz <b>חנן</b> vienen חֵן, «gracia, favor», y nombres como <b>Ana</b> (חַנָּה) y <b>Juan</b>, «Yahveh ha mostrado gracia».</p><p>La petición חָנֵּנִי aparece doce veces en la Biblia en esta forma exacta. Aquí su medida no es el mérito del que pide, sino la promesa: «<b>según tu palabra</b>».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En חָנֵּנִי, ¿qué representa el daguesh de la נּ?",
+   "opciones": [
+    "Las dos נ de la raíz חנן",
+    "Una נ asimilada al principio",
+    "La señal del piel"
+   ],
+   "correcta": 0,
+   "explica": "ḥonn-: segunda y tercera radical fundidas."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La álef que enmudece al final",
+   "html": "<p>Cuando la tercera radical es <b>א</b>, la letra <b>se escribe pero no se oye</b>, y la vocal anterior se alarga:</p><ul><li>מָצָא «halló», no <i>māṣaʾ</i></li><li>קָרָאתִי «llamé», se lee <i>qārātî</i></li><li>יִמְצָא «hallará»</li></ul><p>Son más fáciles que los de ה final: la א <b>nunca deja de escribirse</b>, salvo contadas excepciones, y la raíz se ve.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Comparar",
+   "titulo": "Álef final y he final",
+   "columnas": [
+    "",
+    "מצא",
+    "בנה"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "מָצָא",
+     "בָּנָה"
+    ],
+    [
+     "Imperfecto",
+     "יִמְצָא",
+     "יִבְנֶה"
+    ],
+    [
+     "Wayyiqtol",
+     "וַיִּמְצָא",
+     "וַיִּבֶן"
+    ],
+    [
+     "Con «yo»",
+     "מָצָאתִי",
+     "בָּנִיתִי"
+    ]
+   ],
+   "despues": "La א permanece; la ה cae. Esa diferencia te ayuda a elegir la entrada correcta del léxico."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "קרא",
+    "קרה",
+    "קור",
+    "רקא"
+   ],
+   "correcta": 0,
+   "explica": "La א se escribe aunque no se pronuncie.",
+   "mostrar": "קָרָאתִי"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "m-sabab",
+    "m-janneni",
+    "m-arur",
+    "m-hejel",
+    "m-tam",
+    "m-matsa",
+    "m-jata",
+    "m-qara",
+    "m-qaroti",
+    "m-yimtsa"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:11",
+   "he": "בְּלִבִּי צָפַנְתִּי אִמְרָתֶךָ לְמַעַן לֹא אֶחֱטָא־לָךְ",
+   "tr": "bᵉlibbî ṣāpantî ʾimrātekā lᵉmaʿan lōʾ ʾeḥĕṭāʾ lāk",
+   "es": "En mi corazón he guardado tus dichos, para no pecar contra ti",
+   "palabras": [
+    [
+     "בְּלִבִּי",
+     "bᵉlibbî",
+     "en mi corazón (va primero)"
+    ],
+    [
+     "צָפַנְתִּי",
+     "ṣāpantî",
+     "escondí, atesoré"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "tu palabra"
+    ],
+    [
+     "לְמַעַן לֹא",
+     "lᵉmaʿan lōʾ",
+     "para no"
+    ],
+    [
+     "אֶחֱטָא",
+     "ʾeḥĕṭāʾ",
+     "pecar: qal imperfecto 1cs de חטא"
+    ],
+    [
+     "לָךְ",
+     "lāk",
+     "contra ti"
+    ]
+   ],
+   "titulo": "Una forma con dos debilidades"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "אֶחֱטָא, «pecaré», tiene dos rasgos débiles. ¿Cuáles?",
+   "opciones": [
+    "Primera radical gutural y tercera álef",
+    "Primera nun y tercera he",
+    "Hueco y geminado"
+   ],
+   "correcta": 0,
+   "explica": "ח lleva ḥatef; א queda muda al final."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 55:6",
+   "he": "דִּרְשׁוּ יְהוָה בְּהִמָּצְאוֹ קְרָאֻהוּ בִּהְיוֹתוֹ קָרוֹב",
+   "tr": "diršû YHWH bᵉhimmāṣᵉʾô qᵉrāʾuhû bihyôtô qārôb",
+   "es": "Buscad a Jehová mientras puede ser hallado, llamadle en tanto que está cercano",
+   "nota": "בְּהִמָּצְאוֹ es el infinitivo <b>nifal</b> de מצא con sufijo: literalmente, «<b>en su ser hallado</b>», mientras se deja encontrar. קְרָאֻהוּ es el imperativo de קרא con «lo»; y בִּהְיוֹתוֹ, el infinitivo de היה, con su ־וֹת característico.",
+   "titulo": "Tres verbos débiles en una invitación",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Dos letras, dos entradas",
+   "html": "<p>קרא y קרה se parecen y pueden sonar igual en algunas formas, pero son raíces distintas: «<b>llamar</b>» y «<b>suceder, encontrar</b>». Además, existe otro קרא que también significa «encontrar», con número de Strong propio: H7121 es «llamar» y <b>H7122</b>, «encontrar».</p><div class='puente'>Por eso los números de Strong ayudan: separan palabras que se escriben igual. Antes de citar un significado, comprueba que estás en la <b>entrada correcta</b>. Veremos esto a fondo en la lección 53.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué conviene mirar el número de Strong de un verbo?",
+   "opciones": [
+    "Porque distingue raíces que se escriben igual",
+    "Porque indica su importancia",
+    "Porque señala el binyan"
+   ],
+   "correcta": 0,
+   "explica": "H7121 y H7122 se escriben igual: קרא."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Daguesh antes de la terminación: raíz doble. Álef muda al final: la raíz está a la vista."
+}

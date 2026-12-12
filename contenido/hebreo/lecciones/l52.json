@@ -1,0 +1,389 @@
+{
+ "id": "l52",
+ "titulo": "Cómo reconstruir una raíz",
+ "tarjetas": [
+  {
+   "id": "r-wayyesheb",
+   "frente": "וַיֵּשֶׁב",
+   "atras": "y habitó, se sentó",
+   "tr": "wayyēšeb",
+   "nota": "De ישׁב: prefijo con ē."
+  },
+  {
+   "id": "r-wayyishbot",
+   "frente": "וַיִּשְׁבֹּת",
+   "atras": "y reposó, cesó",
+   "tr": "wayyišbōt",
+   "nota": "De שׁבת: las tres radicales a la vista."
+  },
+  {
+   "id": "r-wayyira",
+   "frente": "וַיִּירָא",
+   "atras": "y temió",
+   "tr": "wayyîrāʾ",
+   "nota": "De ירא. Compara וַיַּרְא, «y vio»."
+  },
+  {
+   "id": "r-yaer",
+   "frente": "יָאֵר",
+   "atras": "haga resplandecer",
+   "tr": "yāʾēr",
+   "nota": "Hifil yusivo de אור."
+  },
+  {
+   "id": "r-yasem",
+   "frente": "וְיָשֵׂם",
+   "atras": "y ponga",
+   "tr": "wᵉyāśēm",
+   "nota": "Qal de שׂים."
+  },
+  {
+   "id": "r-wayyak",
+   "frente": "וַיַּךְ",
+   "atras": "e hirió",
+   "tr": "wayyak",
+   "nota": "Hifil de נכה: perdió la נ y la ה."
+  },
+  {
+   "id": "r-wayyet",
+   "frente": "וַיֵּט",
+   "atras": "y extendió, inclinó",
+   "tr": "wayyēṭ",
+   "nota": "Qal de נטה: perdió la נ y la ה."
+  },
+  {
+   "id": "r-ten",
+   "frente": "תֵּן",
+   "atras": "da (imperativo)",
+   "tr": "tēn",
+   "nota": "De נתן."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "Trabajo de detective",
+   "html": "<p>Tienes una forma desconocida y un léxico ordenado por raíces. ¿Cómo pasar de una a otro?</p><ul><li><b>1.</b> Quita lo que va <b>delante</b>: וְ, הַ, בְּ, לְ, y el prefijo verbal י ת א נ.</li><li><b>2.</b> Quita lo que va <b>detrás</b>: terminaciones y sufijos.</li><li><b>3.</b> Cuenta las consonantes que quedan.</li><li><b>4.</b> Si son tres, ya está. Si son <b>dos</b>, busca la pista de la que falta.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las pistas",
+   "titulo": "¿Qué letra falta?",
+   "columnas": [
+    "Pista",
+    "Busca",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "daguesh tras el prefijo",
+     "נ al principio",
+     "יִפֹּל → נפל"
+    ],
+    [
+     "prefijo con ē",
+     "י al principio",
+     "יֵשֵׁב → ישׁב"
+    ],
+    [
+     "prefijo con ā",
+     "ו o י en medio",
+     "יָקוּם → קום"
+    ],
+    [
+     "daguesh antes de la terminación",
+     "letra repetida",
+     "תַּמּוּ → תמם"
+    ],
+    [
+     "forma muy corta",
+     "ה al final",
+     "וַיַּעַשׂ → עשׂה"
+    ],
+    [
+     "הוֹ־ al principio",
+     "י al principio, hifil",
+     "הוֹצִיא → יצא"
+    ]
+   ],
+   "despues": "Son <b>pistas</b>, no leyes: cada una tiene excepciones. El léxico confirma."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "ירד",
+    "רדד",
+    "נרד",
+    "רדה"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo con ē: falta una י. «Y bajó».",
+   "mostrar": "וַיֵּרֶד"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Y la de esta?",
+   "opciones": [
+    "נגשׁ",
+    "גושׁ",
+    "ישׁג",
+    "גשׁשׁ"
+   ],
+   "correcta": 0,
+   "explica": "Daguesh en la גּ tras el prefijo: falta una נ. «Y se acercó».",
+   "mostrar": "וַיִּגַּשׁ"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Sospechosos habituales",
+   "titulo": "Cuatro formas casi iguales",
+   "columnas": [
+    "Forma",
+    "Raíz",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "וַיֵּשֶׁב",
+     "ישׁב",
+     "y habitó, se sentó"
+    ],
+    [
+     "וַיָּשָׁב",
+     "שׁוב",
+     "y volvió"
+    ],
+    [
+     "וַיִּשְׁבֹּת",
+     "שׁבת",
+     "y reposó"
+    ],
+    [
+     "וַיִּשְׁבְּ",
+     "שׁבה",
+     "y llevó cautivo"
+    ]
+   ],
+   "despues": "La vocal del prefijo hace casi todo el trabajo: <b>ē</b> para ישׁב, <b>ā</b> para שׁוב."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «y volvió»?",
+   "opciones": [
+    "וַיָּשָׁב",
+    "וַיֵּשֶׁב",
+    "וַיִּשְׁבֹּת",
+    "וַיִּשְׁבְּ"
+   ],
+   "correcta": 0,
+   "explica": "wayyāšob, con ā: hueco, de שׁוב."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Otro grupo",
+   "titulo": "Ver, aparecerse y temer",
+   "columnas": [
+    "Forma",
+    "Raíz y molde",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "וַיַּרְא",
+     "ראה, qal",
+     "y vio"
+    ],
+    [
+     "וַיֵּרָא",
+     "ראה, nifal",
+     "y se apareció"
+    ],
+    [
+     "וַיִּירָא",
+     "ירא, qal",
+     "y temió"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 14:31",
+   "he": "וַיִּירְאוּ הָעָם אֶת־יְהוָה וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ",
+   "tr": "wayyîrᵉʾû hāʿām ʾet YHWH wayyaʾămînû baYHWH ûbᵉmōšeh ʿabdô",
+   "es": "y el pueblo temió a Jehová, y creyeron a Jehová y a Moisés su siervo",
+   "nota": "El versículo empieza con וַיַּרְא, «y <b>vio</b> Israel», y sigue con וַיִּירְאוּ, «y <b>temieron</b>». En hebreo, «ver» (ראה) y «temer» (ירא) casi riman. El orden es elocuente: vieron, temieron, <b>creyeron</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué raíz tiene וַיִּירְאוּ, «y temieron»?",
+   "opciones": [
+    "ירא",
+    "ראה",
+    "רוא"
+   ],
+   "correcta": 0,
+   "explica": "La י doble es la pista: prefijo más primera radical."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para reconocer",
+   "ids": [
+    "r-wayyesheb",
+    "r-wayyishbot",
+    "r-wayyira",
+    "r-yaer",
+    "r-yasem",
+    "r-wayyak",
+    "r-wayyet",
+    "r-ten"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El gran ejercicio",
+   "titulo": "La bendición sacerdotal",
+   "html": "<p>Números 6:24–26 tiene seis verbos, y casi todos son débiles. Con lo que sabes puedes descubrir sus raíces. Vamos versículo por versículo.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Números 6:24",
+   "he": "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ",
+   "tr": "yᵉbārekᵉkā YHWH wᵉyišmᵉrekā",
+   "es": "Jehová te bendiga, y te guarde",
+   "palabras": [
+    [
+     "יְבָרֶכְךָ",
+     "yᵉbārekᵉkā",
+     "te bendiga: piel de ברך (la ר rechaza el daguesh)"
+    ],
+    [
+     "וְיִשְׁמְרֶךָ",
+     "wᵉyišmᵉrekā",
+     "y te guarde: qal de שׁמר (verbo fuerte)"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Números 6:25",
+   "he": "יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ",
+   "tr": "yāʾēr YHWH pānāyw ʾēleykā wîḥunnekkā",
+   "es": "Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia",
+   "palabras": [
+    [
+     "יָאֵר",
+     "yāʾēr",
+     "haga brillar: hifil de אור (hueco)"
+    ],
+    [
+     "פָּנָיו אֵלֶיךָ",
+     "pānāyw ʾēleykā",
+     "su rostro hacia ti"
+    ],
+    [
+     "וִיחֻנֶּךָּ",
+     "wîḥunnekkā",
+     "y te muestre gracia: qal de חנן (geminado)"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Números 6:26",
+   "he": "יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם",
+   "tr": "yiśśāʾ YHWH pānāyw ʾēleykā wᵉyāśēm lᵉkā šālôm",
+   "es": "Jehová alce sobre ti su rostro, y ponga en ti paz",
+   "palabras": [
+    [
+     "יִשָּׂא",
+     "yiśśāʾ",
+     "alce: qal de נשׂא (primera נ y tercera א)"
+    ],
+    [
+     "פָּנָיו אֵלֶיךָ",
+     "pānāyw ʾēleykā",
+     "su rostro hacia ti"
+    ],
+    [
+     "וְיָשֵׂם",
+     "wᵉyāśēm",
+     "y ponga: qal de שׂים (hueco)"
+    ],
+    [
+     "לְךָ שָׁלוֹם",
+     "lᵉkā šālôm",
+     "para ti paz"
+    ]
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada verbo de la bendición con su raíz.",
+   "pares": [
+    [
+     "יָאֵר",
+     "אור"
+    ],
+    [
+     "יִשָּׂא",
+     "נשׂא"
+    ],
+    [
+     "וְיָשֵׂם",
+     "שׂים"
+    ],
+    [
+     "וִיחֻנֶּךָּ",
+     "חנן"
+    ],
+    [
+     "יְבָרֶכְךָ",
+     "ברך"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:6",
+   "he": "וְשַׁבְתִּי בְּבֵית־יְהוָה לְאֹרֶךְ יָמִים",
+   "tr": "wᵉšabtî bᵉbêt YHWH lᵉʾōrek yāmîm",
+   "es": "y en la casa de Jehová moraré por largos días",
+   "nota": "Sorpresa: por su forma, וְשַׁבְתִּי viene de <b>שׁוב</b>: «y <b>volveré</b>». «Y moraré», de ישׁב, sería normalmente וְיָשַׁבְתִּי. El TAHOT lo etiqueta como «volver».",
+   "titulo": "¿Moraré o volveré?",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Un debate que ahora puedes seguir",
+   "html": "<p>Las posturas principales sobre Salmo 23:6:</p><ul><li><b>«Volveré»</b>: respeta las vocales masoréticas. Con «en la casa» se entiende «volveré a estar en ella».</li><li><b>«Moraré»</b>: la Septuaginta leyó «mi morar», es decir, שִׁבְתִּי, las mismas consonantes con otra vocal. Esa forma exacta aparece en <b>Salmo 27:4</b>: «que esté yo en la casa de Jehová».</li></ul><p>El paralelo con 27:4 y la expresión «por largos días» favorecen <b>morar</b>, como la Reina-Valera. La otra lectura también es posible, y ambas coinciden en la esperanza: la casa de Dios como destino.</p><div class='puente'>Aquí el problema no es de opinión, sino de <b>raíz</b>: שׁוב o ישׁב. Reconocerlo es leer un comentario desde dentro.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Entre qué raíces se decide Salmo 23:6?",
+   "opciones": [
+    "שׁוב «volver» y ישׁב «morar»",
+    "שׁבת «reposar» y שׁבה «cautivar»",
+    "שׁוב «volver» y נשׁב «soplar»"
+   ],
+   "correcta": 0,
+   "explica": "La forma apunta a שׁוב; el contexto y la Septuaginta, a ישׁב."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La misma forma, dos raíces",
+   "html": "<p>Un último caso, del Salmo 119:</p><ul><li>119:18: <b>גַּל</b>, «abre mis ojos». Raíz גלה, «descubrir».</li><li>119:22: <b>גַּל</b>, «aparta de mí el oprobio». Aquí el TAHOT señala otra raíz, גלל, «<b>hacer rodar</b>», como en Josué 5:9: «hoy he <b>quitado</b> de vosotros el oprobio de Egipto». Otros ven de nuevo גלה, «quitar lo que cubre».</li></ul><div class='puente'>Dos letras iguales, a cuatro versículos de distancia. La forma sola no decide: se necesitan el contexto, los paralelos y el léxico.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 8! Ya puedes ir de una forma desconocida a su raíz, y de la raíz al léxico. Esa es la llave de todo análisis."
+}

@@ -1,0 +1,295 @@
+{
+ "id": "l48",
+ "titulo": "Primera radical nun, yod o waw",
+ "tarjetas": [
+  {
+   "id": "y-natan",
+   "frente": "נָתַן",
+   "atras": "dar, poner",
+   "tr": "nātan",
+   "nota": "Imperfecto: יִתֵּן."
+  },
+  {
+   "id": "y-yitten",
+   "frente": "יִתֵּן",
+   "atras": "dará, da",
+   "tr": "yittēn",
+   "nota": "La נ está en el daguesh de la תּ."
+  },
+  {
+   "id": "y-yissa",
+   "frente": "יִשָּׂא",
+   "atras": "alzará, llevará",
+   "tr": "yiśśāʾ",
+   "nota": "De נשׂא."
+  },
+  {
+   "id": "y-qaj",
+   "frente": "קַח",
+   "atras": "toma (imperativo)",
+   "tr": "qaḥ",
+   "nota": "De לקח: pierde la ל."
+  },
+  {
+   "id": "y-wayyiqqaj",
+   "frente": "וַיִּקַּח",
+   "atras": "y tomó",
+   "tr": "wayyiqqaḥ",
+   "nota": "De לקח."
+  },
+  {
+   "id": "y-yashab",
+   "frente": "יָשַׁב",
+   "atras": "sentarse, habitar",
+   "tr": "yāšab",
+   "nota": "Imperfecto: יֵשֵׁב."
+  },
+  {
+   "id": "y-wayyetse",
+   "frente": "וַיֵּצֵא",
+   "atras": "y salió",
+   "tr": "wayyēṣēʾ",
+   "nota": "De יצא."
+  },
+  {
+   "id": "y-wayyered",
+   "frente": "וַיֵּרֶד",
+   "atras": "y bajó",
+   "tr": "wayyēred",
+   "nota": "De ירד."
+  },
+  {
+   "id": "y-wayyelek",
+   "frente": "וַיֵּלֶךְ",
+   "atras": "y fue, y anduvo",
+   "tr": "wayyēlek",
+   "nota": "De הלך."
+  },
+  {
+   "id": "y-edea",
+   "frente": "וְאֵדְעָה",
+   "atras": "y conozca yo, para que conozca",
+   "tr": "wᵉʾēdᵉʿâ",
+   "nota": "Cohortativo de ידע."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La nun que se esconde",
+   "html": "<p>Ya conoces este fenómeno de la preposición מִן y del nifal: una <b>נ</b> sin vocal se <b>asimila</b> a la letra siguiente y deja un <b>daguesh</b>.</p><p>Si la נ es la primera radical, desaparece en el imperfecto:</p><ul><li>נפל «caer» → יִפֹּל, de *<i>yinpōl</i></li><li>נתן «dar» → יִתֵּן, de *<i>yintēn</i></li><li>נשׂא «alzar» → יִשָּׂא</li></ul><p>El asterisco marca una forma <b>reconstruida</b>, que no aparece en el texto.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "נפל",
+    "יפל",
+    "פלל",
+    "פול"
+   ],
+   "correcta": 0,
+   "explica": "La פּ tiene daguesh tras el prefijo: falta una נ.",
+   "mostrar": "יִפֹּל"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La nun",
+   "titulo": "Dónde se ve y dónde no",
+   "columnas": [
+    "Forma",
+    "נתן «dar»",
+    "¿Se ve la primera נ?"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "נָתַן",
+     "sí"
+    ],
+    [
+     "Imperfecto",
+     "יִתֵּן",
+     "no: daguesh"
+    ],
+    [
+     "Imperativo",
+     "תֵּן",
+     "no: desaparece"
+    ],
+    [
+     "Infinitivo",
+     "לָתֵת",
+     "no: desaparece"
+    ],
+    [
+     "Perfecto «yo»",
+     "נָתַתִּי",
+     "sí, pero falta la última נ"
+    ]
+   ],
+   "despues": "נתן es doblemente traviesa: también asimila su <b>última</b> נ ante una terminación con ת."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 2:6",
+   "he": "כִּי־יְהוָה יִתֵּן חָכְמָה מִפִּיו דַּעַת וּתְבוּנָה",
+   "tr": "kî YHWH yittēn ḥokmâ mippîw daʿat ûtᵉbûnâ",
+   "es": "Porque Jehová da la sabiduría, y de su boca viene el conocimiento y la inteligencia",
+   "nota": "Dos נ escondidas: la de יִתֵּן (נתן) y la de מִפִּיו, «de su boca» (מִן + פֶּה). Y דַּעַת, «conocimiento», viene de ידע, otra raíz que ha perdido su primera letra."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un imitador",
+   "titulo": "לקח se comporta como nun",
+   "html": "<p>Un solo verbo con ל hace lo mismo: <b>לקח</b>, «tomar».</p><ul><li>לָקַח «tomó» → יִקַּח «tomará»</li><li>Imperativo: קַח «toma»</li></ul><p>Así empieza la orden a Abraham en Génesis 22:2: קַח־נָא, «<b>toma</b> ahora».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué raíz viene וַיִּקַּח, «y tomó»?",
+   "opciones": [
+    "לקח",
+    "נקח",
+    "יקח"
+   ],
+   "correcta": 0,
+   "explica": "Es la única raíz con ל que se asimila como una נ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La yod que se cae",
+   "html": "<p>En muchos verbos con <b>י</b> en primera posición, la yod desaparece en el imperfecto y el prefijo toma la vocal <b>ē</b>:</p><ul><li>ישׁב «habitar» → יֵשֵׁב</li><li>ידע «conocer» → יֵדַע</li><li>יצא «salir» → יֵצֵא</li><li>ירד «bajar» → יֵרֵד</li></ul><p>La pista es esa <b>ē bajo el prefijo</b>. Y un invitado inesperado sigue el mismo patrón: <b>הלך</b>, «ir» → יֵלֵךְ.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La waw original",
+   "titulo": "Lo que el hifil revela",
+   "columnas": [
+    "Raíz",
+    "Qal",
+    "Nifal o hifil"
+   ],
+   "filas": [
+    [
+     "ידע",
+     "יָדַע conoció",
+     "נוֹדַע fue conocido"
+    ],
+    [
+     "יצא",
+     "יָצָא salió",
+     "הוֹצִיא hizo salir"
+    ],
+    [
+     "הלך",
+     "הָלַךְ anduvo",
+     "הוֹלִיךְ hizo andar"
+    ]
+   ],
+   "despues": "En la mayoría de estos verbos la י era antiguamente una <b>ו</b>, que reaparece en el nifal y el hifil. Por eso «salvar», הוֹשִׁיעַ, se busca en el léxico bajo <b>ישׁע</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Bajo qué raíz buscarías הוֹצִיא?",
+   "opciones": [
+    "יצא",
+    "הצא",
+    "צוא"
+   ],
+   "correcta": 0,
+   "explica": "הוֹ־ en hifil señala una primera radical י (antigua ו)."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "y-natan",
+    "y-yitten",
+    "y-yissa",
+    "y-qaj",
+    "y-wayyiqqaj",
+    "y-yashab",
+    "y-wayyetse",
+    "y-wayyered",
+    "y-wayyelek",
+    "y-edea"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 12:4",
+   "he": "וַיֵּלֶךְ אַבְרָם כַּאֲשֶׁר דִּבֶּר אֵלָיו יְהוָה",
+   "tr": "wayyēlek ʾabrām kaʾăšer dibber ʾēlāyw YHWH",
+   "es": "Y se fue Abram, como Jehová le dijo",
+   "nota": "Dios había dicho <b>לֶךְ</b>, «vete» (12:1). El relato responde con el mismo verbo: <b>וַיֵּלֶךְ</b>, «y se fue». La obediencia de Abram se cuenta con la palabra de la orden. Sin saber que la raíz es הלך, el eco pasa inadvertido."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué raíz comparten לֶךְ y וַיֵּלֶךְ?",
+   "opciones": [
+    "הלך",
+    "ילך",
+    "לכך"
+   ],
+   "correcta": 0,
+   "explica": "«Ir» pierde su ה en el imperfecto y el imperativo, como los verbos con י."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:125",
+   "he": "עַבְדְּךָ־אָנִי הֲבִינֵנִי וְאֵדְעָה עֵדֹתֶיךָ",
+   "tr": "ʿabdᵉkā ʾānî hăbînēnî wᵉʾēdᵉʿâ ʿēdōteykā",
+   "es": "Tu siervo soy yo, dame entendimiento para conocer tus testimonios",
+   "palabras": [
+    [
+     "עַבְדְּךָ־אָנִי",
+     "ʿabdᵉkā ʾānî",
+     "tu siervo (soy) yo: «tu siervo» va primero"
+    ],
+    [
+     "הֲבִינֵנִי",
+     "hăbînēnî",
+     "hazme entender: hifil imperativo"
+    ],
+    [
+     "וְאֵדְעָה",
+     "wᵉʾēdᵉʿâ",
+     "y que yo conozca: cohortativo de ידע"
+    ],
+    [
+     "עֵדֹתֶיךָ",
+     "ʿēdōteykā",
+     "tus testimonios"
+    ]
+   ],
+   "titulo": "Tres letras que faltan",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La misma raíz en Salmo 119:2 y 119:33",
+   "html": "<p>En el versículo que investigaste, Salmo 119:2, «los que <b>guardan</b> sus testimonios» es נֹצְרֵי: la raíz <b>נצר</b> se ve completa, porque la נ tiene vocal.</p><p>En 119:33, «lo <b>guardaré</b> hasta el fin» es וְאֶצְּרֶנָּה. La נ ha desaparecido, pero el <b>daguesh de la צּ</b> la delata. Es el mismo verbo.</p><div class='puente'>Cuando un análisis afirma que una palabra «se repite» en un salmo, el lector del español quizá no lo note, y quien mira el hebreo por encima tampoco. La raíz lo confirma.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En וְאֶצְּרֶנָּה, ¿qué indica el daguesh de la צּ?",
+   "opciones": [
+    "Que se asimiló la נ de נצר",
+    "Que el verbo es piel",
+    "Que la palabra es plural"
+   ],
+   "correcta": 0,
+   "explica": "ʾeṣṣᵉrennâ, de *ʾenṣᵉr-: «la guardaré»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Daguesh tras el prefijo: busca una נ. Vocal ē en el prefijo: busca una י. Con esas dos pistas resolverás muchísimas formas."
+}

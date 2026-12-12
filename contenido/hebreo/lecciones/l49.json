@@ -1,0 +1,248 @@
+{
+ "id": "l49",
+ "titulo": "Verbos huecos y el polel",
+ "tarjetas": [
+  {
+   "id": "w-qum",
+   "frente": "קוּם",
+   "atras": "levantarse, estar firme",
+   "tr": "qûm",
+   "nota": "Perfecto: קָם."
+  },
+  {
+   "id": "w-wayyaqom",
+   "frente": "וַיָּקָם",
+   "atras": "y se levantó",
+   "tr": "wayyāqom",
+   "nota": "La segunda qamets se lee o."
+  },
+  {
+   "id": "w-shub",
+   "frente": "שׁוּב",
+   "atras": "volver, arrepentirse",
+   "tr": "šûb",
+   "nota": "Perfecto: שָׁב."
+  },
+  {
+   "id": "w-wayyashob",
+   "frente": "וַיָּשָׁב",
+   "atras": "y volvió",
+   "tr": "wayyāšob",
+   "nota": "Compara וַיֵּשֶׁב, «y habitó»."
+  },
+  {
+   "id": "w-bo",
+   "frente": "בּוֹא",
+   "atras": "venir, entrar",
+   "tr": "bôʾ",
+   "nota": "Perfecto: בָּא."
+  },
+  {
+   "id": "w-mut",
+   "frente": "מוּת",
+   "atras": "morir",
+   "tr": "mût",
+   "nota": "Perfecto: מֵת."
+  },
+  {
+   "id": "w-sim",
+   "frente": "שִׂים",
+   "atras": "poner, colocar",
+   "tr": "śîm",
+   "nota": "Hueco con î en el medio."
+  },
+  {
+   "id": "w-konen",
+   "frente": "כּוֹנֵן",
+   "atras": "estableció, afirmó",
+   "tr": "kônēn",
+   "nota": "Polel de כון."
+  },
+  {
+   "id": "w-yeshobeb",
+   "frente": "יְשׁוֹבֵב",
+   "atras": "restaura, hace volver",
+   "tr": "yᵉšôbēb",
+   "nota": "Polel de שׁוב (Salmo 23:3)."
+  },
+  {
+   "id": "w-romemu",
+   "frente": "רוֹמְמוּ",
+   "atras": "exaltad",
+   "tr": "rômᵉmû",
+   "nota": "Polel de רום (Salmo 99:5)."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Verbos con el centro vacío",
+   "html": "<p>En los verbos <b>huecos</b>, lo que hay en medio no es una consonante, sino una <b>vocal larga</b>: קוּם, שׁוּב, בּוֹא, שִׂים.</p><p>El perfecto se queda con <b>dos consonantes</b>: קָם «se levantó», שָׁב «volvió», בָּא «vino».</p><p>Por eso el léxico no los cita por el perfecto, como a los demás verbos, sino por el <b>infinitivo</b>: busca קוּם, no קָם.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "El hueco",
+   "titulo": "Cómo cambia קוּם",
+   "columnas": [
+    "Forma",
+    "Hebreo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "קָם",
+     "se levantó"
+    ],
+    [
+     "Imperfecto",
+     "יָקוּם",
+     "se levantará"
+    ],
+    [
+     "Wayyiqtol",
+     "וַיָּקָם",
+     "y se levantó"
+    ],
+    [
+     "Imperativo",
+     "קוּם",
+     "levántate"
+    ],
+    [
+     "Hifil perfecto",
+     "הֵקִים",
+     "levantó, estableció"
+    ],
+    [
+     "Hifil imperativo",
+     "הָקֵם",
+     "levanta, confirma"
+    ]
+   ],
+   "despues": "Pista: el prefijo del imperfecto lleva <b>ā</b> larga (יָ־). En los verbos con י inicial llevaba ē (יֵ־)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de esta forma?",
+   "opciones": [
+    "שׁוב",
+    "ישׁב",
+    "שׁבב",
+    "נשׁב"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo con ā y vocal û en medio: hueco. «Volverá».",
+   "mostrar": "יָשׁוּב"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo buscarías בָּא en un léxico?",
+   "opciones": [
+    "Bajo בוא",
+    "Bajo באה",
+    "Bajo אבא"
+   ],
+   "correcta": 0,
+   "explica": "Los huecos se citan por el infinitivo: bôʾ."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 40:8",
+   "he": "יָבֵשׁ חָצִיר נָבֵל צִיץ וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם",
+   "tr": "yābēš ḥāṣîr nābēl ṣîṣ ûdᵉbar ʾĕlōhênû yāqûm lᵉʿôlām",
+   "es": "Sécase la hierba, marchítase la flor; mas la palabra del Dios nuestro permanece para siempre",
+   "nota": "יָקוּם es literalmente «<b>se levanta, se mantiene en pie</b>». La hierba y la flor caen; la palabra queda erguida. Es el qal del verbo que en Salmo 119:38 aparece en hifil: הָקֵם, «<b>haz que se levante</b> tu palabra»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "La palabra que está en pie y la que se pide ver en pie",
+   "html": "<p>Los dos textos se iluminan. Isaías <b>afirma</b>: la palabra de Dios permanece en pie (qal). El salmista <b>ora</b>: hazla poner en pie para tu siervo (hifil).</p><p>Orar la promesa no contradice su firmeza. Se apoya en ella.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Malaquías 3:7",
+   "he": "שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם",
+   "tr": "šûbû ʾēlay wᵉʾāšûbâ ʾălêkem",
+   "es": "Volveos a mí, y yo me volveré a vosotros",
+   "nota": "El mismo verbo, שׁוב, para el pueblo y para Dios: imperativo y cohortativo. En los profetas, «volver» es la palabra del <b>arrepentimiento</b>: no solo sentir pesar, sino dar la vuelta y regresar <b>a alguien</b>."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "w-qum",
+    "w-wayyaqom",
+    "w-shub",
+    "w-wayyashob",
+    "w-bo",
+    "w-mut",
+    "w-sim",
+    "w-konen",
+    "w-yeshobeb",
+    "w-romemu"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El polel: el piel de los huecos",
+   "html": "<p>El piel duplica la segunda radical. Pero ¿qué duplicas si en medio no hay consonante? El hebreo <b>repite la última</b> y pone una <b>ô</b> larga delante:</p><ul><li>כון «estar firme» → כּוֹנֵן «afirmar, establecer»</li><li>שׁוב «volver» → יְשׁוֹבֵב «hace volver, restaura»</li><li>רום «estar alto» → רוֹמְמוּ «exaltad»</li></ul><p>Esta forma se llama <b>polel</b>. Cumple la función del <b>piel</b>.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es כּוֹנֵן?",
+   "opciones": [
+    "Polel de כון",
+    "Hifil de נכן",
+    "Qal de כנן"
+   ],
+   "correcta": 0,
+   "explica": "ô en el centro y última radical repetida: polel."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:3",
+   "he": "נַפְשִׁי יְשׁוֹבֵב",
+   "tr": "napšî yᵉšôbēb",
+   "es": "Confortará mi alma",
+   "nota": "Polel de <b>שׁוב</b>, «volver». Literalmente, «<b>hace volver</b> mi alma (mi vida)». Puede entenderse como <b>devolver las fuerzas</b> o como <b>traer de vuelta</b> a la oveja. La primera lectura encaja con el descanso y el agua del versículo 2; la segunda, con las «sendas de justicia» que siguen. La imagen del pastor admite ambas.",
+   "titulo": "Dos palabras del pastor"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:73",
+   "he": "יָדֶיךָ עָשׂוּנִי וַיְכוֹנְנוּנִי",
+   "tr": "yādeykā ʿāśûnî wayᵉkônᵉnûnî",
+   "es": "Tus manos me hicieron y me formaron",
+   "nota": "וַיְכוֹנְנוּנִי: polel de כון, «y me <b>afirmaron, me establecieron</b>». El versículo sigue con la petición «hazme entender»: quien hizo al salmista puede también darle entendimiento.",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Polel en las etiquetas",
+   "html": "<p>No todas las herramientas usan el mismo nombre:</p><ul><li>El <b>TAHOT</b> lo etiqueta como <b>piel</b>: יְשׁוֹבֵב es HVpi3ms.</li><li>Otras herramientas y muchos comentarios escriben <b>polel</b> (o <i>pilel</i>, en obras antiguas).</li></ul><div class='puente'>No es una contradicción: una etiqueta describe la <b>función</b> y la otra, la <b>forma</b>. Si un comentario dice «polel» y tu tabla dice «piel», hablan de lo mismo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Un comentario dice «polel» y el TAHOT dice «piel». ¿Qué ocurre?",
+   "opciones": [
+    "Describen lo mismo: el polel es el piel de los huecos",
+    "Uno de los dos está equivocado",
+    "Son dos verbos distintos"
+   ],
+   "correcta": 0,
+   "explica": "Forma y función de una misma palabra."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Si una forma tiene solo dos consonantes, piensa en una vocal en medio. Y si la última se repite tras una ô, es un polel."
+}

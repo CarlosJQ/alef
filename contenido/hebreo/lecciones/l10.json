@@ -1,0 +1,301 @@
+{
+ "id": "l10",
+ "titulo": "El dual, plurales irregulares y אֱלֹהִים",
+ "tarjetas": [
+  {
+   "id": "yadayim",
+   "frente": "יָדַיִם",
+   "atras": "manos (las dos)",
+   "tr": "yādayim",
+   "nota": "Dual de יָד."
+  },
+  {
+   "id": "enayim",
+   "frente": "עֵינַיִם",
+   "atras": "ojos (los dos)",
+   "tr": "ʿênayim",
+   "nota": "Dual de עַיִן."
+  },
+  {
+   "id": "oznayim",
+   "frente": "אָזְנַיִם",
+   "atras": "oídos (los dos)",
+   "tr": "ʾoznayim",
+   "nota": "El primer signo es qamets jatuf: se lee o."
+  },
+  {
+   "id": "raglayim",
+   "frente": "רַגְלַיִם",
+   "atras": "pies (los dos)",
+   "tr": "raglayim",
+   "nota": "Dual de רֶגֶל."
+  },
+  {
+   "id": "isha",
+   "frente": "אִשָּׁה",
+   "atras": "mujer, esposa",
+   "tr": "ʾiššâ",
+   "nota": "Unas 780 veces en el AT."
+  },
+  {
+   "id": "nashim",
+   "frente": "נָשִׁים",
+   "atras": "mujeres",
+   "tr": "nāšîm",
+   "nota": "Plural irregular de אִשָּׁה."
+  },
+  {
+   "id": "anashim",
+   "frente": "אֲנָשִׁים",
+   "atras": "hombres",
+   "tr": "ʾănāšîm",
+   "nota": "Plural irregular de אִישׁ."
+  },
+  {
+   "id": "abot",
+   "frente": "אָבוֹת",
+   "atras": "padres, antepasados",
+   "tr": "ʾābôt",
+   "nota": "Masculino, aunque termine en ־וֹת."
+  },
+  {
+   "id": "banim",
+   "frente": "בָּנִים",
+   "atras": "hijos",
+   "tr": "bānîm",
+   "nota": "Plural de בֵּן."
+  },
+  {
+   "id": "bat",
+   "frente": "בַּת",
+   "atras": "hija",
+   "tr": "bat"
+  },
+  {
+   "id": "banot",
+   "frente": "בָּנוֹת",
+   "atras": "hijas",
+   "tr": "bānôt",
+   "nota": "Plural de בַּת."
+  },
+  {
+   "id": "yamim",
+   "frente": "יָמִים",
+   "atras": "días",
+   "tr": "yāmîm",
+   "nota": "Plural de יוֹם."
+  },
+  {
+   "id": "arim",
+   "frente": "עָרִים",
+   "atras": "ciudades",
+   "tr": "ʿārîm",
+   "nota": "Plural de עִיר; femenino, aunque termine en ־ִים."
+  },
+  {
+   "id": "batim",
+   "frente": "בָּתִּים",
+   "atras": "casas",
+   "tr": "bāttîm",
+   "nota": "Plural irregular de בַּיִת."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El dual: dos de algo",
+   "html": "<p>Además del singular y el plural, el hebreo tiene el <b>dual</b>, con la terminación <b>־ַיִם</b> (<i>-áyim</i>). Se usa sobre todo para:</p><ul><li><b>Partes del cuerpo que van en pares</b>: יָד «mano» → יָדַיִם «manos».</li><li><b>Medidas de tiempo y cantidades</b>: יוֹם «día» → יוֹמַיִם «dos días».</li></ul>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los pares del cuerpo",
+   "ids": [
+    "yadayim",
+    "enayim",
+    "oznayim",
+    "raglayim"
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué número tiene esta palabra?",
+   "opciones": [
+    "Dual",
+    "Plural masculino",
+    "Singular"
+   ],
+   "correcta": 0,
+   "explica": "Termina en ־ַיִם, -áyim. El plural masculino sería solo ־ִים, -îm.",
+   "mostrar": "עֵינַיִם"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 115:5",
+   "he": "עֵינַיִם לָהֶם וְלֹא יִרְאוּ",
+   "tr": "ʿênayim lāhem wᵉlōʾ yirʾû",
+   "es": "tienen ojos, mas no ven",
+   "nota": "El salmista describe a los ídolos. Reconoces עֵינַיִם «ojos» y לֹא «no». Literalmente dice: «ojos (hay) para ellos, y no ven»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "Dos palabras que parecen duales",
+   "html": "<p>שָׁמַיִם «cielos» y מַיִם «aguas» terminan como el dual, pero funcionan como <b>plurales</b>: no significan «dos cielos» ni «dos aguas». Además, no tienen singular. El TAHOT las marca como plurales.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Los plurales irregulares",
+   "html": "<p>Como en todo idioma, las palabras más usadas son las más irregulares. Conviene aprenderlas como pares, porque aparecen en cada página de la Biblia.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para memorizar",
+   "titulo": "Singular y plural",
+   "columnas": [
+    "Singular",
+    "Plural",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "אִישׁ",
+     "אֲנָשִׁים",
+     "hombre / hombres"
+    ],
+    [
+     "אִשָּׁה",
+     "נָשִׁים",
+     "mujer / mujeres"
+    ],
+    [
+     "אָב",
+     "אָבוֹת",
+     "padre / padres"
+    ],
+    [
+     "בֵּן",
+     "בָּנִים",
+     "hijo / hijos"
+    ],
+    [
+     "בַּת",
+     "בָּנוֹת",
+     "hija / hijas"
+    ],
+    [
+     "יוֹם",
+     "יָמִים",
+     "día / días"
+    ],
+    [
+     "עִיר",
+     "עָרִים",
+     "ciudad / ciudades"
+    ],
+    [
+     "בַּיִת",
+     "בָּתִּים",
+     "casa / casas"
+    ]
+   ],
+   "despues": "אָבוֹת es masculino aunque termine en ־וֹת, y נָשִׁים y עָרִים son femeninos aunque terminen en ־ִים. El plural puede cambiar de terminación, pero la palabra conserva su género."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada singular con su plural.",
+   "pares": [
+    [
+     "אִישׁ",
+     "אֲנָשִׁים"
+    ],
+    [
+     "אִשָּׁה",
+     "נָשִׁים"
+    ],
+    [
+     "אָב",
+     "אָבוֹת"
+    ],
+    [
+     "בֵּן",
+     "בָּנִים"
+    ],
+    [
+     "יוֹם",
+     "יָמִים"
+    ],
+    [
+     "עִיר",
+     "עָרִים"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "נָשִׁים termina en ־ִים. ¿Qué género tiene?",
+   "opciones": [
+    "Femenino",
+    "Masculino"
+   ],
+   "correcta": 0,
+   "explica": "Es el plural de אִשָּׁה, «mujer»: conserva el género femenino."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "isha",
+    "nashim",
+    "anashim",
+    "abot",
+    "banim",
+    "bat",
+    "banot",
+    "yamim",
+    "arim",
+    "batim"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Palabra clave",
+   "titulo": "אֱלֹהִים: plural en la forma, singular en el sentido",
+   "html": "<p>אֱלֹהִים termina en ־ִים: es un plural. Pero cuando se refiere al Dios de Israel lleva normalmente el verbo y el adjetivo en <b>singular</b>. En Génesis 1:1, בָּרָא es «creó», no «crearon».</p><p>Las gramáticas lo llaman <b>plural de majestad</b> o de plenitud: el plural expresa grandeza, no cantidad.</p><p>La misma palabra, con sentido de plural verdadero, designa a los «dioses» de las naciones. El contexto y la concordancia lo aclaran.</p><div class='nota'>Un cuidado al enseñar: el plural de אֱלֹהִים no prueba por sí solo la Trinidad. Es compatible con ella, pero esa doctrina se apoya en el conjunto de la Escritura, no en esta terminación.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 20:3",
+   "he": "לֹא יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים",
+   "tr": "lōʾ yihyeh lᵉkā ʾĕlōhîm ʾăḥērîm",
+   "es": "No tendrás dioses ajenos",
+   "nota": "Aquí el adjetivo אֲחֵרִים «otros» está en plural, y por eso אֱלֹהִים se traduce «dioses»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Génesis 1:1, ¿qué indica que אֱלֹהִים se refiere a un solo Dios?",
+   "opciones": [
+    "El verbo בָּרָא está en singular",
+    "La terminación ־ִים",
+    "La palabra lleva artículo"
+   ],
+   "correcta": 0,
+   "explica": "La concordancia con un verbo en singular es la clave."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Plural de majestad» y la letra d",
+   "html": "<div class='puente'>Cuando un análisis diga que una palabra es un «plural de majestad» o «de intensidad», quiere decir que la forma es plural, pero el sentido es singular y enfático.</div><p>En las etiquetas del TAHOT, el dual se marca con <b>d</b>: עֵינַיִם es HNcf<b>d</b>a, «sustantivo común, femenino, <b>dual</b>».</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Los plurales irregulares se fijan con la práctica: aparecerán en tu repaso diario."
+}

@@ -30,7 +30,7 @@
         ["š / ś", "שׁ Shin / שׂ Sin", "šālôm / yiśrāʾēl"],
         ["w / y", "ו Waw / י Yod", "miṣwâ / yôm"]
       ],
-      "despues": "Truco: <b>ʾ</b> (Álef) parece un apóstrofo que se abre a la derecha, y <b>ʿ</b> (Áyin), uno que se abre a la izquierda, como una pequeña c." },
+      "despues": "Truco: <b>ʿ</b> (Áyin) parece una pequeña <b>c</b> elevada, y <b>ʾ</b> (Álef) es lo contrario: una c al revés, como un apóstrofo." },
     { "tipo": "tabla", "etiqueta": "Referencia", "titulo": "Transliteración académica: vocales", "columnas": ["Marca", "Qué indica", "Ejemplo"],
       "filas": [
         ["ā ē ō", "Vocal larga escrita solo con signo", "dābār, šēm"],

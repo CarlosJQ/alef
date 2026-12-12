@@ -1,0 +1,241 @@
+{
+ "id": "l13",
+ "titulo": "מִן, otras preposiciones y la nota אֵת",
+ "tarjetas": [
+  {
+   "id": "min",
+   "frente": "מִן",
+   "atras": "de, desde; más que",
+   "tr": "min",
+   "nota": "Indica origen, separación o comparación."
+  },
+  {
+   "id": "el-prep",
+   "frente": "אֶל",
+   "atras": "a, hacia",
+   "tr": "ʾel",
+   "nota": "Más de 5.500 veces en el AT."
+  },
+  {
+   "id": "al-prep",
+   "frente": "עַל",
+   "atras": "sobre, acerca de, contra",
+   "tr": "ʿal",
+   "nota": "Más de 5.700 veces en el AT."
+  },
+  {
+   "id": "im",
+   "frente": "עִם",
+   "atras": "con",
+   "tr": "ʿim",
+   "nota": "No confundir con עַם ʿam, «pueblo»."
+  },
+  {
+   "id": "ad",
+   "frente": "עַד",
+   "atras": "hasta",
+   "tr": "ʿad"
+  },
+  {
+   "id": "tajat",
+   "frente": "תַּחַת",
+   "atras": "debajo de, en lugar de",
+   "tr": "taḥat"
+  },
+  {
+   "id": "ajare",
+   "frente": "אַחֲרֵי",
+   "atras": "después de, detrás de",
+   "tr": "ʾaḥărê"
+  },
+  {
+   "id": "lifne",
+   "frente": "לִפְנֵי",
+   "atras": "delante de, antes de",
+   "tr": "lipnê",
+   "nota": "Literalmente, «a la cara de»."
+  },
+  {
+   "id": "ben-prep",
+   "frente": "בֵּין",
+   "atras": "entre",
+   "tr": "bên",
+   "nota": "No confundir con בֵּן bēn, «hijo»."
+  },
+  {
+   "id": "mibayit",
+   "frente": "מִבַּיִת",
+   "atras": "de una casa, desde dentro",
+   "tr": "mibbayit",
+   "nota": "מִן + בַּיִת: la נ desaparece y la ב se duplica."
+  },
+  {
+   "id": "meerets",
+   "frente": "מֵאֶרֶץ",
+   "atras": "de la tierra de, de un país",
+   "tr": "mēʾereṣ",
+   "nota": "מִן + אֶרֶץ: ante gutural, מֵ."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "מִן: de, desde",
+   "html": "<p>La preposición <b>מִן</b> indica origen o separación. Puede ir sola (muchas veces unida con maqqef), sobre todo ante el artículo: מִן־הַשָּׁמַיִם, «desde los cielos».</p><p>Pero casi siempre <b>se pega</b> a la palabra, y entonces su נ <b>se asimila</b>: desaparece y deja un daguesh fuerte en la letra siguiente.</p><p style='text-align:center'>מִן + בַּיִת → מִבַּיִת <i>mibbayit</i></p><p>Ante las guturales y la ר, que no aceptan daguesh, la vocal se alarga:</p><p style='text-align:center'>מִן + אֶרֶץ → מֵאֶרֶץ <i>mēʾereṣ</i></p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En מִמֶּלֶךְ, ¿qué indica el daguesh de la segunda מ?",
+   "opciones": [
+    "La נ de מִן, que se asimiló",
+    "El artículo",
+    "Un plural"
+   ],
+   "correcta": 0,
+   "explica": "min + melek → mimmelek, «de un rey». La n desaparece y duplica la letra siguiente."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "de una ciudad",
+    "en una ciudad",
+    "la ciudad",
+    "a una ciudad"
+   ],
+   "correcta": 0,
+   "explica": "מֵ es la forma de מִן ante gutural: mēʿîr.",
+   "mostrar": "מֵעִיר"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un uso importante",
+   "titulo": "מִן para comparar",
+   "html": "<p>El hebreo no tiene una forma como «mejor» o «más grande». Para comparar usa el adjetivo simple y <b>מִן</b>: «bueno <b>desde</b>…» equivale a «mejor <b>que</b>…».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 118:8",
+   "he": "טוֹב לַחֲסוֹת בַּיהוָה מִבְּטֹחַ בָּאָדָם",
+   "tr": "ṭôb laḥăsôt ba-YHWH mibbᵉṭōaḥ bāʾādām",
+   "es": "Mejor es confiar en Jehová que confiar en el hombre",
+   "nota": "En este versículo están casi todas las preposiciones que conoces: לַ («refugiarse»), בַּ («en Yahveh»), מִ («más que confiar») y בָּ («en el hombre»). Fíjate en la pataj furtiva de מִבְּטֹחַ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 118:8, ¿qué sentido tiene מִן (מִבְּטֹחַ)?",
+   "opciones": [
+    "Comparación: «mejor que confiar»",
+    "Lugar: «desde la confianza»",
+    "Causa: «por la confianza»"
+   ],
+   "correcta": 0,
+   "explica": "El adjetivo טוֹב seguido de מִן expresa comparación."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Preposiciones independientes",
+   "html": "<p>Otras preposiciones son palabras separadas, aunque a menudo se unen con maqqef (־) a la siguiente: אֶל־, עַל־, עַד־.</p><p>Algunas nacieron de sustantivos. לִפְנֵי es לְ + «cara de»: estar <i>lipnê YHWH</i> es estar, literalmente, «a la cara de Yahveh», en su presencia.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "min",
+    "el-prep",
+    "al-prep",
+    "im",
+    "ad",
+    "tajat",
+    "ajare",
+    "lifne",
+    "ben-prep",
+    "mibayit",
+    "meerets"
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada preposición con su sentido.",
+   "pares": [
+    [
+     "אֶל",
+     "a, hacia"
+    ],
+    [
+     "עַל",
+     "sobre"
+    ],
+    [
+     "עִם",
+     "con"
+    ],
+    [
+     "עַד",
+     "hasta"
+    ],
+    [
+     "תַּחַת",
+     "debajo de"
+    ],
+    [
+     "לִפְנֵי",
+     "delante de"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «con»?",
+   "opciones": [
+    "עִם",
+    "עַם",
+    "עַל",
+    "עַד"
+   ],
+   "correcta": 0,
+   "explica": "ʿim es «con»; ʿam, con pataj, es «pueblo». Solo cambia la vocal."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "אֵת: la palabra que no se traduce",
+   "html": "<p>La viste dos veces en Génesis 1:1. <b>אֵת</b> (o אֶת־ con maqqef) avisa de que lo que sigue es el <b>objeto directo</b> del verbo, lo que recibe la acción. El español no tiene una partícula exactamente igual; se parece a la «a» de «vi <b>a</b> David».</p><p>Solo se usa si el objeto es <b>definido</b>: con artículo, con posesivo o un nombre propio. Y no es obligatoria: la poesía la omite con frecuencia.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Deuteronomio 6:5",
+   "he": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ",
+   "tr": "wᵉʾāhabtā ʾēt YHWH ʾĕlōheykā",
+   "es": "Y amarás a Jehová tu Dios",
+   "nota": "אֵת señala a quién se dirige el amor: a Yahveh. Como es un nombre propio, es definido y puede llevar la partícula."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué אֵת puede ir delante de יְהוָה?",
+   "opciones": [
+    "Porque un nombre propio es definido",
+    "Porque es el sujeto del verbo",
+    "Porque está en plural"
+   ],
+   "correcta": 0,
+   "explica": "אֵת señala el objeto directo definido: con artículo, con posesivo o nombre propio."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Dos אֵת distintas: H853 y H854",
+   "html": "<p>Hay otra palabra que se escribe igual: <b>אֵת</b> «con», sinónimo de עִם. Solo el contexto las distingue, y los números Strong las separan:</p><ul><li><b>H853</b>: marca del objeto directo. En el TAHOT, HTo.</li><li><b>H854</b>: preposición «con». En el TAHOT, HR.</li></ul><div class='puente'>Si un análisis habla de la «nota de acusativo» o del «signo del objeto directo», se refiere a la primera. «Acusativo» es el nombre gramatical del objeto directo.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Las preposiciones son pequeñas, pero muchas decisiones de traducción dependen de ellas."
+}

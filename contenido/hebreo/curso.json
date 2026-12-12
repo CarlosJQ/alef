@@ -13,12 +13,12 @@
       { "id": "l08", "n": 8, "titulo": "Lectura: Génesis 1:1 y el nombre de Dios", "disponible": true }
     ]},
     { "id": "m02", "titulo": "El sustantivo", "lecciones": [
-      { "id": "l09", "n": 9, "titulo": "Género y número" },
-      { "id": "l10", "n": 10, "titulo": "El dual, plurales irregulares y אֱלֹהִים" },
-      { "id": "l11", "n": 11, "titulo": "El artículo" },
-      { "id": "l12", "n": 12, "titulo": "Preposiciones inseparables" },
-      { "id": "l13", "n": 13, "titulo": "מִן, otras preposiciones y la nota אֵת" },
-      { "id": "l14", "n": 14, "titulo": "La conjunción וְ · lectura de Salmo 1:1" }
+      { "id": "l09", "n": 9, "titulo": "Género y número", "disponible": true },
+      { "id": "l10", "n": 10, "titulo": "El dual, plurales irregulares y אֱלֹהִים", "disponible": true },
+      { "id": "l11", "n": 11, "titulo": "El artículo", "disponible": true },
+      { "id": "l12", "n": 12, "titulo": "Preposiciones inseparables", "disponible": true },
+      { "id": "l13", "n": 13, "titulo": "מִן, otras preposiciones y la nota אֵת", "disponible": true },
+      { "id": "l14", "n": 14, "titulo": "La conjunción וְ · lectura de Salmo 1:1", "disponible": true }
     ]},
     { "id": "m03", "titulo": "La frase nominal", "lecciones": [
       { "id": "l15", "n": 15, "titulo": "El adjetivo" },

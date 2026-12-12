@@ -1,0 +1,226 @@
+{
+ "id": "l12",
+ "titulo": "Preposiciones inseparables",
+ "tarjetas": [
+  {
+   "id": "be",
+   "frente": "בְּ",
+   "atras": "en, con, por medio de",
+   "tr": "bᵉ",
+   "nota": "Siempre pegada a la palabra siguiente."
+  },
+  {
+   "id": "le",
+   "frente": "לְ",
+   "atras": "a, para, de",
+   "tr": "lᵉ",
+   "nota": "Indica destinatario, propósito o pertenencia."
+  },
+  {
+   "id": "ke",
+   "frente": "כְּ",
+   "atras": "como, según",
+   "tr": "kᵉ",
+   "nota": "Siempre pegada a la palabra siguiente."
+  },
+  {
+   "id": "lemelek",
+   "frente": "לְמֶלֶךְ",
+   "atras": "a un rey, por rey",
+   "tr": "lᵉmelek",
+   "nota": "Con shevá: sin artículo."
+  },
+  {
+   "id": "lamelek",
+   "frente": "לַמֶּלֶךְ",
+   "atras": "al rey",
+   "tr": "lammelek",
+   "nota": "Pataj y daguesh fuerte: lleva el artículo."
+  },
+  {
+   "id": "bayom",
+   "frente": "בַּיּוֹם",
+   "atras": "en el día",
+   "tr": "bayyôm",
+   "nota": "Pataj y daguesh fuerte: lleva el artículo."
+  },
+  {
+   "id": "baarets",
+   "frente": "בָּאָרֶץ",
+   "atras": "en la tierra",
+   "tr": "bāʾāreṣ",
+   "nota": "Qamets ante א: lleva el artículo."
+  },
+  {
+   "id": "kaasher",
+   "frente": "כַּאֲשֶׁר",
+   "atras": "como, cuando",
+   "tr": "kaʾăšer",
+   "nota": "כְּ + אֲשֶׁר. Casi 500 veces en el AT."
+  },
+  {
+   "id": "ets",
+   "frente": "עֵץ",
+   "atras": "árbol, madera",
+   "tr": "ʿēṣ"
+  },
+  {
+   "id": "layhwh",
+   "frente": "לַיהוָה",
+   "atras": "a YHWH, para el SEÑOR",
+   "tr": "la-YHWH (se lee laʾdōnāy)",
+   "nota": "Frecuente en los salmos y en el culto."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Tres letras pegadas a la palabra",
+   "html": "<p>Tres preposiciones muy frecuentes tienen una sola letra y <b>nunca van solas</b>: se pegan al comienzo de la palabra siguiente. Por eso se llaman <b>inseparables</b>.</p><ul><li><b>בְּ</b> «en, con, por medio de»</li><li><b>לְ</b> «a, para»</li><li><b>כְּ</b> «como, según»</li></ul><p>Ya leíste una el primer día que leíste un versículo: <span class='he' lang='he'><b>בְּ</b>רֵאשִׁית</span>, «<b>en</b> el principio».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa כְּאִישׁ?",
+   "opciones": [
+    "como un hombre",
+    "en un hombre",
+    "a un hombre",
+    "el hombre"
+   ],
+   "correcta": 0,
+   "explica": "כְּ «como» + אִישׁ «hombre»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:3",
+   "he": "וְהָיָה כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם",
+   "tr": "wᵉhāyâ kᵉʿēṣ šātûl ʿal palgê māyim",
+   "es": "Será como árbol plantado junto a corrientes de aguas",
+   "nota": "כְּעֵץ = כְּ + עֵץ, «<b>como</b> un árbol». La comparación con כְּ es uno de los recursos favoritos de la poesía bíblica."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La clave",
+   "titulo": "Cuando se unen al artículo",
+   "html": "<p>Si la palabra lleva artículo, la <b>ה desaparece</b> y la preposición se queda con su vocal. El daguesh se mantiene:</p><p style='text-align:center'>לְ + הַמֶּלֶךְ → לַמֶּלֶךְ «al rey»</p><p>Entonces, una sola vocal cambia el sentido:</p><ul><li>לְמֶלֶךְ <i>lᵉmelek</i>, «a <b>un</b> rey»</li><li>לַמֶּלֶךְ <i>lammelek</i>, «<b>al</b> rey»</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Comparar",
+   "titulo": "Sin artículo y con artículo",
+   "columnas": [
+    "Sin artículo",
+    "Con artículo"
+   ],
+   "filas": [
+    [
+     "לְמֶלֶךְ a un rey",
+     "לַמֶּלֶךְ al rey"
+    ],
+    [
+     "בְּבַיִת en una casa",
+     "בַּבַּיִת en la casa"
+    ],
+    [
+     "לְאִישׁ a un hombre",
+     "לָאִישׁ al hombre"
+    ],
+    [
+     "בְּיוֹם en un día, en el día de…",
+     "בַּיּוֹם en el día"
+    ]
+   ],
+   "despues": "Ante gutural el artículo era הָ, y por eso queda qamets: לָאִישׁ, בָּאָרֶץ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «en la casa»?",
+   "opciones": [
+    "בַּבַּיִת",
+    "בְּבַיִת",
+    "הַבַּיִת",
+    "לַבַּיִת"
+   ],
+   "correcta": 0,
+   "explica": "Pataj y daguesh fuerte delatan el artículo escondido: bᵉ + ha → ba."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "al hombre",
+    "a un hombre",
+    "el hombre",
+    "como el hombre"
+   ],
+   "correcta": 0,
+   "explica": "La qamets bajo ל viene del artículo הָ: lᵉ + hāʾîš → lāʾîš.",
+   "mostrar": "לָאִישׁ"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Detalle",
+   "titulo": "Otros cambios de vocal",
+   "html": "<p>La shevá de estas preposiciones también cambia ante otra shevá, aunque <b>no haya artículo</b>:</p><ul><li>Ante shevá simple, la preposición toma <b>i</b>: בִּדְבַר <i>bidbar</i>, «en la palabra de».</li><li>Ante יְ, se funden: בִּיהוּדָה <i>bîhûdâ</i>, «en Judá».</li><li>Ante una jatef, toma la misma vocal en su forma breve: כַּאֲשֶׁר <i>kaʾăšer</i>, בֶּאֱמֶת <i>beʾĕmet</i>, «en verdad».</li></ul><p>Con el nombre divino se leen las vocales de <i>ʾădōnāy</i>: לַיהוָה, «a Yahveh». Esa pataj no es un artículo.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "be",
+    "le",
+    "ke",
+    "lemelek",
+    "lamelek",
+    "bayom",
+    "baarets",
+    "kaasher",
+    "ets",
+    "layhwh"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 3:5",
+   "he": "בְּטַח אֶל־יְהוָה בְּכָל־לִבֶּךָ",
+   "tr": "bᵉṭaḥ ʾel YHWH bᵉkol libbekā",
+   "es": "Fíate de Jehová de todo tu corazón",
+   "nota": "בְּכָל־לִבֶּךָ = בְּ «con» + כָּל «todo» + לֵב «corazón» + «tu». ¡Cuidado! En la primera palabra, בְּטַח «confía», la ב <b>no</b> es una preposición: forma parte de la raíz."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Proverbios 3:5, ¿en qué palabra la בְּ es una preposición?",
+   "opciones": [
+    "בְּכָל",
+    "בְּטַח"
+   ],
+   "correcta": 0,
+   "explica": "bᵉkol = «con todo». En bᵉṭaḥ, «confía», la ב es parte del verbo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Dos lamed en el Salmo 119:38",
+   "html": "<p>Tu análisis del Salmo 119:38 dice que el versículo está construido con <b>dos <i>lᵉ</i></b>. Ahora puedes verlas:</p><p style='text-align:center'><span class='he' lang='he'>הָקֵם <b>לְ</b>עַבְדְּךָ אִמְרָתֶךָ אֲשֶׁר <b>לְ</b>יִרְאָתֶךָ</span></p><ul><li><span class='he' lang='he'><b>לְ</b>עַבְדְּךָ</span>, «<b>a</b> tu siervo»: para <b>quién</b> es la palabra.</li><li><span class='he' lang='he'><b>לְ</b>יִרְאָתֶךָ</span>, «<b>para</b> tu temor»: para <b>qué</b> es.</li></ul><div class='puente'>En el TAHOT la preposición es <b>R</b>. Si lleva el artículo escondido, se escribe <b>Rd</b>: לְמֶלֶךְ es HR/Ncmsa y לַמֶּלֶךְ es HRd/Ncmsa.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas tendría la etiqueta HRd?",
+   "opciones": [
+    "לַמֶּלֶךְ",
+    "לְמֶלֶךְ",
+    "הַמֶּלֶךְ"
+   ],
+   "correcta": 0,
+   "explica": "Rd = preposición con artículo: «al rey». הַמֶּלֶךְ lleva artículo, pero no preposición (HTd)."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Desde hoy, cuando una palabra empiece con בּ, ל o כּ, te preguntarás: ¿es una preposición? ¿Esconde un artículo?"
+}

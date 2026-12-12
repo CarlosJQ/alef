@@ -170,7 +170,7 @@ async function vistaInicio() {
       ${pend ? `<a class="btn" href="#/repaso">Repasar ${pend} ${pend === 1 ? 'tarjeta' : 'tarjetas'}</a>` : ''}
     </section>
     <h2>${esc(curso.titulo)}</h2>
-    ${curso.modulos.map(modulo).join('')}
+    <div class="modulos">${curso.modulos.map(modulo).join('')}</div>
   `);
 }
 
@@ -182,23 +182,28 @@ const EJERCICIOS = new Set(['opcion', 'emparejar']);
 function expandirPasos(L) {
   const salida = [];
   for (const p of L.pasos) {
+    if (p.tipo === 'opcion') {        // las opciones salen en distinto orden cada vez
+      const orden = barajar(p.opciones.map((_, k) => k));
+      salida.push({ ...p, opciones: orden.map(k => p.opciones[k]), correcta: orden.indexOf(p.correcta) });
+      continue;
+    }
     if (p.tipo !== 'quiz') { salida.push(p); continue; }
     const fuente = p.ids ? L.tarjetas.filter(t => p.ids.includes(t.id)) : L.tarjetas;
     const elegidas = barajar(fuente).slice(0, p.n || 6);
     for (const t of elegidas) {
       const inverso = p.modo === 'inverso' || (p.modo !== 'directo' && Math.random() < .4);
       const otras = barajar(fuente.filter(o => o.id !== t.id && o.atras !== t.atras && o.frente !== t.frente)).slice(0, 3);
-      const lado = c => inverso ? c.frente : c.atras + (c.tr ? ` · ${c.tr}` : '');
+      const lado = c => inverso ? c.frente : c.atras;
       const ops = barajar([t, ...otras]);
       salida.push({
         tipo: 'opcion',
         etiqueta: 'Repaso rápido',
         pregunta: inverso ? (p.preguntaInversa || '¿Cuál corresponde?') : (p.pregunta || '¿Qué es esto?'),
-        mostrar: inverso ? t.atras + (t.tr ? ` · ${t.tr}` : '') : t.frente,
+        mostrar: inverso ? t.atras : t.frente,
         mostrarHebreo: !inverso,
         opciones: ops.map(lado),
         correcta: ops.indexOf(t),
-        explica: t.nota || '',
+        explica: [t.tr && `${t.frente} · ${t.tr}.`, t.nota].filter(Boolean).join(' '),
       });
     }
   }
@@ -308,7 +313,7 @@ const PASOS = {
       ${p.mostrar ? (p.mostrarHebreo !== false && /[א-ת]/.test(p.mostrar)
         ? `<span class="he enorme" lang="he">${esc(p.mostrar)}</span><p style="text-align:center">${botonAudio(p.mostrar)}</p>`
         : `<p style="text-align:center;font-size:1.25rem;font-weight:600">${esc(p.mostrar)}</p>`) : ''}
-      <div class="opciones">${p.opciones.map((o, k) => `<button class="opcion" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+      <div class="opciones">${p.opciones.map((o, k) => `<button class="opcion" data-k="${k}"><span class="tecla">${k + 1}</span>${esc(o)}</button>`).join('')}</div>
       <div id="retro"></div>`;
     $$('.opcion', c).forEach(b => b.onclick = () => {
       const k = +b.dataset.k, ok = k === p.correcta;
@@ -507,7 +512,7 @@ function vistaAjustes() {
     </div>
     <div class="card">
       <h3>Acerca de</h3>
-      <p class="chico">Alef enseña hebreo bíblico para leer el texto del Antiguo Testamento y entender los análisis léxicos de los versículos. Texto hebreo: Westminster Leningrad Codex (dominio público). Fuente: Noto Serif Hebrew (SIL OFL).</p>
+      <p class="chico">Alef enseña hebreo bíblico para leer el texto del Antiguo Testamento y entender los análisis léxicos de los versículos. Texto hebreo cotejado con TAHOT, de STEPBible.org (CC BY 4.0), basado en el códice de Leningrado. Fuente: Noto Serif Hebrew (SIL OFL).</p>
     </div>`);
   $('#audio').onchange = e => { E.ajustes.audio = e.target.checked; guardar(); };
   $('#exportar').onclick = () => {
@@ -528,6 +533,21 @@ function vistaAjustes() {
     }
   };
 }
+
+/* ---------------- Teclado (PC y Mac) ----------------
+   1-4 elige una opción o califica una tarjeta; Enter o espacio continúa o muestra la respuesta. */
+
+document.addEventListener('keydown', e => {
+  if (e.repeat || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, textarea')) return;
+  if (/^[1-9]$/.test(e.key)) {
+    const b = $$('.opcion, [data-q]')[+e.key - 1];
+    if (b && !b.disabled) b.click();
+  } else if (e.key === 'Enter' || e.key === ' ') {
+    if (e.target.closest('a, button:not(:disabled), summary')) return;   // el elemento enfocado ya responde
+    const b = $('#seguir:not(:disabled), #ver, .final .btn.primario');
+    if (b) { e.preventDefault(); b.click(); }
+  }
+});
 
 /* ---------------- Arranque ---------------- */
 

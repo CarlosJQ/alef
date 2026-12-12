@@ -19,7 +19,7 @@ Luego abre <http://localhost:8000>.
 | `contenido/hebreo/lecciones/lNN.json` | Una lección: tarjetas y pasos |
 | `contenido/hebreo/alefato.json` | Tabla de consulta de letras y vocales |
 | `contenido/hebreo/glosario.json` | Glosario del análisis léxico |
-| `sw.js` | Uso sin conexión. **Al añadir lecciones, sube `VERSION` y agrégalas a `ARCHIVOS`.** |
+| `sw.js` | Uso sin conexión. **Al añadir lecciones, sube `VERSION` y ajusta el número de lecciones en `ARCHIVOS`.** |
 
 ## Tipos de paso de una lección
 
@@ -39,4 +39,4 @@ Se guarda en el dispositivo (localStorage). Desde Ajustes se puede exportar e im
 
 ## Fuentes
 
-Texto hebreo: Westminster Leningrad Codex (dominio público). Fuente tipográfica: Noto Serif Hebrew (SIL Open Font License).
+Texto hebreo cotejado con TAHOT, de [STEPBible.org](https://www.stepbible.org) (CC BY 4.0), basado en el códice de Leningrado. Para repetir el cotejo: `python3 herramientas/cotejar.py CARPETA_CON_TAHOT`. Fuente tipográfica: Noto Serif Hebrew (SIL Open Font License).

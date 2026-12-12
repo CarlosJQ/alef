@@ -1,0 +1,239 @@
+{
+ "id": "l09",
+ "titulo": "Género y número",
+ "tarjetas": [
+  {
+   "id": "nabi",
+   "frente": "נָבִיא",
+   "atras": "profeta",
+   "tr": "nābîʾ",
+   "nota": "Unas 315 veces en el AT."
+  },
+  {
+   "id": "nebia",
+   "frente": "נְבִיאָה",
+   "atras": "profetisa",
+   "tr": "nᵉbîʾâ",
+   "nota": "Femenino de נָבִיא, con la terminación ־ָה."
+  },
+  {
+   "id": "nebiim",
+   "frente": "נְבִיאִים",
+   "atras": "profetas",
+   "tr": "nᵉbîʾîm",
+   "nota": "Plural masculino, con la terminación ־ִים."
+  },
+  {
+   "id": "debarim",
+   "frente": "דְּבָרִים",
+   "atras": "palabras, asuntos",
+   "tr": "dᵉbārîm",
+   "nota": "Plural de דָּבָר. Es el título hebreo de Deuteronomio."
+  },
+  {
+   "id": "torot",
+   "frente": "תּוֹרוֹת",
+   "atras": "leyes, instrucciones",
+   "tr": "tôrôt",
+   "nota": "Plural femenino de תּוֹרָה, con la terminación ־וֹת."
+  },
+  {
+   "id": "mitswot",
+   "frente": "מִצְוֹת",
+   "atras": "mandamientos",
+   "tr": "miṣwōt",
+   "nota": "Plural de מִצְוָה. Aquí la ו es consonante (w) y el punto es la vocal ō."
+  },
+  {
+   "id": "sus",
+   "frente": "סוּס",
+   "atras": "caballo",
+   "tr": "sûs"
+  },
+  {
+   "id": "susim",
+   "frente": "סוּסִים",
+   "atras": "caballos",
+   "tr": "sûsîm"
+  },
+  {
+   "id": "shana",
+   "frente": "שָׁנָה",
+   "atras": "año",
+   "tr": "šānâ",
+   "nota": "Femenino, pero su plural es שָׁנִים."
+  },
+  {
+   "id": "ruaj",
+   "frente": "רוּחַ",
+   "atras": "espíritu, viento, aliento",
+   "tr": "rûaḥ",
+   "nota": "Casi siempre femenino. La pataj final se lee antes de la ח."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 2",
+   "titulo": "Empieza el sustantivo",
+   "html": "<p>Ya sabes leer. Ahora empiezas a <b>entender cómo están hechas las palabras</b>, comenzando por el sustantivo.</p><p>Todo sustantivo hebreo tiene dos rasgos que verás en cada análisis:</p><ul><li><b>Género</b>: masculino o femenino. No existe el neutro.</li><li><b>Número</b>: singular, plural o dual (para pares; lo verás en la próxima lección).</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La regla",
+   "titulo": "Las terminaciones",
+   "columnas": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Masculino",
+     "סוּס (sin terminación)",
+     "סוּסִים (־ִים)"
+    ],
+    [
+     "Femenino",
+     "תּוֹרָה (־ָה)",
+     "תּוֹרוֹת (־וֹת)"
+    ]
+   ],
+   "despues": "El masculino singular no lleva marca. El femenino singular suele terminar en ־ָה, y a veces en ־ת, como בַּת («hija»)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué género y número tiene esta palabra?",
+   "opciones": [
+    "Masculino plural",
+    "Femenino plural",
+    "Femenino singular",
+    "Masculino singular"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־ִים (-îm) es la del plural masculino.",
+   "mostrar": "נְבִיאִים"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el plural de תּוֹרָה?",
+   "opciones": [
+    "תּוֹרוֹת",
+    "תּוֹרָה",
+    "מִצְוֹת"
+   ],
+   "correcta": 0,
+   "explica": "El femenino en ־ָה forma el plural en ־וֹת: tôrâ, tôrôt."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jueces 4:4",
+   "he": "וּדְבוֹרָה אִשָּׁה נְבִיאָה",
+   "tr": "ûdᵉbôrâ ʾiššâ nᵉbîʾâ",
+   "es": "Y Débora, mujer profetisa",
+   "nota": "Tres palabras seguidas terminan en ־ָה: el nombre Débora (que significa «abeja»), אִשָּׁה «mujer» y נְבִיאָה «profetisa»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La vocal que se encoge",
+   "html": "<p>Compara el singular y el plural:</p><p style='text-align:center'>נָבִיא <i>nābîʾ</i> → נְבִיאִים <i>nᵉbîʾîm</i></p><p style='text-align:center'>דָּבָר <i>dābār</i> → דְּבָרִים <i>dᵉbārîm</i></p><p>Al añadir la terminación, el acento se mueve hacia el final. La primera vocal queda lejos del acento y <b>se reduce a shevá</b> (ā → ᵉ). Esto ocurre muchísimo en hebreo.</p><div class='nota'>Consejo: si no encuentras una palabra en el léxico, prueba a cambiar la primera shevá por qamets. נְבִיאִים se busca como נָבִיא.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Bajo qué forma buscarías דְּבָרִים en un léxico?",
+   "opciones": [
+    "דָּבָר",
+    "דְּבָר",
+    "דָּבָרִים"
+   ],
+   "correcta": 0,
+   "explica": "Se quita la terminación ־ִים y se restaura la vocal reducida: dābār."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "La terminación no siempre coincide",
+   "html": "<p>La terminación es una buena pista, pero el género verdadero se ve en el adjetivo o el verbo que acompaña. Hay sustantivos <b>femeninos sin marca</b>:</p><ul><li>Ciudades y países: עִיר «ciudad», אֶרֶץ «tierra».</li><li>Muchas partes del cuerpo que van en pares: יָד «mano», עַיִן «ojo».</li><li>Otros muy comunes: נֶפֶשׁ «alma» y, casi siempre, רוּחַ «espíritu».</li></ul><p>También hay femeninos con plural en ־ִים, como שָׁנָה «año» → שָׁנִים.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras es femenina aunque no termine en ־ָה?",
+   "opciones": [
+    "עִיר",
+    "דָּבָר",
+    "מֶלֶךְ",
+    "סוּס"
+   ],
+   "correcta": 0,
+   "explica": "ʿîr, «ciudad», es femenina sin llevar la marca."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Detalle de lectura",
+   "titulo": "La pataj furtiva",
+   "html": "<p>En רוּחַ la vocal escrita bajo la ח final se pronuncia <b>antes</b> de ella: <i>rûaḥ</i>, no <i>rûḥa</i>. Se llama <b>pataj furtiva</b> («robada»).</p><p>Aparece cuando la palabra termina en ח, ע o הּ después de una vocal larga que no es a. Es la única excepción a la regla de leer primero la consonante y después la vocal.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee esta palabra?",
+   "opciones": [
+    "rûaḥ",
+    "rûḥa",
+    "rōaḥ",
+    "rûḥ"
+   ],
+   "correcta": 0,
+   "explica": "La pataj furtiva se lee antes de la ח final.",
+   "mostrar": "רוּחַ"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "nabi",
+    "nebia",
+    "nebiim",
+    "debarim",
+    "torot",
+    "mitswot",
+    "sus",
+    "susim",
+    "shana",
+    "ruaj"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Nehemías 9:13",
+   "he": "וְתוֹרוֹת אֱמֶת חֻקִּים וּמִצְוֹת טוֹבִים",
+   "tr": "wᵉtôrôt ʾĕmet ḥuqqîm ûmiṣwōt ṭôbîm",
+   "es": "y leyes verdaderas, y estatutos y mandamientos buenos",
+   "nota": "Busca los plurales: dos en <i>-ôt/-ōt</i> (leyes, mandamientos) y dos en <i>-îm</i> (estatutos, buenos). «Buenos» va en masculino porque acompaña a un sustantivo masculino y a otro femenino."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Tu primera etiqueta morfológica",
+   "html": "<p>El TAHOT de los dossiers describe cada palabra con un código. נְבִיאָה lleva <b>HNcfsa</b>. Ya puedes leer casi todo:</p><ul><li><b>H</b>: hebreo</li><li><b>N</b>: sustantivo (en inglés, <i>noun</i>)</li><li><b>c</b>: común, es decir, no es un nombre propio</li><li><b>f</b>: femenino (m = masculino)</li><li><b>s</b>: singular (p = plural, d = dual)</li><li><b>a</b>: estado absoluto (lo verás en la lección 20)</li></ul><div class='puente'>En un análisis escrito aparece así: «sustantivo común, femenino singular», o abreviado, «fs».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué describe el código HNcmpa?",
+   "opciones": [
+    "Un sustantivo masculino plural",
+    "Un sustantivo femenino plural",
+    "Un sustantivo masculino singular"
+   ],
+   "correcta": 0,
+   "explica": "N = sustantivo, c = común, m = masculino, p = plural, a = absoluto. Por ejemplo, נְבִיאִים."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Ya reconoces el género y el número de un sustantivo, y leíste tu primera etiqueta morfológica."
+}

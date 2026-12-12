@@ -1,0 +1,275 @@
+{
+ "id": "l11",
+ "titulo": "El artículo",
+ "tarjetas": [
+  {
+   "id": "hamelek",
+   "frente": "הַמֶּלֶךְ",
+   "atras": "el rey",
+   "tr": "hammelek",
+   "nota": "Artículo הַ + daguesh fuerte en la מ."
+  },
+  {
+   "id": "haish",
+   "frente": "הָאִישׁ",
+   "atras": "el hombre",
+   "tr": "hāʾîš",
+   "nota": "Ante א el artículo es הָ, sin daguesh."
+  },
+  {
+   "id": "hair",
+   "frente": "הָעִיר",
+   "atras": "la ciudad",
+   "tr": "hāʿîr",
+   "nota": "Ante ע el artículo es הָ, sin daguesh."
+  },
+  {
+   "id": "hayom",
+   "frente": "הַיּוֹם",
+   "atras": "el día; hoy",
+   "tr": "hayyôm",
+   "nota": "Con artículo también significa «hoy»."
+  },
+  {
+   "id": "or",
+   "frente": "אוֹר",
+   "atras": "luz",
+   "tr": "ʾôr"
+  },
+  {
+   "id": "am",
+   "frente": "עַם",
+   "atras": "pueblo",
+   "tr": "ʿam",
+   "nota": "Con artículo: הָעָם hāʿām."
+  },
+  {
+   "id": "har",
+   "frente": "הַר",
+   "atras": "monte, montaña",
+   "tr": "har",
+   "nota": "Con artículo: הָהָר hāhār."
+  },
+  {
+   "id": "heharim",
+   "frente": "הֶהָרִים",
+   "atras": "los montes",
+   "tr": "hehārîm",
+   "nota": "Ante הָ átona el artículo es הֶ."
+  },
+  {
+   "id": "rosh",
+   "frente": "רֹאשׁ",
+   "atras": "cabeza, principio",
+   "tr": "rōʾš",
+   "nota": "Con artículo: הָרֹאשׁ hārōʾš."
+  },
+  {
+   "id": "jodesh",
+   "frente": "חֹדֶשׁ",
+   "atras": "mes, luna nueva",
+   "tr": "ḥōdeš",
+   "nota": "Con artículo: הַחֹדֶשׁ haḥōdeš."
+  },
+  {
+   "id": "hekal",
+   "frente": "הֵיכָל",
+   "atras": "templo, palacio",
+   "tr": "hêkāl",
+   "nota": "Con artículo: הַהֵיכָל hahêkāl."
+  },
+  {
+   "id": "jakam",
+   "frente": "חָכָם",
+   "atras": "sabio",
+   "tr": "ḥākām",
+   "nota": "Con artículo: הֶחָכָם heḥākām."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un solo artículo",
+   "html": "<p>El hebreo tiene <b>un solo artículo</b>, equivalente a «el, la, los, las». No cambia por género ni por número, y se escribe <b>pegado</b> al comienzo de la palabra:</p><p style='text-align:center'>מֶלֶךְ «un rey» → הַמֶּלֶךְ «<b>el</b> rey»</p><p>No existe el artículo «un, una»: una palabra sin artículo suele ser indefinida. Por eso מֶלֶךְ puede traducirse «rey» o «un rey».</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La regla",
+   "titulo": "הַ y un daguesh fuerte",
+   "html": "<p>La forma normal del artículo tiene dos partes: <b>הַ</b> (he con pataj) y un <b>daguesh fuerte</b> en la primera letra de la palabra.</p><p>הַ + שָׁמַיִם = הַשָּׁמַיִם <i>haššāmayim</i>, «los cielos».</p><p>הַ + יוֹם = הַיּוֹם <i>hayyôm</i>, «el día».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se dice «el rey»?",
+   "opciones": [
+    "הַמֶּלֶךְ",
+    "הָמֶלֶךְ",
+    "מֶלֶךְ",
+    "הֶמֶלֶךְ"
+   ],
+   "correcta": 0,
+   "explica": "He con pataj y daguesh fuerte en la מ: hammelek."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Las excepciones",
+   "titulo": "Cuando la palabra empieza con gutural",
+   "html": "<p>En la lección 6 viste que א ה ח ע y la ר <b>no aceptan daguesh fuerte</b>. Entonces el artículo cambia su vocal para compensar. No hace falta memorizar la tabla: basta con que reconozcas que <b>הַ, הָ y הֶ al comienzo pueden ser el artículo</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Referencia",
+   "titulo": "Las tres formas del artículo",
+   "columnas": [
+    "Ante…",
+    "Forma",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "La mayoría de las letras",
+     "הַ + daguesh",
+     "הַמֶּלֶךְ"
+    ],
+    [
+     "א ע ר",
+     "הָ",
+     "הָאִישׁ · הָעִיר · הָרֹאשׁ"
+    ],
+    [
+     "ה ח",
+     "הַ (sin daguesh)",
+     "הַהֵיכָל · הַחֹדֶשׁ"
+    ],
+    [
+     "חָ, y también הָ עָ átonas",
+     "הֶ",
+     "הֶחָכָם · הֶהָרִים · הֶעָרִים"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué הָאִישׁ lleva qamets en el artículo?",
+   "opciones": [
+    "Porque la א no acepta daguesh fuerte",
+    "Porque es una palabra masculina",
+    "Porque está en plural"
+   ],
+   "correcta": 0,
+   "explica": "La vocal del artículo se alarga para compensar el daguesh que la א no puede recibir."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "los montes",
+    "un monte",
+    "montes",
+    "el monte"
+   ],
+   "correcta": 0,
+   "explica": "הֶ es el artículo ante הָ átona, y ־ִים es el plural: he-hār-îm.",
+   "mostrar": "הֶהָרִים"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para reconocer",
+   "titulo": "Palabras que cambian con el artículo",
+   "columnas": [
+    "Sin artículo",
+    "Con artículo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "אֶרֶץ ʾereṣ",
+     "הָאָרֶץ hāʾāreṣ",
+     "la tierra"
+    ],
+    [
+     "עַם ʿam",
+     "הָעָם hāʿām",
+     "el pueblo"
+    ],
+    [
+     "הַר har",
+     "הָהָר hāhār",
+     "el monte"
+    ]
+   ],
+   "despues": "Estas palabras alargan su primera vocal siempre que llevan artículo. Por eso en Génesis 1:1 leíste הָאָרֶץ y no הָאֶרֶץ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "hamelek",
+    "haish",
+    "hair",
+    "hayom",
+    "or",
+    "am",
+    "har",
+    "heharim",
+    "rosh",
+    "jodesh",
+    "hekal",
+    "jakam"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:4",
+   "he": "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב",
+   "tr": "wayyarʾ ʾĕlōhîm ʾet hāʾôr kî ṭôb",
+   "es": "Y vio Dios que la luz era buena",
+   "nota": "הָאוֹר = הָ + אוֹר, «la luz». En el versículo 3 la luz aparece primero sin artículo («sea luz»); desde entonces es «<b>la</b> luz», la que ya conocemos."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Samuel 12:7",
+   "he": "אַתָּה הָאִישׁ",
+   "tr": "ʾattâ hāʾîš",
+   "es": "Tú eres aquel hombre",
+   "nota": "Son las palabras de Natán a David, y puedes leerlas enteras: solo dos palabras. El artículo tiene toda la fuerza: no «un hombre», sino «<b>el</b> hombre», el de la parábola. Fíjate también en que no hay verbo «ser»; lo verás en la lección 16.",
+   "titulo": "Dos palabras que lo cambian todo"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En אַתָּה הָאִישׁ, ¿qué función cumple el artículo?",
+   "opciones": [
+    "Señala a un hombre ya conocido: el de la parábola",
+    "Indica que son varios hombres",
+    "Indica que es un hombre cualquiera"
+   ],
+   "correcta": 0,
+   "explica": "El artículo hace definida a la palabra: «aquel hombre del que hablábamos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Definido e indefinido",
+   "html": "<p>Los análisis suelen fijarse en si una palabra es <b>determinada</b> (o definida) o <b>indeterminada</b>. Una palabra es definida si:</p><ul><li>lleva artículo: הָאִישׁ;</li><li>es un nombre propio: דָּוִד, יְהוָה (los nombres propios de persona no llevan artículo);</li><li>lleva un sufijo posesivo: «<b>tu</b> siervo» (lección 22).</li></ul><div class='puente'>En el TAHOT el artículo es <b>Td</b>. Así, HTd/Ncmsa se lee: «artículo definido + sustantivo común, masculino singular».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras es indefinida?",
+   "opciones": [
+    "מֶלֶךְ",
+    "הַמֶּלֶךְ",
+    "דָּוִד"
+   ],
+   "correcta": 0,
+   "explica": "No lleva artículo ni es un nombre propio: «un rey»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Con el artículo ya puedes leer, entera, una de las frases más fuertes del Antiguo Testamento: אַתָּה הָאִישׁ."
+}

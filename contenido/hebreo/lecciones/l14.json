@@ -1,0 +1,350 @@
+{
+ "id": "l14",
+ "titulo": "La conjunción וְ · lectura de Salmo 1:1",
+ "tarjetas": [
+  {
+   "id": "we",
+   "frente": "וְ",
+   "atras": "y, pero, entonces",
+   "tr": "wᵉ",
+   "nota": "Siempre pegada a la palabra siguiente."
+  },
+  {
+   "id": "ashre",
+   "frente": "אַשְׁרֵי",
+   "atras": "dichoso, bienaventurado",
+   "tr": "ʾašrê",
+   "nota": "Es un plural: «¡oh, las dichas de…!»."
+  },
+  {
+   "id": "halak",
+   "frente": "הָלַךְ",
+   "atras": "anduvo, caminó",
+   "tr": "hālak"
+  },
+  {
+   "id": "amad",
+   "frente": "עָמַד",
+   "atras": "se puso de pie, se detuvo",
+   "tr": "ʿāmad",
+   "nota": "En pausa: עָמָד ʿāmād."
+  },
+  {
+   "id": "yashab",
+   "frente": "יָשַׁב",
+   "atras": "se sentó, habitó",
+   "tr": "yāšab",
+   "nota": "En pausa: יָשָׁב yāšāb."
+  },
+  {
+   "id": "rasha",
+   "frente": "רָשָׁע",
+   "atras": "malvado, impío",
+   "tr": "rāšāʿ",
+   "nota": "Plural: רְשָׁעִים rᵉšāʿîm."
+  },
+  {
+   "id": "jatta",
+   "frente": "חַטָּא",
+   "atras": "pecador",
+   "tr": "ḥaṭṭāʾ",
+   "nota": "Plural: חַטָּאִים ḥaṭṭāʾîm."
+  },
+  {
+   "id": "lets",
+   "frente": "לֵץ",
+   "atras": "burlador, escarnecedor",
+   "tr": "lēṣ",
+   "nota": "Plural: לֵצִים lēṣîm."
+  },
+  {
+   "id": "etsa",
+   "frente": "עֵצָה",
+   "atras": "consejo",
+   "tr": "ʿēṣâ"
+  },
+  {
+   "id": "layla",
+   "frente": "לַיְלָה",
+   "atras": "noche",
+   "tr": "laylâ",
+   "nota": "Masculino, aunque termine en ־ָה."
+  },
+  {
+   "id": "ra",
+   "frente": "רַע",
+   "atras": "malo, mal",
+   "tr": "raʿ",
+   "nota": "טוֹב וָרָע: «el bien y el mal»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La letra que une toda la Biblia",
+   "html": "<p>La conjunción <b>וְ</b> es la palabra más frecuente del Antiguo Testamento. Como las preposiciones de la lección 12, <b>siempre va pegada</b> a la palabra siguiente.</p><p>Su sentido básico es «y», pero el contexto puede pedir otros: «<b>pero</b>», «<b>entonces</b>», «<b>es decir</b>». Cuando dos traducciones difieren entre «y» y «pero», muchas veces detrás hay una simple וְ.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Referencia",
+   "titulo": "Los vestidos de la וְ",
+   "columnas": [
+    "Cuándo",
+    "Forma",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Caso normal",
+     "וְ",
+     "וְאִישׁ y un hombre"
+    ],
+    [
+     "Ante ב מ פ",
+     "וּ",
+     "וּמֶלֶךְ y un rey"
+    ],
+    [
+     "Ante una shevá simple",
+     "וּ",
+     "וּדְבָרִים y palabras"
+    ],
+    [
+     "Ante יְ",
+     "וִי",
+     "וִיהוּדָה y Judá"
+    ],
+    [
+     "Ante una jatef",
+     "vocal breve igual",
+     "וַאֲנִי y yo · וֶאֱמֶת y verdad"
+    ],
+    [
+     "A veces, junto al acento",
+     "וָ",
+     "טוֹב וָרָע bien y mal"
+    ]
+   ],
+   "despues": "No necesitas producir estas formas, solo reconocer que todas son la misma palabra."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "y un rey",
+    "el rey",
+    "para un rey",
+    "un rey"
+   ],
+   "correcta": 0,
+   "explica": "Ante ב, מ y פ la conjunción se escribe וּ: ûmelek.",
+   "mostrar": "וּמֶלֶךְ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras NO lleva la conjunción «y»?",
+   "opciones": [
+    "הַמֶּלֶךְ",
+    "וֶאֱמֶת",
+    "וּדְבָרִים",
+    "וָרָע"
+   ],
+   "correcta": 0,
+   "explica": "הַמֶּלֶךְ lleva el artículo: «el rey». Las otras tres empiezan con la conjunción."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Aviso",
+   "titulo": "Una וַ especial",
+   "html": "<p>Cuando veas <b>וַ</b> con pataj y un daguesh en la letra siguiente, delante de un verbo, es otra cosa: la forma narrativa <b>wayyiqtol</b>, como וַיַּרְא <i>wayyarʾ</i>, «y vio». Es la columna de los relatos bíblicos, y la estudiarás en la lección 32.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario del Salmo 1",
+   "ids": [
+    "we",
+    "ashre",
+    "halak",
+    "amad",
+    "yashab",
+    "rasha",
+    "jatta",
+    "lets",
+    "etsa",
+    "layla",
+    "ra"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura",
+   "titulo": "El pórtico de los Salmos",
+   "html": "<p>Vas a leer completo el <b>Salmo 1:1</b>. Ahí se junta todo el módulo: género y número, artículo, preposiciones y conjunción.</p><p>Léelo primero en voz alta, sin prisa. Después lo vemos palabra por palabra.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:1",
+   "he": "אַשְׁרֵי־הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב׃",
+   "tr": "ʾašrê hāʾîš ʾăšer lōʾ hālak baʿăṣat rᵉšāʿîm, ûbᵉderek ḥaṭṭāʾîm lōʾ ʿāmād, ûbᵉmôšab lēṣîm lōʾ yāšāb",
+   "es": "Dichoso el hombre que no anduvo en consejo de malvados, ni en camino de pecadores se detuvo, ni en asiento de burladores se sentó"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:1",
+   "he": "אַשְׁרֵי־הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים",
+   "tr": "ʾašrê hāʾîš ʾăšer lōʾ hālak baʿăṣat rᵉšāʿîm",
+   "es": "Dichoso el hombre que no anduvo en consejo de malvados",
+   "palabras": [
+    [
+     "אַשְׁרֵי",
+     "ʾašrê",
+     "dichoso; literalmente, «las dichas de»"
+    ],
+    [
+     "הָאִישׁ",
+     "hāʾîš",
+     "el hombre: הָ + אִישׁ"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que"
+    ],
+    [
+     "לֹא",
+     "lōʾ",
+     "no"
+    ],
+    [
+     "הָלַךְ",
+     "hālak",
+     "anduvo"
+    ],
+    [
+     "בַּעֲצַת",
+     "baʿăṣat",
+     "en el consejo de: בְּ + עֵצָה"
+    ],
+    [
+     "רְשָׁעִים",
+     "rᵉšāʿîm",
+     "malvados: plural de רָשָׁע"
+    ]
+   ],
+   "titulo": "Primera línea",
+   "etiqueta": "Palabra por palabra"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En רְשָׁעִים, ¿qué le pasó a la primera vocal de רָשָׁע?",
+   "opciones": [
+    "Se redujo a shevá porque el acento se movió",
+    "Se perdió por el artículo",
+    "Es otra raíz"
+   ],
+   "correcta": 0,
+   "explica": "Igual que nābîʾ → nᵉbîʾîm: al añadir ־ִים, la primera qamets se reduce."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:1",
+   "he": "וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב",
+   "tr": "ûbᵉderek ḥaṭṭāʾîm lōʾ ʿāmād, ûbᵉmôšab lēṣîm lōʾ yāšāb",
+   "es": "ni en camino de pecadores se detuvo, ni en asiento de burladores se sentó",
+   "palabras": [
+    [
+     "וּבְדֶרֶךְ",
+     "ûbᵉderek",
+     "y en el camino de: וּ + בְּ + דֶּרֶךְ"
+    ],
+    [
+     "חַטָּאִים",
+     "ḥaṭṭāʾîm",
+     "pecadores"
+    ],
+    [
+     "לֹא עָמָד",
+     "lōʾ ʿāmād",
+     "no se detuvo"
+    ],
+    [
+     "וּבְמוֹשַׁב",
+     "ûbᵉmôšab",
+     "y en el asiento de: וּ + בְּ + מוֹשָׁב"
+    ],
+    [
+     "לֵצִים",
+     "lēṣîm",
+     "burladores"
+    ],
+    [
+     "לֹא יָשָׁב",
+     "lōʾ yāšāb",
+     "no se sentó"
+    ]
+   ],
+   "titulo": "Segunda y tercera línea",
+   "etiqueta": "Palabra por palabra"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se descompone esta palabra?",
+   "opciones": [
+    "y + en + camino",
+    "el + camino",
+    "y + camino",
+    "en + el + camino"
+   ],
+   "correcta": 0,
+   "explica": "וּ (conjunción ante shevá) + בְּ (preposición) + דֶרֶךְ: ûbᵉderek.",
+   "mostrar": "וּבְדֶרֶךְ"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Tres verbos, tres lugares",
+   "html": "<p>El versículo avanza en tres pasos paralelos:</p><p style='text-align:center'>הָלַךְ <b>anduvo</b> · עָמַד <b>se detuvo</b> · יָשַׁב <b>se sentó</b></p><p>Muchos comentaristas ven una progresión: quien empieza escuchando un consejo termina instalado entre los burladores. Otros entienden tres maneras paralelas de decir lo mismo. El hebreo permite ambas lecturas; el <b>paralelismo</b> lo estudiarás en la lección 58.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Otra vez la forma pausal",
+   "html": "<p>En el léxico, los dos últimos verbos son עָמַד y יָשַׁב, con pataj en la segunda sílaba. En el salmo aparecen como עָמָ֑ד y יָשָֽׁב, con qamets. Son <b>formas pausales</b>: el lector se detiene ahí y la vocal se alarga. El significado no cambia.</p><div class='puente'>Y ya puedes descifrar una etiqueta larga del TAHOT. וּבְדֶרֶךְ es <b>HC/R/Ncbsc</b>: conjunción (C) + preposición (R) + sustantivo común (Nc), de género doble (b), singular (s), en estado <b>constructo</b> (c): «camino <b>de</b>…». El constructo es el tema del Módulo 4.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra del Salmo 1:1 con su sentido.",
+   "pares": [
+    [
+     "אַשְׁרֵי",
+     "dichoso"
+    ],
+    [
+     "הָאִישׁ",
+     "el hombre"
+    ],
+    [
+     "רְשָׁעִים",
+     "malvados"
+    ],
+    [
+     "חַטָּאִים",
+     "pecadores"
+    ],
+    [
+     "לֵצִים",
+     "burladores"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 2! Leíste entero el Salmo 1:1 y puedes separar una palabra en conjunción, preposición, artículo y sustantivo."
+}

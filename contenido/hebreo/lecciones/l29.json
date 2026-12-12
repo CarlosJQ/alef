@@ -1,0 +1,200 @@
+{
+ "id": "l29",
+ "titulo": "Verbos estativos y dinámicos",
+ "tarjetas": [
+  {
+   "id": "st-kabed",
+   "frente": "כָּבֵד",
+   "atras": "ser pesado, ser importante",
+   "tr": "kābēd",
+   "nota": "La raíz de כָּבוֹד, «gloria». También es el adjetivo «pesado»."
+  },
+  {
+   "id": "st-yare",
+   "frente": "יָרֵא",
+   "atras": "temer, reverenciar",
+   "tr": "yārēʾ",
+   "nota": "La raíz de יִרְאָה, «temor»."
+  },
+  {
+   "id": "st-male",
+   "frente": "מָלֵא",
+   "atras": "estar lleno, llenar",
+   "tr": "mālēʾ"
+  },
+  {
+   "id": "st-jafets",
+   "frente": "חָפֵץ",
+   "atras": "deleitarse, querer",
+   "tr": "ḥāpēṣ",
+   "nota": "La raíz de חֶפְצוֹ, «su delicia» (Salmo 1:2)."
+  },
+  {
+   "id": "st-yakol",
+   "frente": "יָכֹל",
+   "atras": "poder, ser capaz",
+   "tr": "yākōl",
+   "nota": "Con vocal o."
+  },
+  {
+   "id": "st-qatonti",
+   "frente": "קָטֹנְתִּי",
+   "atras": "soy pequeño, soy indigno",
+   "tr": "qāṭōntî",
+   "nota": "Jacob en Génesis 32:10."
+  },
+  {
+   "id": "st-labesh",
+   "frente": "לָבֵשׁ",
+   "atras": "vestirse, estar vestido",
+   "tr": "lābēš"
+  },
+  {
+   "id": "st-yadati",
+   "frente": "יָדַעְתִּי",
+   "atras": "conozco, sé",
+   "tr": "yādaʿtî",
+   "nota": "Perfecto que suele traducirse en presente."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Hacer algo o estar de cierta manera",
+   "html": "<p>No todos los verbos expresan una acción:</p><ul><li><b>Dinámico</b>: algo que se <b>hace</b>. «Guardar, dar, buscar».</li><li><b>Estativo</b>: un <b>estado</b> o una cualidad. «Ser pesado, estar lleno, ser pequeño».</li></ul><p>El español necesita «ser» o «estar» más un adjetivo. El hebreo tiene verbos para decirlo en una sola palabra: כָּבֵד, «<b>es pesado</b>».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las vocales avisan",
+   "titulo": "Tres patrones del qal perfecto",
+   "columnas": [
+    "Patrón",
+    "Ejemplo",
+    "Suele ser"
+   ],
+   "filas": [
+    [
+     "a – a",
+     "שָׁמַר guardó",
+     "Dinámico"
+    ],
+    [
+     "a – e",
+     "כָּבֵד fue pesado · זָקֵן envejeció",
+     "Estativo"
+    ],
+    [
+     "a – o",
+     "קָטֹן fue pequeño · יָכֹל pudo",
+     "Estativo"
+    ]
+   ],
+   "despues": "Es una tendencia. חָפֵץ «deleitarse» sigue el patrón estativo; יָדַע «conocer» tiene vocales de verbo dinámico, pero a menudo se comporta como estativo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Por sus vocales, ¿cuál parece un verbo estativo?",
+   "opciones": [
+    "זָקֵן",
+    "שָׁמַר",
+    "נָתַן",
+    "אָמַר"
+   ],
+   "correcta": 0,
+   "explica": "El patrón a – e (zāqēn) es típico de los estativos: «ser o hacerse viejo»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál expresa un estado y no una acción?",
+   "opciones": [
+    "כָּבֵד, «ser pesado»",
+    "נָתַן, «dar»",
+    "דָּרַשׁ, «buscar»"
+   ],
+   "correcta": 0,
+   "explica": "kābēd describe cómo es algo, no lo que hace."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Por qué importa",
+   "titulo": "El perfecto de un estado suele ser presente",
+   "html": "<p>Con un verbo dinámico, el perfecto suele mirar atrás: נָתַן, «dio». Con un estativo, muchas veces describe el <b>estado actual</b>: זָקַנְתִּי, «he envejecido», es decir, «<b>soy viejo</b>».</p><p>Los verbos de conocimiento y afecto se comportan de modo parecido: יָדַעְתִּי «sé», אָהַבְתִּי «amo».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 22:12",
+   "he": "עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה",
+   "tr": "ʿattâ yādaʿtî kî yᵉrēʾ ʾĕlōhîm ʾattâ",
+   "es": "ya conozco que temes a Dios",
+   "nota": "יָדַעְתִּי es un perfecto, pero עַתָּה, «<b>ahora</b>», exige el presente: «ahora <b>sé</b>». Después hay una oración nominal: יְרֵא אֱלֹהִים אַתָּה, «temeroso de Dios (eres) tú», con el adjetivo de la misma raíz que «temor»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué יָדַעְתִּי se traduce «sé» y no «supe» en Génesis 22:12?",
+   "opciones": [
+    "Porque expresa un estado presente, y el texto dice «ahora»",
+    "Porque es un imperfecto",
+    "Porque es un participio"
+   ],
+   "correcta": 0,
+   "explica": "Es un perfecto, pero con un verbo de conocimiento y el adverbio «ahora»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 32:10",
+   "he": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת",
+   "tr": "qāṭōntî mikkōl haḥăsādîm ûmikkol hāʾĕmet",
+   "es": "menor soy que todas las misericordias y que toda la verdad",
+   "nota": "Un solo verbo para «<b>soy pequeño</b>». Con מִן forma un comparativo: «soy pequeño <b>ante</b> todas las misericordias», es decir, «no las merezco». Es el verbo de la misma raíz que קָטֹן, «pequeño». En la Biblia hebrea es el versículo 11."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "st-kabed",
+    "st-yare",
+    "st-male",
+    "st-jafets",
+    "st-yakol",
+    "st-qatonti",
+    "st-labesh",
+    "st-yadati"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 93:1",
+   "he": "יְהוָה מָלָךְ גֵּאוּת לָבֵשׁ",
+   "tr": "YHWH mālāk gēʾût lābēš",
+   "es": "Jehová reina; se vistió de magnificencia",
+   "nota": "מָלָךְ es el perfecto מָלַךְ en pausa. La mayoría traduce «<b>reina</b>», como una situación permanente. Otros proponen «<b>ha comenzado a reinar</b>», como una aclamación de entronización. La gramática admite ambas; el versículo 2 ayuda a decidir: «Firme es tu trono <b>desde entonces</b>; tú eres eternamente».",
+   "titulo": "¿Reina o comenzó a reinar?",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué aporta Salmo 93:2 al debate sobre «Jehová reina»?",
+   "opciones": [
+    "Que su trono es desde la eternidad: no empieza a reinar",
+    "Que el verbo es un imperfecto",
+    "Que el salmo habla de un rey humano"
+   ],
+   "correcta": 0,
+   "explica": "El contexto inmediato favorece «reina», sin un comienzo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cuando el análisis diga «estativo»",
+   "html": "<div class='puente'>Las etiquetas del TAHOT no indican si un verbo es estativo: eso lo señalan las gramáticas y los comentarios. La pregunta útil es: ¿este verbo describe lo que alguien <b>hace</b> o cómo alguien <b>está</b>? De ahí depende a menudo si un perfecto se traduce en pasado o en presente.</div><p>La distinción volverá en el Módulo 7: el piel de un estativo suele significar «<b>hacer</b> que esté así». De «ser pesado» sale «<b>honrar</b>», tratar como alguien de peso.</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Antes de decidir el tiempo de un perfecto, pregunta qué clase de verbo es: ¿una acción o un estado?"
+}

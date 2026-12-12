@@ -35,13 +35,13 @@
       { "id": "l24", "n": 24, "titulo": "Sufijos en preposiciones · Salmo 119:38", "disponible": true }
     ]},
     { "id": "m05", "titulo": "El verbo I: el sistema", "lecciones": [
-      { "id": "l25", "n": 25, "titulo": "La raíz de tres consonantes" },
-      { "id": "l26", "n": 26, "titulo": "Qal perfecto" },
-      { "id": "l27", "n": 27, "titulo": "Qal imperfecto" },
-      { "id": "l28", "n": 28, "titulo": "Aspecto, no tiempo" },
-      { "id": "l29", "n": 29, "titulo": "Verbos estativos y dinámicos" },
-      { "id": "l30", "n": 30, "titulo": "Sufijos de objeto en el verbo" },
-      { "id": "l31", "n": 31, "titulo": "Cómo se escribe un análisis morfológico" }
+      { "id": "l25", "n": 25, "titulo": "La raíz de tres consonantes", "disponible": true },
+      { "id": "l26", "n": 26, "titulo": "Qal perfecto", "disponible": true },
+      { "id": "l27", "n": 27, "titulo": "Qal imperfecto", "disponible": true },
+      { "id": "l28", "n": 28, "titulo": "Aspecto, no tiempo", "disponible": true },
+      { "id": "l29", "n": 29, "titulo": "Verbos estativos y dinámicos", "disponible": true },
+      { "id": "l30", "n": 30, "titulo": "Sufijos de objeto en el verbo", "disponible": true },
+      { "id": "l31", "n": 31, "titulo": "Cómo se escribe un análisis morfológico", "disponible": true }
     ]},
     { "id": "m06", "titulo": "Narración, voluntad y formas no finitas", "lecciones": [
       { "id": "l32", "n": 32, "titulo": "Wayyiqtol: la cadena narrativa" },

@@ -1,0 +1,310 @@
+{
+ "id": "l31",
+ "titulo": "Cómo se escribe un análisis morfológico",
+ "tarjetas": [
+  {
+   "id": "an-darash",
+   "frente": "דָּרָשְׁתִּי",
+   "atras": "Qal perfecto 1cs de דרשׁ: «busqué»",
+   "tr": "dārāštî",
+   "nota": "Forma pausal (Salmo 119:94)."
+  },
+  {
+   "id": "an-yimlok",
+   "frente": "יִמְלֹךְ",
+   "atras": "Qal imperfecto 3ms de מלך: «reinará»",
+   "tr": "yimlōk"
+  },
+  {
+   "id": "an-shamru",
+   "frente": "שָׁמְרוּ",
+   "atras": "Qal perfecto 3cp de שׁמר: «guardaron»",
+   "tr": "šāmᵉrû"
+  },
+  {
+   "id": "an-eshmor",
+   "frente": "אֶשְׁמֹר",
+   "atras": "Qal imperfecto 1cs de שׁמר: «guardaré»",
+   "tr": "ʾešmōr"
+  },
+  {
+   "id": "an-natatti",
+   "frente": "נָתַתִּי",
+   "atras": "Qal perfecto 1cs de נתן: «di»",
+   "tr": "nātattî",
+   "nota": "La última נ de נתן se asimila."
+  },
+  {
+   "id": "an-yadeu",
+   "frente": "יָדְעוּ",
+   "atras": "Qal perfecto 3cp de ידע: «supieron»",
+   "tr": "yādᵉʿû"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Todo junto",
+   "titulo": "El orden de un análisis",
+   "html": "<p>Un <b>análisis morfológico</b> (en inglés, <i>parsing</i>) describe una forma verbal en un orden casi fijo:</p><p style='text-align:center'><b>molde · conjugación · persona, género y número · sufijo · raíz</b></p><p>Por ejemplo: «<b>Qal perfecto 1cs + sufijo 2ms, de דרשׁ</b>». Ya entiendes cada palabra de esa frase.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Abreviaturas",
+   "titulo": "Lo que verás en los libros",
+   "columnas": [
+    "Abreviatura",
+    "Significa",
+    "Lo estudias en"
+   ],
+   "filas": [
+    [
+     "pf., perf., qatal",
+     "perfecto",
+     "lección 26"
+    ],
+    [
+     "impf., yiqtol",
+     "imperfecto",
+     "lección 27"
+    ],
+    [
+     "wayyiqtol, impf. cons.",
+     "imperfecto consecutivo",
+     "lección 32"
+    ],
+    [
+     "impv.",
+     "imperativo",
+     "lección 34"
+    ],
+    [
+     "inf. cs. / inf. abs.",
+     "infinitivo constructo / absoluto",
+     "lecciones 36 y 37"
+    ],
+    [
+     "ptc., part.",
+     "participio",
+     "lección 37"
+    ],
+    [
+     "sfx., suf.",
+     "sufijo",
+     "lecciones 22 a 24 y 30"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las letras del TAHOT",
+   "titulo": "Tercera y cuarta posición de HV··",
+   "columnas": [
+    "Posición",
+    "Letra",
+    "Significado"
+   ],
+   "filas": [
+    [
+     "Molde",
+     "q",
+     "qal"
+    ],
+    [
+     "Molde",
+     "N",
+     "nifal"
+    ],
+    [
+     "Molde",
+     "p / P",
+     "piel / pual"
+    ],
+    [
+     "Molde",
+     "h / H",
+     "hifil / hofal"
+    ],
+    [
+     "Molde",
+     "t",
+     "hitpael"
+    ],
+    [
+     "Conjugación",
+     "p",
+     "perfecto"
+    ],
+    [
+     "Conjugación",
+     "i",
+     "imperfecto"
+    ],
+    [
+     "Conjugación",
+     "w",
+     "wayyiqtol"
+    ],
+    [
+     "Conjugación",
+     "q",
+     "weqatal"
+    ],
+    [
+     "Conjugación",
+     "v",
+     "imperativo"
+    ],
+    [
+     "Conjugación",
+     "r",
+     "participio activo"
+    ]
+   ],
+   "despues": "La posición importa: en HV<b>p</b>p la primera p es «piel» y la segunda, «perfecto». Y las mayúsculas también: p es piel, P es pual."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee HVqi3ms?",
+   "opciones": [
+    "Qal imperfecto, tercera persona masculina singular",
+    "Qal perfecto, tercera persona masculina singular",
+    "Piel imperfecto, tercera persona femenina singular"
+   ],
+   "correcta": 0,
+   "explica": "q = qal; i = imperfecto; 3ms = él."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En HVpp3ms, ¿qué significa la primera p?",
+   "opciones": [
+    "Piel",
+    "Perfecto",
+    "Plural"
+   ],
+   "correcta": 0,
+   "explica": "La primera letra tras HV es el molde (piel) y la siguiente, la conjugación (perfecto)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Método",
+   "titulo": "Cinco preguntas, siempre en orden",
+   "html": "<ul><li><b>1. ¿Hay prefijo?</b> י, ת, א, נ → imperfecto. Si no, mira el final.</li><li><b>2. ¿Qué terminación tiene?</b> ־תִּי, ־תָּ, ־נוּ… → perfecto.</li><li><b>3. ¿Lleva un sufijo de objeto?</b> ־נִי, ־ךָ, ־הוּ.</li><li><b>4. ¿Qué tres consonantes quedan?</b> Esa es la raíz.</li><li><b>5. ¿Qué molde es?</b> Si las consonantes aparecen sin añadidos ni letras dobles, probablemente es qal.</li></ul>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Ejemplo resuelto",
+   "titulo": "יִרְדְּפוּנִי, paso a paso",
+   "html": "<ul><li>Prefijo <b>י</b>: imperfecto, tercera persona.</li><li>Terminación <b>־וּ</b>: plural.</li><li>Sufijo <b>־נִי</b>: «me».</li><li>Quedan <b>רדף</b>, «perseguir».</li><li>Sin añadidos: qal.</li></ul><p>Resultado: <b>Qal imperfecto 3mp + sufijo 1cs, de רדף</b>, «me perseguirán».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Tu turno. ¿Cuál es el análisis de esta forma?",
+   "opciones": [
+    "Qal perfecto 1cs, de אמר",
+    "Qal imperfecto 1cs, de אמר",
+    "Qal perfecto 2ms, de אמר"
+   ],
+   "correcta": 0,
+   "explica": "Sin prefijo y con ־תִּי: perfecto, «yo». La א es parte de la raíz, no un prefijo.",
+   "mostrar": "אָמַרְתִּי"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Y el de esta otra?",
+   "opciones": [
+    "Qal imperfecto 3mp, de שׁמר",
+    "Qal perfecto 3cp, de שׁמר",
+    "Qal imperfecto 3ms, de שׁמר"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo י y terminación ־וּ: imperfecto, «ellos».",
+   "mostrar": "יִשְׁמְרוּ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Una más, con sufijo.",
+   "opciones": [
+    "Qal perfecto 3ms + sufijo 1cs, de שׁלח",
+    "Qal perfecto 1cs, de שׁלח",
+    "Qal imperfecto 3ms + sufijo 1cs, de שׁלח"
+   ],
+   "correcta": 0,
+   "explica": "No hay prefijo de imperfecto. ־נִי es el objeto, «me». «Él me envió».",
+   "mostrar": "שְׁלָחַנִי"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:94",
+   "he": "לְךָ־אֲנִי הוֹשִׁיעֵנִי כִּי פִקּוּדֶיךָ דָרָשְׁתִּי",
+   "tr": "lᵉkā ʾănî hôšîʿēnî kî piqqûdeykā dārāštî",
+   "es": "Tuyo soy yo, sálvame, porque he buscado tus mandamientos",
+   "palabras": [
+    [
+     "לְךָ־אֲנִי",
+     "lᵉkā ʾănî",
+     "tuyo soy yo: oración nominal (lección 16)"
+    ],
+    [
+     "הוֹשִׁיעֵנִי",
+     "hôšîʿēnî",
+     "sálvame: hifil imperativo + ־נִי «me»"
+    ],
+    [
+     "כִּי",
+     "kî",
+     "porque"
+    ],
+    [
+     "פִקּוּדֶיךָ",
+     "piqqûdeykā",
+     "tus preceptos: plural (י) + ־ךָ «tus»"
+    ],
+    [
+     "דָרָשְׁתִּי",
+     "dārāštî",
+     "he buscado: qal perfecto 1cs, en pausa"
+    ]
+   ],
+   "titulo": "Un versículo analizado entero",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el análisis de דָרָשְׁתִּי?",
+   "opciones": [
+    "Qal perfecto 1cs, de דרשׁ",
+    "Qal imperfecto 1cs, de דרשׁ",
+    "Qal perfecto 3ms + sufijo 1cs, de דרשׁ"
+   ],
+   "correcta": 0,
+   "explica": "־תִּי marca el sujeto, «yo». La vocal larga de la segunda radical se debe a la pausa."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para analizar",
+   "ids": [
+    "an-darash",
+    "an-yimlok",
+    "an-shamru",
+    "an-eshmor",
+    "an-natatti",
+    "an-yadeu"
+   ],
+   "despues": "Antes de dar la vuelta a la tarjeta, di el análisis en voz alta: molde, conjugación, persona y raíz."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Del código al sentido",
+   "html": "<p>Un análisis no es una interpretación. «Qal perfecto 1cs» dice qué forma es; todavía hay que preguntar <b>qué hace ahí</b>.</p><p>En Salmo 119:94, el perfecto דָרָשְׁתִּי mira hacia una vida que ya ha venido buscando los preceptos de Dios. El salmista no promete buscarlos si es salvado: ruega como quien ya pertenece a Dios, y su búsqueda es el fruto visible de esa pertenencia.</p><div class='puente'>Compara con tu investigación del Salmo 119:94. Cuando leas «<b>hifil imperativo</b> con sufijo de primera persona», ya entiendes dos de las tres partes: imperativo, «orden o ruego», y sufijo 1cs, «me». La tercera, el hifil, llega en la lección 43.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 6,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 5, casi la mitad del curso! Ya puedes leer la descripción de un verbo qal y comprobarla tú mismo. En el Módulo 6 verás cómo narra el hebreo."
+}

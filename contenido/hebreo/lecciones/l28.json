@@ -1,0 +1,266 @@
+{
+ "id": "l28",
+ "titulo": "Aspecto, no tiempo",
+ "tarjetas": [
+  {
+   "id": "yehge",
+   "frente": "יֶהְגֶּה",
+   "atras": "medita, murmura",
+   "tr": "yehgeh",
+   "nota": "Imperfecto habitual de הגה (Salmo 1:2)."
+  },
+  {
+   "id": "ehye",
+   "frente": "אֶהְיֶה",
+   "atras": "seré, soy",
+   "tr": "ʾehyeh",
+   "nota": "Imperfecto 1cs de היה (Éxodo 3:14)."
+  },
+  {
+   "id": "yaqum",
+   "frente": "יָקוּם",
+   "atras": "se levantará, permanecerá",
+   "tr": "yāqûm",
+   "nota": "Imperfecto de קום (Isaías 40:8)."
+  },
+  {
+   "id": "yabesh",
+   "frente": "יָבֵשׁ",
+   "atras": "secarse, se secó",
+   "tr": "yābēš"
+  },
+  {
+   "id": "ahabti",
+   "frente": "אָהַבְתִּי",
+   "atras": "amé, he amado, amo",
+   "tr": "ʾāhabtî",
+   "nota": "Perfecto 1cs de אהב."
+  },
+  {
+   "id": "yeled",
+   "frente": "יֶלֶד",
+   "atras": "niño",
+   "tr": "yeled"
+  },
+  {
+   "id": "terem",
+   "frente": "טֶרֶם",
+   "atras": "antes de que, todavía no",
+   "tr": "ṭerem",
+   "nota": "Le suele seguir un imperfecto."
+  },
+  {
+   "id": "yomam",
+   "frente": "יוֹמָם",
+   "atras": "de día",
+   "tr": "yômām"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "¿Cuándo, o cómo?",
+   "html": "<p>El verbo español indica sobre todo <b>cuándo</b> ocurre algo: guardé, guardo, guardaré. Las dos conjugaciones hebreas indican ante todo <b>cómo se mira</b> la acción. Eso se llama <b>aspecto</b>.</p><ul><li><b>Perfecto</b>: la acción vista <b>entera</b>, desde fuera, como una foto.</li><li><b>Imperfecto</b>: la acción vista <b>abierta</b>, sin su final, como una película en marcha.</li></ul><p>El tiempo —pasado, presente o futuro— lo aporta el contexto.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Guía práctica",
+   "titulo": "Cómo suelen traducirse",
+   "columnas": [
+    "Forma",
+    "Puede expresar",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "Hecho pasado",
+     "נָתַן dio"
+    ],
+    [
+     "Perfecto",
+     "Experiencia o estado presente",
+     "אָהַבְתִּי amo, he amado"
+    ],
+    [
+     "Perfecto",
+     "Futuro visto como seguro",
+     "יֻלַּד nos es nacido"
+    ],
+    [
+     "Imperfecto",
+     "Futuro",
+     "יִמְלֹךְ reinará"
+    ],
+    [
+     "Imperfecto",
+     "Hábito o repetición",
+     "יֶהְגֶּה medita"
+    ],
+    [
+     "Imperfecto",
+     "Posibilidad, deber o permiso",
+     "puede, debe, podría"
+    ]
+   ],
+   "despues": "No elijas el uso que más te guste: mira los verbos vecinos, los adverbios y el género del texto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué expresa principalmente el aspecto?",
+   "opciones": [
+    "Cómo se presenta la acción: completa o abierta",
+    "El día en que ocurrió",
+    "Si la acción es buena o mala"
+   ],
+   "correcta": 0,
+   "explica": "El tiempo lo aporta sobre todo el contexto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:2",
+   "he": "וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה",
+   "tr": "ûbᵉtôrātô yehgeh yômām wālāylâ",
+   "es": "y en su ley medita de día y de noche",
+   "nota": "El versículo 1 usó tres <b>perfectos</b>: no anduvo, no se detuvo, no se sentó. Ahora cambia al <b>imperfecto</b>, reforzado por «de día y de noche»: es un <b>hábito</b> que continúa. Nadie traduce aquí «meditará» como si fuera un hecho futuro aislado."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué valor tiene el imperfecto יֶהְגֶּה en Salmo 1:2?",
+   "opciones": [
+    "Habitual: medita continuamente",
+    "Futuro puntual: meditará una vez",
+    "Pasado terminado"
+   ],
+   "correcta": 0,
+   "explica": "«De día y de noche» muestra que es una acción repetida."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:97",
+   "he": "מָה־אָהַבְתִּי תוֹרָתֶךָ",
+   "tr": "mâ ʾāhabtî tôrātekā",
+   "es": "¡Oh, cuánto amo yo tu ley!",
+   "nota": "אָהַבְתִּי es un <b>perfecto</b>, y casi todas las versiones lo traducen en <b>presente</b>. El amor empezó antes y sigue vigente. La próxima lección explica por qué ocurre sobre todo con verbos como «amar» y «conocer»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 40:8",
+   "he": "יָבֵשׁ חָצִיר נָבֵל צִיץ וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם",
+   "tr": "yābēš ḥāṣîr nābēl ṣîṣ ûdᵉbar ʾĕlōhênû yāqûm lᵉʿôlām",
+   "es": "Sécase la hierba, marchítase la flor; mas la palabra del Dios nuestro permanece para siempre",
+   "palabras": [
+    [
+     "יָבֵשׁ חָצִיר",
+     "yābēš ḥāṣîr",
+     "se seca la hierba (perfecto)"
+    ],
+    [
+     "נָבֵל צִיץ",
+     "nābēl ṣîṣ",
+     "se marchita la flor (perfecto)"
+    ],
+    [
+     "וּדְבַר־אֱלֹהֵינוּ",
+     "ûdᵉbar ʾĕlōhênû",
+     "y la palabra de nuestro Dios"
+    ],
+    [
+     "יָקוּם",
+     "yāqûm",
+     "se mantiene, se mantendrá en pie (imperfecto)"
+    ],
+    [
+     "לְעוֹלָם",
+     "lᵉʿôlām",
+     "para siempre"
+    ]
+   ],
+   "titulo": "El contraste en los verbos"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Isaías 40:8, ¿qué forma tiene «permanece»?",
+   "opciones": [
+    "Imperfecto: queda abierta hacia adelante",
+    "Perfecto: ya terminó",
+    "Es una oración sin verbo"
+   ],
+   "correcta": 0,
+   "explica": "yāqûm, con prefijo י. La hierba y la flor llevan perfectos; la palabra, un imperfecto."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El perfecto profético",
+   "html": "<p>A veces los profetas hablan del futuro en <b>perfecto</b>, como si ya hubiera ocurrido. Se llama <b>perfecto profético</b> o perfecto de certeza: el hecho está tan asegurado por Dios que se cuenta como cumplido.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 9:6",
+   "he": "כִּי־יֶלֶד יֻלַּד־לָנוּ בֵּן נִתַּן־לָנוּ",
+   "tr": "kî yeled yullad lānû bēn nittan lānû",
+   "es": "Porque un niño nos es nacido, hijo nos es dado",
+   "nota": "Los dos verbos son perfectos: «ha nacido», «ha sido dado». Es el ejemplo clásico, leído como anuncio del Mesías. No todos los intérpretes lo explican así: algunos creen que Isaías celebra también un nacimiento de su época. La forma verbal permite la lectura profética, pero es el contexto el que la sostiene. En la Biblia hebrea es el versículo 5."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es un perfecto profético?",
+   "opciones": [
+    "Un hecho futuro expresado como ya cumplido",
+    "Un verbo que solo usan los profetas",
+    "Una profecía escrita sin errores"
+   ],
+   "correcta": 0,
+   "explica": "Expresa la certeza del anuncio. Se identifica por el contexto, no por una forma especial."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 3:14",
+   "he": "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+   "tr": "ʾehyeh ʾăšer ʾehyeh",
+   "es": "YO SOY EL QUE SOY",
+   "nota": "אֶהְיֶה es un imperfecto, así que caben «<b>soy</b> el que <b>soy</b>» y «<b>seré</b> el que <b>seré</b>». Dos versículos antes, la misma forma se traduce en futuro: «yo <b>estaré</b> contigo» (3:12). Muchos comentaristas oyen las dos ideas juntas: Dios es, y estará.",
+   "titulo": "Una forma, dos traducciones"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "yehge",
+    "ehye",
+    "yaqum",
+    "yabesh",
+    "ahabti",
+    "yeled",
+    "terem",
+    "yomam"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Te he buscado» o «te busco»",
+   "html": "<p>En Salmo 119:10, דְרַשְׁתִּיךָ es un <b>perfecto</b>. La Reina-Valera traduce «te <b>he buscado</b>» y la NVI, «te <b>busco</b>». Tu investigación concluye que ambas son defendibles: el perfecto resume una búsqueda que llega hasta el momento en que habla el salmista.</p><div class='puente'>Si un análisis dice que el perfecto «siempre es pasado» o que el imperfecto «siempre es futuro», desconfía. Y otro matiz: los gramáticos aún discuten cuánto pesa el tiempo y cuánto el aspecto en el verbo hebreo. «Aspecto, no tiempo» es una buena guía, no una ley absoluta.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué Salmo 23:1 admite «nada me faltará» y «nada me falta»?",
+   "opciones": [
+    "Porque el imperfecto no fija por sí solo el tiempo",
+    "Porque hay dos manuscritos distintos",
+    "Porque el verbo no está escrito"
+   ],
+   "correcta": 0,
+   "explica": "ʾeḥsār es un imperfecto: puede expresar futuro o una situación continua."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Foto y película. Con esa imagen puedes entender buena parte de las diferencias entre traducciones del Antiguo Testamento."
+}

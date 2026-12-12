@@ -1,0 +1,280 @@
+{
+ "id": "l25",
+ "titulo": "La raíz de tres consonantes",
+ "tarjetas": [
+  {
+   "id": "vb-shamar",
+   "frente": "שָׁמַר",
+   "atras": "guardar, cuidar",
+   "tr": "šāmar",
+   "nota": "Raíz שׁמר."
+  },
+  {
+   "id": "vb-malak",
+   "frente": "מָלַךְ",
+   "atras": "reinar, ser rey",
+   "tr": "mālak",
+   "nota": "Raíz מלך, la misma de מֶלֶךְ «rey»."
+  },
+  {
+   "id": "vb-amar",
+   "frente": "אָמַר",
+   "atras": "decir",
+   "tr": "ʾāmar",
+   "nota": "De los verbos más frecuentes del AT."
+  },
+  {
+   "id": "vb-natan",
+   "frente": "נָתַן",
+   "atras": "dar",
+   "tr": "nātan",
+   "nota": "Está en el nombre Natán."
+  },
+  {
+   "id": "vb-darash",
+   "frente": "דָּרַשׁ",
+   "atras": "buscar, consultar",
+   "tr": "dāraš",
+   "nota": "El verbo de Salmo 119:2, 10 y 94."
+  },
+  {
+   "id": "vb-shama",
+   "frente": "שָׁמַע",
+   "atras": "oír, escuchar",
+   "tr": "šāmaʿ",
+   "nota": "La raíz de שְׁמַע, el Shemá."
+  },
+  {
+   "id": "vb-bara",
+   "frente": "בָּרָא",
+   "atras": "crear",
+   "tr": "bārāʾ",
+   "nota": "En qal, su sujeto es siempre Dios."
+  },
+  {
+   "id": "vb-asa",
+   "frente": "עָשָׂה",
+   "atras": "hacer",
+   "tr": "ʿāśâ",
+   "nota": "Raíz עשׂה, con una ה débil al final."
+  },
+  {
+   "id": "moshab",
+   "frente": "מוֹשָׁב",
+   "atras": "asiento, morada",
+   "tr": "môšāb",
+   "nota": "Raíz ישׁב, «sentarse, habitar»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 5",
+   "titulo": "Empieza el verbo",
+   "html": "<p>Ya sabes desmontar un sustantivo. Ahora entramos en el <b>verbo</b>, lo que más pesa en un análisis léxico.</p><p>Este módulo responde tres preguntas: de qué <b>raíz</b> viene, <b>quién</b> hace la acción y <b>cómo se presenta</b> esa acción, completa o abierta. Los moldes piel, nifal, hifil y los demás tienen su propio módulo, el 7.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Tres consonantes que llevan la idea",
+   "html": "<p>Casi todas las palabras hebreas se construyen sobre una <b>raíz</b>, normalmente de <b>tres consonantes</b>. La raíz aporta la idea general; las vocales y las letras añadidas la concretan.</p><p>En español hay algo parecido: <b>cant</b>o, <b>cant</b>ar, <b>cant</b>ante. La diferencia es que en hebreo las vocales cambian <b>dentro</b> de la raíz.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Una raíz, muchas palabras",
+   "titulo": "La raíz מלך, «reinar»",
+   "columnas": [
+    "Hebreo",
+    "Transliteración",
+    "Significado"
+   ],
+   "filas": [
+    [
+     "מָלַךְ",
+     "mālak",
+     "reinó"
+    ],
+    [
+     "מֶלֶךְ",
+     "melek",
+     "rey"
+    ],
+    [
+     "מַלְכָּה",
+     "malkâ",
+     "reina"
+    ],
+    [
+     "מַלְכוּת",
+     "malkût",
+     "reino, reinado"
+    ],
+    [
+     "מַמְלָכָה",
+     "mamlākâ",
+     "reino"
+    ]
+   ],
+   "despues": "En todas reconoces מ־ל־ך en el mismo orden. En מַמְלָכָה, la primera מ está añadida."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras viene de la raíz שׁמר, «guardar»?",
+   "opciones": [
+    "שֹׁמֵר",
+    "שֵׁם",
+    "שָׁלוֹם",
+    "מַר"
+   ],
+   "correcta": 0,
+   "explica": "šōmēr, «el que guarda», tiene las tres consonantes en orden: שׁ־מ־ר."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Vocabulario técnico",
+   "titulo": "Radicales",
+   "html": "<p>Cada consonante de la raíz se llama <b>radical</b>. En שׁמר, la primera radical es שׁ, la segunda מ y la tercera ר.</p><p>Los comentarios escriben la raíz sin vocales (שׁמר) o transliterada (<i>š-m-r</i>). El diccionario, en cambio, pone una forma concreta: «<b>él</b> guardó», שָׁמַר, que es la más simple del verbo.</p><div class='nota'>Por eso un léxico traduce שָׁמַר como «guardar», aunque la forma signifique literalmente «guardó».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma del verbo usan los diccionarios como entrada?",
+   "opciones": [
+    "«Él guardó» (šāmar)",
+    "«Guardar», un infinitivo",
+    "«Yo guardo»"
+   ],
+   "correcta": 0,
+   "explica": "La tercera persona masculina singular del perfecto, por ser la más simple."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "vb-shamar",
+    "vb-malak",
+    "vb-amar",
+    "vb-natan",
+    "vb-darash",
+    "vb-shama",
+    "vb-bara",
+    "vb-asa",
+    "moshab"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Método",
+   "titulo": "De la palabra a la raíz",
+   "html": "<p>Para buscar una palabra en el léxico, desmóntala:</p><ul><li><b>1.</b> Quita lo de delante: conjunción, preposición, artículo, prefijo del verbo.</li><li><b>2.</b> Quita lo de detrás: plural, femenino, sufijos.</li><li><b>3.</b> Cuenta lo que queda. Si son tres consonantes, ya tienes la raíz.</li><li><b>4.</b> Si quedan <b>dos</b>, falta una letra débil: suele ser י, ו, נ o ה.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Practica el método",
+   "titulo": "Desmontar y buscar",
+   "columnas": [
+    "Palabra",
+    "Qué se quita",
+    "Raíz"
+   ],
+   "filas": [
+    [
+     "יִשְׁמְרוּ",
+     "־י delante, ־וּ detrás",
+     "שׁמר"
+    ],
+    [
+     "אָהַבְתִּי",
+     "־תִּי detrás",
+     "אהב"
+    ],
+    [
+     "מוֹשָׁב",
+     "la מ; la ו sustituye a una י",
+     "ישׁב"
+    ],
+    [
+     "תּוֹרָה",
+     "la ת y la ־ָה; la ו sustituye a una י",
+     "ירה"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de אָמַרְתִּי?",
+   "opciones": [
+    "אמר",
+    "מרת",
+    "אמת",
+    "רתי"
+   ],
+   "correcta": 0,
+   "explica": "Se quita ־תִּי (tî), «yo», y quedan א־מ־ר, «decir»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 121:7",
+   "he": "יְהוָה יִשְׁמָרְךָ מִכָּל־רָע יִשְׁמֹר אֶת־נַפְשֶׁךָ",
+   "tr": "YHWH yišmorkā mikkol rāʿ yišmōr ʾet napšekā",
+   "es": "Jehová te guardará de todo mal; él guardará tu alma",
+   "palabras": [
+    [
+     "יְהוָה",
+     "YHWH",
+     "Yahveh"
+    ],
+    [
+     "יִשְׁמָרְךָ",
+     "yišmorkā",
+     "te guardará: raíz שׁמר + ־ךָ «te»"
+    ],
+    [
+     "מִכָּל־רָע",
+     "mikkol rāʿ",
+     "de todo mal"
+    ],
+    [
+     "יִשְׁמֹר",
+     "yišmōr",
+     "guardará: raíz שׁמר"
+    ],
+    [
+     "אֶת־נַפְשֶׁךָ",
+     "ʾet napšekā",
+     "tu alma, tu vida"
+    ]
+   ],
+   "titulo": "Una raíz que se repite"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Un salmo construido sobre una raíz",
+   "html": "<p>El Salmo 121 usa la raíz <b>שׁמר</b> seis veces en ocho versículos: «el que te <b>guarda</b>», «el que <b>guarda</b> a Israel», «Jehová es tu <b>guardador</b>», «te <b>guardará</b>»… Algunas traducciones alternan «guardar», «cuidar» y «proteger», y la repetición se pierde.</p><p>Seguir una raíz a lo largo de un pasaje es uno de los frutos más inmediatos de conocer el hebreo.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Lo que la raíz no demuestra",
+   "html": "<p>La raíz orienta, pero el significado lo decide <b>el uso</b> en cada contexto. Dos palabras de la misma raíz pueden haberse alejado mucho, y dos raíces distintas pueden escribirse igual.</p><div class='puente'>Deducir el sentido de una palabra solo de su origen se llama <b>falacia etimológica</b>. Es como decir que un «salario» hoy se paga con sal. Cuando un estudio afirme «la raíz significa…», comprueba también cómo se usa la palabra en otros versículos.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué determina el significado de una palabra en un versículo?",
+   "opciones": [
+    "Su uso en el contexto",
+    "Solo su raíz",
+    "La forma antigua de sus letras"
+   ],
+   "correcta": 0,
+   "explica": "La raíz da una orientación; el uso y el contexto deciden."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Tres consonantes, una idea. Desde hoy, cuando veas una palabra larga, busca primero su esqueleto."
+}

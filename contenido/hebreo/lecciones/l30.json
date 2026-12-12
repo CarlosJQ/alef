@@ -1,0 +1,274 @@
+{
+ "id": "l30",
+ "titulo": "Sufijos de objeto en el verbo",
+ "tarjetas": [
+  {
+   "id": "ob-derash",
+   "frente": "דְּרַשְׁתִּיךָ",
+   "atras": "te he buscado",
+   "tr": "dᵉraštîkā",
+   "nota": "דָּרַשְׁתִּי + ־ךָ (Salmo 119:10)."
+  },
+  {
+   "id": "ob-yidr",
+   "frente": "יִדְרְשׁוּהוּ",
+   "atras": "le buscan",
+   "tr": "yidrᵉšûhû",
+   "nota": "יִדְרְשׁוּ + ־הוּ (Salmo 119:2)."
+  },
+  {
+   "id": "ob-shelaj",
+   "frente": "שְׁלָחַנִי",
+   "atras": "me envió",
+   "tr": "šᵉlāḥanî",
+   "nota": "שָׁלַח + ־נִי (Éxodo 3:14)."
+  },
+  {
+   "id": "ob-yishm",
+   "frente": "יִשְׁמָרְךָ",
+   "atras": "te guardará",
+   "tr": "yišmorkā",
+   "nota": "יִשְׁמֹר + ־ךָ (Salmo 121:7)."
+  },
+  {
+   "id": "ob-azab",
+   "frente": "עֲזַבְתָּנִי",
+   "atras": "me has abandonado",
+   "tr": "ʿăzabtānî",
+   "nota": "עָזַבְתָּ + ־נִי (Salmo 22:1)."
+  },
+  {
+   "id": "ob-ahab",
+   "frente": "אֲהַבְתִּיךְ",
+   "atras": "te he amado (a una mujer)",
+   "tr": "ʾăhabtîk",
+   "nota": "Dicho al pueblo como mujer (Jeremías 31:3)."
+  },
+  {
+   "id": "vb-shalaj",
+   "frente": "שָׁלַח",
+   "atras": "enviar",
+   "tr": "šālaḥ"
+  },
+  {
+   "id": "vb-azab",
+   "frente": "עָזַב",
+   "atras": "abandonar, dejar",
+   "tr": "ʿāzab"
+  },
+  {
+   "id": "vb-radaf",
+   "frente": "רָדַף",
+   "atras": "perseguir, seguir de cerca",
+   "tr": "rādap"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "«Te busqué» en una sola palabra",
+   "html": "<p>En el Módulo 4 pegaste pronombres a sustantivos («<b>mi</b> corazón») y a preposiciones («con<b>migo</b>»). También se pegan al <b>verbo</b>, y entonces son el <b>objeto</b>: me, te, lo, nos.</p><p style='text-align:center'>דָּרַשְׁתִּי «busqué» + ־ךָ «te» → דְּרַשְׁתִּיךָ «<b>te</b> busqué»</p><p>Una palabra hebrea puede contener así <b>sujeto, verbo y objeto</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para reconocer",
+   "titulo": "Los sufijos de objeto",
+   "columnas": [
+    "Objeto",
+    "Sufijos",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "me",
+     "־נִי",
+     "שְׁלָחַנִי me envió"
+    ],
+    [
+     "te (hombre)",
+     "־ךָ",
+     "יִשְׁמָרְךָ te guardará"
+    ],
+    [
+     "te (mujer)",
+     "־ךְ",
+     "אֲהַבְתִּיךְ te he amado"
+    ],
+    [
+     "lo",
+     "־הוּ · ־וֹ",
+     "יִדְרְשׁוּהוּ lo buscan"
+    ],
+    [
+     "la",
+     "־הָ · ־ָהּ",
+     "רָאָהּ la vio"
+    ],
+    [
+     "nos",
+     "־נוּ",
+     "זְכָרָנוּ se acordó de nosotros"
+    ],
+    [
+     "los",
+     "־ם",
+     "עָנָם les respondió"
+    ]
+   ],
+   "despues": "Casi todos te resultan conocidos. La novedad es ־נִי: con sustantivos, «mi» es ־ִי; con verbos, «me» es <b>־נִי</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "me envió",
+    "mi enviado",
+    "te envió",
+    "envié"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo ־נִי (-nî) en un verbo es «me».",
+   "mostrar": "שְׁלָחַנִי"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué sufijo significa «me» en un verbo?",
+   "opciones": [
+    "־נִי",
+    "־ִי",
+    "־תִּי",
+    "־נוּ"
+   ],
+   "correcta": 0,
+   "explica": "־נִי = me (objeto). ־ִי = mi (posesivo). ־תִּי = yo (sujeto del perfecto)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Distinguir",
+   "titulo": "־תִּי, ־ִי y ־נִי",
+   "html": "<p>Tres finales parecidos con tres funciones:</p><ul><li><span class='he' lang='he'>שָׁמַרְ<b>תִּי</b></span>: «<b>yo</b> guardé». Sujeto.</li><li><span class='he' lang='he'>לִבִּ<b>י</b></span>: «<b>mi</b> corazón». Posesivo.</li><li><span class='he' lang='he'>שְׁלָחַ<b>נִי</b></span>: «<b>me</b> envió». Objeto.</li></ul>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:10",
+   "he": "בְּכָל־לִבִּי דְרַשְׁתִּיךָ",
+   "tr": "bᵉkol libbî dᵉraštîkā",
+   "es": "Con todo mi corazón te he buscado",
+   "palabras": [
+    [
+     "בְּכָל־לִבִּי",
+     "bᵉkol libbî",
+     "con todo mi corazón: posesivo ־ִי"
+    ],
+    [
+     "דְרַשְׁ",
+     "dᵉraš",
+     "raíz דרשׁ, «buscar»"
+    ],
+    [
+     "תִּי",
+     "tî",
+     "«yo»: terminación del perfecto"
+    ],
+    [
+     "ךָ",
+     "kā",
+     "«te»: sufijo de objeto"
+    ]
+   ],
+   "titulo": "Un verbo en tres piezas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En דְרַשְׁתִּיךָ, ¿quién busca y quién es buscado?",
+   "opciones": [
+    "El salmista busca a Dios",
+    "Dios busca al salmista",
+    "El pueblo busca al salmista"
+   ],
+   "correcta": 0,
+   "explica": "־תִּי es el sujeto, «yo»; ־ךָ es el objeto, «te»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jeremías 31:3",
+   "he": "וְאַהֲבַת עוֹלָם אֲהַבְתִּיךְ",
+   "tr": "wᵉʾahăbat ʿôlām ʾăhabtîk",
+   "es": "Con amor eterno te he amado",
+   "nota": "Verbo y sustantivo comparten raíz: «con <b>amor</b> eterno te he <b>amado</b>». El sufijo ־ךְ es <b>femenino</b>: Dios habla a su pueblo como a una mujer, y en el versículo siguiente la llama «virgen de Israel». Eso no se ve en español."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "ob-derash",
+    "ob-yidr",
+    "ob-shelaj",
+    "ob-yishm",
+    "ob-azab",
+    "ob-ahab",
+    "vb-shalaj",
+    "vb-azab",
+    "vb-radaf"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 22:1",
+   "he": "אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי",
+   "tr": "ʾēlî ʾēlî lāmâ ʿăzabtānî",
+   "es": "Dios mío, Dios mío, ¿por qué me has desamparado?",
+   "nota": "עֲזַבְתָּנִי = עזב «abandonar» + ־תָּ «tú» + ־נִי «me». Son las palabras que Jesús pronunció en la cruz; Mateo 27:46 y Marcos 15:34 las conservan en una forma aramea, <i>sabactani</i>. En la Biblia hebrea es el versículo 2."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Desmonta עֲזַבְתָּנִי. ¿Qué piezas tiene?",
+   "opciones": [
+    "abandonar + tú + me",
+    "abandonar + yo + te",
+    "abandonar + él + nos"
+   ],
+   "correcta": 0,
+   "explica": "ʿāzab + tā (tú) + nî (me): «me has abandonado»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:6",
+   "he": "אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי",
+   "tr": "ʾak ṭôb wāḥesed yirdᵉpûnî kol yᵉmê ḥayyāy",
+   "es": "Ciertamente el bien y la misericordia me seguirán todos los días de mi vida",
+   "nota": "יִרְדְּפוּנִי = י…־וּ «ellos» + רדף + ־נִי «me». El verbo רָדַף significa normalmente <b>perseguir</b>, y suele tener por sujeto a enemigos. Aquí quienes persiguen a David son el bien y la misericordia."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un adorno",
+   "titulo": "La נ que se cuela",
+   "html": "<p>En el imperfecto aparece a veces una נ extra entre el verbo y el sufijo. La viste en Salmo 8:4: תִזְכְּרֶנּוּ <i>tizkᵉrennû</i>, «que <b>lo</b> recuerdes». Se llama <b>nun energética</b> y normalmente no cambia la traducción.</p><p>No la confundas con ־נוּ, «nos»: la pista es la vocal e con el daguesh, ־ֶנּוּ.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "El objeto también predica",
+   "html": "<p>En Salmo 119:2, el final de <span class='he' lang='he'>יִדְרְשׁוּ<b>הוּ</b></span> es «<b>le</b> buscan». Tu investigación lo destaca: los dichosos guardan sus testimonios, pero lo que buscan no es una cosa, sino <b>a él</b>.</p><div class='puente'>En el TAHOT, יִדְרְשׁוּהוּ es HVqi3mp/Sp3ms. Antes de la barra está el <b>sujeto</b> (3mp, «ellos»); después, el <b>objeto</b> (3ms, «lo»). En el texto, pregunta siempre por el antecedente: ¿quién es ese «lo»?</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En HVqp1cs/Sp2ms (דְרַשְׁתִּיךָ), ¿qué indica la parte Sp2ms?",
+   "opciones": [
+    "El objeto: «te»",
+    "El sujeto: «tú»",
+    "El posesivo: «tu»"
+   ],
+   "correcta": 0,
+   "explica": "Detrás de un verbo finito, el sufijo es el objeto. El sujeto es 1cs, «yo»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Quién, qué y a quién, en una sola palabra. Desmóntala siempre en ese orden."
+}

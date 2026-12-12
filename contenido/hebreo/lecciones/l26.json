@@ -1,0 +1,279 @@
+{
+ "id": "l26",
+ "titulo": "Qal perfecto",
+ "tarjetas": [
+  {
+   "id": "pf-3ms",
+   "frente": "שָׁמַר",
+   "atras": "él guardó",
+   "tr": "šāmar",
+   "nota": "Perfecto 3ms: sin terminación."
+  },
+  {
+   "id": "pf-3fs",
+   "frente": "שָׁמְרָה",
+   "atras": "ella guardó",
+   "tr": "šāmᵉrâ",
+   "nota": "Perfecto 3fs: ־ָה."
+  },
+  {
+   "id": "pf-2ms",
+   "frente": "שָׁמַרְתָּ",
+   "atras": "tú guardaste (hombre)",
+   "tr": "šāmartā",
+   "nota": "Perfecto 2ms: ־תָּ, como אַתָּה."
+  },
+  {
+   "id": "pf-1cs",
+   "frente": "שָׁמַרְתִּי",
+   "atras": "yo guardé",
+   "tr": "šāmartî",
+   "nota": "Perfecto 1cs: ־תִּי."
+  },
+  {
+   "id": "pf-3cp",
+   "frente": "שָׁמְרוּ",
+   "atras": "ellos guardaron",
+   "tr": "šāmᵉrû",
+   "nota": "Perfecto 3cp: ־וּ, para ellos y ellas."
+  },
+  {
+   "id": "pf-2mp",
+   "frente": "שְׁמַרְתֶּם",
+   "atras": "vosotros guardasteis",
+   "tr": "šᵉmartem",
+   "nota": "Perfecto 2mp: ־תֶּם, como אַתֶּם."
+  },
+  {
+   "id": "pf-1cp",
+   "frente": "שָׁמַרְנוּ",
+   "atras": "nosotros guardamos",
+   "tr": "šāmarnû",
+   "nota": "Perfecto 1cp: ־נוּ, como אֲנַחְנוּ."
+  },
+  {
+   "id": "vb-yada",
+   "frente": "יָדַע",
+   "atras": "conocer, saber",
+   "tr": "yādaʿ",
+   "nota": "Conocimiento y también relación personal."
+  },
+  {
+   "id": "vb-laqaj",
+   "frente": "לָקַח",
+   "atras": "tomar",
+   "tr": "lāqaḥ"
+  },
+  {
+   "id": "vb-tsafan",
+   "frente": "צָפַן",
+   "atras": "esconder, atesorar",
+   "tr": "ṣāpan",
+   "nota": "Salmo 119:11."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Qal: el molde sencillo",
+   "html": "<p>El hebreo modela cada raíz en varios patrones. El más simple se llama <b>qal</b>, «ligero», porque no añade nada a la raíz: שָׁמַר «guardó», אָמַר «dijo», נָתַן «dio».</p><p>Es también el más común: cerca de <b>siete de cada diez</b> verbos del Antiguo Testamento están en qal.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El perfecto: la persona va al final",
+   "html": "<p>El hebreo tiene dos conjugaciones principales. La primera es el <b>perfecto</b>, también llamado <b><i>qatal</i></b>. Presenta la acción <b>completa</b>, vista como un todo, y a menudo se traduce en pasado.</p><p>Se reconoce porque la persona se indica con una <b>terminación</b>: שָׁמַר «guardó» + ־תִּי «yo» → שָׁמַרְתִּי «<b>yo</b> guardé».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para memorizar",
+   "titulo": "Qal perfecto de שׁמר",
+   "columnas": [
+    "Persona",
+    "Hebreo",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "3ms",
+     "שָׁמַר",
+     "él guardó"
+    ],
+    [
+     "3fs",
+     "שָׁמְרָה",
+     "ella guardó"
+    ],
+    [
+     "2ms",
+     "שָׁמַרְתָּ",
+     "tú guardaste (hombre)"
+    ],
+    [
+     "2fs",
+     "שָׁמַרְתְּ",
+     "tú guardaste (mujer)"
+    ],
+    [
+     "1cs",
+     "שָׁמַרְתִּי",
+     "yo guardé"
+    ],
+    [
+     "3cp",
+     "שָׁמְרוּ",
+     "ellos o ellas guardaron"
+    ],
+    [
+     "2mp",
+     "שְׁמַרְתֶּם",
+     "vosotros guardasteis"
+    ],
+    [
+     "1cp",
+     "שָׁמַרְנוּ",
+     "nosotros guardamos"
+    ]
+   ],
+   "despues": "Las terminaciones se parecen a los pronombres de la lección 17: ־תָּ recuerda a אַתָּה, ־תֶּם a אַתֶּם y ־נוּ a אֲנַחְנוּ. Existe también un femenino plural, ־תֶּן, muy poco usado."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "opciones": [
+    "yo guardé",
+    "tú guardaste",
+    "él guardó",
+    "nosotros guardamos"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־תִּי (-tî) es «yo».",
+   "mostrar": "שָׁמַרְתִּי"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «ellos guardaron»?",
+   "opciones": [
+    "שָׁמְרוּ",
+    "שָׁמְרָה",
+    "שָׁמַרְנוּ",
+    "שָׁמַרְתָּ"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־וּ (-û) es el plural de tercera persona."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada terminación con su persona.",
+   "pares": [
+    [
+     "־תִּי",
+     "yo"
+    ],
+    [
+     "־תָּ",
+     "tú (hombre)"
+    ],
+    [
+     "־ָה",
+     "ella"
+    ],
+    [
+     "־וּ",
+     "ellos"
+    ],
+    [
+     "־תֶּם",
+     "vosotros"
+    ],
+    [
+     "־נוּ",
+     "nosotros"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Practica las formas",
+   "ids": [
+    "pf-3ms",
+    "pf-3fs",
+    "pf-2ms",
+    "pf-1cs",
+    "pf-3cp",
+    "pf-2mp",
+    "pf-1cp",
+    "vb-yada",
+    "vb-laqaj",
+    "vb-tsafan"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:1",
+   "he": "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+   "tr": "bᵉrēʾšît bārāʾ ʾĕlōhîm",
+   "es": "En el principio creó Dios",
+   "nota": "בָּרָא es qal perfecto 3ms: <b>singular</b>, aunque אֱלֹהִים tenga forma plural, como viste en la lección 10. Fíjate además en el orden: en la prosa hebrea el verbo suele ir <b>antes</b> del sujeto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Job 1:21",
+   "he": "יְהוָה נָתַן וַיהוָה לָקָח",
+   "tr": "YHWH nātan wa-YHWH lāqāḥ",
+   "es": "Jehová dio, y Jehová quitó",
+   "nota": "Dos perfectos en 3ms. La segunda forma, לָקָח, es לָקַח alargada por la <b>pausa</b>. Aquí el sujeto va delante en las dos frases: todo el peso recae en <b>quién</b> dio y <b>quién</b> tomó."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:11",
+   "he": "בְּלִבִּי צָפַנְתִּי אִמְרָתֶךָ",
+   "tr": "bᵉlibbî ṣāpantî ʾimrātekā",
+   "es": "En mi corazón he guardado tus dichos",
+   "nota": "צָפַנְתִּי es qal perfecto 1cs de צפן, «esconder, atesorar». No es la raíz שׁמר: el español usa «guardar» para las dos, pero aquí la imagen es la de <b>esconder un tesoro</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es צָפַנְתִּי?",
+   "opciones": [
+    "Qal perfecto, primera persona singular",
+    "Qal perfecto, tercera persona singular",
+    "Un sustantivo con «mi»"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־תִּי es la marca del «yo» en el perfecto. No la confundas con el ־ִי posesivo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Vuelve al Salmo 1",
+   "titulo": "Tres perfectos seguidos",
+   "html": "<p>En la lección 14 leíste Salmo 1:1. Ahora reconoces sus verbos, los tres en qal perfecto 3ms:</p><ul><li>לֹא <b>הָלַךְ</b>: no <b>anduvo</b></li><li>לֹא <b>עָמָד</b>: no se <b>detuvo</b></li><li>לֹא <b>יָשָׁב</b>: no se <b>sentó</b></li></ul><p>Los dos últimos están en pausa, con la vocal alargada. La secuencia va del movimiento al asiento: anduvo, se paró, se sentó.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Los nombres que encontrarás",
+   "html": "<p>La misma forma recibe varios nombres según el libro: <b>perfecto</b>, <b>qatal</b>, <b>conjugación de sufijos</b> o, en algunas obras recientes, <b>perfectivo</b>.</p><div class='puente'>En el TAHOT, HVqp1cs se lee así: hebreo (H), verbo (V), <b>q</b>al, <b>p</b>erfecto, <b>1cs</b>. En los verbos, el TAHOT sí usa la c de «común».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa HVqp3ms?",
+   "opciones": [
+    "Verbo qal perfecto, tercera persona masculina singular",
+    "Verbo qal imperfecto, tercera persona",
+    "Sustantivo masculino plural"
+   ],
+   "correcta": 0,
+   "explica": "H = hebreo, V = verbo, q = qal, p = perfecto, 3ms = él."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "En el perfecto, mira el final de la palabra: allí está escrito quién hizo la acción."
+}

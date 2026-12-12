@@ -1,0 +1,276 @@
+{
+ "id": "l27",
+ "titulo": "Qal imperfecto",
+ "tarjetas": [
+  {
+   "id": "im-3ms",
+   "frente": "יִשְׁמֹר",
+   "atras": "él guardará",
+   "tr": "yišmōr",
+   "nota": "Imperfecto 3ms: prefijo י."
+  },
+  {
+   "id": "im-2ms",
+   "frente": "תִּשְׁמֹר",
+   "atras": "tú guardarás; ella guardará",
+   "tr": "tišmōr",
+   "nota": "2ms y 3fs son idénticas: prefijo ת."
+  },
+  {
+   "id": "im-1cs",
+   "frente": "אֶשְׁמֹר",
+   "atras": "yo guardaré",
+   "tr": "ʾešmōr",
+   "nota": "Imperfecto 1cs: prefijo א, como אֲנִי."
+  },
+  {
+   "id": "im-1cp",
+   "frente": "נִשְׁמֹר",
+   "atras": "nosotros guardaremos",
+   "tr": "nišmōr",
+   "nota": "Imperfecto 1cp: prefijo נ."
+  },
+  {
+   "id": "im-3mp",
+   "frente": "יִשְׁמְרוּ",
+   "atras": "ellos guardarán",
+   "tr": "yišmᵉrû",
+   "nota": "Prefijo י y terminación ־וּ."
+  },
+  {
+   "id": "im-2mp",
+   "frente": "תִּשְׁמְרוּ",
+   "atras": "vosotros guardaréis",
+   "tr": "tišmᵉrû",
+   "nota": "Prefijo ת y terminación ־וּ."
+  },
+  {
+   "id": "yimlok",
+   "frente": "יִמְלֹךְ",
+   "atras": "reinará",
+   "tr": "yimlōk",
+   "nota": "Qal imperfecto 3ms de מלך."
+  },
+  {
+   "id": "yihye",
+   "frente": "יִהְיֶה",
+   "atras": "será, llegará a ser",
+   "tr": "yihyeh",
+   "nota": "Qal imperfecto 3ms de היה."
+  },
+  {
+   "id": "yishma",
+   "frente": "יִשְׁמַע",
+   "atras": "oirá, escucha",
+   "tr": "yišmaʿ",
+   "nota": "Con vocal a, por la gutural ע."
+  },
+  {
+   "id": "olam",
+   "frente": "עוֹלָם",
+   "atras": "eternidad, tiempo sin límite",
+   "tr": "ʿôlām",
+   "nota": "לְעוֹלָם: «para siempre»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La persona pasa al principio",
+   "html": "<p>La segunda conjugación es el <b>imperfecto</b> o <b><i>yiqtol</i></b>. Presenta la acción como <b>no completa</b>: futura, repetida, posible o en desarrollo. Muchas veces se traduce en futuro.</p><p>Se reconoce por un <b>prefijo</b>. Compara:</p><ul><li>Perfecto: <span class='he' lang='he'>שָׁמַר<b>תִּי</b></span>, «yo guardé». La persona va <b>detrás</b>.</li><li>Imperfecto: <span class='he' lang='he'><b>אֶ</b>שְׁמֹר</span>, «yo guardaré». La persona va <b>delante</b>.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para memorizar",
+   "titulo": "Qal imperfecto de שׁמר",
+   "columnas": [
+    "Persona",
+    "Hebreo",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "3ms",
+     "יִשְׁמֹר",
+     "él guardará"
+    ],
+    [
+     "3fs",
+     "תִּשְׁמֹר",
+     "ella guardará"
+    ],
+    [
+     "2ms",
+     "תִּשְׁמֹר",
+     "tú guardarás (hombre)"
+    ],
+    [
+     "2fs",
+     "תִּשְׁמְרִי",
+     "tú guardarás (mujer)"
+    ],
+    [
+     "1cs",
+     "אֶשְׁמֹר",
+     "yo guardaré"
+    ],
+    [
+     "3mp",
+     "יִשְׁמְרוּ",
+     "ellos guardarán"
+    ],
+    [
+     "2mp",
+     "תִּשְׁמְרוּ",
+     "vosotros guardaréis"
+    ],
+    [
+     "1cp",
+     "נִשְׁמֹר",
+     "nosotros guardaremos"
+    ]
+   ],
+   "despues": "Solo hay cuatro prefijos: <b>א</b> yo, <b>נ</b> nosotros, <b>י</b> él o ellos, <b>ת</b> tú, vosotros o ella. El plural añade ־וּ. El femenino plural, תִּשְׁמֹרְנָה, es raro."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "opciones": [
+    "yo guardaré",
+    "él guardará",
+    "nosotros guardaremos",
+    "yo guardé"
+   ],
+   "correcta": 0,
+   "explica": "El prefijo א (ʾe-) es «yo», como en ʾănî.",
+   "mostrar": "אֶשְׁמֹר"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «ellos guardarán»?",
+   "opciones": [
+    "יִשְׁמְרוּ",
+    "שָׁמְרוּ",
+    "יִשְׁמֹר",
+    "תִּשְׁמְרוּ"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo י (tercera persona) y terminación ־וּ (plural). Sin prefijo sería un perfecto: «guardaron»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Ambigüedad real",
+   "titulo": "תִּשְׁמֹר: ¿tú o ella?",
+   "html": "<p>«Tú guardarás» (hombre) y «ella guardará» se escriben <b>igual</b>. El contexto lo resuelve casi siempre: si hay un sujeto femenino cerca, es «ella»; si alguien habla a otro, es «tú».</p><p>Cuando un análisis anote «3fs <b>o</b> 2ms», se refiere a esta coincidencia.</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada prefijo con su persona.",
+   "pares": [
+    [
+     "א",
+     "yo"
+    ],
+    [
+     "נ",
+     "nosotros"
+    ],
+    [
+     "י",
+     "él, ellos"
+    ],
+    [
+     "ת",
+     "tú, vosotros, ella"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Practica las formas",
+   "ids": [
+    "im-3ms",
+    "im-2ms",
+    "im-1cs",
+    "im-1cp",
+    "im-3mp",
+    "im-2mp",
+    "yimlok",
+    "yihye",
+    "yishma",
+    "olam"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 15:18",
+   "he": "יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד",
+   "tr": "YHWH yimlōk lᵉʿōlām wāʿed",
+   "es": "Jehová reinará eternamente y para siempre",
+   "nota": "יִמְלֹךְ: prefijo י + raíz מלך. Es el final del cántico junto al mar. Puedes leerlo entero.",
+   "titulo": "Un final que ya entiendes"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 121:4",
+   "he": "לֹא־יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל",
+   "tr": "lōʾ yānûm wᵉlōʾ yîšān šômēr yiśrāʾēl",
+   "es": "no se adormecerá ni dormirá el que guarda a Israel",
+   "nota": "Los dos verbos llevan el prefijo י de «él». El sujeto aparece al final: שׁוֹמֵר יִשְׂרָאֵל, «el guardador de Israel», una cadena constructa. También se puede traducir «no se adormece ni duerme»: vale para siempre."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué prefijo tienen los dos verbos de Salmo 121:4?",
+   "opciones": [
+    "י, tercera persona",
+    "ת, segunda persona",
+    "א, primera persona"
+   ],
+   "correcta": 0,
+   "explica": "yānûm y yîšān: «él no se adormece ni duerme»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La vocal cambia",
+   "titulo": "No todos son yišmōr",
+   "html": "<p>La última vocal del imperfecto no siempre es <i>o</i>. Con una gutural al final es <i>a</i>: יִשְׁמַע <i>yišmaʿ</i>, «oirá». Muchos verbos con letras débiles cambian más: יָנוּם, יֶהְגֶּה, יִהְיֶה.</p><p>No tienes que prever esos cambios. Te basta con reconocer el <b>prefijo</b>: si hay י, ת, א o נ delante de una raíz verbal, piensa en un imperfecto.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 23:1 leíste אֶחְסָר. ¿Qué forma es?",
+   "opciones": [
+    "Qal imperfecto 1cs: «careceré, carezco»",
+    "Qal perfecto 1cs: «carecí»",
+    "Un sustantivo"
+   ],
+   "correcta": 0,
+   "explica": "El prefijo א indica «yo» en el imperfecto. La raíz es חסר."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "En las etiquetas",
+   "html": "<div class='puente'>El imperfecto se llama también <b>yiqtol</b> o <b>conjugación de prefijos</b>. En el TAHOT es la letra <b>i</b>: יִשְׁמֹר es HVq<b>i</b>3ms. Solo cambia una letra respecto al perfecto, HVq<b>p</b>3ms.</div><p>En los comentarios en inglés verás «impf.» o «imperfect». Cuidado: <b>no es el imperfecto del español</b> («guardaba»). El nombre significa «no terminado».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa «imperfecto» en la gramática hebrea?",
+   "opciones": [
+    "Acción no presentada como completa",
+    "El pretérito imperfecto: «guardaba»",
+    "Un verbo irregular"
+   ],
+   "correcta": 0,
+   "explica": "El nombre describe la acción sin cerrar, no el tiempo verbal español."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Perfecto: mira el final. Imperfecto: mira el principio. Con eso distingues las dos mitades del verbo hebreo."
+}

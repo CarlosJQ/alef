@@ -1,0 +1,326 @@
+{
+ "id": "l59",
+ "titulo": "Génesis 1:1–5",
+ "tarjetas": [
+  {
+   "id": "z-joshek",
+   "frente": "חֹשֶׁךְ",
+   "atras": "oscuridad, tinieblas",
+   "tr": "ḥōšek"
+  },
+  {
+   "id": "z-tohu",
+   "frente": "תֹהוּ וָבֹהוּ",
+   "atras": "sin orden y vacío",
+   "tr": "tōhû wābōhû",
+   "nota": "Génesis 1:2; también en Jeremías 4:23."
+  },
+  {
+   "id": "z-tehom",
+   "frente": "תְּהוֹם",
+   "atras": "abismo, aguas profundas",
+   "tr": "tᵉhôm"
+  },
+  {
+   "id": "z-merajefet",
+   "frente": "מְרַחֶפֶת",
+   "atras": "que se cernía, que aleteaba",
+   "tr": "mᵉraḥepet",
+   "nota": "Piel participio femenino de רחף. Compara Deuteronomio 32:11."
+  },
+  {
+   "id": "z-wayyabdel",
+   "frente": "וַיַּבְדֵּל",
+   "atras": "y separó",
+   "tr": "wayyabdēl",
+   "nota": "Hifil wayyiqtol de בדל."
+  },
+  {
+   "id": "z-ereb",
+   "frente": "עֶרֶב",
+   "atras": "tarde, anochecer",
+   "tr": "ʿereb"
+  },
+  {
+   "id": "z-boqer",
+   "frente": "בֹּקֶר",
+   "atras": "mañana",
+   "tr": "bōqer"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 10",
+   "titulo": "Ahora, a leer",
+   "html": "<p>Este módulo no trae gramática nueva. Vas a <b>leer pasajes enteros</b> con lo que ya sabes.</p><p>Un método sencillo para cada versículo:</p><ul><li><b>1.</b> Lee el hebreo en voz alta, sin mirar la traducción.</li><li><b>2.</b> Busca los <b>verbos</b> y las palabras conocidas.</li><li><b>3.</b> Intenta traducir.</li><li><b>4.</b> Solo entonces, mira el análisis.</li></ul><p>En estas lecturas la traducción es <b>nuestra y muy literal</b>. Compárala con tu Biblia.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras para esta lectura",
+   "ids": [
+    "z-joshek",
+    "z-tohu",
+    "z-tehom",
+    "z-merajefet",
+    "z-wayyabdel",
+    "z-ereb",
+    "z-boqer"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:1",
+   "he": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+   "tr": "bᵉrēʾšît bārāʾ ʾĕlōhîm ʾēt haššāmayim wᵉʾēt hāʾāreṣ",
+   "es": "En el principio creó Dios los cielos y la tierra",
+   "palabras": [
+    [
+     "בְּרֵאשִׁית",
+     "bᵉrēʾšît",
+     "en (el) principio"
+    ],
+    [
+     "בָּרָא",
+     "bārāʾ",
+     "creó: qal perfecto 3ms"
+    ],
+    [
+     "אֱלֹהִים",
+     "ʾĕlōhîm",
+     "Dios: plural en forma, con verbo singular"
+    ],
+    [
+     "אֵת הַשָּׁמַיִם",
+     "ʾēt haššāmayim",
+     "los cielos (objeto)"
+    ],
+    [
+     "וְאֵת הָאָרֶץ",
+     "wᵉʾēt hāʾāreṣ",
+     "y la tierra (objeto)"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo sabes que el sujeto de בָּרָא es uno solo, si אֱלֹהִים termina en ־ִים?",
+   "opciones": [
+    "El verbo está en singular",
+    "El artículo está en singular",
+    "Por la palabra «cielos»"
+   ],
+   "correcta": 0,
+   "explica": "bārāʾ es 3ª masculino singular."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En el versículo 2, וְהָאָרֶץ va delante del verbo הָיְתָה. ¿Qué efecto tiene?",
+   "opciones": [
+    "Da información de fondo: «ahora bien, la tierra estaba…»",
+    "Continúa la secuencia: «y entonces la tierra fue…»",
+    "Es una orden"
+   ],
+   "correcta": 0,
+   "explica": "Waw + sustantivo interrumpe la cadena narrativa; el wayyiqtol la pondría en marcha."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:2",
+   "he": "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם",
+   "tr": "wᵉhāʾāreṣ hāyᵉtâ tōhû wābōhû wᵉḥōšek ʿal pᵉnê tᵉhôm wᵉrûaḥ ʾĕlōhîm mᵉraḥepet ʿal pᵉnê hammāyim",
+   "es": "Y la tierra estaba sin orden y vacía, y había oscuridad sobre la faz del abismo; y el Espíritu de Dios se cernía sobre la faz de las aguas",
+   "palabras": [
+    [
+     "וְהָאָרֶץ הָיְתָה",
+     "wᵉhāʾāreṣ hāyᵉtâ",
+     "y la tierra estaba: qal perfecto 3fs de היה"
+    ],
+    [
+     "תֹהוּ וָבֹהוּ",
+     "tōhû wābōhû",
+     "sin orden y vacía"
+    ],
+    [
+     "וְחֹשֶׁךְ",
+     "wᵉḥōšek",
+     "y oscuridad (sin verbo)"
+    ],
+    [
+     "עַל־פְּנֵי תְהוֹם",
+     "ʿal pᵉnê tᵉhôm",
+     "sobre la faz del abismo: constructo"
+    ],
+    [
+     "וְרוּחַ אֱלֹהִים",
+     "wᵉrûaḥ ʾĕlōhîm",
+     "y el Espíritu de Dios"
+    ],
+    [
+     "מְרַחֶפֶת",
+     "mᵉraḥepet",
+     "se cernía: piel participio fs de רחף"
+    ],
+    [
+     "עַל־פְּנֵי הַמָּיִם",
+     "ʿal pᵉnê hammāyim",
+     "sobre la faz de las aguas (pausa)"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "¿Espíritu o viento?",
+   "html": "<p>רוּחַ puede ser «viento», «aliento» o «espíritu». Algunos traducen aquí «un viento de Dios» o «un viento poderoso».</p><p>El <b>contexto</b> favorece «Espíritu»: el verbo רחף no describe un soplo, sino un <b>cernerse</b>. En Deuteronomio 32:11 se usa para el águila que revolotea sobre sus pollos. Y en todo el capítulo, אֱלֹהִים es siempre Dios que actúa, no un superlativo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es מְרַחֶפֶת?",
+   "opciones": [
+    "Piel participio femenino singular",
+    "Nifal perfecto 3fs",
+    "Hifil participio masculino"
+   ],
+   "correcta": 0,
+   "explica": "מְ־ del piel y ־ֶת femenino; concuerda con רוּחַ. La ח no admite daguesh."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:3",
+   "he": "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר",
+   "tr": "wayyōʾmer ʾĕlōhîm yᵉhî ʾôr wayᵉhî ʾôr",
+   "es": "Y dijo Dios: «Haya luz»; y hubo luz",
+   "palabras": [
+    [
+     "וַיֹּאמֶר",
+     "wayyōʾmer",
+     "y dijo: qal wayyiqtol de אמר"
+    ],
+    [
+     "יְהִי אוֹר",
+     "yᵉhî ʾôr",
+     "haya luz: yusivo apocopado de היה"
+    ],
+    [
+     "וַיְהִי־אוֹר",
+     "wayᵉhî ʾôr",
+     "y hubo luz: wayyiqtol de היה"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia hay entre יְהִי y וַיְהִי?",
+   "opciones": [
+    "Yusivo «haya» y wayyiqtol «y hubo»",
+    "Singular y plural",
+    "Qal y nifal"
+   ],
+   "correcta": 0,
+   "explica": "La orden y su cumplimiento, casi con las mismas letras."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:4",
+   "he": "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ",
+   "tr": "wayyarʾ ʾĕlōhîm ʾet hāʾôr kî ṭôb wayyabdēl ʾĕlōhîm bên hāʾôr ûbên haḥōšek",
+   "es": "Y vio Dios que la luz era buena; y separó Dios la luz de la oscuridad",
+   "palabras": [
+    [
+     "וַיַּרְא",
+     "wayyarʾ",
+     "y vio: wayyiqtol apocopado de ראה"
+    ],
+    [
+     "אֶת־הָאוֹר כִּי־טוֹב",
+     "ʾet hāʾôr kî ṭôb",
+     "la luz, que (era) buena"
+    ],
+    [
+     "וַיַּבְדֵּל",
+     "wayyabdēl",
+     "y separó: hifil de בדל"
+    ],
+    [
+     "בֵּין … וּבֵין",
+     "bên … ûbên",
+     "entre… y entre…"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz de וַיַּרְא?",
+   "opciones": [
+    "ראה",
+    "ירא",
+    "רעה"
+   ],
+   "correcta": 0,
+   "explica": "Perdió la ה final. «Y temió» sería וַיִּירָא."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:5",
+   "he": "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד",
+   "tr": "wayyiqrāʾ ʾĕlōhîm lāʾôr yôm wᵉlaḥōšek qārāʾ lāyᵉlâ wayᵉhî ʿereb wayᵉhî bōqer yôm ʾeḥād",
+   "es": "Y llamó Dios a la luz «día», y a la oscuridad llamó «noche». Y fue la tarde y fue la mañana: día uno",
+   "palabras": [
+    [
+     "וַיִּקְרָא … לָאוֹר",
+     "wayyiqrāʾ lāʾôr",
+     "y llamó… a la luz"
+    ],
+    [
+     "יוֹם",
+     "yôm",
+     "día"
+    ],
+    [
+     "וְלַחֹשֶׁךְ קָרָא",
+     "wᵉlaḥōšek qārāʾ",
+     "y a la oscuridad llamó: orden invertido, contraste"
+    ],
+    [
+     "לָיְלָה",
+     "lāyᵉlâ",
+     "noche (forma pausal)"
+    ],
+    [
+     "וַיְהִי־עֶרֶב",
+     "wayᵉhî ʿereb",
+     "y fue la tarde"
+    ],
+    [
+     "וַיְהִי־בֹקֶר",
+     "wayᵉhî bōqer",
+     "y fue la mañana"
+    ],
+    [
+     "יוֹם אֶחָד",
+     "yôm ʾeḥād",
+     "día uno"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Lo que acabas de ver sin ayuda",
+   "html": "<p>En cinco versículos, la secuencia de verbos cuenta la historia: <b>dijo, hubo, vio, separó, llamó</b>. Casi todos son wayyiqtol, y el sujeto casi siempre es אֱלֹהִים.</p><p>Solo una vez se rompe la cadena, en «a la oscuridad llamó <b>noche</b>»: el objeto pasa delante para marcar el <b>contraste</b> entre luz y oscuridad.</p><div class='puente'>El texto dice «día <b>uno</b>» (número cardinal), no «día primero»; desde el versículo 8 usa los ordinales: «segundo, tercero…». Es un detalle del hebreo. Los debates sobre la duración de los días no se resuelven solo con él.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Acabas de leer el comienzo de la Biblia en la lengua en que se escribió. Vuelve a leerlo en voz alta, esta vez sin ayuda."
+}

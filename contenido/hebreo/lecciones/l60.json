@@ -1,0 +1,357 @@
+{
+ "id": "l60",
+ "titulo": "Jonás 1:1–3",
+ "tarjetas": [
+  {
+   "id": "z-yona",
+   "frente": "יוֹנָה",
+   "atras": "Jonás; paloma",
+   "tr": "yônâ",
+   "nota": "El nombre significa «paloma»."
+  },
+  {
+   "id": "z-raa",
+   "frente": "רָעָה",
+   "atras": "mal, maldad; calamidad",
+   "tr": "rāʿâ",
+   "nota": "Palabra clave en Jonás."
+  },
+  {
+   "id": "z-alta",
+   "frente": "עָלְתָה",
+   "atras": "ha subido (ella)",
+   "tr": "ʿālᵉtâ",
+   "nota": "Qal perfecto 3fs de עלה."
+  },
+  {
+   "id": "z-liberoaj",
+   "frente": "לִבְרֹחַ",
+   "atras": "para huir",
+   "tr": "librōaḥ",
+   "nota": "Infinitivo de ברח."
+  },
+  {
+   "id": "z-millifne",
+   "frente": "מִלִּפְנֵי",
+   "atras": "de delante de, lejos de la presencia de",
+   "tr": "millipnê",
+   "nota": "מִן + לִפְנֵי."
+  },
+  {
+   "id": "z-oniya",
+   "frente": "אָנִיָּה",
+   "atras": "barco, nave",
+   "tr": "ʾŏniyyâ",
+   "nota": "La primera qamets se lee o."
+  },
+  {
+   "id": "z-sakar",
+   "frente": "שָׂכָר",
+   "atras": "paga, salario, precio",
+   "tr": "śākār"
+  },
+  {
+   "id": "z-immahem",
+   "frente": "עִמָּהֶם",
+   "atras": "con ellos",
+   "tr": "ʿimmāhem",
+   "nota": "עִם + ־הֶם."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Segunda lectura",
+   "titulo": "Un relato que corre",
+   "html": "<p>La narración hebrea avanza con <b>wayyiqtol</b>. En tres versículos, Jonás recibe una orden y hace exactamente lo contrario.</p><p>Al leer, fíjate en dos cosas: los <b>verbos</b> y las palabras que <b>se repiten</b>.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras para esta lectura",
+   "ids": [
+    "z-yona",
+    "z-raa",
+    "z-alta",
+    "z-liberoaj",
+    "z-millifne",
+    "z-oniya",
+    "z-sakar",
+    "z-immahem"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jonás 1:1",
+   "he": "וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה בֶן־אֲמִתַּי לֵאמֹר",
+   "tr": "wayᵉhî dᵉbar YHWH ʾel yônâ ben ʾămittay lēʾmōr",
+   "es": "Y vino la palabra de Yahveh a Jonás, hijo de Amitai, diciendo",
+   "palabras": [
+    [
+     "וַיְהִי",
+     "wayᵉhî",
+     "y fue, y vino"
+    ],
+    [
+     "דְּבַר־יְהוָה",
+     "dᵉbar YHWH",
+     "la palabra de Yahveh: constructo"
+    ],
+    [
+     "אֶל־יוֹנָה",
+     "ʾel yônâ",
+     "a Jonás"
+    ],
+    [
+     "בֶן־אֲמִתַּי",
+     "ben ʾămittay",
+     "hijo de Amitai"
+    ],
+    [
+     "לֵאמֹר",
+     "lēʾmōr",
+     "diciendo: abre el discurso directo"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué דְּבַר־יְהוָה es «la» palabra, si no lleva artículo?",
+   "opciones": [
+    "Porque el constructo toma la definición del nombre propio que sigue",
+    "Porque דָּבָר siempre es definido",
+    "Porque es plural"
+   ],
+   "correcta": 0,
+   "explica": "Si el último elemento es definido, toda la cadena lo es."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En el versículo 2 hay tres imperativos: קוּם, לֵךְ y קְרָא. ¿Qué significan?",
+   "opciones": [
+    "Levántate, ve, proclama",
+    "Se levantó, fue, proclamó",
+    "Se levantará, irá, proclamará"
+   ],
+   "correcta": 0,
+   "explica": "De קום, הלך y קרא. Hueco, primera débil y tercera álef."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jonás 1:2",
+   "he": "קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי",
+   "tr": "qûm lēk ʾel nînᵉwēh hāʿîr haggᵉdôlâ ûqᵉrāʾ ʿāleyhā kî ʿālᵉtâ rāʿātām lᵉpānāy",
+   "es": "Levántate, ve a Nínive, la gran ciudad, y proclama contra ella, porque ha subido su maldad delante de mí",
+   "palabras": [
+    [
+     "קוּם לֵךְ",
+     "qûm lēk",
+     "levántate, ve: dos imperativos seguidos"
+    ],
+    [
+     "אֶל־נִינְוֵה",
+     "ʾel nînᵉwēh",
+     "a Nínive"
+    ],
+    [
+     "הָעִיר הַגְּדוֹלָה",
+     "hāʿîr haggᵉdôlâ",
+     "la ciudad grande: atributivo"
+    ],
+    [
+     "וּקְרָא עָלֶיהָ",
+     "ûqᵉrāʾ ʿāleyhā",
+     "y proclama contra ella"
+    ],
+    [
+     "כִּי־עָלְתָה",
+     "kî ʿālᵉtâ",
+     "porque ha subido: 3fs de עלה"
+    ],
+    [
+     "רָעָתָם",
+     "rāʿātām",
+     "la maldad de ellos"
+    ],
+    [
+     "לְפָנָי",
+     "lᵉpānāy",
+     "ante mí, ante mi rostro"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el sujeto de עָלְתָה, «ha subido»?",
+   "opciones": [
+    "רָעָתָם, «su maldad»",
+    "הָעִיר, «la ciudad»",
+    "יוֹנָה, «Jonás»"
+   ],
+   "correcta": 0,
+   "explica": "Verbo femenino singular y sustantivo femenino: rāʿâ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Antes de seguir",
+   "titulo": "Adivina el verbo",
+   "html": "<p>Dios ha dicho: <b>קוּם לֵךְ</b>, «levántate, ve». El relato normal respondería como en la de Abraham: «y se levantó y <b>fue</b>» (Génesis 22:3).</p><p>El versículo 3 empieza bien: <b>וַיָּקָם יוֹנָה</b>, «y se levantó Jonás…». Y entonces llega la sorpresa.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jonás 1:3",
+   "he": "וַיָּקָם יוֹנָה לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה וַיֵּרֶד יָפוֹ וַיִּמְצָא אָנִיָּה בָּאָה תַרְשִׁישׁ",
+   "tr": "wayyāqom yônâ librōaḥ taršîšâ millipnê YHWH wayyēred yāpô wayyimṣāʾ ʾŏniyyâ bāʾâ taršîš",
+   "es": "Y se levantó Jonás para huir a Tarsis, de la presencia de Yahveh; y bajó a Jope, y halló un barco que iba a Tarsis",
+   "palabras": [
+    [
+     "וַיָּקָם יוֹנָה",
+     "wayyāqom yônâ",
+     "y se levantó Jonás"
+    ],
+    [
+     "לִבְרֹחַ",
+     "librōaḥ",
+     "para huir: infinitivo constructo"
+    ],
+    [
+     "תַּרְשִׁישָׁה",
+     "taršîšâ",
+     "hacia Tarsis: ־ָה de dirección"
+    ],
+    [
+     "מִלִּפְנֵי יְהוָה",
+     "millipnê YHWH",
+     "de delante de Yahveh"
+    ],
+    [
+     "וַיֵּרֶד יָפוֹ",
+     "wayyēred yāpô",
+     "y bajó a Jope: ירד"
+    ],
+    [
+     "וַיִּמְצָא אָנִיָּה",
+     "wayyimṣāʾ ʾŏniyyâ",
+     "y halló un barco"
+    ],
+    [
+     "בָּאָה תַרְשִׁישׁ",
+     "bāʾâ taršîš",
+     "que iba a Tarsis: participio fs de בוא"
+    ]
+   ],
+   "titulo": "Primera mitad",
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jonás 1:3",
+   "he": "וַיִּתֵּן שְׂכָרָהּ וַיֵּרֶד בָּהּ לָבוֹא עִמָּהֶם תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה",
+   "tr": "wayyittēn śᵉkārāh wayyēred bāh lābôʾ ʿimmāhem taršîšâ millipnê YHWH",
+   "es": "Y pagó su pasaje, y bajó a él para ir con ellos a Tarsis, de la presencia de Yahveh",
+   "palabras": [
+    [
+     "וַיִּתֵּן",
+     "wayyittēn",
+     "y dio: נתן"
+    ],
+    [
+     "שְׂכָרָהּ",
+     "śᵉkārāh",
+     "el precio de ella (de la nave)"
+    ],
+    [
+     "וַיֵּרֶד בָּהּ",
+     "wayyēred bāh",
+     "y bajó a ella"
+    ],
+    [
+     "לָבוֹא עִמָּהֶם",
+     "lābôʾ ʿimmāhem",
+     "para ir con ellos"
+    ],
+    [
+     "תַּרְשִׁישָׁה",
+     "taršîšâ",
+     "hacia Tarsis"
+    ],
+    [
+     "מִלִּפְנֵי יְהוָה",
+     "millipnê YHWH",
+     "de delante de Yahveh"
+    ]
+   ],
+   "titulo": "Segunda mitad",
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada verbo del versículo 3 con su raíz.",
+   "pares": [
+    [
+     "וַיָּקָם",
+     "קום"
+    ],
+    [
+     "וַיֵּרֶד",
+     "ירד"
+    ],
+    [
+     "וַיִּמְצָא",
+     "מצא"
+    ],
+    [
+     "וַיִּתֵּן",
+     "נתן"
+    ],
+    [
+     "לָבוֹא",
+     "בוא"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué verbo aparece dos veces en el versículo 3?",
+   "opciones": [
+    "וַיֵּרֶד, «y bajó»",
+    "וַיָּקָם, «y se levantó»",
+    "וַיִּתֵּן, «y dio»"
+   ],
+   "correcta": 0,
+   "explica": "Baja a Jope y baja al barco."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Cuesta abajo",
+   "html": "<p>La orden era <b>levantarse</b>. La historia es una <b>bajada</b>: Jonás baja a Jope y baja al barco (1:3); el versículo 5 dirá que había bajado al fondo de la nave; y en su oración dirá que bajó a los cimientos de los montes (2:6). Siempre ירד.</p><p>En cambio, lo que <b>sube</b> es la maldad de Nínive, y más tarde Dios «hizo <b>subir</b>» su vida de la fosa.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Lo que se repite, enseña",
+   "html": "<p>El versículo 3 repite dos veces <b>מִלִּפְנֵי יְהוָה</b>, «de la presencia de Yahveh», y tres veces <b>Tarsis</b>. El narrador no comenta ni condena: deja que las repeticiones hablen.</p><div class='puente'>Nota la ironía que solo se ve en hebreo: la maldad de Nínive subió <b>לְפָנָי</b>, «ante mi rostro», y Jonás huye <b>מִלִּפְנֵי</b>, «de ante el rostro». Es la misma palabra, פָּנִים. Quien se acerca a un texto con un léxico encuentra significados; quien además sigue las repeticiones encuentra el <b>argumento</b>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué palabra une «delante de mí» (v. 2) y «de la presencia de» (v. 3)?",
+   "opciones": [
+    "פָּנִים, «rostro»",
+    "יָד, «mano»",
+    "קוֹל, «voz»"
+   ],
+   "correcta": 0,
+   "explica": "lᵉpānāy y millipnê contienen pānîm."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "«Levántate, ve»; «y se levantó… para huir». Ahora oyes en el propio texto el golpe de la desobediencia."
+}

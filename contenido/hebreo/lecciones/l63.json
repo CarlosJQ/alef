@@ -1,0 +1,353 @@
+{
+ "id": "l63",
+ "titulo": "Examen final",
+ "tarjetas": [
+  {
+   "id": "z-nejama",
+   "frente": "נֶחָמָה",
+   "atras": "consuelo",
+   "tr": "neḥāmâ",
+   "nota": "De נחם, «consolar». Con sufijo: נֶחָמָתִי."
+  },
+  {
+   "id": "z-oni",
+   "frente": "עֳנִי",
+   "atras": "aflicción, miseria",
+   "tr": "ʿŏnî",
+   "nota": "Con sufijo: עָנְיִי, «mi aflicción»."
+  },
+  {
+   "id": "z-jiyyatni",
+   "frente": "חִיָּתְנִי",
+   "atras": "me ha dado vida (ella)",
+   "tr": "ḥiyyātnî",
+   "nota": "Piel perfecto 3fs de חיה + «me»."
+  },
+  {
+   "id": "z-qayyemeni",
+   "frente": "קַיְּמֵנִי",
+   "atras": "levántame, sostenme",
+   "tr": "qayyᵉmēnî",
+   "nota": "Piel imperativo de קום + «me» (Salmo 119:28)."
+  },
+  {
+   "id": "z-dalfa",
+   "frente": "דָּלְפָה",
+   "atras": "gotea, se deshace en llanto",
+   "tr": "dālᵉpâ",
+   "nota": "De דלף (Salmo 119:28)."
+  },
+  {
+   "id": "z-jadash",
+   "frente": "חֲדָשִׁים",
+   "atras": "nuevos",
+   "tr": "ḥădāšîm",
+   "nota": "Plural de חָדָשׁ."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Examen final",
+   "titulo": "Tres pruebas",
+   "html": "<p>Has llegado a la última lección. El examen tiene tres partes:</p><ul><li><b>1.</b> Repaso de formas, sin ayuda.</li><li><b>2.</b> Leer un versículo <b>nuevo</b> con léxico.</li><li><b>3.</b> Descifrar un <b>análisis léxico</b> completo.</li></ul><p>No busques la perfección. Se trata de comprobar cuánto puedes hacer ya por ti mismo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Parte 1. ¿Qué es esta forma?",
+   "opciones": [
+    "Piel imperfecto 1cs: «buscaré»",
+    "Qal perfecto 3ms: «buscó»",
+    "Hifil participio: «el que hace buscar»",
+    "Nifal imperfecto 1cs: «seré buscado»"
+   ],
+   "correcta": 0,
+   "explica": "אֲ־ «yo» + daguesh en la segunda radical.",
+   "mostrar": "אֲבַקֵּשׁ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la raíz?",
+   "opciones": [
+    "נגד",
+    "גיד",
+    "הגד",
+    "יגד"
+   ],
+   "correcta": 0,
+   "explica": "Hifil de primera nun: higgîd, «anunció».",
+   "mostrar": "הִגִּיד"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta frase?",
+   "opciones": [
+    "El siervo del rey",
+    "Un siervo, el rey",
+    "El rey es un siervo",
+    "El rey de los siervos"
+   ],
+   "correcta": 0,
+   "explica": "Cadena constructa, definida por el artículo final.",
+   "mostrar": "עֶבֶד הַמֶּלֶךְ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué matiz tiene esta forma?",
+   "opciones": [
+    "Wayyiqtol: «y volvió»",
+    "Yusivo: «vuelva»",
+    "Participio: «el que vuelve»",
+    "Wayyiqtol de ישׁב: «y habitó»"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo con ā: hueco, de שׁוב.",
+   "mostrar": "וַיָּשָׁב"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué sufijo lleva esta palabra?",
+   "opciones": [
+    "«tu», masculino singular",
+    "«mi»",
+    "«vuestro»",
+    "«su», de él"
+   ],
+   "correcta": 0,
+   "explica": "־ֶךָ: «tu ley».",
+   "mostrar": "תּוֹרָתֶךָ"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada etiqueta con su descripción.",
+   "pares": [
+    [
+     "HVhv2ms",
+     "hifil imperativo 2ms"
+    ],
+    [
+     "HVpi1cs",
+     "piel imperfecto 1cs"
+    ],
+    [
+     "HVNp3ms",
+     "nifal perfecto 3ms"
+    ],
+    [
+     "HVqrmsa",
+     "qal participio activo"
+    ],
+    [
+     "HVqw3ms",
+     "qal wayyiqtol 3ms"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la parte 2",
+   "ids": [
+    "z-nejama",
+    "z-oni",
+    "z-jiyyatni",
+    "z-qayyemeni",
+    "z-dalfa",
+    "z-jadash"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Parte 2",
+   "titulo": "Un versículo nuevo",
+   "html": "<p>Lee varias veces, en voz alta:</p><p class='he' lang='he' dir='rtl' style='font-size:1.7em;text-align:center'>זֹאת נֶחָמָתִי בְעָנְיִי כִּי אִמְרָתְךָ חִיָּתְנִי</p><p>Responde a las preguntas antes de ver la traducción.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es זֹאת?",
+   "opciones": [
+    "Demostrativo femenino: «esta»",
+    "Marca de objeto",
+    "Verbo «ser»"
+   ],
+   "correcta": 0,
+   "explica": "Femenino, porque concuerda con נֶחָמָה."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa נֶחָמָתִי בְעָנְיִי?",
+   "opciones": [
+    "mi consuelo en mi aflicción",
+    "tu consuelo en tu aflicción",
+    "su aflicción sin consuelo"
+   ],
+   "correcta": 0,
+   "explica": "Los dos sustantivos llevan ־ִי, «mi»; בְּ es «en»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Quién es el sujeto de חִיָּתְנִי, «me ha dado vida»?",
+   "opciones": [
+    "אִמְרָתְךָ, «tu palabra»",
+    "El salmista",
+    "נֶחָמָתִי, «mi consuelo»"
+   ],
+   "correcta": 0,
+   "explica": "El verbo es 3ª femenino singular y sigue a su sujeto, también femenino."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué binyan está חִיָּתְנִי y qué aporta?",
+   "opciones": [
+    "Piel: hace vivir, da vida",
+    "Qal: vive",
+    "Nifal: es vivificada"
+   ],
+   "correcta": 0,
+   "explica": "Daguesh en la י: factitivo de «vivir»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:50",
+   "he": "זֹאת נֶחָמָתִי בְעָנְיִי כִּי אִמְרָתְךָ חִיָּתְנִי",
+   "tr": "zōʾt neḥāmātî bᵉʿonyî kî ʾimrātᵉkā ḥiyyātnî",
+   "es": "Este es mi consuelo en mi aflicción: que tu palabra me ha dado vida",
+   "palabras": [
+    [
+     "זֹאת",
+     "zōʾt",
+     "esto, esta (es)"
+    ],
+    [
+     "נֶחָמָתִי",
+     "neḥāmātî",
+     "mi consuelo"
+    ],
+    [
+     "בְעָנְיִי",
+     "bᵉʿonyî",
+     "en mi aflicción"
+    ],
+    [
+     "כִּי",
+     "kî",
+     "que / porque"
+    ],
+    [
+     "אִמְרָתְךָ",
+     "ʾimrātᵉkā",
+     "tu dicho, tu promesa"
+    ],
+    [
+     "חִיָּתְנִי",
+     "ḥiyyātnî",
+     "me ha dado vida: piel perfecto 3fs + «me»"
+    ]
+   ],
+   "titulo": "Compara con tu traducción"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Dos lecturas de una palabra pequeña",
+   "html": "<p>כִּי puede significar «<b>que</b>» o «<b>porque</b>»:</p><ul><li>«Este es mi consuelo: <b>que</b> tu palabra me ha dado vida». El consuelo <b>es</b> ese hecho.</li><li>«Este es mi consuelo, <b>porque</b> tu palabra me ha dado vida». El hecho lo <b>explica</b>.</li></ul><p>Como זֹאת, «esto», apunta hacia adelante, la primera resulta muy natural. En ambas, el consuelo no es que la aflicción haya terminado, sino que en medio de ella la palabra <b>da vida</b>.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Parte 3",
+   "titulo": "Un análisis completo",
+   "html": "<p>Este es un análisis como los de tus documentos. Léelo entero:</p><div class='puente'><b>Salmo 119:28b</b> · קַיְּמֵנִי (<i>qayyᵉmēnî</i>) · H6965I · HVpv2ms/Sp1bs<br>Piel imperativo 2ms de קום, «levantarse», con sufijo de objeto 1cs. Verbo hueco que aquí forma un piel regular, con י como segunda radical, en lugar del polel. Sentido factitivo: «ponme en pie, sostenme». En el v. 38 el mismo verbo aparece en hifil, con אִמְרָתֶךָ como objeto.</div><p>¿Recuerdas cuando esto era un idioma desconocido?</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Según el análisis, ¿quién pide y a quién?",
+   "opciones": [
+    "El salmista («me») a Dios («tú», imperativo)",
+    "Dios al salmista",
+    "Un tercero habla de ambos"
+   ],
+   "correcta": 0,
+   "explica": "2ms es el sujeto del imperativo; 1cs, el objeto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Sentido factitivo» quiere decir que el piel…",
+   "opciones": [
+    "produce un estado: hacer que alguien esté en pie",
+    "indica una acción muy intensa",
+    "expresa una acción pasiva"
+   ],
+   "correcta": 0,
+   "explica": "Factitivo: lección 41."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia hay entre קַיְּמֵנִי (v. 28) y הָקֵם (v. 38)?",
+   "opciones": [
+    "Dos moldes de la misma raíz: levántame a mí / haz firme tu palabra",
+    "Son dos raíces distintas",
+    "Uno es pasado y el otro futuro"
+   ],
+   "correcta": 0,
+   "explica": "Ambos de קום: piel e hifil."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:28",
+   "he": "דָּלְפָה נַפְשִׁי מִתּוּגָה קַיְּמֵנִי כִּדְבָרֶךָ",
+   "tr": "dālᵉpâ napšî mittûgâ qayyᵉmēnî kidbārekā",
+   "es": "Mi alma se deshace en llanto por la tristeza; levántame conforme a tu palabra",
+   "palabras": [
+    [
+     "דָּלְפָה",
+     "dālᵉpâ",
+     "gotea, se deshace: qal perfecto 3fs"
+    ],
+    [
+     "נַפְשִׁי",
+     "napšî",
+     "mi alma, mi vida"
+    ],
+    [
+     "מִתּוּגָה",
+     "mittûgâ",
+     "a causa de la tristeza: מִן causal"
+    ],
+    [
+     "קַיְּמֵנִי",
+     "qayyᵉmēnî",
+     "levántame: piel imperativo + «me»"
+    ],
+    [
+     "כִּדְבָרֶךָ",
+     "kidbārekā",
+     "conforme a tu palabra"
+    ]
+   ],
+   "titulo": "El versículo completo",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Con qué te quedas",
+   "html": "<p>Ya puedes:</p><ul><li>leer el alefato y las vocales;</li><li>reconocer sustantivos, sufijos y cadenas constructas;</li><li>identificar el binyan, la conjugación y la raíz de muchos verbos;</li><li>usar un léxico, una etiqueta y una nota textual;</li><li>seguir un debate exegético y <b>comprobar</b> en qué se apoya.</li></ul><p>Y conoces los límites: este curso es una <b>base</b>, no una especialidad. Ante una cuestión difícil, sigue consultando gramáticas, léxicos y comentarios.</p><div class='puente'><b>Para no perderlo:</b> haz el repaso de tarjetas cada día y lee un versículo en hebreo. Cinco minutos diarios valen más que una tarde al mes.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 12,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lamentaciones 3:23",
+   "he": "חֲדָשִׁים לַבְּקָרִים רַבָּה אֱמוּנָתֶךָ",
+   "tr": "ḥădāšîm labbᵉqārîm rabbâ ʾĕmûnātekā",
+   "es": "Nuevas son cada mañana; grande es tu fidelidad",
+   "nota": "Una última lectura, para llevarte contigo. No te damos el análisis: ya puedes hacerlo. Una pista: las que son «nuevas» son las misericordias del versículo anterior.",
+   "titulo": "Para cada mañana"
+  }
+ ],
+ "cierre": "¡Terminaste el curso! סוֹף, «fin», y también un comienzo: ahora la Biblia hebrea está abierta delante de ti."
+}

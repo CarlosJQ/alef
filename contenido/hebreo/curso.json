@@ -79,11 +79,11 @@
       { "id": "l58", "n": 58, "titulo": "La poesía hebrea", "disponible": true }
     ]},
     { "id": "m10", "titulo": "Lecturas guiadas", "lecciones": [
-      { "id": "l59", "n": 59, "titulo": "Génesis 1:1–5" },
-      { "id": "l60", "n": 60, "titulo": "Jonás 1:1–3" },
-      { "id": "l61", "n": 61, "titulo": "Salmo 23" },
-      { "id": "l62", "n": 62, "titulo": "Salmo 119:33–40" },
-      { "id": "l63", "n": 63, "titulo": "Examen final" }
+      { "id": "l59", "n": 59, "titulo": "Génesis 1:1–5", "disponible": true },
+      { "id": "l60", "n": 60, "titulo": "Jonás 1:1–3", "disponible": true },
+      { "id": "l61", "n": 61, "titulo": "Salmo 23", "disponible": true },
+      { "id": "l62", "n": 62, "titulo": "Salmo 119:33–40", "disponible": true },
+      { "id": "l63", "n": 63, "titulo": "Examen final", "disponible": true }
     ]}
   ]
 }

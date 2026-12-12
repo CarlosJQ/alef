@@ -166,7 +166,7 @@ async function vistaInicio() {
         <div><b>${rachaActual()}</b><span>días seguidos</span></div>
       </div>
       ${sig ? `<a class="btn primario" href="#/leccion/${sig.id}">${hechas ? 'Continuar' : 'Empezar'} · Lección ${sig.n}: ${esc(sig.titulo)}</a>`
-            : `<p>Completaste todas las lecciones disponibles. Pronto habrá más.</p>`}
+            : `<p>¡Completaste todas las lecciones! Sigue con el repaso diario para no olvidarlas.</p>`}
       ${pend ? `<a class="btn" href="#/repaso">Repasar ${pend} ${pend === 1 ? 'tarjeta' : 'tarjetas'}</a>` : ''}
     </section>
     <h2>${esc(curso.titulo)}</h2>

@@ -1,0 +1,390 @@
+{
+ "id": "l61",
+ "titulo": "Salmo 23",
+ "tarjetas": [
+  {
+   "id": "z-ejsar",
+   "frente": "חָסֵר",
+   "atras": "carecer, faltar",
+   "tr": "ḥāsēr",
+   "nota": "«No me faltará»: לֹא אֶחְסָר."
+  },
+  {
+   "id": "z-deshe",
+   "frente": "דֶּשֶׁא",
+   "atras": "hierba tierna",
+   "tr": "dešeʾ"
+  },
+  {
+   "id": "z-menujot",
+   "frente": "מְנֻחוֹת",
+   "atras": "descanso, lugares de reposo",
+   "tr": "mᵉnuḥôt",
+   "nota": "De נוח, «descansar»."
+  },
+  {
+   "id": "z-tsalmawet",
+   "frente": "צַלְמָוֶת",
+   "atras": "densa oscuridad, sombra de muerte",
+   "tr": "ṣalmāwet"
+  },
+  {
+   "id": "z-shebet",
+   "frente": "שֵׁבֶט",
+   "atras": "vara; tribu",
+   "tr": "šēbeṭ"
+  },
+  {
+   "id": "z-mishenet",
+   "frente": "מִשְׁעֶנֶת",
+   "atras": "cayado, bastón de apoyo",
+   "tr": "mišʿenet",
+   "nota": "De שׁען, «apoyarse»."
+  },
+  {
+   "id": "z-shuljan",
+   "frente": "שֻׁלְחָן",
+   "atras": "mesa",
+   "tr": "šulḥān"
+  },
+  {
+   "id": "z-shemen",
+   "frente": "שֶׁמֶן",
+   "atras": "aceite",
+   "tr": "šemen"
+  },
+  {
+   "id": "z-kos",
+   "frente": "כּוֹס",
+   "atras": "copa",
+   "tr": "kôs"
+  },
+  {
+   "id": "z-radaf",
+   "frente": "רָדַף",
+   "atras": "perseguir",
+   "tr": "rādap",
+   "nota": "Salmo 23:6."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Tercera lectura",
+   "titulo": "El salmo que ya conoces de memoria",
+   "html": "<p>Leer en hebreo un texto conocido tiene una ventaja y un riesgo. La ventaja: adivinarás mucho. El riesgo: leerás lo que <b>recuerdas</b> y no lo que <b>dice</b>.</p><p>Ve despacio. Busca al menos una cosa en cada versículo que no habías visto en español.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras para esta lectura",
+   "ids": [
+    "z-ejsar",
+    "z-deshe",
+    "z-menujot",
+    "z-tsalmawet",
+    "z-shebet",
+    "z-mishenet",
+    "z-shuljan",
+    "z-shemen",
+    "z-kos",
+    "z-radaf"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:1",
+   "he": "יְהוָה רֹעִי לֹא אֶחְסָר",
+   "tr": "YHWH rōʿî lōʾ ʾeḥsār",
+   "es": "Yahveh es mi pastor; nada me falta",
+   "palabras": [
+    [
+     "יְהוָה",
+     "YHWH",
+     "Yahveh"
+    ],
+    [
+     "רֹעִי",
+     "rōʿî",
+     "mi pastor: participio de רעה + ־ִי"
+    ],
+    [
+     "לֹא אֶחְסָר",
+     "lōʾ ʾeḥsār",
+     "no carezco, no careceré: qal imperfecto 1cs"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es רֹעִי, «mi pastor»?",
+   "opciones": [
+    "Participio qal con sufijo: «el que me pastorea»",
+    "Perfecto 1cs: «pastoreé»",
+    "Imperativo con sufijo: «pastoréame»"
+   ],
+   "correcta": 0,
+   "explica": "El participio describe lo que hace siempre."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:2",
+   "he": "בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי",
+   "tr": "binʾôt dešeʾ yarbîṣēnî ʿal mê mᵉnuḥôt yᵉnahălēnî",
+   "es": "En prados de hierba tierna me hace recostar; junto a aguas de reposo me conduce",
+   "palabras": [
+    [
+     "בִּנְאוֹת דֶּשֶׁא",
+     "binʾôt dešeʾ",
+     "en prados de hierba: constructo"
+    ],
+    [
+     "יַרְבִּיצֵנִי",
+     "yarbîṣēnî",
+     "me hace recostar: hifil de רבץ + «me»"
+    ],
+    [
+     "עַל־מֵי מְנֻחוֹת",
+     "ʿal mê mᵉnuḥôt",
+     "junto a aguas de descansos"
+    ],
+    [
+     "יְנַהֲלֵנִי",
+     "yᵉnahălēnî",
+     "me conduce (con cuidado): piel de נהל + «me»"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "יַרְבִּיצֵנִי es hifil. ¿Qué añade?",
+   "opciones": [
+    "Que el pastor hace que la oveja se recueste",
+    "Que la oveja es obligada por enemigos",
+    "Que la oveja se recuesta sola"
+   ],
+   "correcta": 0,
+   "explica": "Causativo: «me hace recostar»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:3",
+   "he": "נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ",
+   "tr": "napšî yᵉšôbēb yanḥēnî bᵉmaʿgᵉlê ṣedeq lᵉmaʿan šᵉmô",
+   "es": "Restaura mi alma; me guía por sendas de justicia, por causa de su nombre",
+   "palabras": [
+    [
+     "נַפְשִׁי",
+     "napšî",
+     "mi alma, mi vida"
+    ],
+    [
+     "יְשׁוֹבֵב",
+     "yᵉšôbēb",
+     "hace volver, restaura: polel de שׁוב"
+    ],
+    [
+     "יַנְחֵנִי",
+     "yanḥēnî",
+     "me guía: hifil de נחה + «me»"
+    ],
+    [
+     "בְמַעְגְּלֵי־צֶדֶק",
+     "bᵉmaʿgᵉlê ṣedeq",
+     "por sendas de justicia (o: rectas)"
+    ],
+    [
+     "לְמַעַן שְׁמוֹ",
+     "lᵉmaʿan šᵉmô",
+     "por causa de su nombre"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el motivo final por el que el pastor guía, según 23:3?",
+   "opciones": [
+    "Su propio nombre",
+    "El mérito de la oveja",
+    "El peligro del valle"
+   ],
+   "correcta": 0,
+   "explica": "lᵉmaʿan šᵉmô: está en juego quién es él."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:4",
+   "he": "גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי שִׁבְטְךָ וּמִשְׁעַנְתֶּךָ הֵמָּה יְנַחֲמֻנִי",
+   "tr": "gam kî ʾēlēk bᵉgêʾ ṣalmāwet lōʾ ʾîrāʾ rāʿ kî ʾattâ ʿimmādî šibṭᵉkā ûmišʿantekā hēmmâ yᵉnaḥămunî",
+   "es": "Aunque ande por valle de densa sombra, no temeré mal alguno, porque tú estás conmigo; tu vara y tu cayado, ellos me consuelan",
+   "palabras": [
+    [
+     "גַּם כִּי־אֵלֵךְ",
+     "gam kî ʾēlēk",
+     "aunque ande: הלך"
+    ],
+    [
+     "בְּגֵיא צַלְמָוֶת",
+     "bᵉgêʾ ṣalmāwet",
+     "por valle de densa sombra"
+    ],
+    [
+     "לֹא־אִירָא רָע",
+     "lōʾ ʾîrāʾ rāʿ",
+     "no temeré mal: ירא"
+    ],
+    [
+     "כִּי־אַתָּה עִמָּדִי",
+     "kî ʾattâ ʿimmādî",
+     "porque tú (estás) conmigo"
+    ],
+    [
+     "שִׁבְטְךָ וּמִשְׁעַנְתֶּךָ",
+     "šibṭᵉkā ûmišʿantekā",
+     "tu vara y tu cayado"
+    ],
+    [
+     "הֵמָּה יְנַחֲמֻנִי",
+     "hēmmâ yᵉnaḥămunî",
+     "ellos me consuelan: piel de נחם"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "«Sombra de muerte»",
+   "html": "<p>צַלְמָוֶת se ha explicado de dos maneras:</p><ul><li>Como compuesto, צֵל «sombra» + מָוֶת «<b>muerte</b>». Así lo entendieron la Septuaginta y la tradición.</li><li>Como «<b>densa oscuridad</b>», de una raíz emparentada con «ser oscuro». La mayoría de los léxicos modernos se inclina por aquí, con otra vocalización.</li></ul><p>Con cualquiera de las dos, el valle incluye el peligro más extremo. El consuelo no es que el valle sea corto, sino que <b>tú estás conmigo</b>.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Entre los versículos 3 y 4 cambia la persona con que se habla de Dios. ¿Cómo?",
+   "opciones": [
+    "De «él» a «tú»",
+    "De «tú» a «él»",
+    "De «yo» a «nosotros»"
+   ],
+   "correcta": 0,
+   "explica": "«Él me guía…» → «porque tú estás conmigo». En el valle, el salmo se vuelve oración."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:5",
+   "he": "תַּעֲרֹךְ לְפָנַי שֻׁלְחָן נֶגֶד צֹרְרָי דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי כּוֹסִי רְוָיָה",
+   "tr": "taʿărōk lᵉpānay šulḥān neged ṣōrᵉrāy diššantā baššemen rōʾšî kôsî rᵉwāyâ",
+   "es": "Preparas ante mí una mesa frente a mis adversarios; has ungido con aceite mi cabeza; mi copa rebosa",
+   "palabras": [
+    [
+     "תַּעֲרֹךְ",
+     "taʿărōk",
+     "dispones, preparas: qal imperfecto 2ms"
+    ],
+    [
+     "לְפָנַי שֻׁלְחָן",
+     "lᵉpānay šulḥān",
+     "ante mí una mesa"
+    ],
+    [
+     "נֶגֶד צֹרְרָי",
+     "neged ṣōrᵉrāy",
+     "frente a mis adversarios: participio de צרר"
+    ],
+    [
+     "דִּשַּׁנְתָּ",
+     "diššantā",
+     "has ungido, empapado: piel perfecto 2ms"
+    ],
+    [
+     "בַשֶּׁמֶן רֹאשִׁי",
+     "baššemen rōʾšî",
+     "con aceite mi cabeza"
+    ],
+    [
+     "כּוֹסִי רְוָיָה",
+     "kôsî rᵉwāyâ",
+     "mi copa (es) abundancia"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un detalle",
+   "titulo": "Un ungir distinto",
+   "html": "<p>דִּשַּׁנְתָּ no es el verbo de ungir reyes y sacerdotes (משׁח, de donde viene «Mesías»). Es דשׁן, de la idea de <b>grasa y abundancia</b>: el aceite perfumado con que un anfitrión honra a su invitado.</p><p>La imagen ha cambiado: el pastor es ahora el <b>anfitrión</b>. Conviene no predicar aquí una unción de oficio que el hebreo no menciona.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:6",
+   "he": "אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי וְשַׁבְתִּי בְּבֵית־יְהוָה לְאֹרֶךְ יָמִים",
+   "tr": "ʾak ṭôb wāḥesed yirdᵉpûnî kol yᵉmê ḥayyāy wᵉšabtî bᵉbêt YHWH lᵉʾōrek yāmîm",
+   "es": "Ciertamente el bien y el amor leal me perseguirán todos los días de mi vida, y moraré en la casa de Yahveh por largos días",
+   "palabras": [
+    [
+     "אַךְ",
+     "ʾak",
+     "ciertamente; solo"
+    ],
+    [
+     "טוֹב וָחֶסֶד",
+     "ṭôb wāḥesed",
+     "bien y amor leal"
+    ],
+    [
+     "יִרְדְּפוּנִי",
+     "yirdᵉpûnî",
+     "me perseguirán: qal de רדף + «me»"
+    ],
+    [
+     "כָּל־יְמֵי חַיָּי",
+     "kol yᵉmê ḥayyāy",
+     "todos los días de mi vida"
+    ],
+    [
+     "וְשַׁבְתִּי",
+     "wᵉšabtî",
+     "y moraré / y volveré (lección 52)"
+    ],
+    [
+     "לְאֹרֶךְ יָמִים",
+     "lᵉʾōrek yāmîm",
+     "por largura de días"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Perseguido por el bien",
+   "html": "<p>רדף no es solo «seguir»: es el verbo normal para <b>perseguir</b> a un enemigo. El salmista, que tiene adversarios enfrente, descubre que quienes le dan caza son <b>el bien y el amor leal</b> de Dios.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué matiz pierde «me seguirán» como traducción de יִרְדְּפוּנִי?",
+   "opciones": [
+    "El de persecución activa",
+    "El de futuro",
+    "El de plural"
+   ],
+   "correcta": 0,
+   "explica": "rādap: perseguir, ir tras alguien."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Yahveh al principio y al final",
+   "html": "<p>El nombre יְהוָה aparece solo dos veces: es la <b>primera palabra</b> del versículo 1 y vuelve en el último. Es una <b>inclusión</b>. Todo lo demás ocurre entre esos dos nombres.</p><p>Y en el centro del salmo está אַתָּה עִמָּדִי, «<b>tú conmigo</b>».</p><div class='puente'>Fíjate en cuántos <b>sufijos</b> de «me, mi» hay en seis versículos, y en cuántos verbos tienen a Dios como sujeto. La gramática resume la teología del salmo: <b>él actúa, yo recibo</b>.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "El salmo más conocido, con ojos nuevos: un pastor que hace descansar, un «tú» en medio del valle y un amor que persigue."
+}

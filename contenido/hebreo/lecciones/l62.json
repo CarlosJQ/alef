@@ -1,0 +1,470 @@
+{
+ "id": "l62",
+ "titulo": "Salmo 119:33–40",
+ "tarjetas": [
+  {
+   "id": "z-eqeb",
+   "frente": "עֵקֶב",
+   "atras": "fin; resultado, recompensa",
+   "tr": "ʿēqeb",
+   "nota": "Salmo 119:33: «hasta el fin» o «como recompensa»."
+  },
+  {
+   "id": "z-natib",
+   "frente": "נָתִיב",
+   "atras": "senda, sendero",
+   "tr": "nātîb",
+   "nota": "Masculino de נְתִיבָה."
+  },
+  {
+   "id": "z-jafets",
+   "frente": "חָפֵץ",
+   "atras": "deleitarse, querer",
+   "tr": "ḥāpēṣ"
+  },
+  {
+   "id": "z-betsa",
+   "frente": "בֶּצַע",
+   "atras": "ganancia injusta, codicia",
+   "tr": "beṣaʿ",
+   "nota": "En pausa: בָּצַע."
+  },
+  {
+   "id": "z-shaw",
+   "frente": "שָׁוְא",
+   "atras": "vanidad, falsedad, lo vacío",
+   "tr": "šāwᵉʾ"
+  },
+  {
+   "id": "z-haaber",
+   "frente": "הַעֲבֵר",
+   "atras": "aparta, haz pasar",
+   "tr": "haʿăbēr",
+   "nota": "Hifil imperativo de עבר."
+  },
+  {
+   "id": "z-yagorti",
+   "frente": "יָגֹרְתִּי",
+   "atras": "temí, he temido",
+   "tr": "yāgōrtî",
+   "nota": "De יגר, verbo poco frecuente."
+  },
+  {
+   "id": "z-taabti",
+   "frente": "תָּאַבְתִּי",
+   "atras": "he anhelado",
+   "tr": "tāʾabtî",
+   "nota": "Solo en Salmo 119:40 y 119:174."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuarta lectura",
+   "titulo": "Una estrofa entera",
+   "html": "<p>Ocho versículos, ocho veces la letra <b>ה</b>. En la lección 43 viste los verbos iniciales; ahora leerás la estrofa <b>completa</b>.</p><p>En cada versículo hay una petición y, casi siempre, una <b>razón</b> o una <b>respuesta</b>. Búscalas.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras para esta lectura",
+   "ids": [
+    "z-eqeb",
+    "z-natib",
+    "z-jafets",
+    "z-betsa",
+    "z-shaw",
+    "z-haaber",
+    "z-yagorti",
+    "z-taabti"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:33",
+   "he": "הוֹרֵנִי יְהוָה דֶּרֶךְ חֻקֶּיךָ וְאֶצְּרֶנָּה עֵקֶב",
+   "tr": "hôrēnî YHWH derek ḥuqqeykā wᵉʾeṣṣᵉrennâ ʿēqeb",
+   "es": "Enséñame, Yahveh, el camino de tus estatutos, y lo guardaré hasta el fin",
+   "palabras": [
+    [
+     "הוֹרֵנִי",
+     "hôrēnî",
+     "enséñame: hifil de ירה + «me»"
+    ],
+    [
+     "דֶּרֶךְ חֻקֶּיךָ",
+     "derek ḥuqqeykā",
+     "el camino de tus estatutos"
+    ],
+    [
+     "וְאֶצְּרֶנָּה",
+     "wᵉʾeṣṣᵉrennâ",
+     "y lo guardaré: נצר + «lo»"
+    ],
+    [
+     "עֵקֶב",
+     "ʿēqeb",
+     "hasta el fin / como recompensa"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra discutida",
+   "titulo": "עֵקֶב",
+   "html": "<p>La palabra está emparentada con «talón», עָקֵב: lo que viene <b>detrás</b>. De ahí dos lecturas:</p><ul><li><b>Temporal</b>: «hasta el fin». Así la Reina-Valera.</li><li><b>De resultado</b>: «como recompensa», el sentido que tiene en Salmo 19:11, «en guardarlos hay grande <b>galardón</b>».</li></ul><p>En 119:112 vuelve a aparecer junto a «para siempre», lo que apoya aquí la idea de <b>perseverancia</b>.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:34",
+   "he": "הֲבִינֵנִי וְאֶצְּרָה תוֹרָתֶךָ וְאֶשְׁמְרֶנָּה בְכָל־לֵב",
+   "tr": "hăbînēnî wᵉʾeṣṣᵉrâ tôrātekā wᵉʾešmᵉrennâ bᵉkol lēb",
+   "es": "Hazme entender, y guardaré tu ley, y la observaré de todo corazón",
+   "palabras": [
+    [
+     "הֲבִינֵנִי",
+     "hăbînēnî",
+     "hazme entender: hifil de בין"
+    ],
+    [
+     "וְאֶצְּרָה",
+     "wᵉʾeṣṣᵉrâ",
+     "y guardaré: cohortativo de נצר"
+    ],
+    [
+     "תוֹרָתֶךָ",
+     "tôrātekā",
+     "tu ley, tu instrucción"
+    ],
+    [
+     "וְאֶשְׁמְרֶנָּה",
+     "wᵉʾešmᵉrennâ",
+     "y la observaré: שׁמר + «la»"
+    ],
+    [
+     "בְכָל־לֵב",
+     "bᵉkol lēb",
+     "con todo (el) corazón"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué relación hay entre «hazme entender» y «guardaré» (v. 34)?",
+   "opciones": [
+    "Propósito o resultado: entender para guardar",
+    "Contraste: entender en vez de guardar",
+    "Ninguna"
+   ],
+   "correcta": 0,
+   "explica": "Imperativo + waw + cohortativo: la segunda acción depende de la primera."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:35",
+   "he": "הַדְרִיכֵנִי בִּנְתִיב מִצְוֹתֶיךָ כִּי־בוֹ חָפָצְתִּי",
+   "tr": "hadrîkēnî bintîb miṣwōteykā kî bô ḥāpāṣtî",
+   "es": "Hazme andar por la senda de tus mandamientos, porque en ella me deleito",
+   "palabras": [
+    [
+     "הַדְרִיכֵנִי",
+     "hadrîkēnî",
+     "hazme andar: hifil de דרך"
+    ],
+    [
+     "בִּנְתִיב מִצְוֹתֶיךָ",
+     "bintîb miṣwōteykā",
+     "por la senda de tus mandamientos"
+    ],
+    [
+     "כִּי־בוֹ",
+     "kî bô",
+     "porque en ella (va primero: énfasis)"
+    ],
+    [
+     "חָפָצְתִּי",
+     "ḥāpāṣtî",
+     "me he deleitado: perfecto de estado, pausal"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:36",
+   "he": "הַט־לִבִּי אֶל־עֵדְוֹתֶיךָ וְאַל אֶל־בָּצַע",
+   "tr": "haṭ libbî ʾel ʿēdᵉwōteykā wᵉʾal ʾel bāṣaʿ",
+   "es": "Inclina mi corazón a tus testimonios, y no a la ganancia injusta",
+   "palabras": [
+    [
+     "הַט־לִבִּי",
+     "haṭ libbî",
+     "inclina mi corazón: hifil de נטה"
+    ],
+    [
+     "אֶל־עֵדְוֹתֶיךָ",
+     "ʾel ʿēdᵉwōteykā",
+     "hacia tus testimonios"
+    ],
+    [
+     "וְאַל",
+     "wᵉʾal",
+     "y no (sobreentiende «inclines»)"
+    ],
+    [
+     "אֶל־בָּצַע",
+     "ʾel bāṣaʿ",
+     "hacia la codicia"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "הַט tiene solo dos letras. ¿Qué raíz es?",
+   "opciones": [
+    "נטה",
+    "הטה",
+    "נתן"
+   ],
+   "correcta": 0,
+   "explica": "Perdió la נ inicial y la ה final; la ה visible es la señal del hifil."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:37",
+   "he": "הַעֲבֵר עֵינַי מֵרְאוֹת שָׁוְא בִּדְרָכֶךָ חַיֵּנִי",
+   "tr": "haʿăbēr ʿênay mērᵉʾôt šāwᵉʾ bidrākekā ḥayyēnî",
+   "es": "Aparta mis ojos de mirar lo vano; en tus caminos dame vida",
+   "palabras": [
+    [
+     "הַעֲבֵר עֵינַי",
+     "haʿăbēr ʿênay",
+     "haz pasar de largo mis ojos: hifil de עבר"
+    ],
+    [
+     "מֵרְאוֹת",
+     "mērᵉʾôt",
+     "de ver: מִן + infinitivo de ראה"
+    ],
+    [
+     "שָׁוְא",
+     "šāwᵉʾ",
+     "lo vacío, lo falso"
+    ],
+    [
+     "בִּדְרָכֶךָ",
+     "bidrākekā",
+     "en tus caminos"
+    ],
+    [
+     "חַיֵּנִי",
+     "ḥayyēnî",
+     "dame vida: piel de חיה + «me»"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En 119:37, ¿qué se contrapone a «lo vano»?",
+   "opciones": [
+    "Los caminos de Dios, donde hay vida",
+    "El oprobio",
+    "La codicia"
+   ],
+   "correcta": 0,
+   "explica": "Ojos que dejan pasar lo vacío, y vida «en tus caminos»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:38",
+   "he": "הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ אֲשֶׁר לְיִרְאָתֶךָ",
+   "tr": "hāqēm lᵉʿabdᵉkā ʾimrātekā ʾăšer lᵉyirʾātekā",
+   "es": "Cumple a tu siervo tu palabra, que es para temerte",
+   "palabras": [
+    [
+     "הָקֵם",
+     "hāqēm",
+     "haz que esté en pie, cumple: hifil de קום"
+    ],
+    [
+     "לְעַבְדְּךָ",
+     "lᵉʿabdᵉkā",
+     "a tu siervo, para tu siervo"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "tu dicho, tu promesa"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que, la cual (¿quién o qué?)"
+    ],
+    [
+     "לְיִרְאָתֶךָ",
+     "lᵉyirʾātekā",
+     "para tu temor, para temerte"
+    ]
+   ],
+   "titulo": "El centro de tu investigación",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "¿A quién se refiere «que»?",
+   "html": "<p>Ahora puedes seguir por ti mismo el debate de Salmo 119:38. Literalmente: «tu palabra, <b>que</b> para tu temor»:</p><ul><li><b>La palabra</b>: «tu palabra, que <b>conduce a</b> temerte». A favor, el orden: אֲשֶׁר sigue inmediatamente a אִמְרָתֶךָ.</li><li><b>El siervo</b>: «tu siervo, que <b>te teme</b>». Así la Reina-Valera. A favor, que el temor de Dios suele decirse de personas.</li></ul><p>El orden de las palabras inclina hacia la primera. Las dos dicen algo verdadero: la promesa cumplida produce reverencia, y la recibe quien ya teme a Dios.</p><div class='puente'>Es exactamente el tipo de decisión que describen tus documentos. La diferencia es que ahora <b>ves</b> sobre qué palabras se discute.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:39",
+   "he": "הַעֲבֵר חֶרְפָּתִי אֲשֶׁר יָגֹרְתִּי כִּי מִשְׁפָּטֶיךָ טוֹבִים",
+   "tr": "haʿăbēr ḥerpātî ʾăšer yāgōrtî kî mišpāṭeykā ṭôbîm",
+   "es": "Aparta mi oprobio, el que he temido, porque tus juicios son buenos",
+   "palabras": [
+    [
+     "הַעֲבֵר חֶרְפָּתִי",
+     "haʿăbēr ḥerpātî",
+     "haz pasar mi oprobio"
+    ],
+    [
+     "אֲשֶׁר יָגֹרְתִּי",
+     "ʾăšer yāgōrtî",
+     "que he temido: יגר"
+    ],
+    [
+     "כִּי מִשְׁפָּטֶיךָ",
+     "kî mišpāṭeykā",
+     "porque tus juicios"
+    ],
+    [
+     "טוֹבִים",
+     "ṭôbîm",
+     "(son) buenos: predicativo"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dos versículos de la estrofa empiezan con la misma palabra?",
+   "opciones": [
+    "37 y 39: הַעֲבֵר",
+    "33 y 34: הוֹרֵנִי",
+    "36 y 40: הַט"
+   ],
+   "correcta": 0,
+   "explica": "Rodean al versículo 38: aparta… cumple… aparta."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:40",
+   "he": "הִנֵּה תָּאַבְתִּי לְפִקֻּדֶיךָ בְּצִדְקָתְךָ חַיֵּנִי",
+   "tr": "hinnēh tāʾabtî lᵉpiqqudeykā bᵉṣidqātᵉkā ḥayyēnî",
+   "es": "Mira: he anhelado tus preceptos; en tu justicia dame vida",
+   "palabras": [
+    [
+     "הִנֵּה",
+     "hinnēh",
+     "mira, he aquí"
+    ],
+    [
+     "תָּאַבְתִּי",
+     "tāʾabtî",
+     "he anhelado: qal perfecto 1cs"
+    ],
+    [
+     "לְפִקֻּדֶיךָ",
+     "lᵉpiqqudeykā",
+     "tus preceptos"
+    ],
+    [
+     "בְּצִדְקָתְךָ",
+     "bᵉṣidqātᵉkā",
+     "en tu justicia, por tu justicia"
+    ],
+    [
+     "חַיֵּנִי",
+     "ḥayyēnî",
+     "dame vida: piel de חיה"
+    ]
+   ],
+   "etiqueta": "Lectura guiada"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La estrofa de un vistazo",
+   "titulo": "Qué pide y por qué",
+   "columnas": [
+    "Versículo",
+    "Parte de la persona",
+    "Razón o respuesta"
+   ],
+   "filas": [
+    [
+     "33–34",
+     "la mente: enséñame, hazme entender",
+     "y lo guardaré"
+    ],
+    [
+     "35",
+     "los pies: hazme andar",
+     "porque me deleito"
+    ],
+    [
+     "36",
+     "el corazón: inclina",
+     "no a la codicia"
+    ],
+    [
+     "37",
+     "los ojos: aparta",
+     "dame vida"
+    ],
+    [
+     "38",
+     "la promesa: cumple",
+     "para temerte"
+    ],
+    [
+     "39",
+     "el oprobio: aparta",
+     "tus juicios son buenos"
+    ],
+    [
+     "40",
+     "todo el ser: he anhelado",
+     "dame vida"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Ni pasividad ni autosuficiencia",
+   "html": "<p>El salmista pide que Dios actúe en su mente, sus pies, su corazón y sus ojos. Y a la vez dice: <b>guardaré</b>, <b>me deleito</b>, <b>he anhelado</b>.</p><p>La gramática mantiene juntas las dos cosas: los <b>hifil</b> dirigidos a Dios y los verbos en <b>primera persona</b>. Pide la obra de Dios precisamente porque quiere obedecer.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Con qué petición, חַיֵּנִי, terminan los versículos 37 y 40?",
+   "opciones": [
+    "Dame vida",
+    "Enséñame",
+    "Sálvame"
+   ],
+   "correcta": 0,
+   "explica": "Piel imperativo de חיה con sufijo «me»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Una estrofa entera del salmo de la Palabra, leída de principio a fin en hebreo."
+}

@@ -28,11 +28,11 @@
       { "id": "l19", "n": 19, "titulo": "Negación y existencia · lectura de Salmo 23:1", "disponible": true }
     ]},
     { "id": "m04", "titulo": "Estado constructo y sufijos", "lecciones": [
-      { "id": "l20", "n": 20, "titulo": "El estado constructo" },
-      { "id": "l21", "n": 21, "titulo": "Usos del genitivo y el lamed auctoris" },
-      { "id": "l22", "n": 22, "titulo": "Sufijos en sustantivos singulares" },
-      { "id": "l23", "n": 23, "titulo": "Sufijos en sustantivos plurales" },
-      { "id": "l24", "n": 24, "titulo": "Sufijos en preposiciones · Salmo 119:38" }
+      { "id": "l20", "n": 20, "titulo": "El estado constructo", "disponible": true },
+      { "id": "l21", "n": 21, "titulo": "Usos del genitivo y el lamed auctoris", "disponible": true },
+      { "id": "l22", "n": 22, "titulo": "Sufijos en sustantivos singulares", "disponible": true },
+      { "id": "l23", "n": 23, "titulo": "Sufijos en sustantivos plurales", "disponible": true },
+      { "id": "l24", "n": 24, "titulo": "Sufijos en preposiciones · Salmo 119:38", "disponible": true }
     ]},
     { "id": "m05", "titulo": "El verbo I: el sistema", "lecciones": [
       { "id": "l25", "n": 25, "titulo": "La raíz de tres consonantes" },

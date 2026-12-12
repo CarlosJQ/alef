@@ -1,0 +1,286 @@
+{
+ "id": "l20",
+ "titulo": "El estado constructo",
+ "tarjetas": [
+  {
+   "id": "c-debar",
+   "frente": "דְּבַר",
+   "atras": "palabra de…",
+   "tr": "dᵉbar",
+   "nota": "Constructo de דָּבָר."
+  },
+  {
+   "id": "c-dibre",
+   "frente": "דִּבְרֵי",
+   "atras": "palabras de…",
+   "tr": "dibrê",
+   "nota": "Constructo de דְּבָרִים."
+  },
+  {
+   "id": "c-bet",
+   "frente": "בֵּית",
+   "atras": "casa de…",
+   "tr": "bêt",
+   "nota": "Constructo de בַּיִת. Está en Betel, «casa de Dios»."
+  },
+  {
+   "id": "c-ben",
+   "frente": "בֶּן־",
+   "atras": "hijo de…",
+   "tr": "ben",
+   "nota": "Constructo de בֵּן."
+  },
+  {
+   "id": "c-bene",
+   "frente": "בְּנֵי",
+   "atras": "hijos de…",
+   "tr": "bᵉnê",
+   "nota": "Constructo de בָּנִים: בְּנֵי יִשְׂרָאֵל, «los hijos de Israel»."
+  },
+  {
+   "id": "c-elohe",
+   "frente": "אֱלֹהֵי",
+   "atras": "Dios de…",
+   "tr": "ʾĕlōhê",
+   "nota": "Constructo de אֱלֹהִים."
+  },
+  {
+   "id": "c-torat",
+   "frente": "תּוֹרַת",
+   "atras": "ley de…",
+   "tr": "tôrat",
+   "nota": "Constructo de תּוֹרָה: reaparece una ת."
+  },
+  {
+   "id": "c-malke",
+   "frente": "מַלְכֵי",
+   "atras": "reyes de…",
+   "tr": "malkê",
+   "nota": "Constructo de מְלָכִים."
+  },
+  {
+   "id": "c-eshet",
+   "frente": "אֵשֶׁת",
+   "atras": "mujer de…, esposa de…",
+   "tr": "ʾēšet",
+   "nota": "Constructo de אִשָּׁה."
+  },
+  {
+   "id": "c-anshe",
+   "frente": "אַנְשֵׁי",
+   "atras": "hombres de…",
+   "tr": "ʾanšê",
+   "nota": "Constructo de אֲנָשִׁים."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 4",
+   "titulo": "Cómo se dice «de»",
+   "html": "<p>En la lección 14 viste una etiqueta terminada en <b>c</b>: «estado constructo». Es uno de los términos que más se repiten en los análisis, y ahora lo vas a entender.</p><p>El hebreo no suele usar una palabra para «de». En su lugar, pone <b>un sustantivo junto a otro</b>:</p><p style='text-align:center'>דְּבַר יְהוָה «la palabra <b>de</b> Yahveh»</p><p>El primer sustantivo se apoya en el segundo y forma con él una sola unidad.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Absoluto y constructo",
+   "html": "<p>Cada sustantivo tiene dos estados:</p><ul><li><b>Absoluto</b>: la forma normal, la del diccionario. דָּבָר <i>dābār</i>, «palabra».</li><li><b>Constructo</b>: la forma que toma cuando se apoya en el siguiente. דְּבַר <i>dᵉbar</i>, «palabra <b>de</b>…».</li></ul><p>En la cadena, el <b>último</b> sustantivo está en absoluto y todos los anteriores, en constructo.</p><div class='nota'>Fíjate: en español la marca («de») va entre las dos palabras. En hebreo, lo que cambia es la <b>primera</b>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En דְּבַר יְהוָה, ¿qué palabra está en estado constructo?",
+   "opciones": [
+    "דְּבַר",
+    "יְהוָה",
+    "Las dos"
+   ],
+   "correcta": 0,
+   "explica": "La primera se apoya en la segunda: «palabra de». La última de la cadena está en absoluto."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Por qué cambia",
+   "titulo": "La palabra se acorta",
+   "html": "<p>El acento de la cadena recae en la última palabra. La primera se pronuncia deprisa, casi como un prefijo, y por eso <b>sus vocales se acortan</b>: <i>dābār</i> → <i>dᵉbar</i>.</p><p>No necesitas saber producir estas formas, pero sí reconocer tres señales.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las tres señales",
+   "titulo": "Cómo reconocer un constructo",
+   "columnas": [
+    "Señal",
+    "Absoluto",
+    "Constructo"
+   ],
+   "filas": [
+    [
+     "Vocales más breves",
+     "דָּבָר",
+     "דְּבַר"
+    ],
+    [
+     "Femenino: ־ָה pasa a ־ַת",
+     "תּוֹרָה",
+     "תּוֹרַת"
+    ],
+    [
+     "Plural: ־ִים pasa a ־ֵי",
+     "דְּבָרִים",
+     "דִּבְרֵי"
+    ],
+    [
+     "Sin cambio visible",
+     "מֶלֶךְ",
+     "מֶלֶךְ"
+    ]
+   ],
+   "despues": "El plural en ־וֹת conserva su terminación. Cuando la forma no cambia, como en מֶלֶךְ, lo que te avisa es el sustantivo que sigue."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "hijos de…",
+    "hijos",
+    "hijo de…",
+    "mis hijos"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־ֵי (-ê) señala un plural en constructo: bānîm → bᵉnê.",
+   "mostrar": "בְּנֵי"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la forma constructa de תּוֹרָה?",
+   "opciones": [
+    "תּוֹרַת",
+    "תּוֹרוֹת",
+    "תּוֹרָה"
+   ],
+   "correcta": 0,
+   "explica": "En el constructo, el femenino en ־ָה recupera una ת: tôrâ → tôrat."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 19:7",
+   "he": "תּוֹרַת יְהוָה תְּמִימָה",
+   "tr": "tôrat YHWH tᵉmîmâ",
+   "es": "La ley de Jehová es perfecta",
+   "nota": "Dos lecciones en tres palabras: una <b>cadena constructa</b> (תּוֹרַת יְהוָה) y un <b>adjetivo predicativo</b> (תְּמִימָה, femenino como תּוֹרָה). En la Biblia hebrea es el versículo 8."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La regla del artículo",
+   "titulo": "Solo lo lleva la última palabra",
+   "html": "<p>Un sustantivo en constructo <b>nunca lleva artículo</b>. Es la última palabra la que decide si <b>toda la cadena</b> es definida:</p><ul><li>בֵּית מֶלֶךְ, «<b>una</b> casa de <b>un</b> rey»</li><li>בֵּית הַמֶּלֶךְ, «<b>la</b> casa d<b>el</b> rey»</li></ul><p>Si la última palabra es un nombre propio, la cadena también es definida: דְּבַר יְהוָה es «<b>la</b> palabra de Yahveh».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se dice «la casa del rey»?",
+   "opciones": [
+    "בֵּית הַמֶּלֶךְ",
+    "הַבַּיִת הַמֶּלֶךְ",
+    "הַבֵּית מֶלֶךְ",
+    "בֵּית מֶלֶךְ"
+   ],
+   "correcta": 0,
+   "explica": "El artículo va solo en la última palabra y hace definida a toda la cadena."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "c-debar",
+    "c-dibre",
+    "c-bet",
+    "c-ben",
+    "c-bene",
+    "c-elohe",
+    "c-torat",
+    "c-malke",
+    "c-eshet",
+    "c-anshe"
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma absoluta con su constructo.",
+   "pares": [
+    [
+     "דָּבָר",
+     "דְּבַר"
+    ],
+    [
+     "בַּיִת",
+     "בֵּית"
+    ],
+    [
+     "תּוֹרָה",
+     "תּוֹרַת"
+    ],
+    [
+     "אֱלֹהִים",
+     "אֱלֹהֵי"
+    ],
+    [
+     "אִשָּׁה",
+     "אֵשֶׁת"
+    ],
+    [
+     "בָּנִים",
+     "בְּנֵי"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 1:1",
+   "he": "מִשְׁלֵי שְׁלֹמֹה בֶן־דָּוִד מֶלֶךְ יִשְׂרָאֵל",
+   "tr": "mišlê šᵉlōmōh ben dāwid melek yiśrāʾēl",
+   "es": "Los proverbios de Salomón, hijo de David, rey de Israel",
+   "palabras": [
+    [
+     "מִשְׁלֵי שְׁלֹמֹה",
+     "mišlê šᵉlōmōh",
+     "proverbios de Salomón"
+    ],
+    [
+     "בֶן־דָּוִד",
+     "ben dāwid",
+     "hijo de David"
+    ],
+    [
+     "מֶלֶךְ יִשְׂרָאֵל",
+     "melek yiśrāʾēl",
+     "rey de Israel"
+    ]
+   ],
+   "titulo": "Tres cadenas en un versículo"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuántas cadenas constructas hay en Proverbios 1:1?",
+   "opciones": [
+    "Tres",
+    "Una",
+    "Dos"
+   ],
+   "correcta": 0,
+   "explica": "Proverbios-de Salomón, hijo-de David, rey-de Israel."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La última letra de la etiqueta",
+   "html": "<p>Ya puedes leer completa la etiqueta de un sustantivo. La última letra es el estado: <b>a</b> = absoluto, <b>c</b> = constructo.</p><ul><li>דָּבָר es HNcms<b>a</b>.</li><li>דְּבַר es HNcms<b>c</b>.</li></ul><div class='puente'>Los análisis dicen «en estado constructo», «en relación constructa» o «cadena constructa». El primer sustantivo se llama a veces <i>nomen regens</i> (el que rige) y el último, <i>nomen rectum</i> (el regido).</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "El estado constructo está en cada página de la Biblia. Cuando dos sustantivos vayan seguidos, prueba a poner «de» entre ellos."
+}

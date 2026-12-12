@@ -1,0 +1,238 @@
+{
+ "id": "l21",
+ "titulo": "Usos del genitivo y el lamed auctoris",
+ "tarjetas": [
+  {
+   "id": "yira",
+   "frente": "יִרְאָה",
+   "atras": "temor, reverencia",
+   "tr": "yirʾâ",
+   "nota": "Constructo: יִרְאַת."
+  },
+  {
+   "id": "daat",
+   "frente": "דַּעַת",
+   "atras": "conocimiento",
+   "tr": "daʿat"
+  },
+  {
+   "id": "jokma",
+   "frente": "חָכְמָה",
+   "atras": "sabiduría",
+   "tr": "ḥokmâ",
+   "nota": "El primer signo es qamets jatuf: se lee o."
+  },
+  {
+   "id": "qodesh",
+   "frente": "קֹדֶשׁ",
+   "atras": "santidad, cosa santa",
+   "tr": "qōdeš"
+  },
+  {
+   "id": "tsedeq",
+   "frente": "צֶדֶק",
+   "atras": "justicia, rectitud",
+   "tr": "ṣedeq"
+  },
+  {
+   "id": "mashal",
+   "frente": "מָשָׁל",
+   "atras": "proverbio, dicho",
+   "tr": "māšāl",
+   "nota": "El título hebreo de Proverbios es מִשְׁלֵי."
+  },
+  {
+   "id": "adama",
+   "frente": "אֲדָמָה",
+   "atras": "suelo, tierra",
+   "tr": "ʾădāmâ",
+   "nota": "Constructo: אַדְמַת."
+  },
+  {
+   "id": "tsiyon",
+   "frente": "צִיּוֹן",
+   "atras": "Sion",
+   "tr": "ṣiyyôn"
+  },
+  {
+   "id": "ledawid",
+   "frente": "לְדָוִד",
+   "atras": "de David; para David",
+   "tr": "lᵉdāwid",
+   "nota": "En los títulos de los salmos."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un «de» con muchos sentidos",
+   "html": "<p>La relación entre los dos sustantivos de una cadena se llama <b>genitivo</b>. Igual que «de» en español, puede significar cosas distintas:</p><ul><li>«la casa <b>de</b> David»: posesión</li><li>«un anillo <b>de</b> oro»: material</li><li>«el amor <b>de</b> Dios»: ¿el que él tiene o el que le tenemos?</li></ul><p>El hebreo no marca la diferencia. Por eso los comentaristas discuten qué clase de genitivo es.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Referencia",
+   "titulo": "Los genitivos más útiles",
+   "columnas": [
+    "Nombre",
+    "Qué expresa",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Posesivo",
+     "A quién pertenece",
+     "בֵּית הַמֶּלֶךְ la casa del rey"
+    ],
+    [
+     "Subjetivo",
+     "El segundo hace la acción",
+     "דְּבַר יְהוָה la palabra que Yahveh habla"
+    ],
+    [
+     "Objetivo",
+     "El segundo recibe la acción",
+     "יִרְאַת יְהוָה el temor hacia Yahveh"
+    ],
+    [
+     "Atributivo",
+     "El segundo describe, como un adjetivo",
+     "אַדְמַת קֹדֶשׁ tierra santa"
+    ],
+    [
+     "Superlativo",
+     "El más destacado de su clase",
+     "שִׁיר הַשִּׁירִים el mejor de los cantos"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 1:7",
+   "he": "יִרְאַת יְהוָה רֵאשִׁית דָּעַת",
+   "tr": "yirʾat YHWH rēʾšît dāʿat",
+   "es": "El principio de la sabiduría es el temor de Jehová",
+   "nota": "Dos cadenas unidas por un «es» que no está escrito. En la primera, Yahveh no teme: <b>es temido</b>. Es un genitivo <b>objetivo</b>. El último sustantivo, דַּעַת, significa más exactamente «conocimiento»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En יִרְאַת יְהוָה, «el temor de Yahveh», ¿qué clase de genitivo es?",
+   "opciones": [
+    "Objetivo: Yahveh recibe el temor",
+    "Subjetivo: Yahveh siente temor",
+    "De material"
+   ],
+   "correcta": 0,
+   "explica": "El segundo sustantivo recibe la acción expresada por el primero."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Muy frecuente",
+   "titulo": "El genitivo atributivo",
+   "html": "<p>El hebreo tiene relativamente pocos adjetivos y a menudo usa un <b>sustantivo</b> en su lugar. En vez de «tierra <b>santa</b>», dice «tierra <b>de santidad</b>».</p><p>Si lleva un posesivo, este se pega al último sustantivo, pero <b>afecta a toda la expresión</b>:</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 3:5",
+   "he": "אַדְמַת־קֹדֶשׁ הוּא",
+   "tr": "ʾadmat qōdeš hûʾ",
+   "es": "tierra santa es",
+   "nota": "Literalmente, «suelo de santidad (es) él». Las traducciones lo expresan con un adjetivo: «tierra <b>santa</b>»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 2:6",
+   "he": "עַל־צִיּוֹן הַר־קָדְשִׁי",
+   "tr": "ʿal ṣiyyôn har qodšî",
+   "es": "sobre Sion, mi santo monte",
+   "nota": "Literalmente, «el monte de <b>mi</b> santidad». Pero «mi» acompaña a toda la expresión: «<b>mi</b> monte santo»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce mejor הַר־קָדְשִׁי?",
+   "opciones": [
+    "mi monte santo",
+    "el monte de mi santuario personal",
+    "el santo de mi monte"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo va en la última palabra, pero afecta a toda la cadena."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El mejor de todos",
+   "titulo": "El genitivo superlativo",
+   "html": "<p>Cuando un sustantivo se une a <b>su propio plural</b>, expresa el grado máximo: «rey de reyes», «santo de los santos» (el lugar santísimo).</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Cantares 1:1",
+   "he": "שִׁיר הַשִּׁירִים אֲשֶׁר לִשְׁלֹמֹה",
+   "tr": "šîr haššîrîm ʾăšer lišlōmōh",
+   "es": "Cantar de los cantares, el cual es de Salomón",
+   "nota": "«El canto de los cantos» es el canto por excelencia. Y al final aparece otra manera de decir «de»: la preposición לְ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "לְ también puede significar «de»",
+   "html": "<p>La cadena constructa tiene un límite: si el último sustantivo es definido, toda la cadena lo es. Para decir «<b>un</b> salmo de David» se usa la preposición <b>לְ</b>:</p><p style='text-align:center'>מִזְמוֹר לְדָוִד «un salmo <b>de</b> David»</p><p>Así empiezan muchos salmos. Cuando se entiende que לְ señala al <b>autor</b>, se llama <b><i>lamed auctoris</i></b>, «lamed de autor» en latín.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con cuidado",
+   "titulo": "¿De David, para David o sobre David?",
+   "html": "<p>לְ tiene varios sentidos, y por eso se discute qué indican los títulos:</p><ul><li><b>Autor</b>: escrito <b>por</b> David. Es la lectura tradicional.</li><li><b>Dedicatoria o colección</b>: <b>para</b> David, o perteneciente a la colección davídica.</li><li><b>Tema</b>: <b>acerca de</b> David.</li></ul><p>A favor del autor está que varios títulos añaden un momento de su vida. El Salmo 3 continúa: «cuando huía de delante de Absalón, su hijo». Pero la preposición por sí sola no lo demuestra: hay que argumentarlo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica el término lamed auctoris?",
+   "opciones": [
+    "Una לְ que señala al autor",
+    "Una לְ que significa «hacia»",
+    "La letra inicial de un salmo acróstico"
+   ],
+   "correcta": 0,
+   "explica": "Es la lectura de לְדָוִד como «de David», compuesto por él."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "yira",
+    "daat",
+    "jokma",
+    "qodesh",
+    "tsedeq",
+    "mashal",
+    "adama",
+    "tsiyon",
+    "ledawid"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Tu temor» en el Salmo 119:38",
+   "html": "<p>El versículo termina con לְיִרְאָתֶךָ, literalmente «para <b>tu temor</b>». ¿Teme Dios? No: es el mismo genitivo objetivo de Proverbios 1:7, pero con un sufijo en lugar de un sustantivo. «Tu temor» es «el temor <b>hacia ti</b>».</p><div class='puente'>Cuando un análisis discuta si algo es «genitivo subjetivo u objetivo», la pregunta es sencilla: el segundo elemento, ¿<b>hace</b> la acción o la <b>recibe</b>? También se usa en griego: «el amor de Cristo» (2 Corintios 5:14) tiene el mismo debate.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 119:38, «tu temor» significa…",
+   "opciones": [
+    "el temor que se tiene a Dios",
+    "el temor que Dios siente",
+    "el temor que siente el salmista por su enemigo"
+   ],
+   "correcta": 0,
+   "explica": "Es un uso objetivo del sufijo: Dios es a quien se teme."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Ante un «de» importante, pregúntate siempre qué clase de «de» es. Muchas diferencias entre comentaristas nacen ahí."
+}

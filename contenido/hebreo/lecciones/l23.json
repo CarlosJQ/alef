@@ -1,0 +1,292 @@
+{
+ "id": "l23",
+ "titulo": "Sufijos en sustantivos plurales",
+ "tarjetas": [
+  {
+   "id": "elohay",
+   "frente": "אֱלֹהַי",
+   "atras": "mi Dios",
+   "tr": "ʾĕlōhay",
+   "nota": "Sobre un plural: ־ַי «mis»."
+  },
+  {
+   "id": "eloheka",
+   "frente": "אֱלֹהֶיךָ",
+   "atras": "tu Dios",
+   "tr": "ʾĕlōheykā",
+   "nota": "Muy frecuente en Deuteronomio."
+  },
+  {
+   "id": "elohenu",
+   "frente": "אֱלֹהֵינוּ",
+   "atras": "nuestro Dios",
+   "tr": "ʾĕlōhênû"
+  },
+  {
+   "id": "debareka",
+   "frente": "דְּבָרֶיךָ",
+   "atras": "tus palabras",
+   "tr": "dᵉbāreykā",
+   "nota": "La י indica que son varias."
+  },
+  {
+   "id": "debaraw",
+   "frente": "דְּבָרָיו",
+   "atras": "sus palabras (de él)",
+   "tr": "dᵉbārāyw",
+   "nota": "La י no se pronuncia: -āw."
+  },
+  {
+   "id": "panim",
+   "frente": "פָּנִים",
+   "atras": "rostro, cara",
+   "tr": "pānîm",
+   "nota": "Siempre plural en la forma."
+  },
+  {
+   "id": "paneka",
+   "frente": "פָּנֶיךָ",
+   "atras": "tu rostro",
+   "tr": "pāneykā",
+   "nota": "פָּנִים + «tu»."
+  },
+  {
+   "id": "enay",
+   "frente": "עֵינַי",
+   "atras": "mis ojos",
+   "tr": "ʿênay"
+  },
+  {
+   "id": "abotenu",
+   "frente": "אֲבוֹתֵינוּ",
+   "atras": "nuestros padres",
+   "tr": "ʾăbôtênû"
+  },
+  {
+   "id": "edotaw",
+   "frente": "עֵדֹתָיו",
+   "atras": "sus testimonios",
+   "tr": "ʿēdōtāyw",
+   "nota": "Plural con escritura defectiva (Salmo 119:2)."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Una י que lo cambia todo",
+   "html": "<p>¿Cómo distingue el hebreo «tu palabra» de «tus palabra<b>s</b>»? Con una <b>י</b> delante del sufijo:</p><ul><li>דְּבָרְךָ <i>dᵉbārᵉkā</i>, «tu palabra»</li><li>דְּבָרֶיךָ <i>dᵉbāreykā</i>, «tus palabra<b>s</b>»</li></ul><p>Esa י viene del constructo plural en ־ֵי que viste en la lección 20. La regla práctica es: <b>si hay una י antes del sufijo, casi siempre el sustantivo es plural</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Comparar",
+   "titulo": "Una palabra, varias palabras",
+   "columnas": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "mi(s)",
+     "דְּבָרִי",
+     "דְּבָרַי"
+    ],
+    [
+     "tu(s)",
+     "דְּבָרְךָ",
+     "דְּבָרֶיךָ"
+    ],
+    [
+     "su(s) (de él)",
+     "דְּבָרוֹ",
+     "דְּבָרָיו"
+    ],
+    [
+     "nuestro(s)",
+     "דְּבָרֵנוּ",
+     "דְּבָרֵינוּ"
+    ],
+    [
+     "su(s) (de ellos)",
+     "דְּבָרָם",
+     "דִּבְרֵיהֶם"
+    ]
+   ],
+   "despues": "En «mi», las consonantes son iguales y solo cambia la vocal: ־ִי (-î) es «mi» y ־ַי (-ay) es «mis»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "tus palabras",
+    "tu palabra",
+    "sus palabras",
+    "mis palabras"
+   ],
+   "correcta": 0,
+   "explica": "La י delante de ־ךָ indica el plural: dᵉbāreykā.",
+   "mostrar": "דְּבָרֶיךָ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «sus palabras» (de él)?",
+   "opciones": [
+    "דְּבָרָיו",
+    "דְּבָרוֹ",
+    "דְּבָרַי",
+    "דְּבָרָם"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo ־ָיו va sobre un plural. La י se escribe, pero no se pronuncia."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "Dos trampas frecuentes",
+   "html": "<p><b>1. La pausa.</b> En Salmo 119:105 leíste דְבָרֶךָ <i>dᵉbārekā</i>. Suena parecido al plural, pero <b>no tiene י</b>: es el singular «tu palabra» en forma pausal. La י es la que decide.</p><p><b>2. Formas plurales con sentido singular.</b> אֱלֹהִים y פָּנִים («rostro») son plurales en la forma, así que llevan los sufijos del plural. אֱלֹהֶיךָ es «tu <b>Dios</b>» y פָּנֶיךָ es «tu <b>rostro</b>».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En דְבָרֶךָ (Sal 119:105), ¿por qué sabemos que es «tu palabra» y no «tus palabras»?",
+   "opciones": [
+    "Porque no hay י antes del sufijo",
+    "Porque lleva artículo",
+    "Porque termina en ־ךָ"
+   ],
+   "correcta": 0,
+   "explica": "La vocal e se debe a la pausa. El plural se escribiría con י: דְּבָרֶיךָ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "elohay",
+    "eloheka",
+    "elohenu",
+    "debareka",
+    "debaraw",
+    "panim",
+    "paneka",
+    "enay",
+    "abotenu",
+    "edotaw"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:18",
+   "he": "גַּל־עֵינַי וְאַבִּיטָה נִפְלָאוֹת מִתּוֹרָתֶךָ",
+   "tr": "gal ʿênay wᵉʾabbîṭâ niplāʾôt mittôrātekā",
+   "es": "Abre mis ojos, y miraré las maravillas de tu ley",
+   "nota": "עֵינַי, «mis ojos», con sufijo sobre plural (en este caso, dual). מִתּוֹרָתֶךָ = de + ley + tu: ahí están la נ asimilada de מִן, la ת del femenino y la forma pausal. Una oración excelente antes de estudiar."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 27:8",
+   "he": "לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי אֶת־פָּנֶיךָ יְהוָה אֲבַקֵּשׁ",
+   "tr": "lᵉkā ʾāmar libbî baqqᵉšû pānāy ʾet pāneykā YHWH ʾăbaqqēš",
+   "es": "Mi corazón ha dicho de ti: Buscad mi rostro. Tu rostro buscaré, oh Jehová",
+   "palabras": [
+    [
+     "לְךָ",
+     "lᵉkā",
+     "a ti, de ti"
+    ],
+    [
+     "אָמַר לִבִּי",
+     "ʾāmar libbî",
+     "ha dicho mi corazón"
+    ],
+    [
+     "בַּקְּשׁוּ",
+     "baqqᵉšû",
+     "buscad (a varios)"
+    ],
+    [
+     "פָנָי",
+     "pānāy",
+     "mi rostro, en forma pausal"
+    ],
+    [
+     "אֶת־פָּנֶיךָ",
+     "ʾet pāneykā",
+     "tu rostro: objeto directo"
+    ],
+    [
+     "אֲבַקֵּשׁ",
+     "ʾăbaqqēš",
+     "buscaré"
+    ]
+   ],
+   "titulo": "Mi rostro, tu rostro",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Los sufijos cuentan la historia",
+   "html": "<p>Sigue los posesivos del Salmo 27:8. «<b>Mi</b> corazón» es el de David. Pero en «buscad <b>mi</b> rostro», el «mi» ya no es David: <b>es Dios quien habla</b>. Y David responde: «<b>tu</b> rostro buscaré».</p><p>El hebreo no tiene comillas, así que el cambio de voz se descubre por los sufijos y por el verbo en plural. La petición y la respuesta usan la misma palabra, פָּנִים; solo cambia el sufijo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «buscad mi rostro» (Sal 27:8), ¿de quién es el «mi»?",
+   "opciones": [
+    "De Dios",
+    "De David",
+    "Del enemigo"
+   ],
+   "correcta": 0,
+   "explica": "Es una invitación de Dios que el corazón de David repite y a la que responde: «tu rostro buscaré»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:2",
+   "he": "אַשְׁרֵי נֹצְרֵי עֵדֹתָיו בְּכָל־לֵב יִדְרְשׁוּהוּ",
+   "tr": "ʾašrê nōṣᵉrê ʿēdōtāyw bᵉkol lēb yidrᵉšûhû",
+   "es": "Bienaventurados los que guardan sus testimonios, y con todo el corazón le buscan",
+   "palabras": [
+    [
+     "אַשְׁרֵי",
+     "ʾašrê",
+     "dichosos"
+    ],
+    [
+     "נֹצְרֵי",
+     "nōṣᵉrê",
+     "los que guardan: plural en constructo (־ֵי)"
+    ],
+    [
+     "עֵדֹתָיו",
+     "ʿēdōtāyw",
+     "sus testimonios: plural + «su»"
+    ],
+    [
+     "בְּכָל־לֵב",
+     "bᵉkol lēb",
+     "con todo corazón"
+    ],
+    [
+     "יִדְרְשׁוּהוּ",
+     "yidrᵉšûhû",
+     "le buscan: verbo + ־הוּ «le»"
+    ]
+   ],
+   "titulo": "Dos finales parecidos: ־ֵי y ־ָיו",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Detalle",
+   "titulo": "«Plural defectivo»",
+   "html": "<p>En עֵדֹתָיו, la terminación <i>-ōt</i> está escrita <b>sin ו</b>: עֵדֹת en lugar de עֵדוֹת. Es la escritura <b>defectiva</b> de la lección 6.</p><div class='puente'>Cuando un análisis hable de un «plural defectivo» o de «escritura defectiva», no falta nada en el texto: es solo una ortografía más corta de la misma palabra.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Busca siempre la י antes del sufijo. Una letra tan pequeña distingue «tu palabra» de «tus palabras»."
+}

@@ -1,0 +1,319 @@
+{
+ "id": "l24",
+ "titulo": "Sufijos en preposiciones · Salmo 119:38",
+ "tarjetas": [
+  {
+   "id": "li",
+   "frente": "לִי",
+   "atras": "a mí, para mí",
+   "tr": "lî",
+   "nota": "También expresa posesión: «es mío»."
+  },
+  {
+   "id": "leka",
+   "frente": "לְךָ",
+   "atras": "a ti, para ti (hombre)",
+   "tr": "lᵉkā",
+   "nota": "En pausa: לָךְ lāk."
+  },
+  {
+   "id": "lo-suf",
+   "frente": "לוֹ",
+   "atras": "a él, para él",
+   "tr": "lô",
+   "nota": "Suena igual que לֹא, «no»."
+  },
+  {
+   "id": "lanu",
+   "frente": "לָנוּ",
+   "atras": "a nosotros",
+   "tr": "lānû"
+  },
+  {
+   "id": "bo",
+   "frente": "בּוֹ",
+   "atras": "en él",
+   "tr": "bô"
+  },
+  {
+   "id": "immi",
+   "frente": "עִמִּי",
+   "atras": "conmigo",
+   "tr": "ʿimmî",
+   "nota": "También עִמָּדִי ʿimmādî."
+  },
+  {
+   "id": "immanu",
+   "frente": "עִמָּנוּ",
+   "atras": "con nosotros",
+   "tr": "ʿimmānû",
+   "nota": "Está en «Emanuel»."
+  },
+  {
+   "id": "elaw",
+   "frente": "אֵלָיו",
+   "atras": "a él, hacia él",
+   "tr": "ʾēlāyw",
+   "nota": "אֶל toma los sufijos del plural."
+  },
+  {
+   "id": "alay",
+   "frente": "עָלַי",
+   "atras": "sobre mí",
+   "tr": "ʿālay",
+   "nota": "עַל toma los sufijos del plural."
+  },
+  {
+   "id": "mimmenni",
+   "frente": "מִמֶּנִּי",
+   "atras": "de mí",
+   "tr": "mimmennî",
+   "nota": "מִן se duplica ante algunos sufijos."
+  },
+  {
+   "id": "oti",
+   "frente": "אֹתִי",
+   "atras": "a mí (objeto directo), me",
+   "tr": "ʾōtî",
+   "nota": "De אֵת, marca del objeto."
+  },
+  {
+   "id": "itti",
+   "frente": "אִתִּי",
+   "atras": "conmigo",
+   "tr": "ʾittî",
+   "nota": "De אֵת, «con»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Conmigo, contigo, para él",
+   "html": "<p>Los mismos sufijos se unen a las <b>preposiciones</b>. El hebreo no dice «para mí» con dos palabras, sino con una: לִי.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "El modelo",
+   "titulo": "לְ y בְּ con sufijos",
+   "columnas": [
+    "Persona",
+    "לְ «a, para»",
+    "בְּ «en»"
+   ],
+   "filas": [
+    [
+     "a mí / en mí",
+     "לִי",
+     "בִּי"
+    ],
+    [
+     "a ti (hombre)",
+     "לְךָ",
+     "בְּךָ"
+    ],
+    [
+     "a ti (mujer)",
+     "לָךְ",
+     "בָּךְ"
+    ],
+    [
+     "a él",
+     "לוֹ",
+     "בּוֹ"
+    ],
+    [
+     "a ella",
+     "לָהּ",
+     "בָּהּ"
+    ],
+    [
+     "a nosotros",
+     "לָנוּ",
+     "בָּנוּ"
+    ],
+    [
+     "a vosotros",
+     "לָכֶם",
+     "בָּכֶם"
+    ],
+    [
+     "a ellos",
+     "לָהֶם",
+     "בָּהֶם / בָּם"
+    ]
+   ],
+   "despues": "לָךְ es «a ti» dicho a una mujer, pero también la forma pausal del masculino, como en Génesis 15:1: מָגֵן לָךְ, «escudo para ti»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "a nosotros",
+    "a él",
+    "a mí",
+    "a ellos"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo ־נוּ es «nosotros».",
+   "mostrar": "לָנוּ"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Cantares 6:3",
+   "he": "אֲנִי לְדוֹדִי וְדוֹדִי לִי",
+   "tr": "ʾănî lᵉdôdî wᵉdôdî lî",
+   "es": "Yo soy de mi amado, y mi amado es mío",
+   "nota": "Cuatro palabras, ningún verbo. לְ expresa pertenencia en los dos sentidos: «yo, <b>para mi amado</b>; y mi amado, <b>para mí</b>». Puedes leerlo entero.",
+   "titulo": "Pertenencia mutua"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro grupo",
+   "titulo": "Preposiciones con sufijos de plural",
+   "html": "<p>Algunas preposiciones toman los sufijos con <b>י</b> de la lección anterior, aunque no sean plurales: <b>אֶל</b> «hacia», <b>עַל</b> «sobre», אַחֲרֵי «después de», לִפְנֵי «delante de».</p><ul><li>אֵלַי «hacia mí» · אֵלֶיךָ «hacia ti» · אֵלָיו «hacia él»</li><li>עָלַי «sobre mí» · עָלֶיךָ «sobre ti» · עָלָיו «sobre él»</li></ul><p>Y <b>מִן</b> se duplica ante varios sufijos: מִמֶּנִּי «de mí», מִמְּךָ «de ti». מִמֶּנּוּ puede ser «de él» o «de nosotros»: decide el contexto.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa עָלָיו?",
+   "opciones": [
+    "sobre él",
+    "sobre mí",
+    "sobre ti",
+    "hacia él"
+   ],
+   "correcta": 0,
+   "explica": "ʿal + āyw, «él». «Hacia él» sería ʾēlāyw, con א."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Distinguir",
+   "titulo": "אֹתִי y אִתִּי",
+   "html": "<p>En la lección 13 viste dos אֵת distintas. Con sufijos se separan con claridad:</p><ul><li>Marca de <b>objeto directo</b> (H853): vocal <b>o</b>. אֹתִי <i>ʾōtî</i>, «a mí, me».</li><li>Preposición <b>«con»</b> (H854): vocal <b>i</b> y daguesh. אִתִּי <i>ʾittî</i>, «conmigo».</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «conmigo»?",
+   "opciones": [
+    "אִתִּי",
+    "אֹתִי",
+    "אֵלַי",
+    "מִמֶּנִּי"
+   ],
+   "correcta": 0,
+   "explica": "ʾittî, con i y daguesh. ʾōtî es «me», objeto directo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "li",
+    "leka",
+    "lo-suf",
+    "lanu",
+    "bo",
+    "immi",
+    "immanu",
+    "elaw",
+    "alay",
+    "mimmenni",
+    "oti",
+    "itti"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:4",
+   "he": "לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי",
+   "tr": "lōʾ ʾîrāʾ rāʿ kî ʾattâ ʿimmādî",
+   "es": "no temeré mal alguno, porque tú estarás conmigo",
+   "nota": "En los versículos 1 a 3, David habla <b>de</b> Dios: «él me guía». En el valle empieza a hablar <b>con</b> Dios: אַתָּה, «<b>tú</b>». Y la razón para no temer es una oración nominal de dos palabras: «tú (estás) conmigo»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 7:14",
+   "he": "וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל",
+   "tr": "wᵉqārāʾt šᵉmô ʿimmānû ʾēl",
+   "es": "y llamará su nombre Emanuel",
+   "nota": "El nombre es una oración completa: עִמָּנוּ «con nosotros» + אֵל «Dios». Mateo 1:23 lo cita y lo traduce: «Dios con nosotros»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dos piezas forman עִמָּנוּ?",
+   "opciones": [
+    "עִם «con» + ־נוּ «nosotros»",
+    "עַם «pueblo» + ־נוּ «nuestro»",
+    "עִם «con» + ־וֹ «él»"
+   ],
+   "correcta": 0,
+   "explica": "ʿim + ānû. «Nuestro pueblo» sería עַמֵּנוּ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "Salmo 119:38, de principio a fin",
+   "html": "<p>Cinco palabras. En la lección 5 leíste una; en la 12 encontraste las dos preposiciones; en la 18, el debate de אֲשֶׁר; en la 21, el sentido de «tu temor». Ahora puedes desmontarlo completo.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:38",
+   "he": "הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ אֲשֶׁר לְיִרְאָתֶךָ",
+   "tr": "hāqēm lᵉʿabdᵉkā ʾimrātekā ʾăšer lᵉyirʾātekā",
+   "es": "Confirma tu palabra a tu siervo, que te teme",
+   "palabras": [
+    [
+     "הָקֵם",
+     "hāqēm",
+     "haz firme, confirma (verbo; lección 43)"
+    ],
+    [
+     "לְעַבְדְּךָ",
+     "lᵉʿabdᵉkā",
+     "לְ «a» + עֶבֶד «siervo» + ־ךָ «tu»"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "אִמְרָה «palabra» (ה → ת) + ־ךָ «tu», en pausa"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que; no indica a quién se refiere"
+    ],
+    [
+     "לְיִרְאָתֶךָ",
+     "lᵉyirʾātekā",
+     "לְ «para» + יִרְאָה «temor» (ה → ת) + ־ךָ «tu», en pausa"
+    ]
+   ],
+   "titulo": "Las cinco palabras, pieza por pieza",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuántas veces aparece el sufijo «tu» (־ךָ) en Salmo 119:38?",
+   "opciones": [
+    "Tres",
+    "Una",
+    "Dos",
+    "Cinco"
+   ],
+   "correcta": 0,
+   "explica": "Tu siervo, tu palabra, tu temor: todo el ruego se apoya en la relación con Dios."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Tres veces «tuyo»",
+   "html": "<p><b>Tu</b> siervo, <b>tu</b> palabra, <b>tu</b> temor. El salmista no presenta nada propio: su identidad, la promesa en que confía y la reverencia que siente remiten a Dios.</p><p>Es una observación sencilla que se ve de inmediato en el hebreo, donde tres de las cinco palabras terminan con el mismo sonido, <b><i>-kā</i></b>.</p><div class='puente'>Su etiqueta completa ya no tiene secretos. לְעַבְדְּךָ es HR/Ncmsc/Sp2ms: preposición + sustantivo común masculino singular constructo + sufijo de 2ms.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 4! Puedes desmontar cualquier sustantivo: conjunción, preposición, artículo, estado y sufijo. En el Módulo 5 empieza el verbo."
+}

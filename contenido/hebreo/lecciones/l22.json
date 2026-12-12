@@ -1,0 +1,292 @@
+{
+ "id": "l22",
+ "titulo": "Sufijos en sustantivos singulares",
+ "tarjetas": [
+  {
+   "id": "libbi",
+   "frente": "לִבִּי",
+   "atras": "mi corazón",
+   "tr": "libbî",
+   "nota": "לֵב + ־ִי «mi»."
+  },
+  {
+   "id": "nafshi",
+   "frente": "נַפְשִׁי",
+   "atras": "mi alma, yo mismo",
+   "tr": "napšî",
+   "nota": "נֶפֶשׁ + ־ִי «mi»."
+  },
+  {
+   "id": "beni",
+   "frente": "בְּנִי",
+   "atras": "mi hijo",
+   "tr": "bᵉnî",
+   "nota": "בֵּן + ־ִי. Muy frecuente en Proverbios."
+  },
+  {
+   "id": "abdeka",
+   "frente": "עַבְדְּךָ",
+   "atras": "tu siervo",
+   "tr": "ʿabdᵉkā",
+   "nota": "עֶבֶד + ־ְךָ «tu»."
+  },
+  {
+   "id": "shimka",
+   "frente": "שִׁמְךָ",
+   "atras": "tu nombre",
+   "tr": "šimkā",
+   "nota": "שֵׁם + ־ְךָ «tu»."
+  },
+  {
+   "id": "toratka",
+   "frente": "תּוֹרָתְךָ",
+   "atras": "tu ley",
+   "tr": "tôrātᵉkā",
+   "nota": "תּוֹרָה + ־ְךָ: la ה se convierte en ת."
+  },
+  {
+   "id": "shemo",
+   "frente": "שְׁמוֹ",
+   "atras": "su nombre (de él)",
+   "tr": "šᵉmô",
+   "nota": "שֵׁם + ־וֹ «su»."
+  },
+  {
+   "id": "yado",
+   "frente": "יָדוֹ",
+   "atras": "su mano (de él)",
+   "tr": "yādô",
+   "nota": "יָד + ־וֹ «su»."
+  },
+  {
+   "id": "abiw",
+   "frente": "אָבִיו",
+   "atras": "su padre (de él)",
+   "tr": "ʾābîw",
+   "nota": "אָב añade una î ante los sufijos."
+  },
+  {
+   "id": "libbam",
+   "frente": "לִבָּם",
+   "atras": "su corazón (de ellos)",
+   "tr": "libbām",
+   "nota": "לֵב + ־ָם «su»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Los posesivos van al final",
+   "html": "<p>El español dice «<b>mi</b> corazón». El hebreo pega el posesivo al <b>final</b> de la palabra:</p><p style='text-align:center'>לֵב «corazón» + ־ִי «mi» → לִבִּי «mi corazón»</p><p>Se llaman <b>sufijos pronominales</b>: son los pronombres de la lección 17 en forma abreviada. Un sustantivo con sufijo está, en el fondo, en constructo («corazón-de mí») y es siempre <b>definido</b>. Por eso nunca lleva artículo.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para memorizar",
+   "titulo": "Los sufijos del singular",
+   "columnas": [
+    "Persona",
+    "Sufijo",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "mi",
+     "־ִי",
+     "שְׁמִי mi nombre"
+    ],
+    [
+     "tu (hombre)",
+     "־ְךָ",
+     "שִׁמְךָ tu nombre"
+    ],
+    [
+     "tu (mujer)",
+     "־ֵךְ",
+     "שְׁמֵךְ tu nombre"
+    ],
+    [
+     "su (de él)",
+     "־וֹ",
+     "שְׁמוֹ su nombre"
+    ],
+    [
+     "su (de ella)",
+     "־ָהּ",
+     "שְׁמָהּ su nombre"
+    ],
+    [
+     "nuestro",
+     "־ֵנוּ",
+     "מַלְכֵּנוּ nuestro rey"
+    ],
+    [
+     "vuestro",
+     "־ְכֶם",
+     "שִׁמְכֶם vuestro nombre"
+    ],
+    [
+     "su (de ellos)",
+     "־ָם",
+     "שְׁמָם su nombre"
+    ]
+   ],
+   "despues": "Busca los parecidos con los pronombres: la ־ִי de אֲנִי, la ־נוּ de אֲנַחְנוּ y la ־ם de הֵם. El mappiq de ־ָהּ es lo que distingue «su (de ella)» de una simple terminación femenina."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "su nombre (de él)",
+    "mi nombre",
+    "tu nombre",
+    "nombres"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo ־וֹ (-ô) es «su (de él)».",
+   "mostrar": "שְׁמוֹ"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «mi alma»?",
+   "opciones": [
+    "נַפְשִׁי",
+    "נַפְשׁוֹ",
+    "נַפְשְׁךָ",
+    "נֶפֶשׁ"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo ־ִי (-î) es «mi»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que cambia",
+   "titulo": "La palabra se acomoda al sufijo",
+   "html": "<p>Al recibir el sufijo, el acento se mueve y la palabra cambia un poco. Dos casos muy frecuentes:</p><ul><li><b>Segolados</b>: recuperan una vocal antigua. נֶפֶשׁ → נַפְשִׁי; עֶבֶד → עַבְדִּי; מֶלֶךְ → מַלְכִּי.</li><li><b>Femeninos en ־ָה</b>: la ה se convierte en <b>ת</b>, como en el constructo. תּוֹרָה → תּוֹרָתְךָ.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿A qué palabra del léxico corresponde מַלְכִּי?",
+   "opciones": [
+    "מֶלֶךְ",
+    "מַלְכָּה",
+    "מְלָכִים"
+   ],
+   "correcta": 0,
+   "explica": "Es un segolado: melek → malkî, «mi rey»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica la ת de תּוֹרָתְךָ?",
+   "opciones": [
+    "Es la marca del femenino, que reaparece ante el sufijo",
+    "Es una raíz distinta",
+    "Es un plural"
+   ],
+   "correcta": 0,
+   "explica": "tôrâ → tôrātᵉkā: la ה final se convierte en ת."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 103:1",
+   "he": "בָּרֲכִי נַפְשִׁי אֶת־יְהוָה",
+   "tr": "bārăkî napšî ʾet YHWH",
+   "es": "Bendice, alma mía, a Jehová",
+   "nota": "נַפְשִׁי es «mi alma»: David se habla a sí mismo. Fíjate también en אֶת־, la marca del objeto directo, delante del nombre de Dios."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "libbi",
+    "nafshi",
+    "beni",
+    "abdeka",
+    "shimka",
+    "toratka",
+    "shemo",
+    "yado",
+    "abiw",
+    "libbam"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:2",
+   "he": "כִּי אִם בְּתוֹרַת יְהוָה חֶפְצוֹ וּבְתוֹרָתוֹ יֶהְגֶּה",
+   "tr": "kî ʾim bᵉtôrat YHWH ḥepṣô ûbᵉtôrātô yehgeh",
+   "es": "sino que en la ley de Jehová está su delicia, y en su ley medita",
+   "palabras": [
+    [
+     "כִּי אִם",
+     "kî ʾim",
+     "sino que"
+    ],
+    [
+     "בְּתוֹרַת יְהוָה",
+     "bᵉtôrat YHWH",
+     "en la ley de Yahveh: cadena constructa"
+    ],
+    [
+     "חֶפְצוֹ",
+     "ḥepṣô",
+     "su delicia: חֵפֶץ + ־וֹ"
+    ],
+    [
+     "וּבְתוֹרָתוֹ",
+     "ûbᵉtôrātô",
+     "y en su ley: וּ + בְּ + תּוֹרָה + ־וֹ"
+    ],
+    [
+     "יֶהְגֶּה",
+     "yehgeh",
+     "medita, murmura"
+    ]
+   ],
+   "titulo": "El Salmo 1 continúa"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuántas piezas tiene וּבְתוֹרָתוֹ?",
+   "opciones": [
+    "Cuatro: y + en + ley + su",
+    "Dos: en + ley",
+    "Tres: y + ley + su"
+   ],
+   "correcta": 0,
+   "explica": "û (y) + bᵉ (en) + tôrāt (ley) + ô (su)."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:11",
+   "he": "בְּלִבִּי צָפַנְתִּי אִמְרָתֶךָ",
+   "tr": "bᵉlibbî ṣāpantî ʾimrātekā",
+   "es": "En mi corazón he guardado tus dichos",
+   "nota": "בְּלִבִּי = en + corazón + mi. אִמְרָתֶךָ es singular, «tu dicho»: אִמְרָה con ה convertida en ת. Está en pausa, y por eso se lee <i>-ekā</i> y no <i>-ᵉkā</i>."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cómo lo escriben los análisis",
+   "html": "<p>Los sufijos se describen con las abreviaturas de la lección 17: «con sufijo de segunda persona masculina singular» es <b>2ms</b>.</p><div class='puente'>En el TAHOT van después de una barra y con <b>Sp</b>. עַבְדְּךָ es HNcmsc/<b>Sp2ms</b>: sustantivo masculino singular, en constructo, con sufijo de 2ms: «tu siervo».</div><p>Un buen análisis también pregunta por el <b>antecedente</b> del sufijo: ¿quién es ese «su»? En Salmo 1:2, el «su» de «su delicia» es el hombre dichoso, y el de «su ley» suele entenderse de Yahveh.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa Sp1bs en HNcmsc/Sp1bs (לִבִּי)?",
+   "opciones": [
+    "Sufijo de primera persona singular: «mi»",
+    "Sufijo de segunda persona: «tu»",
+    "Sustantivo en plural"
+   ],
+   "correcta": 0,
+   "explica": "Sp = sufijo pronominal; 1 = primera persona; b = ambos géneros; s = singular."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Una palabra hebrea puede contener una frase entera. Aprende a desmontarla pieza por pieza, empezando por los extremos."
+}

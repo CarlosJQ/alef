@@ -1,0 +1,259 @@
+{
+ "id": "l40",
+ "titulo": "Nifal",
+ "tarjetas": [
+  {
+   "id": "n-nira",
+   "frente": "נִרְאָה",
+   "atras": "se apareció, fue visto",
+   "tr": "nirʾâ",
+   "nota": "Nifal de ראה, «ver»."
+  },
+  {
+   "id": "n-wayyera",
+   "frente": "וַיֵּרָא",
+   "atras": "y se apareció",
+   "tr": "wayyērāʾ",
+   "nota": "Wayyiqtol nifal. Compara וַיַּרְא, «y vio» (qal)."
+  },
+  {
+   "id": "n-nimtsa",
+   "frente": "נִמְצָא",
+   "atras": "fue hallado, se encontró",
+   "tr": "nimṣāʾ",
+   "nota": "Nifal de מצא, «hallar»."
+  },
+  {
+   "id": "n-niqra",
+   "frente": "נִקְרָא",
+   "atras": "fue llamado",
+   "tr": "niqrāʾ",
+   "nota": "Nifal de קרא, «llamar»."
+  },
+  {
+   "id": "n-nitan",
+   "frente": "נִתַּן",
+   "atras": "fue dado",
+   "tr": "nittan",
+   "nota": "Nifal de נתן (Isaías 9:6)."
+  },
+  {
+   "id": "n-hishamer",
+   "frente": "הִשָּׁמֵר",
+   "atras": "guárdate, ten cuidado",
+   "tr": "hiššāmēr",
+   "nota": "Imperativo nifal de שׁמר."
+  },
+  {
+   "id": "n-niljam",
+   "frente": "נִלְחַם",
+   "atras": "peleó, luchó",
+   "tr": "nilḥam",
+   "nota": "Nifal con sentido activo."
+  },
+  {
+   "id": "n-nirpa",
+   "frente": "נִרְפָּא",
+   "atras": "fue sanado",
+   "tr": "nirpāʾ",
+   "nota": "Nifal de רפא (Isaías 53:5)."
+  },
+  {
+   "id": "mishpaja",
+   "frente": "מִשְׁפָּחָה",
+   "atras": "familia, clan",
+   "tr": "mišpāḥâ"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La acción recae sobre el sujeto",
+   "html": "<p>El <b>nifal</b> expresa sobre todo dos ideas:</p><ul><li><b>Pasivo</b>: el sujeto recibe la acción. שָׁבַר «rompió» → נִשְׁבַּר «<b>fue roto</b>».</li><li><b>Reflexivo</b>: el sujeto la hace sobre sí. שָׁמַר «guardó» → הִשָּׁמֵר «<b>guárdate</b>».</li></ul><p>El español a menudo cubre las dos con «se»: «se rompió», «se cuidó».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las señales",
+   "titulo": "El nifal en sus formas",
+   "columnas": [
+    "Forma",
+    "Señal",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "נִ־ delante",
+     "נִשְׁבַּר fue roto"
+    ],
+    [
+     "Imperfecto",
+     "daguesh en la 1ª radical",
+     "יִשָּׁבֵר será roto"
+    ],
+    [
+     "Imperativo",
+     "הִ־ + daguesh en la 1ª",
+     "הִשָּׁמֵר guárdate"
+    ],
+    [
+     "Participio",
+     "נִ־ delante",
+     "נִבְרָא creado"
+    ]
+   ],
+   "despues": "En el imperfecto la נ no se ve: se asimila a la primera radical y deja un daguesh, como hacía מִן en la lección 12."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "fue roto",
+    "rompió",
+    "romperemos",
+    "rompe tú"
+   ],
+   "correcta": 0,
+   "explica": "נִ־ + raíz שׁבר: nifal perfecto.",
+   "mostrar": "נִשְׁבַּר"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En יִשָּׁבֵר, ¿dónde está la נ del nifal?",
+   "opciones": [
+    "Asimilada: la delata el daguesh de la שׁ",
+    "No existe en el imperfecto",
+    "En la ר final"
+   ],
+   "correcta": 0,
+   "explica": "yišš-: la שׁ está duplicada porque absorbió la נ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "No toda נ inicial es nifal",
+   "html": "<p>נ al principio también es el prefijo «nosotros» del imperfecto. Compara:</p><ul><li>נִשְׁמֹר <i>nišmōr</i>: «<b>guardaremos</b>» (qal imperfecto)</li><li>נִשְׁמַר <i>nišmar</i>: «<b>fue guardado, se guardó</b>» (nifal perfecto)</li></ul><p>Decide la última vocal, y sobre todo el contexto.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "n-nira",
+    "n-wayyera",
+    "n-nimtsa",
+    "n-niqra",
+    "n-nitan",
+    "n-hishamer",
+    "n-niljam",
+    "n-nirpa",
+    "mishpaja"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 34:18",
+   "he": "קָרוֹב יְהוָה לְנִשְׁבְּרֵי־לֵב",
+   "tr": "qārôb YHWH lᵉnišbᵉrê lēb",
+   "es": "Cercano está Jehová a los quebrantados de corazón",
+   "nota": "נִשְׁבְּרֵי es un participio nifal, plural constructo: «los <b>rotos</b> de corazón». El nifal no dice quién los rompió; mira a quien ha recibido el golpe. Y el predicado va primero, con énfasis: <b>cercano</b> está Yahveh."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es נִשְׁבְּרֵי?",
+   "opciones": [
+    "Participio nifal, plural constructo",
+    "Qal imperfecto, «nosotros»",
+    "Piel perfecto"
+   ],
+   "correcta": 0,
+   "explica": "נִ־ del nifal y ־ֵי del plural constructo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro uso",
+   "titulo": "«Aparecerse» es «dejarse ver»",
+   "html": "<p>El nifal de ראה «ver» es «ser visto» o, mejor, «<b>dejarse ver, aparecerse</b>». Génesis 12:7 empieza así: וַיֵּרָא יְהוָה אֶל־אַבְרָם, «y <b>se apareció</b> Jehová a Abram».</p><p>No es Abram quien descubre a Dios: es Dios quien <b>se muestra</b>. Una sola vocal separa וַיַּרְא «y vio» de וַיֵּרָא «y se apareció».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 53:5",
+   "he": "וּבַחֲבֻרָתוֹ נִרְפָּא־לָנוּ",
+   "tr": "ûbaḥăburātô nirpāʾ lānû",
+   "es": "y por su llaga fuimos nosotros curados",
+   "nota": "Literalmente: «y por su herida <b>se ha sanado para nosotros</b>». נִרְפָּא es nifal, y לָנוּ, «para nosotros», señala a los beneficiados. La curación es algo que <b>se recibe</b>: otro llevó la herida."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «fuimos nosotros curados» (Is 53:5), ¿qué expresa el nifal?",
+   "opciones": [
+    "Pasivo: recibimos la curación",
+    "Causativo: hicimos sanar",
+    "Una orden"
+   ],
+   "correcta": 0,
+   "explica": "nirpāʾ: la acción de sanar recae sobre nosotros."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 12:3",
+   "he": "וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
+   "tr": "wᵉnibrᵉkû bᵉkā kōl mišpᵉḥōt hāʾădāmâ",
+   "es": "y serán benditas en ti todas las familias de la tierra",
+   "palabras": [
+    [
+     "וְנִבְרְכוּ",
+     "wᵉnibrᵉkû",
+     "y serán benditas: weqatal nifal 3cp"
+    ],
+    [
+     "בְךָ",
+     "bᵉkā",
+     "en ti, por medio de ti"
+    ],
+    [
+     "כֹּל מִשְׁפְּחֹת",
+     "kōl mišpᵉḥōt",
+     "todas las familias de"
+    ],
+    [
+     "הָאֲדָמָה",
+     "hāʾădāmâ",
+     "la tierra"
+    ]
+   ],
+   "titulo": "¿Pasivo o reflexivo?",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Un debate que depende del nifal",
+   "html": "<p>Como el nifal puede ser pasivo o reflexivo, hay dos lecturas:</p><ul><li><b>Pasiva</b>: «<b>serán bendecidas</b> en ti». Dios las bendice por medio de Abram.</li><li><b>Reflexiva</b>: «<b>se bendecirán</b> en ti», es decir, usarán su nombre al bendecirse.</li></ul><p>La Septuaginta tradujo en pasiva, y así lo cita Pablo en Gálatas 3:8: «en ti serán benditas todas las naciones». Esa es también la lectura de la Reina-Valera.</p><div class='puente'>Cuando un análisis pregunte si un nifal es «pasivo, reflexivo o recíproco», la forma no lo resuelve: se decide por el uso del verbo y por el contexto.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué Génesis 12:3 admite dos traducciones?",
+   "opciones": [
+    "Porque el nifal puede ser pasivo o reflexivo",
+    "Porque hay dos raíces distintas",
+    "Porque falta el sujeto"
+   ],
+   "correcta": 0,
+   "explica": "La forma es la misma; el contexto y el uso deciden."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Excepciones",
+   "titulo": "Nifal con sentido activo",
+   "html": "<p>Algunos verbos viven en nifal y se traducen en activa: נִלְחַם «<b>luchó</b>», נִשְׁבַּע «<b>juró</b>». No busques ahí una pasiva escondida: es simplemente su forma habitual.</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "El nifal pone el foco en quien recibe. Pregunta siempre: ¿le pasó, o se lo hizo a sí mismo?"
+}

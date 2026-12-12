@@ -53,14 +53,14 @@
       { "id": "l38", "n": 38, "titulo": "Lectura: Rut 1:1–3", "disponible": true }
     ]},
     { "id": "m07", "titulo": "Los binyanim", "lecciones": [
-      { "id": "l39", "n": 39, "titulo": "Panorama de los siete binyanim" },
-      { "id": "l40", "n": 40, "titulo": "Nifal" },
-      { "id": "l41", "n": 41, "titulo": "Piel" },
-      { "id": "l42", "n": 42, "titulo": "Pual" },
-      { "id": "l43", "n": 43, "titulo": "Hifil · la estrofa He del Salmo 119" },
-      { "id": "l44", "n": 44, "titulo": "Hofal" },
-      { "id": "l45", "n": 45, "titulo": "Hitpael" },
-      { "id": "l46", "n": 46, "titulo": "Una raíz en todos sus binyanim" }
+      { "id": "l39", "n": 39, "titulo": "Panorama de los siete binyanim", "disponible": true },
+      { "id": "l40", "n": 40, "titulo": "Nifal", "disponible": true },
+      { "id": "l41", "n": 41, "titulo": "Piel", "disponible": true },
+      { "id": "l42", "n": 42, "titulo": "Pual", "disponible": true },
+      { "id": "l43", "n": 43, "titulo": "Hifil · la estrofa He del Salmo 119", "disponible": true },
+      { "id": "l44", "n": 44, "titulo": "Hofal", "disponible": true },
+      { "id": "l45", "n": 45, "titulo": "Hitpael", "disponible": true },
+      { "id": "l46", "n": 46, "titulo": "Una raíz en todos sus binyanim", "disponible": true }
     ]},
     { "id": "m08", "titulo": "Verbos débiles", "lecciones": [
       { "id": "l47", "n": 47, "titulo": "Verbos con guturales" },

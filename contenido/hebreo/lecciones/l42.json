@@ -1,0 +1,261 @@
+{
+ "id": "l42",
+ "titulo": "Pual",
+ "tarjetas": [
+  {
+   "id": "u-mehullal",
+   "frente": "מְהֻלָּל",
+   "atras": "alabado, digno de alabanza",
+   "tr": "mᵉhullāl",
+   "nota": "Participio pual de הלל."
+  },
+  {
+   "id": "u-meborak",
+   "frente": "מְבֹרָךְ",
+   "atras": "bendito, bendecido",
+   "tr": "mᵉbōrāk",
+   "nota": "Participio pual de ברך (Job 1:21)."
+  },
+  {
+   "id": "u-unneti",
+   "frente": "עֻנֵּיתִי",
+   "atras": "fui afligido, humillado",
+   "tr": "ʿunnêtî",
+   "nota": "Salmo 119:71."
+  },
+  {
+   "id": "u-medukka",
+   "frente": "מְדֻכָּא",
+   "atras": "molido, quebrantado",
+   "tr": "mᵉdukkāʾ",
+   "nota": "Isaías 53:5."
+  },
+  {
+   "id": "u-tsuwwa",
+   "frente": "צֻוָּה",
+   "atras": "le fue mandado",
+   "tr": "ṣuwwâ",
+   "nota": "Pual de צוה."
+  },
+  {
+   "id": "u-pesha",
+   "frente": "פֶּשַׁע",
+   "atras": "rebelión, transgresión",
+   "tr": "pešaʿ"
+  },
+  {
+   "id": "u-awon",
+   "frente": "עָוֹן",
+   "atras": "iniquidad, culpa",
+   "tr": "ʿāwōn",
+   "nota": "Plural: עֲוֹנוֹת."
+  },
+  {
+   "id": "u-shemesh",
+   "frente": "שֶׁמֶשׁ",
+   "atras": "sol",
+   "tr": "šemeš"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El pasivo del piel",
+   "html": "<p>El <b>pual</b> es el piel visto desde el otro lado: el sujeto <b>recibe</b> lo que el piel hace.</p><ul><li>Piel צִוָּה «mandó» → pual צֻוָּה «<b>le fue mandado</b>»</li><li>Piel «alabó» → pual מְהֻלָּל «<b>alabado</b>»</li></ul><p>Es poco frecuente: menos de una de cada cien formas verbales.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La señal",
+   "titulo": "Una u y un daguesh",
+   "columnas": [
+    "Forma",
+    "Piel (activo)",
+    "Pual (pasivo)"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "צִוָּה mandó",
+     "צֻוָּה le fue mandado"
+    ],
+    [
+     "Participio",
+     "מְבָרֵךְ el que bendice",
+     "מְבֹרָךְ bendecido"
+    ]
+   ],
+   "despues": "La vocal <b>u</b> bajo la primera radical (o después de ella) delata al pual. Ante ר o una gutural se abre en <b>ō</b>: מְבֹרָךְ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es un pual?",
+   "opciones": [
+    "צֻוָּה",
+    "צִוָּה",
+    "הִגִּיד",
+    "נִקְרָא"
+   ],
+   "correcta": 0,
+   "explica": "Vocal u + daguesh en la segunda radical: ṣuwwâ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Si el piel es «alabar», ¿qué significa מְהֻלָּל?",
+   "opciones": [
+    "Alabado",
+    "El que alaba",
+    "Alabad"
+   ],
+   "correcta": 0,
+   "explica": "Participio pual: recibe la alabanza."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 113:3",
+   "he": "מִמִּזְרַח־שֶׁמֶשׁ עַד־מְבוֹאוֹ מְהֻלָּל שֵׁם יְהוָה",
+   "tr": "mimmizraḥ šemeš ʿad mᵉbôʾô mᵉhullāl šēm YHWH",
+   "es": "Desde el nacimiento del sol hasta donde se pone, sea alabado el nombre de Jehová",
+   "nota": "מְהֻלָּל es un participio sin verbo «ser»: puede leerse «<b>sea</b> alabado», «<b>es</b> alabado» o «<b>es digno de ser</b> alabado». La RVR elige el deseo. Dos versículos antes, el salmo había llamado a alabar en piel: הַלְלוּ."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Job 1:21",
+   "he": "יְהִי שֵׁם יְהוָה מְבֹרָךְ",
+   "tr": "yᵉhî šēm YHWH mᵉbōrāk",
+   "es": "sea el nombre de Jehová bendito",
+   "nota": "Aquí no hay duda: el yusivo יְהִי, «<b>sea</b>», marca el deseo. Es la segunda mitad del versículo que leíste en la lección 26: «Jehová dio, y Jehová quitó»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es מְבֹרָךְ?",
+   "opciones": [
+    "Participio pual: «bendecido»",
+    "Participio piel: «el que bendice»",
+    "Imperativo: «bendice»"
+   ],
+   "correcta": 0,
+   "explica": "La ō sustituye a la u porque la ר no admite daguesh."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "u-mehullal",
+    "u-meborak",
+    "u-unneti",
+    "u-medukka",
+    "u-tsuwwa",
+    "u-pesha",
+    "u-awon",
+    "u-shemesh"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 53:5",
+   "he": "וְהוּא מְחֹלָל מִפְּשָׁעֵנוּ מְדֻכָּא מֵעֲוֹנֹתֵינוּ",
+   "tr": "wᵉhûʾ mᵉḥōlāl mippᵉšāʿēnû mᵉdukkāʾ mēʿăwōnōtênû",
+   "es": "Mas él herido fue por nuestras rebeliones, molido por nuestros pecados",
+   "palabras": [
+    [
+     "וְהוּא",
+     "wᵉhûʾ",
+     "pero él (con énfasis)"
+    ],
+    [
+     "מְחֹלָל",
+     "mᵉḥōlāl",
+     "traspasado, herido: participio pasivo"
+    ],
+    [
+     "מִפְּשָׁעֵנוּ",
+     "mippᵉšāʿēnû",
+     "a causa de nuestras rebeliones"
+    ],
+    [
+     "מְדֻכָּא",
+     "mᵉdukkāʾ",
+     "molido: participio pual"
+    ],
+    [
+     "מֵעֲוֹנֹתֵינוּ",
+     "mēʿăwōnōtênû",
+     "a causa de nuestras iniquidades"
+    ]
+   ],
+   "titulo": "Dos pasivos en el corazón del evangelio"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Él, pasivo; nosotros, los sufijos",
+   "html": "<p>Mira quién hace qué. El Siervo aparece en <b>pasivo</b>: herido, molido. Los únicos que actuamos somos <b>nosotros</b>, en los sufijos: «<b>nuestras</b> rebeliones, <b>nuestras</b> iniquidades». Y la preposición מִן señala la <b>causa</b>.</p><p>El mismo versículo termina con el nifal de la lección 40: «fuimos nosotros curados».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Isaías 53:5, ¿qué indica la preposición מִן de «por nuestras rebeliones»?",
+   "opciones": [
+    "La causa: «a causa de»",
+    "El lugar de origen",
+    "La comparación: «más que»"
+   ],
+   "correcta": 0,
+   "explica": "Sufre a causa de nuestras rebeliones."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:71",
+   "he": "טוֹב־לִי כִי־עֻנֵּיתִי לְמַעַן אֶלְמַד חֻקֶּיךָ",
+   "tr": "ṭôb lî kî ʿunnêtî lᵉmaʿan ʾelmad ḥuqqeykā",
+   "es": "Bueno me es haber sido humillado, para que aprenda tus estatutos",
+   "palabras": [
+    [
+     "טוֹב־לִי",
+     "ṭôb lî",
+     "bueno (es) para mí"
+    ],
+    [
+     "כִי־עֻנֵּיתִי",
+     "kî ʿunnêtî",
+     "que fui afligido: pual perfecto 1cs"
+    ],
+    [
+     "לְמַעַן אֶלְמַד",
+     "lᵉmaʿan ʾelmad",
+     "para que yo aprenda: qal de למד"
+    ],
+    [
+     "חֻקֶּיךָ",
+     "ḥuqqeykā",
+     "tus estatutos"
+    ]
+   ],
+   "titulo": "Afligido para aprender"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "¿Quién actúa detrás de un pasivo?",
+   "html": "<p>En el versículo 71, el pasivo «fui afligido» calla el nombre del que aflige. Cuatro versículos después, el salmista lo dice en <b>piel</b>, en activa: «conforme a tu fidelidad <b>me afligiste</b>» (119:75), עִנִּיתָנִי.</p><div class='puente'>Cuando un pasivo no nombra al agente y el contexto apunta a Dios, los comentarios hablan de <b>pasivo divino</b>. No lo supongas siempre: búscalo en el contexto, como aquí en el versículo 75.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es un «pasivo divino»?",
+   "opciones": [
+    "Un pasivo cuyo agente implícito es Dios",
+    "Un verbo que solo se usa para Dios",
+    "Un nombre antiguo del pual"
+   ],
+   "correcta": 0,
+   "explica": "En Salmo 119:71, el versículo 75 revela quién aflige y con qué intención."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "El pual calla quién actuó. El contexto, muchas veces, lo revela."
+}

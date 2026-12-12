@@ -1,0 +1,266 @@
+{
+ "id": "l41",
+ "titulo": "Piel",
+ "tarjetas": [
+  {
+   "id": "p-limmad",
+   "frente": "לִמַּד",
+   "atras": "enseñó (piel)",
+   "tr": "limmad",
+   "nota": "Qal לָמַד: «aprendió»."
+  },
+  {
+   "id": "p-lammedeni",
+   "frente": "לַמְּדֵנִי",
+   "atras": "enséñame",
+   "tr": "lammᵉdēnî",
+   "nota": "Imperativo piel + «me». Se repite en el Salmo 119."
+  },
+  {
+   "id": "p-dibber",
+   "frente": "דִּבֶּר",
+   "atras": "habló",
+   "tr": "dibber",
+   "nota": "Casi siempre en piel."
+  },
+  {
+   "id": "p-biqqesh",
+   "frente": "בִּקֵּשׁ",
+   "atras": "buscó",
+   "tr": "biqqēš",
+   "nota": "Solo se usa en piel y pual."
+  },
+  {
+   "id": "p-kabbed",
+   "frente": "כַּבֵּד",
+   "atras": "honra (imperativo)",
+   "tr": "kabbēd",
+   "nota": "Qal: «ser pesado»."
+  },
+  {
+   "id": "p-barak",
+   "frente": "בֵּרַךְ",
+   "atras": "bendijo",
+   "tr": "bērak",
+   "nota": "La ר no admite daguesh: la vocal se alarga."
+  },
+  {
+   "id": "p-halelu",
+   "frente": "הַלְלוּ",
+   "atras": "alabad",
+   "tr": "halᵉlû",
+   "nota": "Con יָהּ: aleluya."
+  },
+  {
+   "id": "p-tsiwwa",
+   "frente": "צִוָּה",
+   "atras": "mandó, ordenó",
+   "tr": "ṣiwwâ",
+   "nota": "De ahí מִצְוָה, «mandamiento»."
+  },
+  {
+   "id": "p-jayyeni",
+   "frente": "חַיֵּנִי",
+   "atras": "vivifícame, dame vida",
+   "tr": "ḥayyēnî",
+   "nota": "Salmo 119:25, 37, 40…"
+  },
+  {
+   "id": "p-kipper",
+   "frente": "יְכַפֵּר",
+   "atras": "hará expiación",
+   "tr": "yᵉkappēr",
+   "nota": "De ahí Yom Kipur."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Aprender y enseñar",
+   "html": "<p>La mejor puerta al <b>piel</b> es la raíz למד:</p><ul><li>Qal לָמַד: «<b>aprendió</b>»</li><li>Piel לִמַּד: «<b>enseñó</b>», hizo que otro aprendiera</li></ul><p>El piel toma a menudo un estado o un resultado y lo <b>produce en otro</b>. Ese uso se llama <b>factitivo</b>: «hacer que algo esté así».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las señales",
+   "titulo": "El piel en sus formas",
+   "columnas": [
+    "Forma",
+    "Señal además del daguesh",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "vocal i al principio",
+     "דִּבֶּר habló"
+    ],
+    [
+     "Imperfecto",
+     "prefijo con sheva: יְ־",
+     "יְדַבֵּר hablará"
+    ],
+    [
+     "Imperativo",
+     "vocal a al principio",
+     "כַּבֵּד honra"
+    ],
+    [
+     "Participio",
+     "מְ־ delante",
+     "מְדַבֵּר el que habla"
+    ]
+   ],
+   "despues": "La señal constante es el <b>daguesh fuerte en la segunda radical</b>. Si esa letra es gutural o ר, no lo admite, y la vocal anterior suele alargarse: בֵּרַךְ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es un piel?",
+   "opciones": [
+    "יְדַבֵּר",
+    "יִשְׁמֹר",
+    "נִשְׁבַּר",
+    "הִמְלִיךְ"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo con sheva y daguesh en la segunda radical: yᵉdabbēr."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Del estado a la acción",
+   "titulo": "El piel factitivo",
+   "columnas": [
+    "Raíz",
+    "Qal",
+    "Piel"
+   ],
+   "filas": [
+    [
+     "למד",
+     "aprender",
+     "enseñar"
+    ],
+    [
+     "קדשׁ",
+     "ser santo",
+     "santificar, consagrar"
+    ],
+    [
+     "כבד",
+     "ser pesado",
+     "honrar, dar peso"
+    ],
+    [
+     "חיה",
+     "vivir",
+     "dar vida, conservar la vida"
+    ],
+    [
+     "גדל",
+     "ser grande, crecer",
+     "engrandecer, criar"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Si כבד en qal es «ser pesado», ¿qué significa en piel?",
+   "opciones": [
+    "Honrar, tratar como alguien de peso",
+    "Ser aplastado",
+    "Pesar mucho"
+   ],
+   "correcta": 0,
+   "explica": "El piel produce o reconoce el estado: dar peso a alguien es honrarlo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 20:12",
+   "he": "כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ",
+   "tr": "kabbēd ʾet ʾābîkā wᵉʾet ʾimmekā",
+   "es": "Honra a tu padre y a tu madre",
+   "nota": "כַּבֵּד es piel imperativo de la raíz de כָּבוֹד, «peso, gloria». Honrar es <b>dar peso</b> a la persona: tomarla en serio. Lo contrario en hebreo es קִלֵּל, «tratar como cosa ligera», que suele traducirse «maldecir»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:12",
+   "he": "בָּרוּךְ אַתָּה יְהוָה לַמְּדֵנִי חֻקֶּיךָ",
+   "tr": "bārûk ʾattâ YHWH lammᵉdēnî ḥuqqeykā",
+   "es": "Bendito tú, oh Jehová; enséñame tus estatutos",
+   "nota": "לַמְּדֵנִי: piel imperativo de למד + ־נִי. Es una de las peticiones que más se repiten en el Salmo 119."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Una vocal y un daguesh",
+   "html": "<p>Dos promesas proféticas usan la misma raíz con moldes distintos:</p><ul><li>Isaías 2:4: לֹא־יִלְמְדוּ עוֹד מִלְחָמָה, «no <b>aprenderán</b> más la guerra» (qal).</li><li>Jeremías 31:34: וְלֹא יְלַמְּדוּ עוֹד, «no <b>enseñará</b> más ninguno a su prójimo» (piel).</li></ul><p>Las consonantes son idénticas: <b>ילמדו</b>. Solo los puntos masoréticos distinguen «aprender» de «enseñar».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué distingue יִלְמְדוּ de יְלַמְּדוּ?",
+   "opciones": [
+    "Qal «aprenderán» frente a piel «enseñarán»",
+    "Singular frente a plural",
+    "Pasado frente a futuro"
+   ],
+   "correcta": 0,
+   "explica": "El sheva del prefijo y el daguesh de la מ señalan el piel."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "p-limmad",
+    "p-lammedeni",
+    "p-dibber",
+    "p-biqqesh",
+    "p-kabbed",
+    "p-barak",
+    "p-halelu",
+    "p-tsiwwa",
+    "p-jayyeni",
+    "p-kipper"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un viejo nombre",
+   "titulo": "¿El piel es «intensivo»?",
+   "html": "<p>Muchos libros llaman al piel «la forma <b>intensiva</b>». A veces encaja: שָׁבַר «rompió», שִׁבַּר «<b>hizo pedazos</b>». Pero como regla general <b>no funciona</b>: «enseñar» no es «aprender intensamente», y דִּבֶּר significa sencillamente «habló».</p><p>Las gramáticas actuales prefieren hablar de <b>factitivo</b> (producir un estado), <b>resultativo</b> (mirar el resultado) o <b>denominativo</b> (verbo formado a partir de un sustantivo).</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 27:8",
+   "he": "בַּקְּשׁוּ פָנָי אֶת־פָּנֶיךָ יְהוָה אֲבַקֵּשׁ",
+   "tr": "baqqᵉšû pānāy ʾet pāneykā YHWH ʾăbaqqēš",
+   "es": "Buscad mi rostro. Tu rostro buscaré, oh Jehová",
+   "nota": "Orden y respuesta con el mismo verbo en el mismo molde: בַּקְּשׁוּ, piel imperativo 2mp, «buscad», y אֲבַקֵּשׁ, piel imperfecto 1cs, «buscaré». La invitación se dirige a muchos; la respuesta la da <b>uno</b>.",
+   "titulo": "La invitación y la respuesta",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Lo que tu investigación advierte",
+   "html": "<p>El verbo בקשׁ, «buscar», <b>no tiene qal</b>: aparece solo en piel y en su pasivo, el pual. Por eso, como dice tu investigación del Salmo 27:8, no conviene predicar que el piel indique aquí una búsqueda «intensiva» frente a otra más débil. Es la forma normal del verbo.</p><div class='puente'>Antes de construir un punto sobre un piel, pregunta: <b>¿existe el qal de esta raíz, y qué significa?</b> Si no existe, el molde no añade un matiz especial. La intensidad del Salmo 27:8 está en el contexto, no en el daguesh.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué debes comprobar antes de decir que un piel «intensifica»?",
+   "opciones": [
+    "Si la raíz existe en qal y con qué sentido",
+    "Si el verbo está en plural",
+    "Si el versículo es poético"
+   ],
+   "correcta": 0,
+   "explica": "Sin qal con el que comparar, el piel es solo la forma habitual del verbo."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Ya sabes qué es el piel, la pregunta con la que empezó este curso. Y sabes algo más valioso: qué no conviene hacerle decir."
+}

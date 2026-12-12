@@ -1,0 +1,302 @@
+{
+ "id": "l43",
+ "titulo": "Hifil · la estrofa He del Salmo 119",
+ "tarjetas": [
+  {
+   "id": "h-hotsi",
+   "frente": "הוֹצִיא",
+   "atras": "sacó, hizo salir",
+   "tr": "hôṣîʾ",
+   "nota": "Hifil de יצא, «salir»."
+  },
+  {
+   "id": "h-hebi",
+   "frente": "הֵבִיא",
+   "atras": "trajo, hizo venir",
+   "tr": "hēbîʾ",
+   "nota": "Hifil de בוא, «venir»."
+  },
+  {
+   "id": "h-hoshia",
+   "frente": "הוֹשִׁיעַ",
+   "atras": "salvó",
+   "tr": "hôšîaʿ",
+   "nota": "Hifil de ישׁע. De ahí «Hosanna»."
+  },
+  {
+   "id": "h-hitsil",
+   "frente": "הִצִּיל",
+   "atras": "libró, rescató",
+   "tr": "hiṣṣîl",
+   "nota": "Hifil de נצל."
+  },
+  {
+   "id": "h-higgid",
+   "frente": "הִגִּיד",
+   "atras": "declaró, anunció",
+   "tr": "higgîd",
+   "nota": "Hifil de נגד (Miqueas 6:8)."
+  },
+  {
+   "id": "h-heemin",
+   "frente": "הֶאֱמִין",
+   "atras": "creyó, confió",
+   "tr": "heʾĕmîn",
+   "nota": "Hifil de אמן. De la misma raíz que «amén»."
+  },
+  {
+   "id": "h-horeni",
+   "frente": "הוֹרֵנִי",
+   "atras": "enséñame, instrúyeme",
+   "tr": "hôrēnî",
+   "nota": "Hifil de ירה, la raíz de תּוֹרָה."
+  },
+  {
+   "id": "h-habineni",
+   "frente": "הֲבִינֵנִי",
+   "atras": "hazme entender",
+   "tr": "hăbînēnî",
+   "nota": "Hifil de בין."
+  },
+  {
+   "id": "h-haqem",
+   "frente": "הָקֵם",
+   "atras": "haz firme, confirma, cumple",
+   "tr": "hāqēm",
+   "nota": "Hifil de קום (Salmo 119:38)."
+  },
+  {
+   "id": "h-hat",
+   "frente": "הַט",
+   "atras": "inclina",
+   "tr": "haṭ",
+   "nota": "Hifil de נטה (Salmo 119:36)."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Hacer que otro haga",
+   "html": "<p>El <b>hifil</b> es el molde <b>causativo</b>: el sujeto <b>hace que</b> ocurra la acción.</p><ul><li>יצא «salir» → הוֹצִיא «<b>hacer salir</b>, sacar»</li><li>בוא «venir» → הֵבִיא «<b>hacer venir</b>, traer»</li><li>מלך «reinar» → הִמְלִיךְ «<b>hacer reinar</b>, coronar»</li><li>קום «levantarse» → הֵקִים «<b>hacer levantarse</b>, establecer»</li></ul><p>Es el segundo molde más usado, después del qal.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las señales",
+   "titulo": "El hifil en sus formas",
+   "columnas": [
+    "Forma",
+    "Señal",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "הִ־ (o הֵ־, הוֹ־)",
+     "הִמְלִיךְ hizo rey"
+    ],
+    [
+     "Imperfecto",
+     "prefijo con a: יַ־",
+     "יַקְדִּישׁוּ santificarán"
+    ],
+    [
+     "Imperativo",
+     "הַ־ (o הָ־, הוֹ־)",
+     "הַצִּילֵנִי líbrame"
+    ],
+    [
+     "Participio",
+     "מַ־ (o מֵ־, מוֹ־)",
+     "מַצִּיל el que libra"
+    ]
+   ],
+   "despues": "Muchas formas tienen además una <b>î</b> dentro: <i>himl<b>î</b>k</i>, <i>hôṣ<b>î</b>ʾ</i>. Con raíces débiles, la vocal del prefijo cambia, pero la ה suele seguir ahí."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Si יצא es «salir», ¿qué significa הוֹצִיא?",
+   "opciones": [
+    "Sacó, hizo salir",
+    "Salió",
+    "Fue sacado"
+   ],
+   "correcta": 0,
+   "explica": "Hifil: causar la acción del qal."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es un hifil?",
+   "opciones": [
+    "הִגִּיד",
+    "שִׁבַּר",
+    "נִמְצָא",
+    "לָמַד"
+   ],
+   "correcta": 0,
+   "explica": "La הִ־ inicial y la î interior: higgîd, «anunció»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 20:2",
+   "he": "אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם",
+   "tr": "ʾānōkî YHWH ʾĕlōheykā ʾăšer hôṣēʾtîkā mēʾereṣ miṣrayim",
+   "es": "Yo soy Jehová tu Dios, que te saqué de la tierra de Egipto",
+   "palabras": [
+    [
+     "אָנֹכִי יְהוָה אֱלֹהֶיךָ",
+     "ʾānōkî YHWH ʾĕlōheykā",
+     "yo (soy) Yahveh tu Dios: oración nominal"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que"
+    ],
+    [
+     "הוֹצֵאתִיךָ",
+     "hôṣēʾtîkā",
+     "te hice salir: hifil + ־תִּי «yo» + ־ךָ «te»"
+    ],
+    [
+     "מֵאֶרֶץ מִצְרַיִם",
+     "mēʾereṣ miṣrayim",
+     "de la tierra de Egipto"
+    ]
+   ],
+   "titulo": "Antes del primer mandamiento"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "No «saliste», sino «te saqué»",
+   "html": "<p>Israel salió de Egipto: eso sería un qal. Pero Dios se presenta con un <b>hifil</b>: «<b>yo te hice salir</b>». Los Diez Mandamientos empiezan por la gracia. Primero el rescate; después, la ley.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "h-hotsi",
+    "h-hebi",
+    "h-hoshia",
+    "h-hitsil",
+    "h-higgid",
+    "h-heemin",
+    "h-horeni",
+    "h-habineni",
+    "h-haqem",
+    "h-hat"
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Salmo 119:33–39",
+   "titulo": "La estrofa de los hifil",
+   "columnas": [
+    "Versículo",
+    "Hebreo",
+    "Petición"
+   ],
+   "filas": [
+    [
+     "33",
+     "הוֹרֵנִי",
+     "enséñame"
+    ],
+    [
+     "34",
+     "הֲבִינֵנִי",
+     "dame entendimiento"
+    ],
+    [
+     "35",
+     "הַדְרִיכֵנִי",
+     "guíame"
+    ],
+    [
+     "36",
+     "הַט לִבִּי",
+     "inclina mi corazón"
+    ],
+    [
+     "37",
+     "הַעֲבֵר עֵינַי",
+     "aparta mis ojos"
+    ],
+    [
+     "38",
+     "הָקֵם",
+     "confirma"
+    ],
+    [
+     "39",
+     "הַעֲבֵר חֶרְפָּתִי",
+     "quita de mí el oprobio"
+    ]
+   ],
+   "despues": "Es la quinta estrofa, la de la letra <b>ה</b>: cada versículo empieza con ella. Siete seguidos empiezan con un imperativo hifil. El 40 empieza con הִנֵּה, «he aquí»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué encajan tan bien los hifil en la estrofa He?",
+   "opciones": [
+    "Porque el imperativo hifil empieza con ה",
+    "Porque ה significa Dios",
+    "Porque el hifil es poético"
+   ],
+   "correcta": 0,
+   "explica": "El acróstico pide versículos con ה, y el imperativo hifil la trae puesta."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Una oración que pide ser movida",
+   "html": "<p>El acróstico explica la ה, pero el efecto va más allá. Cada petición dice: «<b>haz que yo</b>…». Hazme entender, hazme andar, inclina mi corazón, aparta mis ojos. El salmista no promete primero: pide que Dios <b>cause</b> en él lo que le manda.</p><p>Y la respuesta humana llega en el mismo versículo: «dame entendimiento, <b>y guardaré</b> tu ley» (119:34).</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:38",
+   "he": "הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ",
+   "tr": "hāqēm lᵉʿabdᵉkā ʾimrātekā",
+   "es": "Confirma tu palabra a tu siervo",
+   "nota": "הָקֵם es hifil imperativo 2ms de קום, «levantarse». Literalmente, «<b>haz que se ponga en pie</b> tu palabra». Con «palabra» o «pacto» como objeto, significa <b>cumplir, llevar a efecto</b>. No pide que la palabra sea más firme de lo que es, sino verla cumplida en su vida.",
+   "titulo": "«Confirma»: por fin el verbo",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el análisis de הָקֵם?",
+   "opciones": [
+    "Hifil imperativo 2ms, de קום",
+    "Qal imperativo 2ms, de קום",
+    "Hofal perfecto 3ms, de קום"
+   ],
+   "correcta": 0,
+   "explica": "La ה inicial es la señal del hifil. El qal imperativo sería קוּם, «levántate»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "¿Hacer o dejar?",
+   "html": "<p>A veces el hifil no es «hacer que», sino «<b>permitir que</b>». En Salmo 119:10, אַל־תַּשְׁגֵּנִי es hifil de שׁגה, «desviarse»:</p><ul><li>Causativo: «no me <b>hagas</b> desviarme».</li><li>Permisivo: «no me <b>dejes</b> desviarme de tus mandamientos». Así lo traduce la Reina-Valera.</li></ul><div class='puente'>La forma no distingue entre ambos; el contexto sí. Otros hifil ya no se sienten causativos: הֶאֱמִין es simplemente «creyó» (Génesis 15:6), y הִגִּיד, «anunció». Consulta siempre el léxico.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «no me dejes desviarme» (Sal 119:10), ¿qué matiz tiene el hifil?",
+   "opciones": [
+    "Permisivo: «no permitas que»",
+    "Pasivo: «no sea yo desviado»",
+    "Reflexivo: «no me desvíe a mí mismo»"
+   ],
+   "correcta": 0,
+   "explica": "El hifil puede expresar causar o permitir."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "«Haz que entienda, haz que ande, haz firme tu palabra»: el hifil es la gramática de quien depende de Dios."
+}

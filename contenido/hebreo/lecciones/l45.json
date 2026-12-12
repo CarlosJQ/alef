@@ -1,0 +1,238 @@
+{
+ "id": "l45",
+ "titulo": "Hitpael",
+ "tarjetas": [
+  {
+   "id": "t-halak",
+   "frente": "הִתְהַלֵּךְ",
+   "atras": "anda, camina de continuo",
+   "tr": "hithallēk",
+   "nota": "Imperativo hitpael de הלך (Génesis 17:1)."
+  },
+  {
+   "id": "t-palal",
+   "frente": "הִתְפַּלֵּל",
+   "atras": "orar, interceder",
+   "tr": "hitpallēl",
+   "nota": "De ahí תְּפִלָּה, «oración»."
+  },
+  {
+   "id": "t-wayyitp",
+   "frente": "וַיִּתְפַּלֵּל",
+   "atras": "y oró",
+   "tr": "wayyitpallēl",
+   "nota": "Wayyiqtol hitpael."
+  },
+  {
+   "id": "t-qadash",
+   "frente": "הִתְקַדְּשׁוּ",
+   "atras": "santificaos, consagraos",
+   "tr": "hitqaddᵉšû",
+   "nota": "Imperativo hitpael plural de קדשׁ."
+  },
+  {
+   "id": "t-yatsab",
+   "frente": "הִתְיַצְּבוּ",
+   "atras": "presentaos, poneos en pie",
+   "tr": "hityaṣṣᵉbû",
+   "nota": "Hitpael de יצב."
+  },
+  {
+   "id": "t-hallel",
+   "frente": "יִתְהַלֵּל",
+   "atras": "se gloriará, se jactará",
+   "tr": "yithallēl",
+   "nota": "Hitpael de הלל, «alabar»."
+  },
+  {
+   "id": "t-anag",
+   "frente": "הִתְעַנַּג",
+   "atras": "deléitate",
+   "tr": "hitʿannag",
+   "nota": "Salmo 37:4."
+  },
+  {
+   "id": "t-tamim",
+   "frente": "תָּמִים",
+   "atras": "íntegro, completo, sin defecto",
+   "tr": "tāmîm"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El sujeto vuelve sobre sí mismo",
+   "html": "<p>El <b>hitpael</b> pertenece a la familia del piel (conserva su daguesh) y añade הִתְ־ al principio. Su idea principal es <b>reflexiva</b>:</p><ul><li>Piel «santificar» → hitpael הִתְקַדְּשׁוּ «<b>santificaos</b>»</li><li>Piel «alabar» → hitpael יִתְהַלֵּל «<b>se gloriará</b>»</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las señales",
+   "titulo": "El hitpael en sus formas",
+   "columnas": [
+    "Forma",
+    "Señal",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "הִתְ־",
+     "הִתְהַלֶּךְ anduvo"
+    ],
+    [
+     "Imperfecto",
+     "יִתְ־",
+     "יִתְהַלֵּל se gloriará"
+    ],
+    [
+     "Imperativo",
+     "הִתְ־",
+     "הִתְקַדְּשׁוּ santificaos"
+    ],
+    [
+     "Participio",
+     "מִתְ־",
+     "מִתְהַלֵּךְ que se pasea"
+    ]
+   ],
+   "despues": "Busca la <b>ת</b> después del prefijo y el <b>daguesh</b> en la segunda radical."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "santificaos",
+    "santificad a otros",
+    "fueron santificados",
+    "santo"
+   ],
+   "correcta": 0,
+   "explica": "הִתְ־ + daguesh: hitpael imperativo plural.",
+   "mostrar": "הִתְקַדְּשׁוּ"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Tres matices",
+   "titulo": "Qué puede expresar",
+   "columnas": [
+    "Matiz",
+    "Explicación",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Reflexivo",
+     "hacerse algo a sí mismo",
+     "santificarse, esconderse"
+    ],
+    [
+     "Iterativo",
+     "ir y venir, hacerlo de continuo",
+     "הִתְהַלֵּךְ andar de continuo"
+    ],
+    [
+     "Recíproco",
+     "unos a otros",
+     "mirarse unos a otros"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un cambio de orden",
+   "titulo": "Cuando la ת salta",
+   "html": "<p>Si la raíz empieza con una letra que silba (ס, שׂ, שׁ), la ת del prefijo <b>cambia de lugar</b> con ella, porque así es más fácil de pronunciar. En Salmo 119:16, אֶשְׁתַּעֲשָׁע, «me regocijaré», la ת está <b>después</b> de la שׁ.</p><p>Se llama <b>metátesis</b>. Si ves una ת detrás de una שׁ inicial, sospecha un hitpael.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "t-halak",
+    "t-palal",
+    "t-wayyitp",
+    "t-qadash",
+    "t-yatsab",
+    "t-hallel",
+    "t-anag",
+    "t-tamim"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 17:1",
+   "he": "הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים",
+   "tr": "hithallēk lᵉpānay wehyēh tāmîm",
+   "es": "anda delante de mí y sé perfecto",
+   "nota": "El qal הלך es «ir» de un lugar a otro. El hitpael es <b>andar de continuo</b>: no un viaje, sino una manera de vivir. Y תָמִים no significa «sin ningún pecado», sino <b>íntegro, entero</b>: la palabra que se usa para un animal sin defecto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué añade el hitpael de הלך al qal «ir»?",
+   "opciones": [
+    "La idea de andar de continuo, como estilo de vida",
+    "La idea de correr",
+    "La idea de ser llevado"
+   ],
+   "correcta": 0,
+   "explica": "Uso iterativo o durativo: conducirse, caminar habitualmente."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 5:24",
+   "he": "וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים",
+   "tr": "wayyithallēk ḥănôk ʾet hāʾĕlōhîm",
+   "es": "Caminó, pues, Enoc con Dios",
+   "nota": "El mismo verbo, en wayyiqtol. La אֶת־ no es aquí la marca de objeto, sino la preposición «<b>con</b>» (lección 13). En un capítulo donde cada biografía termina con «y murió», la de Enoc termina de otra manera."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Génesis 5:24, ¿qué significa אֶת־?",
+   "opciones": [
+    "Con",
+    "Marca del objeto directo",
+    "Desde"
+   ],
+   "correcta": 0,
+   "explica": "«Caminó con Dios»: es la preposición H854."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 37:4",
+   "he": "וְהִתְעַנַּג עַל־יְהוָה וְיִתֶּן־לְךָ מִשְׁאֲלֹת לִבֶּךָ",
+   "tr": "wᵉhitʿannag ʿal YHWH wᵉyitten lᵉkā mišʾălōt libbekā",
+   "es": "Deléitate asimismo en Jehová, y él te concederá las peticiones de tu corazón",
+   "nota": "הִתְעַנַּג: imperativo hitpael, «<b>deléitate</b>». Después viene «y» + yusivo, la construcción de la lección 35: la segunda acción depende de la primera. Quien se deleita en Dios descubre que sus peticiones también cambian."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Orar: cuidado con la etimología",
+   "html": "<p>«Orar» es en hebreo un hitpael, הִתְפַּלֵּל. A veces se enseña que la raíz significa «juzgar» y que, por ser reflexivo, orar es «<b>juzgarse a sí mismo</b>». Suena profundo, pero es frágil:</p><ul><li>En su uso real, הִתְפַּלֵּל significa sencillamente <b>orar</b>, y muchas veces <b>interceder por otros</b>.</li><li>El valor reflexivo no se percibe en todos los hitpael.</li></ul><div class='puente'>Es la <b>falacia etimológica</b> de la lección 25 unida a un binyan. Regla práctica: primero mira cómo se <b>usa</b> el verbo; solo después, de dónde viene. En el TAHOT, el hitpael es la letra <b>t</b>: HVtv2ms.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa הִתְפַּלֵּל en su uso bíblico normal?",
+   "opciones": [
+    "Orar, interceder",
+    "Juzgarse a sí mismo",
+    "Arrodillarse"
+   ],
+   "correcta": 0,
+   "explica": "El uso decide el significado, no la suma de raíz y molde."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un caso especial",
+   "titulo": "«Adorar, postrarse»",
+   "html": "<p>El verbo habitual para «postrarse, adorar», וַיִּשְׁתַּחוּ, parece un hitpael con metátesis. Muchas gramáticas actuales lo explican como un molde antiguo y casi extinguido, el <b>hishtafel</b>, de la raíz חוה. Las herramientas no coinciden: el mismo TAHOT etiqueta unas formas con <b>v</b> y otras con <b>t</b>.</p><p>No cambia la traducción: significa <b>inclinarse hasta el suelo</b>.</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Andar con Dios, deleitarse en él, santificarse, orar: el hitpael acompaña buena parte de la vida de fe."
+}

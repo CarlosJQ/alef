@@ -1,0 +1,305 @@
+{
+ "id": "l39",
+ "titulo": "Panorama de los siete binyanim",
+ "tarjetas": [
+  {
+   "id": "b-shabar",
+   "frente": "שָׁבַר",
+   "atras": "rompió (qal)",
+   "tr": "šābar",
+   "nota": "Qal: la acción sencilla."
+  },
+  {
+   "id": "b-nishbar",
+   "frente": "נִשְׁבַּר",
+   "atras": "fue roto, se rompió (nifal)",
+   "tr": "nišbar",
+   "nota": "Señal: la נ."
+  },
+  {
+   "id": "b-shibbar",
+   "frente": "שִׁבַּר",
+   "atras": "hizo pedazos (piel)",
+   "tr": "šibbar",
+   "nota": "Señal: daguesh en la segunda radical."
+  },
+  {
+   "id": "b-yullad",
+   "frente": "יֻלַּד",
+   "atras": "nació, fue dado a luz (pual)",
+   "tr": "yullad",
+   "nota": "Señal: vocal u y daguesh."
+  },
+  {
+   "id": "b-himlik",
+   "frente": "הִמְלִיךְ",
+   "atras": "hizo rey (hifil)",
+   "tr": "himlîk",
+   "nota": "Señal: הִ־. De מלך, «reinar»."
+  },
+  {
+   "id": "b-hurad",
+   "frente": "הוּרַד",
+   "atras": "fue llevado abajo (hofal)",
+   "tr": "hûrad",
+   "nota": "Señal: הוּ־. De ירד, «bajar»."
+  },
+  {
+   "id": "b-hitqad",
+   "frente": "הִתְקַדְּשׁוּ",
+   "atras": "santificaos (hitpael)",
+   "tr": "hitqaddᵉšû",
+   "nota": "Señal: הִתְ־. De קדשׁ."
+  },
+  {
+   "id": "b-memit",
+   "frente": "מֵמִית",
+   "atras": "el que hace morir",
+   "tr": "mēmît",
+   "nota": "Participio hifil de מות."
+  },
+  {
+   "id": "b-mejaye",
+   "frente": "מְחַיֶּה",
+   "atras": "el que hace vivir",
+   "tr": "mᵉḥayyeh",
+   "nota": "Participio piel de חיה."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 7",
+   "titulo": "Los siete moldes del verbo",
+   "html": "<p>Llegamos a las palabras que más aparecen en los análisis: <b>piel, nifal, hifil…</b> Hasta ahora casi todos tus verbos estaban en qal, el molde sencillo.</p><p>El hebreo tiene siete moldes principales, llamados <b>binyanim</b>, «construcciones» (en singular, <b>binyan</b>). La raíz es siempre la misma; el molde cambia <b>la relación entre el sujeto y la acción</b>.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Una idea, varias relaciones",
+   "html": "<p>En español usamos verbos distintos o añadimos palabras:</p><ul><li><b>morir</b> · <b>hacer morir</b></li><li><b>romper</b> · <b>ser roto</b></li><li><b>aprender</b> · <b>enseñar</b></li><li><b>santificar</b> · <b>santificarse</b></li></ul><p>El hebreo lo hace <b>dentro del verbo</b>, con un prefijo, una vocal o un daguesh.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "El mapa",
+   "titulo": "Tres familias y tres voces",
+   "columnas": [
+    "",
+    "Activo",
+    "Pasivo"
+   ],
+   "filas": [
+    [
+     "Sencilla",
+     "qal: rompió",
+     "nifal: fue roto"
+    ],
+    [
+     "Con daguesh",
+     "piel: enseñó",
+     "pual: fue enseñado"
+    ],
+    [
+     "Con ה",
+     "hifil: hizo reinar",
+     "hofal: fue hecho rey"
+    ]
+   ],
+   "despues": "El séptimo, el <b>hitpael</b>, pertenece a la familia del piel y es sobre todo <b>reflexivo</b>: «se santificó». El nifal también puede ser reflexivo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué cambia un binyan?",
+   "opciones": [
+    "La relación entre el sujeto y la acción",
+    "Las tres consonantes de la raíz",
+    "La persona del verbo"
+   ],
+   "correcta": 0,
+   "explica": "La raíz se mantiene; el molde indica si el sujeto hace, recibe o causa la acción."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las señales",
+   "titulo": "Cómo reconocer cada uno en el perfecto",
+   "columnas": [
+    "Molde",
+    "Señal",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Qal",
+     "sin añadidos",
+     "שָׁבַר rompió"
+    ],
+    [
+     "Nifal",
+     "נִ־",
+     "נִשְׁבַּר fue roto"
+    ],
+    [
+     "Piel",
+     "daguesh en la 2ª radical",
+     "שִׁבַּר hizo pedazos"
+    ],
+    [
+     "Pual",
+     "vocal u + daguesh",
+     "יֻלַּד nació"
+    ],
+    [
+     "Hifil",
+     "הִ־",
+     "הִמְלִיךְ hizo rey"
+    ],
+    [
+     "Hofal",
+     "הָ־ · הוּ־",
+     "הוּרַד fue bajado"
+    ],
+    [
+     "Hitpael",
+     "הִתְ־",
+     "הִתְקַדְּשׁוּ santificaos"
+    ]
+   ],
+   "despues": "Los nombres describen las vocales que toma la raíz modelo פעל, «hacer»: <i>nif'al</i>, <i>pi'el</i>, <i>hif'il</i>…"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué señal identifica al piel?",
+   "opciones": [
+    "Un daguesh en la segunda radical",
+    "Una נ al principio",
+    "Una ה al principio"
+   ],
+   "correcta": 0,
+   "explica": "šibbar: la ב está duplicada."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada molde con su idea principal.",
+   "pares": [
+    [
+     "Qal",
+     "acción sencilla"
+    ],
+    [
+     "Nifal",
+     "ser hecho"
+    ],
+    [
+     "Hifil",
+     "hacer que…"
+    ],
+    [
+     "Hitpael",
+     "hacerse a sí mismo"
+    ],
+    [
+     "Hofal",
+     "ser llevado a…"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Un ejemplo de cada molde",
+   "ids": [
+    "b-shabar",
+    "b-nishbar",
+    "b-shibbar",
+    "b-yullad",
+    "b-himlik",
+    "b-hurad",
+    "b-hitqad",
+    "b-memit",
+    "b-mejaye"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Samuel 2:6",
+   "he": "יְהוָה מֵמִית וּמְחַיֶּה מוֹרִיד שְׁאוֹל וַיָּעַל",
+   "tr": "YHWH mēmît ûmᵉḥayyeh môrîd šᵉʾôl wayyāʿal",
+   "es": "Jehová mata, y él da vida; él hace descender al Seol, y hace subir",
+   "palabras": [
+    [
+     "מֵמִית",
+     "mēmît",
+     "hace morir: hifil de מות «morir»"
+    ],
+    [
+     "וּמְחַיֶּה",
+     "ûmᵉḥayyeh",
+     "y hace vivir: piel de חיה «vivir»"
+    ],
+    [
+     "מוֹרִיד",
+     "môrîd",
+     "hace bajar: hifil de ירד «bajar»"
+    ],
+    [
+     "שְׁאוֹל",
+     "šᵉʾôl",
+     "Seol, el lugar de los muertos"
+    ],
+    [
+     "וַיָּעַל",
+     "wayyāʿal",
+     "y hace subir: hifil de עלה «subir»"
+    ]
+   ],
+   "titulo": "Cuatro verbos, un solo sujeto"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "La gramática de la soberanía",
+   "html": "<p>En qal, estos verbos serían «morir, vivir, bajar, subir»: cosas que <b>le pasan</b> a la gente. Ana los convierte en hifil y piel, y entonces son cosas que <b>Dios hace</b>. La teología de su cántico descansa en los binyanim.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En qal, מות significa «morir». ¿Qué significa en hifil?",
+   "opciones": [
+    "Hacer morir, matar",
+    "Ser matado",
+    "Morirse lentamente"
+   ],
+   "correcta": 0,
+   "explica": "El hifil es causativo: mēmît, «el que hace morir»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuánto aparecen",
+   "titulo": "No todos pesan igual",
+   "html": "<p>Contando los verbos hebreos del TAHOT, el reparto aproximado es:</p><ul><li>Qal: 69 %</li><li>Hifil: 13 %</li><li>Piel: 9 %</li><li>Nifal: 6 %</li><li>Hitpael, pual y hofal: menos del 3 % entre los tres</li></ul><p>Ninguna raíz está obligada a usar los siete. Muchas solo aparecen en uno o dos.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La tercera letra de la etiqueta",
+   "html": "<div class='puente'>En el TAHOT, el molde es la letra que sigue a la V: <b>q</b> qal, <b>N</b> nifal, <b>p</b> piel, <b>P</b> pual, <b>h</b> hifil, <b>H</b> hofal, <b>t</b> hitpael. La minúscula suele ser activa y la mayúscula, pasiva: p/P, h/H.</div><p>Un aviso para todo el módulo: el molde <b>orienta</b>, pero el sentido exacto de cada verbo se comprueba en el <b>léxico</b>, que separa sus significados por binyan.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué molde indica HVhp3ms?",
+   "opciones": [
+    "Hifil",
+    "Piel",
+    "Hofal"
+   ],
+   "correcta": 0,
+   "explica": "h minúscula = hifil; H mayúscula sería hofal."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Qal hace, nifal recibe, hifil causa, hitpael vuelve sobre sí mismo. En las próximas lecciones verás cada uno de cerca."
+}

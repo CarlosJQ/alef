@@ -1,0 +1,288 @@
+{
+ "id": "l46",
+ "titulo": "Una raíz en todos sus binyanim",
+ "tarjetas": [
+  {
+   "id": "q-yiqdash",
+   "frente": "יִקְדָּשׁ",
+   "atras": "quedará consagrado, será santo",
+   "tr": "yiqdāš",
+   "nota": "Qal de קדשׁ (Éxodo 29:37)."
+  },
+  {
+   "id": "q-niqdash",
+   "frente": "וְנִקְדַּשְׁתִּי",
+   "atras": "y seré santificado",
+   "tr": "wᵉniqdaštî",
+   "nota": "Nifal (Levítico 22:32)."
+  },
+  {
+   "id": "q-wayqaddesh",
+   "frente": "וַיְקַדֵּשׁ",
+   "atras": "y santificó, consagró",
+   "tr": "wayᵉqaddēš",
+   "nota": "Piel (Génesis 2:3)."
+  },
+  {
+   "id": "q-mequddash",
+   "frente": "מְקֻדָּשׁ",
+   "atras": "consagrado",
+   "tr": "mᵉquddāš",
+   "nota": "Pual (Ezequiel 48:11)."
+  },
+  {
+   "id": "q-hiqdish",
+   "frente": "הִקְדִּישׁ",
+   "atras": "consagró, dedicó",
+   "tr": "hiqdîš",
+   "nota": "Hifil (Sofonías 1:7)."
+  },
+  {
+   "id": "q-hitqadish",
+   "frente": "וְהִתְקַדִּשְׁתֶּם",
+   "atras": "y os santificaréis",
+   "tr": "wᵉhitqaddištem",
+   "nota": "Hitpael (Levítico 20:7)."
+  },
+  {
+   "id": "q-miqdash",
+   "frente": "מִקְדָּשׁ",
+   "atras": "santuario",
+   "tr": "miqdāš",
+   "nota": "Sustantivo con מ: lugar santo."
+  },
+  {
+   "id": "q-meqaddish",
+   "frente": "מְקַדִּשְׁכֶם",
+   "atras": "el que os santifica",
+   "tr": "mᵉqaddiškem",
+   "nota": "Participio piel + ־כֶם (Levítico 20:8)."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "La raíz קדשׁ",
+   "html": "<p>Cierras el módulo siguiendo una sola raíz por todos los moldes en que aparece: <b>קדשׁ</b>, la idea de ser <b>santo, apartado para Dios</b>.</p><p>Ya conoces a su familia: קָדוֹשׁ «santo», קֹדֶשׁ «santidad» y מִקְדָּשׁ «santuario».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "El recorrido",
+   "titulo": "קדשׁ de molde en molde",
+   "columnas": [
+    "Molde",
+    "Forma",
+    "Significado"
+   ],
+   "filas": [
+    [
+     "Qal",
+     "יִקְדָּשׁ",
+     "quedar consagrado, ser santo"
+    ],
+    [
+     "Nifal",
+     "וְנִקְדַּשְׁתִּי",
+     "mostrarse santo, ser santificado"
+    ],
+    [
+     "Piel",
+     "וַיְקַדֵּשׁ",
+     "santificar, consagrar"
+    ],
+    [
+     "Pual",
+     "מְקֻדָּשׁ",
+     "consagrado"
+    ],
+    [
+     "Hifil",
+     "הִקְדִּישׁ",
+     "dedicar, tener por santo"
+    ],
+    [
+     "Hofal",
+     "(no aparece)",
+     ""
+    ],
+    [
+     "Hitpael",
+     "וְהִתְקַדִּשְׁתֶּם",
+     "santificarse"
+    ]
+   ],
+   "despues": "El hofal de esta raíz no se encuentra en el Antiguo Testamento. Es lo normal: casi ninguna raíz llena los siete moldes."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué molde está וַיְקַדֵּשׁ, «y santificó»?",
+   "opciones": [
+    "Piel",
+    "Nifal",
+    "Hitpael"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo con sheva y daguesh en la segunda radical."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las formas de קדשׁ",
+   "ids": [
+    "q-yiqdash",
+    "q-niqdash",
+    "q-wayqaddesh",
+    "q-mequddash",
+    "q-hiqdish",
+    "q-hitqadish",
+    "q-miqdash",
+    "q-meqaddish"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 2:3",
+   "he": "וַיְבָרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ",
+   "tr": "wayᵉbārek ʾĕlōhîm ʾet yôm haššᵉbîʿî wayᵉqaddēš ʾōtô",
+   "es": "Y bendijo Dios al día séptimo, y lo santificó",
+   "nota": "Dos <b>piel</b>: «bendijo» y «santificó». La primera cosa santificada en la Biblia no es un lugar ni un objeto, sino <b>un día</b>. El piel es factitivo: Dios hace que ese día sea santo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Levítico 22:32",
+   "he": "וְנִקְדַּשְׁתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל",
+   "tr": "wᵉniqdaštî bᵉtôk bᵉnê yiśrāʾēl",
+   "es": "para que yo sea santificado en medio de los hijos de Israel",
+   "nota": "El <b>nifal</b> con Dios como sujeto. Dios no <b>llega a ser</b> santo: ya lo es. Es <b>reconocido y honrado</b> como santo, o <b>se muestra</b> santo, entre su pueblo. Es la idea de «santificado sea tu nombre» (Mateo 6:9)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa que Dios «sea santificado» (nifal)?",
+   "opciones": [
+    "Que sea mostrado y reconocido como santo",
+    "Que llegue a ser más santo",
+    "Que se santifique con ritos"
+   ],
+   "correcta": 0,
+   "explica": "El nifal describe cómo se le trata y se manifiesta, no un cambio en él."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 8:13",
+   "he": "אֶת־יְהוָה צְבָאוֹת אֹתוֹ תַקְדִּישׁוּ",
+   "tr": "ʾet YHWH ṣᵉbāʾôt ʾōtô taqdîšû",
+   "es": "A Jehová de los ejércitos, a él santificad",
+   "nota": "El <b>hifil</b> no puede significar aquí «hacer santo a Dios», sino «<b>tenerlo por santo</b>». El objeto va delante y se repite con אֹתוֹ, «<b>a él</b>»: a él, y no a los que el pueblo temía. 1 Pedro 3:15 recoge estas palabras."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Comparar",
+   "titulo": "Piel y hifil, casi sinónimos",
+   "html": "<p>Jeremías 1:5, «antes que nacieses <b>te santifiqué</b>», también es un hifil: הִקְדַּשְׁתִּיךָ. En esta raíz, piel y hifil se acercan mucho: los dos pueden traducirse «consagrar».</p><p>Por eso no conviene construir una doctrina sobre la diferencia entre ambos sin comprobar que existe en los textos.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Levítico 20:7",
+   "he": "וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים",
+   "tr": "wᵉhitqaddištem wihyîtem qᵉdōšîm",
+   "es": "Santificaos, pues, y sed santos",
+   "nota": "El <b>hitpael</b>: «os santificaréis». La responsabilidad recae sobre el pueblo. Pero el texto no termina ahí."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Levítico 20:8",
+   "he": "אֲנִי יְהוָה מְקַדִּשְׁכֶם",
+   "tr": "ʾănî YHWH mᵉqaddiškem",
+   "es": "Yo Jehová que os santifico",
+   "nota": "El <b>piel</b>, en participio: «yo (soy) Yahveh, <b>el que os santifica</b>». Un rasgo constante de Dios, como viste en la lección 37.",
+   "titulo": "El versículo siguiente"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "«Santificaos» y «yo os santifico»",
+   "html": "<p>Dos versículos seguidos, la misma raíz, dos moldes:</p><ul><li><b>Hitpael</b> (20:7): santificaos <b>vosotros</b>.</li><li><b>Piel</b> (20:8): <b>yo</b> soy quien os santifica.</li></ul><p>El mandato y la gracia van uno junto al otro. El pueblo se consagra porque Dios lo consagra. Es el mismo equilibrio de Filipenses 2:12–13: «ocupaos en vuestra salvación… porque Dios es el que en vosotros produce».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué relación muestran Levítico 20:7 y 20:8?",
+   "opciones": [
+    "El pueblo se santifica (hitpael) y Dios lo santifica (piel)",
+    "Dos mandatos iguales al pueblo",
+    "Una contradicción entre dos textos"
+   ],
+   "correcta": 0,
+   "explica": "Responsabilidad humana y obra divina, con la misma raíz."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Crónicas 7:14",
+   "he": "וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם וְיִתְפַּלְלוּ וִיבַקְשׁוּ פָנַי וְיָשֻׁבוּ מִדַּרְכֵיהֶם הָרָעִים",
+   "tr": "wᵉyikkānᵉʿû ʿammî ʾăšer niqrāʾ šᵉmî ʿălêhem wᵉyitpalᵉlû wîbaqšû pānay wᵉyāšubû middarkêhem hārāʿîm",
+   "es": "si se humillare mi pueblo, sobre el cual mi nombre es invocado, y oraren, y buscaren mi rostro, y se convirtieren de sus malos caminos",
+   "palabras": [
+    [
+     "וְיִכָּנְעוּ",
+     "wᵉyikkānᵉʿû",
+     "y se humillaren: nifal"
+    ],
+    [
+     "עַמִּי",
+     "ʿammî",
+     "mi pueblo"
+    ],
+    [
+     "אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם",
+     "ʾăšer niqrāʾ šᵉmî ʿălêhem",
+     "sobre el cual es invocado mi nombre: nifal"
+    ],
+    [
+     "וְיִתְפַּלְלוּ",
+     "wᵉyitpalᵉlû",
+     "y oraren: hitpael"
+    ],
+    [
+     "וִיבַקְשׁוּ פָנַי",
+     "wîbaqšû pānay",
+     "y buscaren mi rostro: piel"
+    ],
+    [
+     "וְיָשֻׁבוּ",
+     "wᵉyāšubû",
+     "y se volvieren: qal"
+    ],
+    [
+     "מִדַּרְכֵיהֶם הָרָעִים",
+     "middarkêhem hārāʿîm",
+     "de sus malos caminos"
+    ]
+   ],
+   "titulo": "Cuatro verbos, cuatro moldes",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué orden aparecen los moldes de los cuatro verbos «humillarse, orar, buscar, volverse»?",
+   "opciones": [
+    "Nifal, hitpael, piel, qal",
+    "Qal, piel, nifal, hifil",
+    "Piel, piel, hitpael, nifal"
+   ],
+   "correcta": 0,
+   "explica": "Humillarse (nifal), orar (hitpael), buscar (piel), volverse (qal)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cómo leer un binyan sin exagerar",
+   "html": "<ul><li><b>1.</b> Identifica el molde por sus señales.</li><li><b>2.</b> Busca la raíz en el léxico y lee <b>la sección de ese molde</b>.</li><li><b>3.</b> Compara con el qal, <b>si existe</b>.</li><li><b>4.</b> Deja que el contexto decida entre pasivo y reflexivo, o entre causar y permitir.</li><li><b>5.</b> No bases una enseñanza solo en el molde.</li></ul><div class='puente'>Ya puedes leer enteras frases como esta: «<b>piel imperfecto, primera persona común singular, de בקשׁ</b>» (Salmo 27:8). Al comienzo del curso era un código; ahora es una descripción.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 7! Tienes el sistema completo del verbo hebreo: raíz, molde, conjugación, persona y sufijo."
+}

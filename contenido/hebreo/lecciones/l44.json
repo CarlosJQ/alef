@@ -1,0 +1,254 @@
+{
+ "id": "l44",
+ "titulo": "Hofal",
+ "tarjetas": [
+  {
+   "id": "o-yumat",
+   "frente": "יוּמָת",
+   "atras": "será muerto, será ejecutado",
+   "tr": "yûmāt",
+   "nota": "Hofal de מות. Frecuente en las leyes."
+  },
+  {
+   "id": "o-huggad",
+   "frente": "הֻגַּד",
+   "atras": "fue anunciado, le contaron",
+   "tr": "huggad",
+   "nota": "Hofal de נגד."
+  },
+  {
+   "id": "o-yubal",
+   "frente": "יוּבָל",
+   "atras": "es llevado",
+   "tr": "yûbāl",
+   "nota": "Hofal de יבל (Isaías 53:7)."
+  },
+  {
+   "id": "o-mukke",
+   "frente": "מֻכֵּה",
+   "atras": "herido de…",
+   "tr": "mukkēh",
+   "nota": "Participio hofal de נכה, en constructo."
+  },
+  {
+   "id": "o-huba",
+   "frente": "הוּבָא",
+   "atras": "fue traído",
+   "tr": "hûbāʾ",
+   "nota": "Hofal de בוא."
+  },
+  {
+   "id": "o-hoglat",
+   "frente": "הָגְלָת",
+   "atras": "fue llevada al exilio",
+   "tr": "hoglāt",
+   "nota": "Hofal de גלה (Jeremías 13:19)."
+  },
+  {
+   "id": "o-tebaj",
+   "frente": "טֶבַח",
+   "atras": "matanza, matadero",
+   "tr": "ṭebaḥ"
+  },
+  {
+   "id": "o-se",
+   "frente": "שֶׂה",
+   "atras": "cordero, oveja",
+   "tr": "śeh",
+   "nota": "Animal joven del rebaño."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El pasivo del hifil",
+   "html": "<p>El <b>hofal</b> es al hifil lo que el pual es al piel: su <b>pasivo</b>.</p><ul><li>Hifil הֵבִיא «trajo» → hofal הוּבָא «<b>fue traído</b>»</li><li>Hifil הִגִּיד «anunció» → hofal הֻגַּד «<b>fue anunciado</b>»</li><li>Hifil «hizo morir» → hofal יוּמָת «<b>será ejecutado</b>»</li></ul><p>Es el molde menos frecuente de los siete, pero aparece en textos muy importantes.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La señal",
+   "titulo": "Una u u o en el prefijo",
+   "columnas": [
+    "Forma",
+    "Hifil (activo)",
+    "Hofal (pasivo)"
+   ],
+   "filas": [
+    [
+     "Perfecto",
+     "הֵבִיא trajo",
+     "הוּבָא fue traído"
+    ],
+    [
+     "Perfecto",
+     "הִגִּיד anunció",
+     "הֻגַּד fue anunciado"
+    ],
+    [
+     "Imperfecto",
+     "יָקִים levantará",
+     "יוּמָת será muerto"
+    ]
+   ],
+   "despues": "La vocal del prefijo es <b>u</b> (הוּ, הֻ, יוּ) o una <b>o</b> breve (הָ): הָפְקַד <i>hopqad</i>. Esa qamets es la <b>qamets jatuf</b> de la lección 4."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Si הֵבִיא es «trajo», ¿qué es הוּבָא?",
+   "opciones": [
+    "Fue traído",
+    "Traed",
+    "Vino"
+   ],
+   "correcta": 0,
+   "explica": "La û del prefijo señala el pasivo del hifil."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee הָפְקַד?",
+   "opciones": [
+    "hopqad",
+    "hāpqad",
+    "hipqad"
+   ],
+   "correcta": 0,
+   "explica": "Es un hofal: la qamets está en sílaba cerrada sin acento y suena o."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "o-yumat",
+    "o-huggad",
+    "o-yubal",
+    "o-mukke",
+    "o-huba",
+    "o-hoglat",
+    "o-tebaj",
+    "o-se"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "En las leyes",
+   "titulo": "מוֹת יוּמָת",
+   "html": "<p>La fórmula legal de la pena capital une un infinitivo absoluto y un hofal: <b>מוֹת יוּמָת</b> <i>môt yûmāt</i>, «ciertamente <b>será ejecutado</b>».</p><p>Compárala con Génesis 2:17, מוֹת תָּמוּת, «ciertamente <b>morirás</b>», en qal. En la ley, otro ejecuta la sentencia; en el Edén, la muerte llega como consecuencia anunciada por Dios.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia hay entre תָּמוּת y יוּמָת?",
+   "opciones": [
+    "«Morirás» (qal) frente a «será ejecutado» (hofal)",
+    "Singular frente a plural",
+    "No hay diferencia"
+   ],
+   "correcta": 0,
+   "explica": "El hofal es pasivo del causativo: alguien le hace morir."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 39:1",
+   "he": "וְיוֹסֵף הוּרַד מִצְרָיְמָה",
+   "tr": "wᵉyôsēp hûrad miṣrāyᵉmâ",
+   "es": "Llevado, pues, José a Egipto",
+   "nota": "הוּרַד: hofal de ירד, «bajar». José no bajó a Egipto: <b>fue bajado</b>. Además, el sujeto va delante del verbo: el relato retoma a José después del capítulo 38. La ־ָה de מִצְרָיְמָה significa «<b>hacia</b> Egipto»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Detrás del pasivo",
+   "html": "<p>¿Quién «bajó» a José? El mismo versículo lo aclara con un <b>hifil</b>: los ismaelitas que lo «<b>habían llevado</b>» allá. Pero años después José dirá a sus hermanos: «no me enviasteis acá vosotros, <b>sino Dios</b>» (Génesis 45:8).</p><p>El pasivo deja espacio para los dos niveles: lo que hicieron los hombres y lo que Dios estaba haciendo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es הוּרַד en Génesis 39:1?",
+   "opciones": [
+    "Hofal perfecto 3ms, de ירד",
+    "Qal perfecto 3ms, de ירד",
+    "Hifil imperativo, de ירד"
+   ],
+   "correcta": 0,
+   "explica": "«Fue bajado, fue llevado abajo»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 53:7",
+   "he": "כַּשֶּׂה לַטֶּבַח יוּבָל",
+   "tr": "kaśśeh laṭṭebaḥ yûbāl",
+   "es": "como cordero fue llevado al matadero",
+   "nota": "יוּבָל: hofal de יבל, «<b>es llevado</b>». El Siervo no se resiste ni dirige la escena: es conducido, y «no abrió su boca». Felipe explicó este versículo al etíope anunciándole a Jesús (Hechos 8:32–35)."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 53:4",
+   "he": "וַאֲנַחְנוּ חֲשַׁבְנֻהוּ נָגוּעַ מֻכֵּה אֱלֹהִים וּמְעֻנֶּה",
+   "tr": "waʾănaḥnû ḥăšabnuhû nāgûaʿ mukkēh ʾĕlōhîm ûmᵉʿunneh",
+   "es": "y nosotros le tuvimos por azotado, por herido de Dios y abatido",
+   "palabras": [
+    [
+     "וַאֲנַחְנוּ",
+     "waʾănaḥnû",
+     "y nosotros (con énfasis)"
+    ],
+    [
+     "חֲשַׁבְנֻהוּ",
+     "ḥăšabnuhû",
+     "lo consideramos: qal perfecto 1cp + «lo»"
+    ],
+    [
+     "נָגוּעַ",
+     "nāgûaʿ",
+     "azotado: participio pasivo qal"
+    ],
+    [
+     "מֻכֵּה אֱלֹהִים",
+     "mukkēh ʾĕlōhîm",
+     "herido de Dios: participio hofal en constructo"
+    ],
+    [
+     "וּמְעֻנֶּה",
+     "ûmᵉʿunneh",
+     "y afligido: participio pual"
+    ]
+   ],
+   "titulo": "Tres pasivos, tres moldes",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Isaías 53:4, ¿en qué tres moldes están «azotado, herido y afligido»?",
+   "opciones": [
+    "Qal pasivo, hofal y pual",
+    "Nifal, piel y hifil",
+    "Los tres en hitpael"
+   ],
+   "correcta": 0,
+   "explica": "nāgûaʿ (qal pasivo), mukkēh (hofal), mᵉʿunneh (pual)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "El golpe de quién",
+   "html": "<p>מֻכֵּה אֱלֹהִים es una cadena constructa: «herido <b>de</b> Dios», es decir, <b>por</b> Dios. El genitivo señala al agente. Los que miran creen que Dios lo castiga por su propia culpa. El versículo siguiente corrige: «mas él herido fue por <b>nuestras</b> rebeliones».</p><div class='puente'>En el TAHOT, el hofal es la <b>H</b> mayúscula tras la V: יוּבָל es HV<b>H</b>i3ms. No la confundas con la H inicial, que solo significa «hebreo». Y cuidado con las letras: מֻכֵּה empieza con מֻ porque es participio; la ה del molde desaparece tras la מ.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En HVHi3ms, ¿qué significa la segunda H?",
+   "opciones": [
+    "Hofal",
+    "Hebreo",
+    "Hifil"
+   ],
+   "correcta": 0,
+   "explica": "La primera H es «hebreo»; tras la V, la H mayúscula es hofal."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "José y el Siervo: los dos «fueron llevados». A veces la gramática más humilde cuenta la historia más grande."
+}

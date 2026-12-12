@@ -1,0 +1,257 @@
+{
+ "id": "l35",
+ "titulo": "Cohortativo, yusivo y נָא",
+ "tarjetas": [
+  {
+   "id": "vo-yehi",
+   "frente": "יְהִי",
+   "atras": "sea, haya",
+   "tr": "yᵉhî",
+   "nota": "Yusivo de היה (Génesis 1:3)."
+  },
+  {
+   "id": "vo-nelka",
+   "frente": "נֵלְכָה",
+   "atras": "vayamos, ¡vamos!",
+   "tr": "nēlᵉkâ",
+   "nota": "Cohortativo plural de הלך."
+  },
+  {
+   "id": "vo-eshmera",
+   "frente": "אֶשְׁמְרָה",
+   "atras": "guardaré, quiero guardar",
+   "tr": "ʾešmᵉrâ",
+   "nota": "Cohortativo singular de שׁמר."
+  },
+  {
+   "id": "vo-na",
+   "frente": "נָא",
+   "atras": "por favor, te ruego; ahora",
+   "tr": "nāʾ",
+   "nota": "Partícula que suaviza o insiste."
+  },
+  {
+   "id": "vo-barak",
+   "frente": "יְבָרֵךְ",
+   "atras": "bendecirá; bendiga",
+   "tr": "yᵉbārēk",
+   "nota": "Piel de ברך. El contexto decide."
+  },
+  {
+   "id": "vo-asher",
+   "frente": "וְאַבִּיטָה",
+   "atras": "y miraré; para que mire",
+   "tr": "wᵉʾabbîṭâ",
+   "nota": "Salmo 119:18."
+  },
+  {
+   "id": "vo-naase",
+   "frente": "נַעֲשֶׂה",
+   "atras": "hagamos; haremos",
+   "tr": "naʿăśeh",
+   "nota": "Génesis 1:26."
+  },
+  {
+   "id": "tselem",
+   "frente": "צֶלֶם",
+   "atras": "imagen",
+   "tr": "ṣelem"
+  },
+  {
+   "id": "berek",
+   "frente": "בֶּרֶךְ",
+   "atras": "rodilla",
+   "tr": "berek",
+   "nota": "Misma grafía de raíz que «bendecir», ברך."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Voluntad en las tres personas",
+   "html": "<p>El imperativo solo habla a «tú» y «vosotros». Para expresar un deseo con las otras personas, el hebreo usa dos formas emparentadas:</p><ul><li><b>Cohortativo</b> (yo, nosotros): «¡<b>vayamos</b>!», «<b>quiero</b> cantar».</li><li><b>Yusivo</b> (él, ella, ellos): «¡<b>sea</b> la luz!», «que él te <b>bendiga</b>».</li></ul><p>Juntos, los tres se llaman <b>formas volitivas</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las tres voluntades",
+   "titulo": "Comparación",
+   "columnas": [
+    "Forma",
+    "Persona",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Cohortativo",
+     "1ª",
+     "נֵלְכָה ¡vayamos!"
+    ],
+    [
+     "Imperativo",
+     "2ª",
+     "לֵךְ ¡ve!"
+    ],
+    [
+     "Yusivo",
+     "3ª (y 2ª con אַל)",
+     "יְהִי ¡sea!"
+    ]
+   ],
+   "despues": "El cohortativo se reconoce casi siempre por una ־ָה añadida al final del imperfecto. El yusivo, cuando se distingue, es una forma <b>más corta</b>: יִהְיֶה «será» → יְהִי «sea»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "¡vayamos!",
+    "fuimos",
+    "irán",
+    "ve"
+   ],
+   "correcta": 0,
+   "explica": "Prefijo נ («nosotros») y ־ָה final: cohortativo.",
+   "mostrar": "נֵלְכָה"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es יְהִי en «sea la luz»?",
+   "opciones": [
+    "Yusivo",
+    "Cohortativo",
+    "Perfecto"
+   ],
+   "correcta": 0,
+   "explica": "Expresa la voluntad del que habla sobre una tercera persona o cosa."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 95:6",
+   "he": "בֹּאוּ נִשְׁתַּחֲוֶה וְנִכְרָעָה נִבְרְכָה לִפְנֵי־יְהוָה עֹשֵׂנוּ",
+   "tr": "bōʾû ništaḥăweh wᵉnikrāʿâ nibrᵉkâ lipnê YHWH ʿōśēnû",
+   "es": "Venid, adoremos y postrémonos; arrodillémonos delante de Jehová nuestro Hacedor",
+   "palabras": [
+    [
+     "בֹּאוּ",
+     "bōʾû",
+     "venid (imperativo)"
+    ],
+    [
+     "נִשְׁתַּחֲוֶה",
+     "ništaḥăweh",
+     "adoremos, inclinémonos"
+    ],
+    [
+     "וְנִכְרָעָה",
+     "wᵉnikrāʿâ",
+     "y postrémonos (cohortativo)"
+    ],
+    [
+     "נִבְרְכָה",
+     "nibrᵉkâ",
+     "arrodillémonos (cohortativo)"
+    ],
+    [
+     "לִפְנֵי־יְהוָה",
+     "lipnê YHWH",
+     "delante de Yahveh"
+    ],
+    [
+     "עֹשֵׂנוּ",
+     "ʿōśēnû",
+     "nuestro Hacedor"
+    ]
+   ],
+   "titulo": "Una invitación en cohortativo"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "El que invita también se incluye",
+   "html": "<p>El salmista empieza con un imperativo, «<b>venid</b>», y pasa enseguida al cohortativo: «<b>adoremos, postrémonos, arrodillémonos</b>». No manda desde fuera: se arrodilla con los demás.</p><p>Y los tres verbos describen el cuerpo que se inclina. La adoración, aquí, no es solo una emoción.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 95:6, ¿qué muestra el cambio de «venid» a «postrémonos»?",
+   "opciones": [
+    "Que el salmista se incluye en la invitación",
+    "Que la acción ya terminó",
+    "Que habla Dios"
+   ],
+   "correcta": 0,
+   "explica": "El imperativo es «vosotros»; el cohortativo, «nosotros»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "vo-yehi",
+    "vo-nelka",
+    "vo-eshmera",
+    "vo-na",
+    "vo-barak",
+    "vo-asher",
+    "vo-naase",
+    "tselem",
+    "berek"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Números 6:24",
+   "he": "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ",
+   "tr": "yᵉbārekᵉkā YHWH wᵉyišmᵉrekā",
+   "es": "Jehová te bendiga, y te guarde",
+   "nota": "La bendición de Aarón. יְבָרֶכְךָ y יִשְׁמְרֶךָ tienen la misma forma que un imperfecto: «te bendecirá, te guardará». El contexto las convierte en yusivos: «<b>que</b> te bendiga». En el versículo siguiente, יָאֵר, «<b>haga</b> resplandecer», sí tiene la forma corta y confirma la lectura."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué Números 6:24 se traduce «te bendiga» y no «te bendecirá»?",
+   "opciones": [
+    "Porque el contexto es una bendición y las formas vecinas son yusivas",
+    "Porque es un imperativo",
+    "Porque es un perfecto"
+   ],
+   "correcta": 0,
+   "explica": "En muchos verbos, imperfecto y yusivo se escriben igual. El versículo 25 lo aclara."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra pequeña",
+   "titulo": "נָא: «por favor»",
+   "html": "<p><b>נָא</b> <i>nāʾ</i> acompaña a las formas de voluntad. Suele traducirse «te ruego», «por favor», «ahora», o no se traduce. Aparece más de 300 veces.</p><p>Dios mismo la usa: en Génesis 22:2, קַח־נָא, «toma <b>ahora</b> tu hijo»; y en la invitación de Isaías:</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 1:18",
+   "he": "לְכוּ־נָא וְנִוָּכְחָה יֹאמַר יְהוָה",
+   "tr": "lᵉkû nāʾ wᵉniwwākᵉḥâ yōʾmar YHWH",
+   "es": "Venid luego, dice Jehová, y estemos a cuenta",
+   "nota": "Imperativo + נָא, seguido de un cohortativo: «venid, <b>y razonemos</b> juntos». El Juez que acaba de denunciar el pecado invita al culpable a acercarse, y el versículo termina prometiendo blancura de nieve."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Abre mis ojos, y miraré»",
+   "html": "<p>Cuando a un imperativo le sigue «y» + cohortativo, la segunda acción suele ser el <b>propósito o resultado</b>. En Salmo 119:18:</p><p style='text-align:center'><span class='he' lang='he'>גַּל־עֵינַי וְאַבִּיטָה</span></p><p>«Abre mis ojos, <b>para que</b> mire». No son dos hechos sueltos: solo si Dios abre los ojos, el salmista podrá ver.</p><div class='puente'>En el TAHOT, el yusivo es <b>j</b> (HVqj3ms), el cohortativo es <b>c</b> seguido de la persona (HVqc1cp) y la forma con «y» de propósito puede aparecer como <b>u</b>. Esta secuencia se llama <b>weyiqtol</b>. No la confundas con el wayyiqtol: lleva וְ sencilla, sin daguesh.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «abre mis ojos, y miraré» (Sal 119:18), ¿cómo se relacionan los dos verbos?",
+   "opciones": [
+    "El segundo es el propósito del primero",
+    "Son dos hechos sin relación",
+    "El segundo ocurrió antes"
+   ],
+   "correcta": 0,
+   "explica": "Imperativo + «y» + cohortativo: «para que mire»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "«Hagamos», «sea», «venid»: en la Biblia, la voluntad tiene su propia gramática."
+}

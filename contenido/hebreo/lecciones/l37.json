@@ -1,0 +1,260 @@
+{
+ "id": "l37",
+ "titulo": "Infinitivo absoluto y participio",
+ "tarjetas": [
+  {
+   "id": "pt-shomer",
+   "frente": "שֹׁמֵר",
+   "atras": "el que guarda, guardando",
+   "tr": "šōmēr",
+   "nota": "Participio activo de שׁמר."
+  },
+  {
+   "id": "pt-yodea",
+   "frente": "יֹדֵעַ",
+   "atras": "el que conoce",
+   "tr": "yōdēaʿ",
+   "nota": "Participio activo de ידע."
+  },
+  {
+   "id": "pt-yosheb",
+   "frente": "יֹשֵׁב",
+   "atras": "el que habita, sentado",
+   "tr": "yōšēb",
+   "nota": "Participio activo de ישׁב."
+  },
+  {
+   "id": "pt-oheb",
+   "frente": "אֹהֵב",
+   "atras": "el que ama",
+   "tr": "ʾōhēb",
+   "nota": "También «amigo»."
+  },
+  {
+   "id": "pt-holek",
+   "frente": "הֹלֵךְ",
+   "atras": "el que anda",
+   "tr": "hōlēk",
+   "nota": "Participio activo de הלך."
+  },
+  {
+   "id": "pt-baruk",
+   "frente": "בָּרוּךְ",
+   "atras": "bendito",
+   "tr": "bārûk",
+   "nota": "Participio pasivo de ברך."
+  },
+  {
+   "id": "pt-arur",
+   "frente": "אָרוּר",
+   "atras": "maldito",
+   "tr": "ʾārûr",
+   "nota": "Participio pasivo de ארר."
+  },
+  {
+   "id": "pt-katub",
+   "frente": "כָּתוּב",
+   "atras": "escrito",
+   "tr": "kātûb",
+   "nota": "Participio pasivo de כתב."
+  },
+  {
+   "id": "pt-shatul",
+   "frente": "שָׁתוּל",
+   "atras": "plantado",
+   "tr": "šātûl",
+   "nota": "Salmo 1:3."
+  },
+  {
+   "id": "ia-mot",
+   "frente": "מוֹת תָּמוּת",
+   "atras": "ciertamente morirás",
+   "tr": "môt tāmût",
+   "nota": "Infinitivo absoluto + imperfecto."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El participio: «el que guarda»",
+   "html": "<p>El <b>participio</b> es un adjetivo hecho de un verbo. Describe a alguien por lo que hace. Tiene género y número, como un adjetivo, pero no persona ni tiempo.</p><p>Se reconoce por sus vocales. En el qal activo, una <b>ō</b> tras la primera consonante: שֹׁמֵר <i>š<b>ō</b>mēr</i>. En el qal pasivo, una <b>û</b> antes de la última: שָׁמוּר <i>šām<b>û</b>r</i>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las formas",
+   "titulo": "Participio qal",
+   "columnas": [
+    "",
+    "Activo",
+    "Pasivo"
+   ],
+   "filas": [
+    [
+     "Significado",
+     "el que guarda",
+     "guardado"
+    ],
+    [
+     "Masc. sing.",
+     "שֹׁמֵר",
+     "שָׁמוּר"
+    ],
+    [
+     "Masc. plural",
+     "שֹׁמְרִים",
+     "שְׁמוּרִים"
+    ],
+    [
+     "Plural constructo",
+     "שֹׁמְרֵי",
+     "שְׁמוּרֵי"
+    ]
+   ],
+   "despues": "La ō puede escribirse con ו o sin ella: שׁוֹמֵר y שֹׁמֵר son la misma palabra. Los femeninos siguen el mismo patrón: בָּאָה, «la que viene»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es un participio activo?",
+   "opciones": [
+    "יֹדֵעַ",
+    "יָדַע",
+    "יֵדַע",
+    "דְּעוּ"
+   ],
+   "correcta": 0,
+   "explica": "La vocal ō tras la primera consonante: yōdēaʿ, «el que conoce»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "bendito",
+    "el que bendice",
+    "bendecirá",
+    "bendijo"
+   ],
+   "correcta": 0,
+   "explica": "Participio pasivo: la û antes de la última consonante.",
+   "mostrar": "בָּרוּךְ"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Tres trabajos",
+   "titulo": "Cómo se usa el participio",
+   "columnas": [
+    "Función",
+    "Ejemplo",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "Como sustantivo",
+     "שׁוֹמֵר יִשְׂרָאֵל",
+     "el guardador de Israel"
+    ],
+    [
+     "Como adjetivo",
+     "כְּעֵץ שָׁתוּל",
+     "como un árbol plantado"
+    ],
+    [
+     "Como verbo",
+     "שֹׁמֵעַ עַבְדֶּךָ",
+     "tu siervo está oyendo"
+    ]
+   ],
+   "despues": "Ya conocías uno: רֹעִי, «mi pastor» (Salmo 23:1), es el participio de רעה, «el que me pastorea»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 118:26",
+   "he": "בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה",
+   "tr": "bārûk habbāʾ bᵉšēm YHWH",
+   "es": "Bendito el que viene en el nombre de Jehová",
+   "nota": "Un participio <b>pasivo</b>, בָּרוּךְ «bendito», y uno <b>activo</b> con artículo, הַבָּא «<b>el que</b> viene». Artículo + participio se traduce casi siempre «el que…». La multitud aclama a Jesús con estas palabras en su entrada en Jerusalén (Mateo 21:9)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce normalmente artículo + participio?",
+   "opciones": [
+    "«El que…»",
+    "«Cuando…»",
+    "«Para…»"
+   ],
+   "correcta": 0,
+   "explica": "habbāʾ: «el que viene»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "pt-shomer",
+    "pt-yodea",
+    "pt-yosheb",
+    "pt-oheb",
+    "pt-holek",
+    "pt-baruk",
+    "pt-arur",
+    "pt-katub",
+    "pt-shatul",
+    "ia-mot"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Los que guardan»: un retrato, no un momento",
+   "html": "<p>Compara los dos verbos de Salmo 119:2:</p><ul><li>נֹצְרֵי עֵדֹתָיו, participio: «los <b>guardadores</b> de sus testimonios».</li><li>יִדְרְשׁוּהוּ, imperfecto: «lo <b>buscan</b>».</li></ul><p>Tu investigación lo resume bien: el participio describe un rasgo estable. No son los que alguna vez guardaron, sino aquellos a quienes guardar <b>los caracteriza</b>.</p><div class='puente'>En el TAHOT, el participio activo es <b>r</b> y el pasivo, <b>s</b>. נֹצְרֵי es HVq<b>r</b>mpc: qal participio activo, masculino plural, constructo. Termina como un sustantivo, con género, número y estado, en lugar de persona.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué aporta el participio נֹצְרֵי en Salmo 119:2?",
+   "opciones": [
+    "Describe una característica constante",
+    "Indica un hecho único del pasado",
+    "Expresa una orden"
+   ],
+   "correcta": 0,
+   "explica": "El participio presenta a la persona por lo que habitualmente hace."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El infinitivo absoluto: doblar el verbo",
+   "html": "<p>El hebreo tiene un segundo infinitivo, el <b>absoluto</b>: שָׁמוֹר, זָכוֹר, מוֹת. No admite prefijos ni sufijos. Su uso más llamativo es ponerse junto a un verbo de la misma raíz para <b>reforzarlo</b>.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 2:17",
+   "he": "כִּי בְּיוֹם אֲכָלְךָ מִמֶּנּוּ מוֹת תָּמוּת",
+   "tr": "kî bᵉyôm ʾăkolkā mimmennû môt tāmût",
+   "es": "porque el día que de él comieres, ciertamente morirás",
+   "nota": "מוֹת תָּמוּת es, palabra por palabra, «morir morirás». No significa morir dos veces: la repetición da <b>certeza</b>, «sin duda morirás». Y אֲכָלְךָ es un infinitivo constructo con sufijo: «tu comer», el día que tú comas."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce mejor מוֹת תָּמוּת?",
+   "opciones": [
+    "«Ciertamente morirás»",
+    "«Morirás dos veces»",
+    "«Muriendo lentamente»"
+   ],
+   "correcta": 0,
+   "explica": "El infinitivo absoluto junto al verbo refuerza la afirmación."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro uso",
+   "titulo": "Como un mandato solemne",
+   "html": "<p>El infinitivo absoluto también puede ir solo, con fuerza de imperativo. Así empieza el mandamiento del sábado: זָכוֹר אֶת־יוֹם הַשַּׁבָּת, «<b>Acuérdate</b> del día de reposo» (Éxodo 20:8). En Deuteronomio 5:12 el mismo mandamiento empieza con שָׁמוֹר, «<b>Guarda</b>».</p><p>En el TAHOT termina en <b>aa</b>: זָכוֹר es HVq<b>aa</b>. Los comentarios escriben «inf. abs.».</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Participio: cómo es alguien por lo que hace. Infinitivo absoluto: la manera hebrea de subrayar un verbo."
+}

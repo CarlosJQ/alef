@@ -1,0 +1,238 @@
+{
+ "id": "l34",
+ "titulo": "El imperativo",
+ "tarjetas": [
+  {
+   "id": "iv-shema",
+   "frente": "שִׁמְעוּ",
+   "atras": "escuchad, oíd",
+   "tr": "šimʿû",
+   "nota": "Imperativo 2mp de שׁמע."
+  },
+  {
+   "id": "iv-lek",
+   "frente": "לֵךְ",
+   "atras": "ve, anda",
+   "tr": "lēk",
+   "nota": "Imperativo 2ms de הלך."
+  },
+  {
+   "id": "iv-leku",
+   "frente": "לְכוּ",
+   "atras": "id; ¡venid!, ¡vamos!",
+   "tr": "lᵉkû",
+   "nota": "Imperativo 2mp de הלך. También sirve para animar."
+  },
+  {
+   "id": "iv-qum",
+   "frente": "קוּם",
+   "atras": "levántate",
+   "tr": "qûm",
+   "nota": "Imperativo 2ms de קום."
+  },
+  {
+   "id": "iv-ten",
+   "frente": "תֵּן",
+   "atras": "da",
+   "tr": "tēn",
+   "nota": "Imperativo 2ms de נתן: cae la נ."
+  },
+  {
+   "id": "iv-deu",
+   "frente": "דְּעוּ",
+   "atras": "sabed, conoced",
+   "tr": "dᵉʿû",
+   "nota": "Imperativo 2mp de ידע: cae la י."
+  },
+  {
+   "id": "iv-zekor",
+   "frente": "זְכֹר",
+   "atras": "acuérdate",
+   "tr": "zᵉkōr",
+   "nota": "Imperativo 2ms de זכר."
+  },
+  {
+   "id": "iv-ase",
+   "frente": "עֲשֵׂה",
+   "atras": "haz",
+   "tr": "ʿăśēh",
+   "nota": "Imperativo 2ms de עשׂה."
+  },
+  {
+   "id": "iv-jazaq",
+   "frente": "חֲזַק",
+   "atras": "sé fuerte, esfuérzate",
+   "tr": "ḥăzaq",
+   "nota": "Josué 1:9."
+  },
+  {
+   "id": "iv-reu",
+   "frente": "רְאוּ",
+   "atras": "ved, mirad",
+   "tr": "rᵉʾû",
+   "nota": "Imperativo 2mp de ראה."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un imperfecto sin prefijo",
+   "html": "<p>El <b>imperativo</b> expresa un mandato o un ruego dirigido a «tú» o «vosotros». Formarlo es sencillo: quita el prefijo תּ del imperfecto.</p><p style='text-align:center'>תִּשְׁמֹר «guardarás» → שְׁמֹר «¡guarda!»</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las formas",
+   "titulo": "Imperativo de שׁמר y שׁמע",
+   "columnas": [
+    "Dirigido a",
+    "שׁמר «guardar»",
+    "שׁמע «oír»"
+   ],
+   "filas": [
+    [
+     "un hombre",
+     "שְׁמֹר",
+     "שְׁמַע"
+    ],
+    [
+     "una mujer",
+     "שִׁמְרִי",
+     "שִׁמְעִי"
+    ],
+    [
+     "varios",
+     "שִׁמְרוּ",
+     "שִׁמְעוּ"
+    ]
+   ],
+   "despues": "Las terminaciones ־ִי y ־וּ son las del imperfecto. Cuidado: ־ִי aquí no es «mi», sino la marca de «tú, mujer»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿A quién se dirige שִׁמְעוּ?",
+   "opciones": [
+    "A varias personas",
+    "A un hombre",
+    "A una mujer"
+   ],
+   "correcta": 0,
+   "explica": "La terminación ־וּ es plural: «¡escuchad!»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Los más cortos",
+   "titulo": "Cuando cae una letra débil",
+   "html": "<p>Los imperativos más usados vienen de raíces débiles y pierden una consonante:</p><ul><li>הלך → לֵךְ «ve»</li><li>נתן → תֵּן «da»</li><li>ידע → דַּע «conoce», דְּעוּ «conoced»</li><li>לקח → קַח «toma»</li></ul><p>Cuando veas un verbo de dos letras, es muy probable que sea un imperativo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué raíz viene תֵּן, «da»?",
+   "opciones": [
+    "נתן",
+    "תנה",
+    "אתן"
+   ],
+   "correcta": 0,
+   "explica": "nātan pierde su primera נ en el imperativo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "iv-shema",
+    "iv-lek",
+    "iv-leku",
+    "iv-qum",
+    "iv-ten",
+    "iv-deu",
+    "iv-zekor",
+    "iv-ase",
+    "iv-jazaq",
+    "iv-reu"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 34:8",
+   "he": "טַעֲמוּ וּרְאוּ כִּי־טוֹב יְהוָה",
+   "tr": "ṭaʿămû ûrᵉʾû kî ṭôb YHWH",
+   "es": "Gustad, y ved que es bueno Jehová",
+   "nota": "Dos imperativos plurales. Es la primera parte del versículo que leíste en la lección 15. El segundo puede expresar el <b>resultado</b> del primero: «gustad, y <b>así veréis</b>»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 46:10",
+   "he": "הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים",
+   "tr": "harpû ûdᵉʿû kî ʾānōkî ʾĕlōhîm",
+   "es": "Estad quietos, y conoced que yo soy Dios",
+   "nota": "הַרְפּוּ significa «soltad, <b>dejad ya</b>». No invita solo al silencio interior: el versículo anterior habla de Dios que pone fin a las guerras, y muchos lo entienden como «¡basta!, deponed las armas». En la Biblia hebrea es el versículo 11."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dos imperativos hay en Salmo 46:10?",
+   "opciones": [
+    "«Dejad ya» y «conoced»",
+    "«Soy» y «Dios»",
+    "«Guardad» y «escuchad»"
+   ],
+   "correcta": 0,
+   "explica": "harpû y dᵉʿû, ambos en plural."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Cuando el imperativo se dirige a Dios",
+   "html": "<p>La misma forma sirve para ordenar y para <b>suplicar</b>. Lo decide quién habla a quién. Un superior que dice «guarda» ordena; un siervo que dice a Dios «guárdame» ruega.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 51:10",
+   "he": "לֵב טָהוֹר בְּרָא־לִי אֱלֹהִים",
+   "tr": "lēb ṭāhôr bᵉrāʾ lî ʾĕlōhîm",
+   "es": "Crea en mí, oh Dios, un corazón limpio",
+   "nota": "בְּרָא es el imperativo de בָּרָא, el verbo de Génesis 1:1. David no pide una reparación, sino <b>una creación</b>, algo que solo Dios puede hacer. En la Biblia hebrea es el versículo 12."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 51:10, ¿qué valor tiene el imperativo?",
+   "opciones": [
+    "Súplica: David ruega a Dios",
+    "Orden: David manda a Dios",
+    "Consejo a un amigo"
+   ],
+   "correcta": 0,
+   "explica": "La forma es la misma; la relación entre los que hablan decide."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Negar un imperativo",
+   "titulo": "¿Cómo se dice «no guardes»?",
+   "html": "<p>El imperativo hebreo <b>nunca se niega</b>. Para prohibir se usan las dos formas de la lección 19:</p><ul><li><b>לֹא</b> + imperfecto: prohibición firme. לֹא תִּרְצָח, «no matarás».</li><li><b>אַל</b> + imperfecto (yusivo): ruego o mandato para el momento. אַל־תִּירָא, «no temas».</li></ul><p>Josué 1:9 combina ambos modos: חֲזַק וֶאֱמָץ, «esfuérzate y sé valiente», y después אַל־תַּעֲרֹץ, «no temas».</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La estrofa de los imperativos",
+   "html": "<p>Tu investigación del Salmo 119:38 señala que toda su estrofa (versículos 33 a 40) se construye con imperativos: «enséñame», «hazme entender», «guíame», «confirma». Son la voz de un siervo que <b>pide</b>.</p><div class='puente'>En el TAHOT, el imperativo es la letra <b>v</b>: שְׁמַע es HVq<b>v</b>2ms. Los comentarios lo abrevian «impv.» y a menudo añaden su función: «imperativo <b>de súplica</b>».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es HVqv2mp?",
+   "opciones": [
+    "Qal imperativo, dirigido a varios",
+    "Qal perfecto, «ellos»",
+    "Qal imperfecto, «vosotros»"
+   ],
+   "correcta": 0,
+   "explica": "v = imperativo; 2mp = vosotros."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Muchos de los imperativos de los Salmos son oraciones. Al leerlos, pregunta: ¿quién habla y a quién?"
+}

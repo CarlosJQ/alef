@@ -1,0 +1,264 @@
+{
+ "id": "l36",
+ "titulo": "El infinitivo constructo",
+ "tarjetas": [
+  {
+   "id": "if-lishmor",
+   "frente": "לִשְׁמֹר",
+   "atras": "para guardar, guardando",
+   "tr": "lišmōr",
+   "nota": "לְ + infinitivo de שׁמר."
+  },
+  {
+   "id": "if-lemor",
+   "frente": "לֵאמֹר",
+   "atras": "diciendo, para decir",
+   "tr": "lēʾmōr",
+   "nota": "Introduce palabras textuales. Más de 800 veces."
+  },
+  {
+   "id": "if-laasot",
+   "frente": "לַעֲשׂוֹת",
+   "atras": "para hacer",
+   "tr": "laʿăśôt",
+   "nota": "Los verbos en ה terminan en ־וֹת."
+  },
+  {
+   "id": "if-laleket",
+   "frente": "לָלֶכֶת",
+   "atras": "para ir, para andar",
+   "tr": "lāleket",
+   "nota": "De הלך."
+  },
+  {
+   "id": "if-ladaat",
+   "frente": "לָדַעַת",
+   "atras": "para conocer",
+   "tr": "lādaʿat",
+   "nota": "De ידע."
+  },
+  {
+   "id": "if-lihyot",
+   "frente": "לִהְיוֹת",
+   "atras": "para ser",
+   "tr": "lihyôt",
+   "nota": "De היה."
+  },
+  {
+   "id": "if-latet",
+   "frente": "לָתֵת",
+   "atras": "para dar",
+   "tr": "lātēt",
+   "nota": "De נתן."
+  },
+  {
+   "id": "if-labo",
+   "frente": "לָבוֹא",
+   "atras": "para venir, para entrar",
+   "tr": "lābôʾ",
+   "nota": "De בוא."
+  },
+  {
+   "id": "if-shibti",
+   "frente": "שִׁבְתִּי",
+   "atras": "mi habitar, que yo habite",
+   "tr": "šibtî",
+   "nota": "De ישׁב + «mi» (Salmo 27:4)."
+  },
+  {
+   "id": "if-maan",
+   "frente": "לְמַעַן",
+   "atras": "para que, a fin de",
+   "tr": "lᵉmaʿan"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un verbo que funciona como sustantivo",
+   "html": "<p>El <b>infinitivo constructo</b> equivale a nuestro «guardar, hacer, ir». Nombra la acción sin decir quién ni cuándo: שְׁמֹר, «guardar».</p><p>Casi nunca va solo. Le gusta unirse a <b>preposiciones</b> y a <b>sufijos</b>, como cualquier sustantivo.</p><div class='nota'>En qal suele escribirse igual que el imperativo masculino singular: שְׁמֹר puede ser «guarda» o «guardar». Si lleva una preposición, es infinitivo.</div>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Con preposición",
+   "titulo": "Qué añade cada una",
+   "columnas": [
+    "Forma",
+    "Sentido habitual",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "לְ + infinitivo",
+     "para… (propósito)",
+     "לִשְׁמֹר para guardar"
+    ],
+    [
+     "בְּ + infinitivo",
+     "cuando, mientras…",
+     "בִּהְיוֹת cuando era"
+    ],
+    [
+     "כְּ + infinitivo",
+     "en cuanto, al…",
+     "כִּשְׁמֹעַ al oír"
+    ],
+    [
+     "לְמַעַן + infinitivo",
+     "a fin de…",
+     "לְמַעַן עֲשׂוֹת a fin de hacer"
+    ]
+   ],
+   "despues": "La combinación con לְ es, con mucha diferencia, la más frecuente."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "para guardar",
+    "él guardó",
+    "guardad",
+    "guardián"
+   ],
+   "correcta": 0,
+   "explica": "לְ + infinitivo: lišmōr, «para guardar».",
+   "mostrar": "לִשְׁמֹר"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Reconocer",
+   "titulo": "Infinitivos con ת final",
+   "html": "<p>Muchos verbos débiles forman el infinitivo con una <b>ת</b>:</p><ul><li>עשׂה → לַעֲשׂוֹת «para hacer»</li><li>היה → לִהְיוֹת «para ser»</li><li>הלך → לָלֶכֶת «para ir»</li><li>ידע → לָדַעַת «para conocer»</li><li>נתן → לָתֵת «para dar»</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa לַעֲשׂוֹת?",
+   "opciones": [
+    "para hacer",
+    "hicieron",
+    "haciendo ella",
+    "obras"
+   ],
+   "correcta": 0,
+   "explica": "De ʿāśâ, «hacer». La terminación ־וֹת aquí no es un plural: es la del infinitivo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "if-lishmor",
+    "if-lemor",
+    "if-laasot",
+    "if-laleket",
+    "if-ladaat",
+    "if-lihyot",
+    "if-latet",
+    "if-labo",
+    "if-shibti",
+    "if-maan"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:9",
+   "he": "בַּמֶּה יְזַכֶּה־נַּעַר אֶת־אָרְחוֹ לִשְׁמֹר כִּדְבָרֶךָ",
+   "tr": "bammeh yᵉzakkeh naʿar ʾet ʾorḥô lišmōr kidbārekā",
+   "es": "¿Con qué limpiará el joven su camino? Con guardar tu palabra",
+   "palabras": [
+    [
+     "בַּמֶּה",
+     "bammeh",
+     "¿con qué?"
+    ],
+    [
+     "יְזַכֶּה־נַּעַר",
+     "yᵉzakkeh naʿar",
+     "limpiará un joven"
+    ],
+    [
+     "אֶת־אָרְחוֹ",
+     "ʾet ʾorḥô",
+     "su senda"
+    ],
+    [
+     "לִשְׁמֹר",
+     "lišmōr",
+     "guardar: לְ + infinitivo"
+    ],
+    [
+     "כִּדְבָרֶךָ",
+     "kidbārekā",
+     "conforme a tu palabra"
+    ]
+   ],
+   "titulo": "Pregunta y respuesta"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Matiz",
+   "titulo": "לְ no siempre es «para»",
+   "html": "<p>En Salmo 119:9, «<b>para</b> guardar» no respondería a la pregunta «¿con qué?». Aquí לִשְׁמֹר explica <b>el modo</b>: «<b>guardándose</b> conforme a tu palabra».</p><p>El ejemplo más común de este uso es לֵאמֹר, «diciendo», que introduce un discurso casi como nuestros dos puntos.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 119:9, ¿qué expresa לִשְׁמֹר?",
+   "opciones": [
+    "El modo: «guardando»",
+    "El pasado: «guardó»",
+    "Una orden: «¡guarda!»"
+   ],
+   "correcta": 0,
+   "explica": "Responde a la pregunta «¿con qué?»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 27:4",
+   "he": "שִׁבְתִּי בְּבֵית־יְהוָה כָּל־יְמֵי חַיַּי לַחֲזוֹת בְּנֹעַם־יְהוָה",
+   "tr": "šibtî bᵉbêt YHWH kol yᵉmê ḥayyay laḥăzôt bᵉnōʿam YHWH",
+   "es": "que esté yo en la casa de Jehová todos los días de mi vida, para contemplar la hermosura de Jehová",
+   "nota": "Dos infinitivos. שִׁבְתִּי lleva un sufijo que indica <b>quién</b> actúa: «mi habitar», es decir, «que <b>yo</b> habite». Y לַחֲזוֹת expresa el propósito: «<b>para</b> contemplar». David no busca el lugar por el lugar, sino por lo que allí contempla."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En שִׁבְתִּי, ¿qué indica el sufijo ־ִי?",
+   "opciones": [
+    "Quién realiza la acción: «que yo habite»",
+    "Que es un perfecto: «habité»",
+    "Que es femenino"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo de un infinitivo suele señalar al sujeto."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Vuelve a un título",
+   "titulo": "«Cuando huía de Absalón»",
+   "html": "<p>En la lección 21 viste el título del Salmo 3. Dice בְּבָרְחוֹ מִפְּנֵי אַבְשָׁלוֹם בְּנוֹ. La primera palabra es בְּ «cuando» + infinitivo de ברח «huir» + ־וֹ «él»: «<b>cuando él huía</b> de delante de Absalón, su hijo».</p><p>Una preposición, un infinitivo y un sufijo equivalen a toda una oración en español.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La última palabra del Salmo 119:38",
+   "html": "<p>En la lección 24 desmontaste לְיִרְאָתֶךָ como לְ + el sustantivo «temor» + «tu». Tu investigación señala otra posibilidad: el TAHOT la clasifica como <b>infinitivo constructo</b>, porque יִרְאָה sirve para las dos cosas.</p><ul><li>Sustantivo: «para <b>tu temor</b>», para la reverencia que se te debe.</li><li>Infinitivo: «<b>para temerte</b>».</li></ul><p>La segunda favorece la idea de <b>propósito</b>: la palabra confirmada lleva a temer a Dios. Las dos se dan la mano, y ambas encajan bien con la lectura que tu investigación considera más sólida.</p><div class='puente'>En el TAHOT, el infinitivo constructo termina en <b>cc</b>: לִשְׁמֹר es HR/Vq<b>cc</b>. No lleva persona, porque no la tiene. Los comentarios escriben «inf. cs.» o «inf. constr.».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué cambia si לְיִרְאָתֶךָ es un infinitivo?",
+   "opciones": [
+    "Se lee «para temerte», con idea de propósito",
+    "Se lee «temiste», en pasado",
+    "Deja de tener sufijo"
+   ],
+   "correcta": 0,
+   "explica": "El sufijo pasa a ser el objeto: «temer-te». La preposición expresa el propósito."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Una preposición, un infinitivo y un sufijo: tres piezas pequeñas para una oración entera."
+}

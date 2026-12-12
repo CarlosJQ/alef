@@ -44,13 +44,13 @@
       { "id": "l31", "n": 31, "titulo": "Cómo se escribe un análisis morfológico", "disponible": true }
     ]},
     { "id": "m06", "titulo": "Narración, voluntad y formas no finitas", "lecciones": [
-      { "id": "l32", "n": 32, "titulo": "Wayyiqtol: la cadena narrativa" },
-      { "id": "l33", "n": 33, "titulo": "Weqatal" },
-      { "id": "l34", "n": 34, "titulo": "El imperativo" },
-      { "id": "l35", "n": 35, "titulo": "Cohortativo, yusivo y נָא" },
-      { "id": "l36", "n": 36, "titulo": "El infinitivo constructo" },
-      { "id": "l37", "n": 37, "titulo": "Infinitivo absoluto y participio" },
-      { "id": "l38", "n": 38, "titulo": "Lectura: Rut 1:1–3" }
+      { "id": "l32", "n": 32, "titulo": "Wayyiqtol: la cadena narrativa", "disponible": true },
+      { "id": "l33", "n": 33, "titulo": "Weqatal", "disponible": true },
+      { "id": "l34", "n": 34, "titulo": "El imperativo", "disponible": true },
+      { "id": "l35", "n": 35, "titulo": "Cohortativo, yusivo y נָא", "disponible": true },
+      { "id": "l36", "n": 36, "titulo": "El infinitivo constructo", "disponible": true },
+      { "id": "l37", "n": 37, "titulo": "Infinitivo absoluto y participio", "disponible": true },
+      { "id": "l38", "n": 38, "titulo": "Lectura: Rut 1:1–3", "disponible": true }
     ]},
     { "id": "m07", "titulo": "Los binyanim", "lecciones": [
       { "id": "l39", "n": 39, "titulo": "Panorama de los siete binyanim" },

@@ -1,0 +1,248 @@
+{
+ "id": "l33",
+ "titulo": "Weqatal",
+ "tarjetas": [
+  {
+   "id": "wq-ahabta",
+   "frente": "וְאָהַבְתָּ",
+   "atras": "y amarás",
+   "tr": "wᵉʾāhabtā",
+   "nota": "Deuteronomio 6:5."
+  },
+  {
+   "id": "wq-haya",
+   "frente": "וְהָיָה",
+   "atras": "y será, y sucederá",
+   "tr": "wᵉhāyâ",
+   "nota": "Frecuente en los profetas."
+  },
+  {
+   "id": "wq-amarta",
+   "frente": "וְאָמַרְתָּ",
+   "atras": "y dirás",
+   "tr": "wᵉʾāmartā"
+  },
+  {
+   "id": "wq-natatti",
+   "frente": "וְנָתַתִּי",
+   "atras": "y daré",
+   "tr": "wᵉnātattî",
+   "nota": "Común en las promesas de Dios."
+  },
+  {
+   "id": "wq-yadeu",
+   "frente": "וְיָדְעוּ",
+   "atras": "y sabrán, y conocerán",
+   "tr": "wᵉyādᵉʿû",
+   "nota": "«Y sabrán que yo soy Jehová» (Ezequiel)."
+  },
+  {
+   "id": "wq-hayiti",
+   "frente": "וְהָיִיתִי",
+   "atras": "y seré",
+   "tr": "wᵉhāyîtî",
+   "nota": "«Y seré vuestro Dios»."
+  },
+  {
+   "id": "am-pueblo",
+   "frente": "עַם",
+   "atras": "pueblo",
+   "tr": "ʿam"
+  },
+  {
+   "id": "berit",
+   "frente": "בְּרִית",
+   "atras": "pacto",
+   "tr": "bᵉrît"
+  },
+  {
+   "id": "meod",
+   "frente": "מְאֹד",
+   "atras": "mucho; fuerza",
+   "tr": "mᵉʾōd",
+   "nota": "Adverbio: «muy». En Deuteronomio 6:5, «tus fuerzas»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "La otra cadena",
+   "html": "<p>El relato avanza con wayyiqtol: «y dijo, y fue». Pero ¿cómo se encadenan acciones <b>futuras</b> o <b>instrucciones</b>? Con la forma inversa: «y» + <b>perfecto</b>. Se llama <b>weqatal</b>.</p><p style='text-align:center'>אָהַבְתָּ «amaste» → וְאָהַבְתָּ «y <b>amarás</b>»</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "En espejo",
+   "titulo": "Dos cadenas opuestas",
+   "columnas": [
+    "",
+    "Wayyiqtol",
+    "Weqatal"
+   ],
+   "filas": [
+    [
+     "Se forma con",
+     "«y» + imperfecto",
+     "«y» + perfecto"
+    ],
+    [
+     "La «y»",
+     "וַ con daguesh",
+     "וְ sencilla"
+    ],
+    [
+     "La persona va",
+     "delante",
+     "detrás"
+    ],
+    [
+     "Suele expresar",
+     "pasado narrado",
+     "futuro, instrucción, hábito"
+    ],
+    [
+     "Ejemplo",
+     "וַיֹּאמֶר y dijo",
+     "וְאָמַרְתָּ y dirás"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa normalmente esta forma?",
+   "opciones": [
+    "y amarás",
+    "y amaste una vez",
+    "y él amó",
+    "amando"
+   ],
+   "correcta": 0,
+   "explica": "«Y» + perfecto 2ms = weqatal: mandato o futuro.",
+   "mostrar": "וְאָהַבְתָּ"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Deuteronomio 6:5",
+   "he": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ",
+   "tr": "wᵉʾāhabtā ʾēt YHWH ʾĕlōheykā bᵉkol lᵉbābᵉkā ûbᵉkol napšᵉkā ûbᵉkol mᵉʾōdekā",
+   "es": "Y amarás a Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todas tus fuerzas",
+   "palabras": [
+    [
+     "וְאָהַבְתָּ",
+     "wᵉʾāhabtā",
+     "y amarás: weqatal 2ms"
+    ],
+    [
+     "אֵת יְהוָה אֱלֹהֶיךָ",
+     "ʾēt YHWH ʾĕlōheykā",
+     "a Yahveh tu Dios (objeto directo)"
+    ],
+    [
+     "בְּכָל־לְבָבְךָ",
+     "bᵉkol lᵉbābᵉkā",
+     "con todo tu corazón"
+    ],
+    [
+     "וּבְכָל־נַפְשְׁךָ",
+     "ûbᵉkol napšᵉkā",
+     "y con toda tu alma, tu vida"
+    ],
+    [
+     "וּבְכָל־מְאֹדֶךָ",
+     "ûbᵉkol mᵉʾōdekā",
+     "y con todas tus fuerzas: «tu mucho»"
+    ]
+   ],
+   "titulo": "El gran mandamiento"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "El «y» que une los dos versículos",
+   "html": "<p>El mandamiento empieza con «<b>y</b>» porque continúa el Shemá: «Jehová uno es. <b>Y</b> amarás…». El amor es la respuesta a quién es Dios. Si Dios es uno, pide un corazón que tampoco esté dividido.</p><p>Observa también מְאֹד: casi siempre es el adverbio «<b>muy</b>». Aquí funciona como sustantivo, «con todo tu <i>muy</i>»: con todo lo que eres y tienes.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué se traduce «amarás» si אָהַבְתָּ es un perfecto?",
+   "opciones": [
+    "Porque lleva «y» delante y continúa una instrucción: es un weqatal",
+    "Porque los perfectos siempre son futuros",
+    "Porque la traducción no es literal"
+   ],
+   "correcta": 0,
+   "explica": "El weqatal expresa mandato o futuro."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 6:7",
+   "he": "וְלָקַחְתִּי אֶתְכֶם לִי לְעָם וְהָיִיתִי לָכֶם לֵאלֹהִים",
+   "tr": "wᵉlāqaḥtî ʾetkem lî lᵉʿām wᵉhāyîtî lākem lēʾlōhîm",
+   "es": "y os tomaré por mi pueblo y seré vuestro Dios",
+   "nota": "Dos weqatal en primera persona: «y tomaré», «y seré». Es la <b>fórmula del pacto</b>, que recorre la Biblia: la repiten Jeremías 31:33 y, al final, Apocalipsis 21:3. Reconoces también לִי, «para mí», y לָכֶם, «para vosotros»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es וְהָיִיתִי, «y seré»?",
+   "opciones": [
+    "Weqatal 1cs de היה",
+    "Wayyiqtol 1cs de היה",
+    "Imperfecto 1cs de היה"
+   ],
+   "correcta": 0,
+   "explica": "«Y» sencilla + perfecto con ־תִּי: weqatal."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "wq-ahabta",
+    "wq-haya",
+    "wq-amarta",
+    "wq-natatti",
+    "wq-yadeu",
+    "wq-hayiti",
+    "am-pueblo",
+    "berit",
+    "meod"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 1:3",
+   "he": "וְהָיָה כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם",
+   "tr": "wᵉhāyâ kᵉʿēṣ šātûl ʿal palgê māyim",
+   "es": "Será como árbol plantado junto a corrientes de aguas",
+   "nota": "Tercera pieza del Salmo 1. Perfectos en el versículo 1 (lo que el dichoso no hace), imperfecto en el 2 (su hábito) y <b>weqatal</b> en el 3 (el resultado): «<b>y así será</b>…»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "No todo «y» + perfecto es weqatal",
+   "html": "<p>A veces es simplemente «y» + perfecto, con sentido de pasado: «y guardó». Las dos formas pueden escribirse igual. ¿Cómo decidir?</p><ul><li><b>El contexto</b>: si los verbos cercanos son futuros o instrucciones, es weqatal.</li><li><b>El acento</b>: en la primera y la segunda persona, el weqatal suele acentuar la última sílaba: <i>wᵉʾāhabt<b>ā</b></i>.</li></ul><p>En casos dudosos, los comentarios lo discuten.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Etiquetas y nombres",
+   "html": "<p>También se llama <b>perfecto consecutivo</b> o «perfecto con <i>waw</i> consecutiva».</p><div class='puente'>En el TAHOT es la letra <b>q</b> en la cuarta posición: וְאָהַבְתָּ es Hc/Vq<b>q</b>2ms. La primera q es «qal»; la segunda, «weqatal». Si fuera un simple «y» + perfecto, diría HC/Vq<b>p</b>2ms.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Vqq2ms, ¿qué significa la segunda q?",
+   "opciones": [
+    "Weqatal",
+    "Qal",
+    "Pregunta"
+   ],
+   "correcta": 0,
+   "explica": "Primera posición tras la V: molde (qal). Segunda: conjugación (weqatal)."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Wayyiqtol cuenta lo que pasó; weqatal, lo que vendrá o lo que debes hacer. Son los dos rieles de la prosa hebrea."
+}

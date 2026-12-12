@@ -1,0 +1,308 @@
+{
+ "id": "l57",
+ "titulo": "Frecuencia, campo semántico y etimología",
+ "tarjetas": [
+  {
+   "id": "f-debash",
+   "frente": "דְּבַשׁ",
+   "atras": "miel",
+   "tr": "dᵉbaš"
+  },
+  {
+   "id": "f-jek",
+   "frente": "חֵךְ",
+   "atras": "paladar",
+   "tr": "ḥēk",
+   "nota": "Con sufijo: חִכִּי, «mi paladar»."
+  },
+  {
+   "id": "f-nimletsu",
+   "frente": "נִמְלְצוּ",
+   "atras": "son dulces, agradables",
+   "tr": "nimlᵉṣû",
+   "nota": "Hapax: solo en Salmo 119:103."
+  },
+  {
+   "id": "f-oraj",
+   "frente": "אֹרַח",
+   "atras": "senda, camino",
+   "tr": "ʾōraḥ",
+   "nota": "Sinónimo poético de דֶּרֶךְ."
+  },
+  {
+   "id": "f-jerpa",
+   "frente": "חֶרְפָּה",
+   "atras": "oprobio, afrenta",
+   "tr": "ḥerpâ",
+   "nota": "Salmo 119:22, 39."
+  },
+  {
+   "id": "f-hon",
+   "frente": "הוֹן",
+   "atras": "riqueza, bienes",
+   "tr": "hôn",
+   "nota": "Salmo 119:14."
+  },
+  {
+   "id": "f-zahab",
+   "frente": "זָהָב",
+   "atras": "oro",
+   "tr": "zāhāb"
+  },
+  {
+   "id": "f-kesef",
+   "frente": "כֶּסֶף",
+   "atras": "plata, dinero",
+   "tr": "kesep"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Contar palabras",
+   "html": "<p>La <b>frecuencia</b> dice cuántas veces aparece una palabra y dónde. Sirve para:</p><ul><li>descubrir el <b>tema</b> de un texto;</li><li>ver si una palabra es <b>corriente o rara</b>;</li><li>encontrar <b>paralelos</b> para comparar.</li></ul><p>Un ejemplo: אִמְרָה aparece 37 veces en el Antiguo Testamento según el TAHOT, y <b>19</b> están en el Salmo 119. Más de la mitad en un solo capítulo.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Salmo 119",
+   "titulo": "Ocho palabras para la palabra de Dios",
+   "columnas": [
+    "Término",
+    "Idea de partida",
+    "Veces"
+   ],
+   "filas": [
+    [
+     "תּוֹרָה",
+     "instrucción, ley",
+     "25"
+    ],
+    [
+     "דָּבָר",
+     "palabra",
+     "24"
+    ],
+    [
+     "מִשְׁפָּטִים",
+     "juicios, decisiones",
+     "23"
+    ],
+    [
+     "עֵדוֹת",
+     "testimonios",
+     "23"
+    ],
+    [
+     "מִצְוֹת",
+     "mandamientos",
+     "22"
+    ],
+    [
+     "חֻקִּים",
+     "estatutos",
+     "22"
+    ],
+    [
+     "פִּקּוּדִים",
+     "preceptos",
+     "21"
+    ],
+    [
+     "אִמְרָה",
+     "dicho, promesa",
+     "19"
+    ]
+   ],
+   "despues": "Recuento con el TAHOT. Puede variar en una o dos unidades según se cuenten formas afines (חֹק y חֻקָּה) o sentidos. Algunos añaden «camino» y «senda», y hablan de diez términos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el término más frecuente para la palabra de Dios en el Salmo 119?",
+   "opciones": [
+    "תּוֹרָה",
+    "אִמְרָה",
+    "פִּקּוּדִים"
+   ],
+   "correcta": 0,
+   "explica": "Veinticinco veces; abre además el salmo, en el versículo 1."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Casi todos los versículos",
+   "html": "<p>De los 176 versículos, <b>172</b> contienen al menos una de esas ocho palabras, según el mismo recuento. Las excepciones son el 3, el 37, el 90 y el 122. Y aun esos hablan de «sus caminos», «tu camino» o «tu fidelidad», salvo el 122.</p><p>La repetición no es pobreza: es alguien que mira una joya por todos sus lados.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Campo semántico",
+   "html": "<p>Un <b>campo semántico</b> es un grupo de palabras de sentido cercano. Compararlas muestra qué aporta cada una: אִמְרָה pone el acento en lo <b>dicho</b>, y a menudo es promesa; עֵדוֹת, en lo <b>atestiguado</b>; פִּקּוּדִים, en lo <b>encargado</b>.</p><p>Pero en poesía los sinónimos también se usan por <b>variedad</b>. No cada cambio de palabra encierra una doctrina distinta.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En un poema con muchos sinónimos, ¿qué conviene evitar?",
+   "opciones": [
+    "Suponer que cada sinónimo enseña una doctrina distinta",
+    "Compararlos entre sí",
+    "Mirar el contexto"
+   ],
+   "correcta": 0,
+   "explica": "Hay matices reales, pero también variedad poética."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un dato útil",
+   "titulo": "Una traducción, dos palabras",
+   "html": "<p>La Reina-Valera traduce con frecuencia tanto מִצְוֹת como פִּקּוּדִים por «<b>mandamientos</b>». En 119:15, «en tus mandamientos meditaré», el hebreo tiene פִּקּוּדִים.</p><p>Y al revés: una misma palabra hebrea puede tener varias traducciones. Por eso una concordancia en español no basta para contar.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "f-debash",
+    "f-jek",
+    "f-nimletsu",
+    "f-oraj",
+    "f-jerpa",
+    "f-hon",
+    "f-zahab",
+    "f-kesef"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:103",
+   "he": "מַה־נִּמְלְצוּ לְחִכִּי אִמְרָתֶךָ מִדְּבַשׁ לְפִי",
+   "tr": "mâ nimlᵉṣû lᵉḥikkî ʾimrātekā middᵉbaš lᵉpî",
+   "es": "¡Cuán dulces son a mi paladar tus palabras! Más que la miel a mi boca",
+   "palabras": [
+    [
+     "מַה־נִּמְלְצוּ",
+     "mâ nimlᵉṣû",
+     "¡qué dulces son!: verbo que solo aparece aquí"
+    ],
+    [
+     "לְחִכִּי",
+     "lᵉḥikkî",
+     "a mi paladar"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "tu palabra, tus dichos"
+    ],
+    [
+     "מִדְּבַשׁ",
+     "middᵉbaš",
+     "más que miel"
+    ],
+    [
+     "לְפִי",
+     "lᵉpî",
+     "a mi boca"
+    ]
+   ],
+   "titulo": "Un hapax muy dulce"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Hapax legomenon",
+   "html": "<p>Una palabra que aparece <b>una sola vez</b> se llama <b>hapax legomenon</b>, «dicha una vez». נִמְלְצוּ es uno.</p><p>¿Cómo se averigua su sentido? Por el <b>contexto</b> (aquí, la miel), por las <b>versiones antiguas</b> (la Septuaginta traduce «dulces») y por los <b>cognados</b>: palabras emparentadas de lenguas vecinas como el arameo, el árabe, el acadio o el ugarítico.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué ayuda más a entender un hapax?",
+   "opciones": [
+    "El contexto, las versiones antiguas y los cognados",
+    "Sumar el valor de sus letras",
+    "Sus otras apariciones en la Biblia"
+   ],
+   "correcta": 0,
+   "explica": "Por definición, no tiene otras apariciones."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Etimología",
+   "titulo": "De dónde viene y qué significa",
+   "html": "<p>La <b>etimología</b> estudia el origen de una palabra. Ayuda cuando la palabra es rara, y puede iluminar una imagen viva. Pero el significado lo fija el <b>uso</b>.</p><p>En español, «salario» viene de la sal, y nadie piensa en sal al cobrar. Deducir el sentido a partir del origen es la <b>falacia etimológica</b>, de la que hablamos en la lección 25.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué determina el significado de una palabra?",
+   "opciones": [
+    "Su uso en el contexto",
+    "Su origen",
+    "La forma de sus letras"
+   ],
+   "correcta": 0,
+   "explica": "El origen puede ayudar; el uso decide."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La lectura pictográfica",
+   "titulo": "Un recurso ilustrativo, no una prueba",
+   "html": "<p>Las letras hebreas descienden de antiguos <b>dibujos</b>: א de una cabeza de buey, ב de una casa. Algunos leen las palabras como la suma de esas figuras: אָב, «padre», sería «la fuerza de la casa».</p><p>Puede ser una <b>imagen llamativa</b> para recordar, pero no demuestra el significado:</p><ul><li>Las letras representaban <b>sonidos</b>, no ideas.</li><li>Las palabras se <b>hablaban</b> antes de escribirse.</li><li>No hay indicios de que los autores bíblicos leyeran así, y el mismo método permite historias muy distintas con las mismas letras.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo conviene usar la lectura pictográfica?",
+   "opciones": [
+    "Como ilustración, avisando de que no es prueba",
+    "Como base de una doctrina",
+    "Como sustituto del léxico"
+   ],
+   "correcta": 0,
+   "explica": "Útil para recordar; no para demostrar."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Balance",
+   "titulo": "Qué peso tiene cada dato",
+   "columnas": [
+    "Dato",
+    "Peso para el significado"
+   ],
+   "filas": [
+    [
+     "Contexto inmediato",
+     "decisivo"
+    ],
+    [
+     "Uso en otros textos",
+     "muy alto"
+    ],
+    [
+     "Versiones antiguas",
+     "alto, sobre todo en palabras raras"
+    ],
+    [
+     "Cognados",
+     "medio: orientan"
+    ],
+    [
+     "Etimología",
+     "bajo, si la palabra es corriente"
+    ],
+    [
+     "Pictogramas",
+     "ninguno: solo ilustran"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Frecuencias que parecen no coincidir",
+   "html": "<p>Tu investigación de Salmo 119:38 da <b>36</b> apariciones de אִמְרָה, y aquí contamos <b>37</b>. No es un error: el TAHOT separa una aparición con otra vocalización y otro sentido (H565<b>B</b>, «amenaza») de las demás (H565<b>A</b>).</p><div class='puente'>Cuando dos herramientas den cifras distintas, pregunta <b>qué están contando</b>: ¿el lema o un sentido?, ¿apariciones o versículos? Y di siempre de dónde sale el dato: «según el TAHOT».</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Contar, comparar y pesar. Los números abren preguntas; el contexto las responde."
+}

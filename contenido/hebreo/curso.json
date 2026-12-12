@@ -71,12 +71,12 @@
       { "id": "l52", "n": 52, "titulo": "Cómo reconstruir una raíz", "disponible": true }
     ]},
     { "id": "m09", "titulo": "Herramientas del análisis léxico", "lecciones": [
-      { "id": "l53", "n": 53, "titulo": "Strong, BDB y HALOT" },
-      { "id": "l54", "n": 54, "titulo": "Etiquetas morfológicas (TAHOT)" },
-      { "id": "l55", "n": 55, "titulo": "Acentos, forma pausal, ketiv y qeré" },
-      { "id": "l56", "n": 56, "titulo": "Crítica textual: LXX y Qumrán" },
-      { "id": "l57", "n": 57, "titulo": "Frecuencia, campo semántico y etimología" },
-      { "id": "l58", "n": 58, "titulo": "La poesía hebrea" }
+      { "id": "l53", "n": 53, "titulo": "Strong, BDB y HALOT", "disponible": true },
+      { "id": "l54", "n": 54, "titulo": "Etiquetas morfológicas (TAHOT)", "disponible": true },
+      { "id": "l55", "n": 55, "titulo": "Acentos, forma pausal, ketiv y qeré", "disponible": true },
+      { "id": "l56", "n": 56, "titulo": "Crítica textual: LXX y Qumrán", "disponible": true },
+      { "id": "l57", "n": 57, "titulo": "Frecuencia, campo semántico y etimología", "disponible": true },
+      { "id": "l58", "n": 58, "titulo": "La poesía hebrea", "disponible": true }
     ]},
     { "id": "m10", "titulo": "Lecturas guiadas", "lecciones": [
       { "id": "l59", "n": 59, "titulo": "Génesis 1:1–5" },

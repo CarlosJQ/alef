@@ -1,0 +1,364 @@
+{
+ "id": "l58",
+ "titulo": "La poesía hebrea",
+ "tarjetas": [
+  {
+   "id": "p9-raqia",
+   "frente": "רָקִיעַ",
+   "atras": "firmamento, bóveda del cielo",
+   "tr": "rāqîaʿ"
+  },
+  {
+   "id": "p9-kesil",
+   "frente": "כְּסִיל",
+   "atras": "necio, insensato",
+   "tr": "kᵉsîl",
+   "nota": "Frecuente en Proverbios."
+  },
+  {
+   "id": "p9-tuga",
+   "frente": "תּוּגָה",
+   "atras": "tristeza, pesar",
+   "tr": "tûgâ",
+   "nota": "También en Salmo 119:28."
+  },
+  {
+   "id": "p9-yesammaj",
+   "frente": "יְשַׂמַּח",
+   "atras": "alegra, hace feliz",
+   "tr": "yᵉśammaḥ",
+   "nota": "Piel de שׂמח, «alegrarse»."
+  },
+  {
+   "id": "p9-maggid",
+   "frente": "מַגִּיד",
+   "atras": "el que anuncia",
+   "tr": "maggîd",
+   "nota": "Participio hifil de נגד."
+  },
+  {
+   "id": "p9-mesapper",
+   "frente": "מְסַפְּרִים",
+   "atras": "cuentan, relatan",
+   "tr": "mᵉsappᵉrîm",
+   "nota": "Participio piel de ספר."
+  },
+  {
+   "id": "p9-shafak",
+   "frente": "שָׁפַךְ",
+   "atras": "derramar",
+   "tr": "šāpak",
+   "nota": "Génesis 9:6."
+  },
+  {
+   "id": "p9-sela",
+   "frente": "סֶלָה",
+   "atras": "sela",
+   "tr": "selâ",
+   "nota": "Señal musical o litúrgica de sentido incierto."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Cómo suena la poesía hebrea",
+   "html": "<p>Cerca de un tercio del Antiguo Testamento es <b>poesía</b>: Salmos, Proverbios, Job, Cantares, Lamentaciones y gran parte de los profetas.</p><p>No depende de la rima. Sus rasgos principales son:</p><ul><li>líneas <b>breves</b>, de pocas palabras;</li><li><b>paralelismo</b>: una línea responde a la otra;</li><li><b>imágenes</b> abundantes;</li><li>uso escaso del artículo, de אֲשֶׁר y de אֶת.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el rasgo más característico de la poesía hebrea?",
+   "opciones": [
+    "El paralelismo entre líneas",
+    "La rima al final",
+    "El número fijo de sílabas"
+   ],
+   "correcta": 0,
+   "explica": "Una línea se dice, y la segunda responde."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Tres clases de paralelismo",
+   "columnas": [
+    "Clase",
+    "La segunda línea…",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Sinonímico",
+     "repite la idea con otras palabras",
+     "Salmo 103:10"
+    ],
+    [
+     "Antitético",
+     "presenta el contraste",
+     "Proverbios 10:1"
+    ],
+    [
+     "Sintético",
+     "continúa, amplía o completa",
+     "Salmo 119:10"
+    ]
+   ],
+   "despues": "La clasificación viene de Robert Lowth, en el siglo XVIII. Es útil como punto de partida, aunque muchos versos no encajan del todo en una sola casilla."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 103:10",
+   "he": "לֹא כַחֲטָאֵינוּ עָשָׂה לָנוּ וְלֹא כַעֲוֹנֹתֵינוּ גָּמַל עָלֵינוּ",
+   "tr": "lōʾ kaḥăṭāʾênû ʿāśâ lānû wᵉlōʾ kaʿăwōnōtênû gāmal ʿālênû",
+   "es": "No ha hecho con nosotros conforme a nuestras iniquidades, ni nos ha pagado conforme a nuestros pecados",
+   "palabras": [
+    [
+     "לֹא כַחֲטָאֵינוּ",
+     "lōʾ kaḥăṭāʾênû",
+     "no según nuestros pecados"
+    ],
+    [
+     "עָשָׂה לָנוּ",
+     "ʿāśâ lānû",
+     "ha hecho con nosotros"
+    ],
+    [
+     "וְלֹא כַעֲוֹנֹתֵינוּ",
+     "wᵉlōʾ kaʿăwōnōtênû",
+     "y no según nuestras iniquidades"
+    ],
+    [
+     "גָּמַל עָלֵינוּ",
+     "gāmal ʿālênû",
+     "nos ha retribuido"
+    ]
+   ],
+   "titulo": "Sinonímico"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "La segunda línea casi siempre avanza",
+   "html": "<p>«Sinonímico» no quiere decir «idéntico». En el ejemplo, «<b>hacer</b>» pasa a «<b>retribuir, dar el pago</b>». La segunda línea precisa: no solo no actuó así; no nos <b>pagó</b> lo que debíamos.</p><p>Una buena pregunta ante un paralelismo: <b>¿qué añade la segunda línea?</b></p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 10:1",
+   "he": "בֵּן חָכָם יְשַׂמַּח־אָב וּבֵן כְּסִיל תּוּגַת אִמּוֹ",
+   "tr": "bēn ḥākām yᵉśammaḥ ʾāb ûbēn kᵉsîl tûgat ʾimmô",
+   "es": "El hijo sabio alegra al padre, pero el hijo necio es tristeza de su madre",
+   "nota": "Cada pieza tiene su contraria: sabio / necio, alegra / tristeza. Pero «padre» y «madre» no se oponen: <b>se completan</b>. El proverbio no dice que el padre se alegre y la madre sufra, sino que los dos comparten ambas cosas.",
+   "titulo": "Antitético"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Proverbios 10:1, ¿qué relación tienen «padre» y «madre»?",
+   "opciones": [
+    "Se completan: los dos padres",
+    "Se oponen, como sabio y necio",
+    "Son la misma persona"
+   ],
+   "correcta": 0,
+   "explica": "El paralelismo reparte entre las líneas lo que vale para ambas."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:10",
+   "he": "בְּכָל־לִבִּי דְרַשְׁתִּיךָ אַל־תַּשְׁגֵּנִי מִמִּצְוֹתֶיךָ",
+   "tr": "bᵉkol libbî dᵉraštîkā ʾal tašgēnî mimmiṣwōteykā",
+   "es": "Con todo mi corazón te he buscado; no me dejes desviarme de tus mandamientos",
+   "nota": "Como señala tu investigación, es <b>sintético</b>: la segunda línea no repite ni contradice, sino que <b>prolonga</b>. La declaración se convierte en súplica. Buscar a Dios de todo corazón no lleva a la autosuficiencia, sino a depender más de él.",
+   "titulo": "Sintético",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué tipo de paralelismo tiene Salmo 1:6, «Jehová conoce el camino de los justos; mas la senda de los malos perecerá»?",
+   "opciones": [
+    "Antitético",
+    "Sinonímico",
+    "Sintético"
+   ],
+   "correcta": 0,
+   "explica": "Justos y malos, conocer y perecer: contraste."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Quiasmo: el espejo",
+   "html": "<p>A veces la segunda línea invierte el orden de la primera: <b>A – B – B′ – A′</b>. Se llama <b>quiasmo</b>, por la letra griega <b>χ</b> (ji), en forma de aspa.</p><p>Suele dar unidad, marcar un contraste o poner algo en el <b>centro</b>. En español muchas veces se pierde, porque la traducción reordena las palabras.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 19:1",
+   "he": "הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד־אֵל וּמַעֲשֵׂה יָדָיו מַגִּיד הָרָקִיעַ",
+   "tr": "haššāmayim mᵉsappᵉrîm kᵉbôd ʾēl ûmaʿăśēh yādāyw maggîd hārāqîaʿ",
+   "es": "Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos",
+   "palabras": [
+    [
+     "הַשָּׁמַיִם",
+     "haššāmayim",
+     "A · los cielos"
+    ],
+    [
+     "מְסַפְּרִים",
+     "mᵉsappᵉrîm",
+     "B · cuentan"
+    ],
+    [
+     "כְּבוֹד־אֵל",
+     "kᵉbôd ʾēl",
+     "C · la gloria de Dios"
+    ],
+    [
+     "וּמַעֲשֵׂה יָדָיו",
+     "ûmaʿăśēh yādāyw",
+     "C′ · y la obra de sus manos"
+    ],
+    [
+     "מַגִּיד",
+     "maggîd",
+     "B′ · anuncia"
+    ],
+    [
+     "הָרָקִיעַ",
+     "hārāqîaʿ",
+     "A′ · el firmamento"
+    ]
+   ],
+   "titulo": "Dios en el centro"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 9:6",
+   "he": "שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ",
+   "tr": "šōpēk dam hāʾādām bāʾādām dāmô yiššāpēk",
+   "es": "El que derramare sangre de hombre, por el hombre su sangre será derramada",
+   "palabras": [
+    [
+     "שֹׁפֵךְ",
+     "šōpēk",
+     "A · el que derrama"
+    ],
+    [
+     "דַּם",
+     "dam",
+     "B · sangre"
+    ],
+    [
+     "הָאָדָם",
+     "hāʾādām",
+     "C · del hombre"
+    ],
+    [
+     "בָּאָדָם",
+     "bāʾādām",
+     "C′ · por el hombre"
+    ],
+    [
+     "דָּמוֹ",
+     "dāmô",
+     "B′ · su sangre"
+    ],
+    [
+     "יִשָּׁפֵךְ",
+     "yiššāpēk",
+     "A′ · será derramada"
+    ]
+   ],
+   "titulo": "Seis palabras en espejo"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "La forma dice lo mismo que el sentido",
+   "html": "<p>En Génesis 9:6 la sentencia <b>devuelve</b> el acto sobre quien lo comete, y las palabras hacen lo mismo: van y vuelven. El qal «derrama» se convierte en nifal «será derramada».</p><p>En el centro, dos veces, está el <b>hombre</b>. La razón viene enseguida: «porque a imagen de Dios es hecho el hombre».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué esquema tiene un quiasmo?",
+   "opciones": [
+    "A – B – B′ – A′",
+    "A – B – A′ – B′",
+    "A – A′ – B – B′"
+   ],
+   "correcta": 0,
+   "explica": "Es un espejo: la segunda mitad invierte la primera."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "p9-raqia",
+    "p9-kesil",
+    "p9-tuga",
+    "p9-yesammaj",
+    "p9-maggid",
+    "p9-mesapper",
+    "p9-shafak",
+    "p9-sela"
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Otras figuras",
+   "titulo": "Acróstico e inclusión",
+   "columnas": [
+    "Figura",
+    "Qué es",
+    "Dónde"
+   ],
+   "filas": [
+    [
+     "Acróstico",
+     "cada línea o estrofa sigue el alefato",
+     "Salmos 25, 34, 119 y 145; Proverbios 31; Lamentaciones 1–4"
+    ],
+    [
+     "Inclusión",
+     "empieza y termina igual",
+     "Salmos 8 y 103"
+    ],
+    [
+     "Estribillo",
+     "una línea que se repite",
+     "Salmo 136"
+    ]
+   ],
+   "despues": "En el Salmo 119 son 22 estrofas de 8 versículos: los ocho de cada estrofa empiezan con la misma letra. De la álef a la tav, la Palabra abarca toda la vida."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 27:8",
+   "he": "בַּקְּשׁוּ פָנָי אֶת־פָּנֶיךָ יְהוָה אֲבַקֵּשׁ",
+   "tr": "baqqᵉšû pānāy ʾet pāneykā YHWH ʾăbaqqēš",
+   "es": "Buscad mi rostro. Tu rostro buscaré, oh Jehová",
+   "nota": "Tu investigación ve aquí un quiasmo: A «<b>buscad</b>», B «<b>mi rostro</b>», B′ «<b>tu rostro</b>», A′ «<b>buscaré</b>». Los dos rostros quedan juntos en el centro, como dos que se miran.",
+   "titulo": "Los dos rostros",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Prudencia con las estructuras",
+   "html": "<p>Los quiasmos son reales, pero es fácil <b>ver de más</b>, sobre todo en pasajes largos. Antes de enseñar uno, comprueba:</p><ul><li>¿Se repiten <b>las mismas palabras hebreas</b>, o solo ideas que yo he resumido?</li><li>¿Queda algún elemento <b>fuera</b> del esquema?</li><li>¿Ayuda a <b>entender</b> el texto?</li></ul><div class='puente'>El paralelismo también ayuda con las palabras difíciles: la línea vecina suele aclararlas. Y frena los excesos: si dos términos son paralelos, quizá el poeta no quería distinguirlos con tanta precisión.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué da más solidez a un quiasmo propuesto?",
+   "opciones": [
+    "Que se repitan las mismas palabras hebreas en orden inverso",
+    "Que sea muy largo",
+    "Que aparezca en una lista moderna"
+   ],
+   "correcta": 0,
+   "explica": "Las repeticiones verificables pesan más que los resúmenes."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 9! Tienes la gramática y las herramientas. Solo queda lo mejor: sentarse a leer."
+}

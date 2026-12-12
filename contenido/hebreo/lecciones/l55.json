@@ -1,0 +1,226 @@
+{
+ "id": "l55",
+ "titulo": "Acentos, forma pausal, ketiv y qeré",
+ "tarjetas": [
+  {
+   "id": "a-midbar",
+   "frente": "מִדְבָּר",
+   "atras": "desierto, tierra de pastoreo",
+   "tr": "midbār"
+  },
+  {
+   "id": "a-mesilla",
+   "frente": "מְסִלָּה",
+   "atras": "calzada, camino construido",
+   "tr": "mᵉsillâ"
+  },
+  {
+   "id": "a-panu",
+   "frente": "פַּנּוּ",
+   "atras": "preparad, despejad",
+   "tr": "pannû",
+   "nota": "Piel imperativo de פנה."
+  },
+  {
+   "id": "a-araba",
+   "frente": "עֲרָבָה",
+   "atras": "llanura desértica, estepa",
+   "tr": "ʿărābâ"
+  },
+  {
+   "id": "a-marit",
+   "frente": "מַרְעִית",
+   "atras": "pasto, prado",
+   "tr": "marʿît",
+   "nota": "«Ovejas de su prado» (Salmo 100:3)."
+  },
+  {
+   "id": "a-mayim",
+   "frente": "מָיִם",
+   "atras": "agua (forma pausal)",
+   "tr": "māyim",
+   "nota": "Forma corriente: מַיִם."
+  },
+  {
+   "id": "a-lak",
+   "frente": "לָךְ",
+   "atras": "a ti (forma pausal)",
+   "tr": "lāk",
+   "nota": "Forma corriente: לְךָ. También es el femenino «a ti»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "El texto masorético",
+   "html": "<p>Los <b>masoretas</b> fueron los escribas que, entre los siglos VI y X d. C. aproximadamente, fijaron por escrito la lectura tradicional. Al texto de consonantes añadieron:</p><ul><li><b>vocales</b>, que ya conoces;</li><li><b>acentos</b>, para la entonación y la división de la frase;</li><li><b>notas al margen</b>, la masora.</li></ul><p>No cambiaron las consonantes: cuando la lectura tradicional era otra, lo anotaron.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué añadieron los masoretas al texto consonántico?",
+   "opciones": [
+    "Vocales, acentos y notas",
+    "Versículos nuevos",
+    "Los números de Strong"
+   ],
+   "correcta": 0,
+   "explica": "Las consonantes se transmitían desde mucho antes."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 1:1",
+   "he": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃",
+   "tr": "bᵉrēʾšît bārāʾ ʾĕlōhîm ʾēt haššāmayim wᵉʾēt hāʾāreṣ",
+   "es": "En el principio creó Dios los cielos y la tierra",
+   "nota": "Mira los signos nuevos. Bajo אֱלֹהִ֑ים hay una especie de horquilla: es el <b>atnaj</b>, la gran pausa del versículo. Al final, los dos puntos ׃ son el <b>sof pasuq</b>, «fin de versículo».",
+   "titulo": "El mismo versículo, con acentos"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Para qué sirven los acentos",
+   "html": "<ul><li><b>Música</b>: guían el canto en la sinagoga.</li><li><b>Acento</b>: la mayoría se coloca en la sílaba tónica.</li><li><b>Puntuación</b>: unos <b>separan</b> (disyuntivos) y otros <b>unen</b> (conjuntivos).</li></ul><p>El principal separador es el <b>atnaj</b>, la horquilla que viste bajo אֱלֹהִ֑ים: divide el versículo en dos partes. Salmos, Job y Proverbios usan un sistema algo distinto, en el que otro signo puede marcar la división mayor.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué función tiene el atnaj?",
+   "opciones": [
+    "Marcar la división principal del versículo",
+    "Marcar el plural",
+    "Señalar una palabra dudosa"
+   ],
+   "correcta": 0,
+   "explica": "En Génesis 1:1 cae en «Dios»: «En el principio creó Dios | los cielos y la tierra»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:10",
+   "he": "בְּכָל־לִבִּ֥י דְרַשְׁתִּ֑יךָ אַל־תַּ֝שְׁגֵּ֗נִי מִמִּצְוֹתֶֽיךָ׃",
+   "tr": "bᵉkol libbî dᵉraštîkā ʾal tašgēnî mimmiṣwōteykā",
+   "es": "Con todo mi corazón te he buscado; no me dejes desviarme de tus mandamientos",
+   "nota": "El atnaj está en דְרַשְׁתִּ֑יךָ, «te he buscado», como señala tu investigación. Divide el versículo en dos: una <b>declaración</b> y una <b>súplica</b>. El que buscó de todo corazón es el mismo que pide no desviarse.",
+   "titulo": "El atnaj en Salmo 119:10",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuando importan",
+   "titulo": "Isaías 40:3",
+   "html": "<p>קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה. ¿A qué se une «en el desierto»?</p><ul><li><b>Acentos masoréticos</b>: separan después de «clama»: «Voz que clama: <b>En el desierto</b> preparad camino». El paralelo con la línea siguiente, «enderezad <b>en la soledad</b> calzada», apoya esta división.</li><li><b>Septuaginta y evangelios</b>: «Voz del que clama <b>en el desierto</b>: preparad…» (Marcos 1:3).</li></ul><p>El texto consonántico admite ambas. Y en Juan el Bautista las dos se cumplen: una voz en el desierto que prepara allí el camino del Señor.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Isaías 40:3, ¿qué apoya unir «en el desierto» con «preparad»?",
+   "opciones": [
+    "Los acentos y el paralelismo con la línea siguiente",
+    "El número de Strong",
+    "Que es la última palabra"
+   ],
+   "correcta": 0,
+   "explica": "«En el desierto preparad… // enderezad en la soledad…»."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Forma pausal",
+   "titulo": "La vocal que se alarga en la pausa",
+   "columnas": [
+    "Corriente",
+    "En pausa",
+    "Dónde"
+   ],
+   "filas": [
+    [
+     "מַיִם agua",
+     "מָיִם",
+     "Salmo 42:1"
+    ],
+    [
+     "דֶּרֶךְ camino",
+     "דָּרֶךְ",
+     "Salmo 119:1"
+    ],
+    [
+     "לְךָ a ti",
+     "לָךְ",
+     "Salmo 119:11"
+    ],
+    [
+     "בָּחַרְתִּי escogí",
+     "בָחָרְתִּי",
+     "Salmo 119:30"
+    ]
+   ],
+   "despues": "Ocurre sobre todo en el atnaj y al final del versículo. <b>No cambia el significado</b>: es la voz que se detiene."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia de significado hay entre דֶּרֶךְ y דָּרֶךְ?",
+   "opciones": [
+    "Ninguna: la segunda es la forma pausal",
+    "Singular y plural",
+    "Camino literal y figurado"
+   ],
+   "correcta": 0,
+   "explica": "La vocal se alarga por la pausa."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "a-midbar",
+    "a-mesilla",
+    "a-panu",
+    "a-araba",
+    "a-marit",
+    "a-mayim",
+    "a-lak"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Ketiv y qeré",
+   "html": "<p>A veces lo <b>escrito</b> y lo que se <b>lee</b> no coinciden. Los masoretas respetaron las consonantes recibidas y pusieron al margen la lectura correcta según la tradición:</p><ul><li><b>Ketiv</b> (K): «lo escrito».</li><li><b>Qeré</b> (Q): «lo que se lee».</li></ul><p>El caso más conocido es el nombre יהוה: se escribe así y se lee <b>Adonai</b>. Como ocurre siempre, no se anota cada vez; se llama <b>qeré perpetuo</b>.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 100:3",
+   "he": "הוּא־עָשָׂנוּ וְלוֹ אֲנַחְנוּ",
+   "tr": "hûʾ ʿāśānû wᵉlô ʾănaḥnû",
+   "es": "Él nos hizo, y no nosotros a nosotros mismos",
+   "nota": "Dos palabras suenan igual, <i>lô</i>:<br>• <b>Ketiv</b> לֹא, «<b>no</b>»: «y no nosotros». Así la Reina-Valera.<br>• <b>Qeré</b> לוֹ, «<b>de él</b>»: «y <b>suyos</b> somos». Así muchas versiones modernas. El texto de arriba muestra el qeré.",
+   "titulo": "«No» o «suyos»"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "¿Cuál encaja mejor?",
+   "html": "<p>Las dos lecturas son antiguas y verdaderas: ni nos hicimos a nosotros mismos, ni somos dueños de nosotros mismos.</p><p>El contexto inclina hacia el <b>qeré</b>: la frase sigue con «pueblo <b>suyo</b> somos, y ovejas de <b>su</b> prado». La pertenencia es el tema. Es la misma nota de Salmo 119:94, «<b>tuyo</b> soy yo».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 100:3, ¿qué dice el qeré?",
+   "opciones": [
+    "«Suyos somos»",
+    "«No somos nosotros»",
+    "«Él nos salvó»"
+   ],
+   "correcta": 0,
+   "explica": "לוֹ, «a él, de él», en lugar de לֹא, «no»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cómo aparece en tus análisis",
+   "html": "<p>En el TAHOT, una palabra marcada <b>Q(K)</b> sigue el qeré y anota el ketiv como variante. En el Salmo 119 ocurre en los versículos 79, 147 y 161.</p><p>En 119:79, el qeré es «y <b>los que conocen</b> tus testimonios» (participio); el ketiv, «y <b>conocerán</b>» (verbo). Cambian solo una ו y una י, letras muy parecidas.</p><div class='puente'>Un acento o un qeré representan una <b>lectura muy antigua y muy respetada</b>, pero son testimonio de la tradición, no del autor. Los comentaristas los siguen casi siempre, y se apartan solo con buenas razones.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Acentos, pausas y notas: los masoretas nos dejaron no solo el texto, sino también cómo sonaba y dónde respirar."
+}

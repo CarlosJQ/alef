@@ -1,0 +1,280 @@
+{
+ "id": "l56",
+ "titulo": "Crítica textual: LXX y Qumrán",
+ "tarjetas": [
+  {
+   "id": "x-amal",
+   "frente": "עָמָל",
+   "atras": "trabajo penoso, aflicción",
+   "tr": "ʿāmāl"
+  },
+  {
+   "id": "x-ari",
+   "frente": "אֲרִי",
+   "atras": "león",
+   "tr": "ʾărî",
+   "nota": "También אַרְיֵה."
+  },
+  {
+   "id": "x-kelabim",
+   "frente": "כְּלָבִים",
+   "atras": "perros",
+   "tr": "kᵉlābîm",
+   "nota": "Singular: כֶּלֶב. De ahí, quizá, el nombre Caleb."
+  },
+  {
+   "id": "x-neeman",
+   "frente": "נֶאֱמָן",
+   "atras": "fiel, digno de confianza",
+   "tr": "neʾĕmān",
+   "nota": "Nifal de אמן, la raíz de «amén»."
+  },
+  {
+   "id": "x-somek",
+   "frente": "סוֹמֵךְ",
+   "atras": "el que sostiene",
+   "tr": "sômēk",
+   "nota": "Participio de סמך (Salmo 145:14)."
+  },
+  {
+   "id": "x-yisba",
+   "frente": "יִשְׂבָּע",
+   "atras": "quedará satisfecho, se saciará",
+   "tr": "yiśbāʿ",
+   "nota": "De שׂבע (Isaías 53:11)."
+  },
+  {
+   "id": "x-megilla",
+   "frente": "מְגִלָּה",
+   "atras": "rollo",
+   "tr": "mᵉgillâ",
+   "nota": "De גלל, «enrollar»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Por qué comparar manuscritos",
+   "html": "<p>No conservamos los originales, sino <b>copias</b>. La <b>crítica textual</b> las compara para reconocer la lectura más antigua. «Crítica» significa aquí <b>examen cuidadoso</b>, no ataque.</p><p>La mayoría de las variantes son de ortografía y no afectan el sentido. Unas pocas sí importan, y las buenas Biblias las señalan al pie.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Los testigos",
+   "titulo": "De dónde viene el texto",
+   "columnas": [
+    "Testigo",
+    "Fecha aproximada",
+    "Qué es"
+   ],
+   "filas": [
+    [
+     "Texto masorético (TM)",
+     "códices del s. X–XI d. C.",
+     "la base de casi todas las Biblias"
+    ],
+    [
+     "Qumrán",
+     "s. III a. C. – I d. C.",
+     "rollos hebreos del mar Muerto"
+    ],
+    [
+     "Septuaginta (LXX)",
+     "s. III–II a. C. y después",
+     "traducción griega"
+    ],
+    [
+     "Pentateuco samaritano",
+     "tradición antigua",
+     "el Pentateuco en hebreo"
+    ],
+    [
+     "Vulgata",
+     "s. IV–V d. C.",
+     "traducción latina de Jerónimo"
+    ]
+   ],
+   "despues": "El códice de <b>Leningrado</b> (hacia 1008) es el manuscrito completo más antiguo del texto masorético. El de <b>Alepo</b> es algo anterior, pero se perdió una parte."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es la Septuaginta?",
+   "opciones": [
+    "La traducción griega antigua del Antiguo Testamento",
+    "Un rollo hebreo de Qumrán",
+    "Una edición de los masoretas"
+   ],
+   "correcta": 0,
+   "explica": "Se abrevia LXX, «setenta», por la tradición de sus traductores."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un gran hallazgo",
+   "titulo": "Mil años de distancia",
+   "html": "<p>En 1947 empezaron a aparecer los rollos de <b>Qumrán</b>. Entre ellos, un rollo completo de <b>Isaías</b> (1QIsaᵃ), unos mil años anterior al códice de Leningrado.</p><p>Muestra muchas diferencias de ortografía y algunas de palabras, pero es reconociblemente <b>el mismo libro</b>. También se vio que circulaban varias formas del texto, y que la masorética ya existía entonces.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Isaías 53:11",
+   "he": "מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע",
+   "tr": "mēʿămal napšô yirʾeh yiśbāʿ",
+   "es": "Verá el fruto de la aflicción de su alma, y quedará satisfecho",
+   "nota": "En el texto masorético, «verá» no tiene objeto: «de la aflicción de su alma <b>verá</b>, se saciará». La Reina-Valera suple «el fruto».<br>Los rollos de Isaías de Qumrán y la Septuaginta añaden una palabra: «verá <b>luz</b>» (אוֹר). Varias versiones modernas la adoptan.",
+   "titulo": "«Verá… luz»"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Después de la muerte, luz",
+   "html": "<p>«Ver la luz» es en hebreo una expresión de <b>vida</b> (Job 33:28). Si la lectura es original, el Siervo, que había sido «cortado de la tierra de los vivientes» (53:8), vuelve a ver la luz.</p><p>El testimonio conjunto de manuscritos hebreos antiguos y de la Septuaginta es fuerte. Otros piensan que «luz» se añadió para aclarar una frase difícil. Con una lectura o con la otra, el Siervo <b>vive y ve el resultado</b> de su obra.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué tiene peso la lectura «verá luz» en Isaías 53:11?",
+   "opciones": [
+    "Coinciden rollos hebreos de Qumrán y la Septuaginta",
+    "Aparece en el códice de Leningrado",
+    "Es la lectura más larga"
+   ],
+   "correcta": 0,
+   "explica": "Dos testigos antiguos e independientes coinciden."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 22:16",
+   "he": "כָּאֲרִי יָדַי וְרַגְלָי",
+   "tr": "kāʾărî yāday wᵉraglāy",
+   "es": "Horadaron mis manos y mis pies",
+   "palabras": [
+    [
+     "כָּאֲרִי",
+     "kāʾărî",
+     "TM: como un león"
+    ],
+    [
+     "יָדַי",
+     "yāday",
+     "mis manos"
+    ],
+    [
+     "וְרַגְלָי",
+     "wᵉraglāy",
+     "y mis pies"
+    ]
+   ],
+   "titulo": "«Como un león» u «horadaron»"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Una yod o una waw",
+   "html": "<p>La diferencia está en la última letra:</p><ul><li><b>כארי</b>, «como un león»: el texto masorético. La frase queda sin verbo: «como un león, mis manos y mis pies».</li><li><b>כארו</b>, un verbo en plural: la Septuaginta tradujo «<b>cavaron, horadaron</b>». Un fragmento hebreo hallado en Naḥal Ḥever y algunos manuscritos medievales apoyan esta lectura, aunque la forma del verbo es poco común.</li></ul><p>La ו y la י se confunden con facilidad, como viste en la lección 3. La Reina-Valera sigue «horadaron». Al enseñarlo, es honesto mencionar la variante: el Nuevo Testamento cita este salmo en la pasión de Jesús, pero no esta línea.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dos letras están en juego en Salmo 22:16?",
+   "opciones": [
+    "ו y י",
+    "ד y ר",
+    "ב y כ"
+   ],
+   "correcta": 0,
+   "explica": "כארי frente a כארו."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "x-amal",
+    "x-ari",
+    "x-kelabim",
+    "x-neeman",
+    "x-somek",
+    "x-yisba",
+    "x-megilla"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un versículo que falta",
+   "titulo": "La nun del Salmo 145",
+   "html": "<p>El Salmo 145 es un <b>acróstico</b>: cada versículo empieza con una letra del alefato. En el texto masorético, el versículo 13 empieza con מ y el 14 con ס. Falta la <b>נ</b>.</p><p>La Septuaginta, un rollo de Qumrán, la versión siríaca y un manuscrito hebreo medieval conservan, con pequeñas diferencias, una línea que empieza justamente con נ.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 145:13",
+   "he": "נֶאֱמָן יְהוָה בְּכָל־דְּבָרָיו וְחָסִיד בְּכָל־מַעֲשָׂיו",
+   "tr": "neʾĕmān YHWH bᵉkol dᵉbārāyw wᵉḥāsîd bᵉkol maʿăśāyw",
+   "es": "Fiel es Yahveh en todas sus palabras, y leal en todas sus obras",
+   "nota": "Esta línea <b>no está en la Reina-Valera</b>; la traducción es nuestra. Varias versiones modernas la incluyen, a veces entre corchetes. A favor, el acróstico y los testigos antiguos. En contra, que se parece mucho al versículo 17, y alguien pudo componerla para llenar el hueco.",
+   "titulo": "La línea de la nun"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Criterios",
+   "titulo": "Cómo se valora una variante",
+   "columnas": [
+    "Pregunta",
+    "Por qué ayuda"
+   ],
+   "filas": [
+    [
+     "¿Cuál explica a las demás?",
+     "la original suele dar origen a las otras"
+    ],
+    [
+     "¿Cuál es más difícil?",
+     "los copistas tienden a facilitar"
+    ],
+    [
+     "¿Hay un error típico?",
+     "letras parecidas, líneas saltadas"
+    ],
+    [
+     "¿Qué testigos la apoyan?",
+     "se pesan, no se cuentan"
+    ],
+    [
+     "¿Encaja en el contexto?",
+     "estilo, acróstico, paralelismo"
+    ]
+   ],
+   "despues": "Ninguna regla es automática. Una lectura tan difícil que no tiene sentido puede ser simplemente un error."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa que los manuscritos «se pesan, no se cuentan»?",
+   "opciones": [
+    "Importa más su calidad e independencia que su cantidad",
+    "Hay que medir el pergamino",
+    "Siempre gana la minoría"
+   ],
+   "correcta": 0,
+   "explica": "Cien copias de un mismo error siguen siendo un solo testigo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "¿Variante o traducción?",
+   "html": "<p>No toda diferencia de la Septuaginta supone otro texto hebreo. En Salmo 119:10, donde el hebreo dice «no me dejes <b>desviarme</b>», la Septuaginta pone «no me <b>rechaces</b>». Tu investigación lo explica bien: el traductor tenía probablemente el <b>mismo</b> hebreo y lo entendió de otra manera.</p><div class='puente'>Antes de escribir «la Septuaginta tiene otra lectura», pregunta: ¿leía <b>otro texto</b>, o <b>interpretaba</b> el mismo? Y recuerda la proporción: las variantes que afectan el sentido son pocas, y ninguna doctrina central de la fe depende de un solo texto dudoso.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "La LXX difiere del hebreo en un versículo. ¿Qué conviene preguntar primero?",
+   "opciones": [
+    "Si leía otro texto o interpretaba el mismo",
+    "Cuántas palabras tiene",
+    "Qué versión española la sigue"
+   ],
+   "correcta": 0,
+   "explica": "Una traducción puede diferir por interpretación."
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Estudiar las variantes no debilita la confianza en el texto: muestra con cuánto cuidado nos ha llegado."
+}

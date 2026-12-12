@@ -1,0 +1,300 @@
+{
+ "id": "l53",
+ "titulo": "Strong, BDB y HALOT",
+ "tarjetas": [
+  {
+   "id": "s-jen",
+   "frente": "חֵן",
+   "atras": "gracia, favor",
+   "tr": "ḥēn",
+   "nota": "H2580. De חנן, «tener misericordia»."
+  },
+  {
+   "id": "s-goy",
+   "frente": "גּוֹי",
+   "atras": "nación",
+   "tr": "gôy",
+   "nota": "H1471. Plural: גּוֹיִם."
+  },
+  {
+   "id": "s-leom",
+   "frente": "לְאֹם",
+   "atras": "pueblo, nación",
+   "tr": "lᵉʾōm",
+   "nota": "H3816. Plural: לְאֻמִּים. Palabra poética."
+  },
+  {
+   "id": "s-sefer",
+   "frente": "סֵפֶר",
+   "atras": "libro, escrito, rollo",
+   "tr": "sēper",
+   "nota": "H5612."
+  },
+  {
+   "id": "s-lashon",
+   "frente": "לָשׁוֹן",
+   "atras": "lengua, idioma",
+   "tr": "lāšôn",
+   "nota": "H3956."
+  },
+  {
+   "id": "s-shoresh",
+   "frente": "שֹׁרֶשׁ",
+   "atras": "raíz",
+   "tr": "šōreš",
+   "nota": "H8328. La raíz de una planta, de verdad o en sentido figurado."
+  },
+  {
+   "id": "s-emet",
+   "frente": "אֱמֶת",
+   "atras": "verdad, fidelidad, firmeza",
+   "tr": "ʾĕmet",
+   "nota": "H571. De la raíz de «amén»."
+  },
+  {
+   "id": "s-jasid",
+   "frente": "חָסִיד",
+   "atras": "fiel, piadoso, misericordioso",
+   "tr": "ḥāsîd",
+   "nota": "H2623. De la familia de חֶסֶד."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 9",
+   "titulo": "De aprender hebreo a usar las herramientas",
+   "html": "<p>Ya tienes la gramática. En este módulo aprenderás a manejar con criterio lo que aparece en tus análisis: números, léxicos, etiquetas, acentos, variantes y frecuencias.</p><p>La meta no es reunir más datos, sino saber <b>qué prueba cada dato y qué no</b>.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Qué es un número de Strong",
+   "html": "<p>En 1890, James Strong publicó una concordancia de la Biblia inglesa y dio un <b>número</b> a cada palabra del vocabulario hebreo y griego. <b>H</b> indica hebreo; <b>G</b>, griego.</p><p>El número identifica la <b>palabra de diccionario</b> (el lema). Así, הָקֵם, יָקוּם y וַיָּקָם llevan el mismo número: <b>H6965</b>, קוּם.</p><p>Es una <b>dirección</b>, no una definición. Te dice a qué puerta llamar, no qué hay dentro.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué identifica el número H6965?",
+   "opciones": [
+    "La palabra de diccionario קוּם, en todas sus formas",
+    "El significado exacto de una forma",
+    "El versículo donde aparece"
+   ],
+   "correcta": 0,
+   "explica": "El número apunta al lema; la forma y el contexto deciden el sentido."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las herramientas",
+   "titulo": "Tres ayudas, tres usos",
+   "columnas": [
+    "Herramienta",
+    "Qué ofrece",
+    "Ten en cuenta"
+   ],
+   "filas": [
+    [
+     "Strong",
+     "un número y una glosa breve",
+     "para localizar, no para definir"
+    ],
+    [
+     "BDB (1906)",
+     "sentidos, moldes y citas, ordenados por raíz",
+     "valioso y libre, pero antiguo"
+    ],
+    [
+     "HALOT",
+     "léxico académico moderno, en orden alfabético",
+     "tiene derechos de autor"
+    ]
+   ],
+   "despues": "<b>BDB</b> son las iniciales de Brown, Driver y Briggs. <b>HALOT</b> es la edición inglesa del léxico de Koehler y Baumgartner. En español se usa mucho el diccionario de Alonso Schökel."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Orden",
+   "titulo": "Por raíz o por abecedario",
+   "html": "<p>En <b>BDB</b>, las palabras se agrupan bajo su <b>raíz</b>. Para hallar תּוֹרָה hay que ir a ירה; para מִצְוָה, a צוה. Por eso el Módulo 8 era tan necesario.</p><p>En <b>HALOT</b> cada palabra está en su lugar alfabético: תּוֹרָה está en la ת.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Bajo qué raíz encontrarías תּוֹרָה en el BDB?",
+   "opciones": [
+    "ירה",
+    "תור",
+    "תרה"
+   ],
+   "correcta": 0,
+   "explica": "La ת es un prefijo de sustantivo; la raíz es ירה, «instruir»."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Una entrada",
+   "titulo": "קוּם, H6965, por moldes",
+   "columnas": [
+    "Molde",
+    "Sentidos principales"
+   ],
+   "filas": [
+    [
+     "Qal",
+     "levantarse, estar en pie, durar, cumplirse"
+    ],
+    [
+     "Piel",
+     "cumplir, confirmar, ratificar"
+    ],
+    [
+     "Polel",
+     "levantar"
+    ],
+    [
+     "Hifil",
+     "levantar, establecer, llevar a efecto"
+    ],
+    [
+     "Hofal",
+     "ser levantado"
+    ]
+   ],
+   "despues": "Resumen del BDB abreviado que acompaña al TAHOT. Los sentidos están <b>separados por binyan</b>: buscar en la sección equivocada lleva a un significado equivocado."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Para entender הָקֵם (Salmo 119:38), ¿qué sección de la entrada lees?",
+   "opciones": [
+    "Hifil",
+    "Qal",
+    "Piel"
+   ],
+   "correcta": 0,
+   "explica": "הָקֵם es hifil imperativo: «llevar a efecto, cumplir»."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Abreviaturas",
+   "titulo": "Lo que verás en un léxico",
+   "columnas": [
+    "Abreviatura",
+    "Significa"
+   ],
+   "filas": [
+    [
+     "Pf. / Impf.",
+     "perfecto / imperfecto"
+    ],
+    [
+     "Imv. / Pt.",
+     "imperativo / participio"
+    ],
+    [
+     "cstr. / abs.",
+     "constructo / absoluto"
+    ],
+    [
+     "sf.",
+     "sufijo"
+    ],
+    [
+     "c.",
+     "con (la preposición que sigue)"
+    ],
+    [
+     "n.m. / n.f.",
+     "sustantivo masculino / femenino"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "s-jen",
+    "s-goy",
+    "s-leom",
+    "s-sefer",
+    "s-lashon",
+    "s-shoresh",
+    "s-emet",
+    "s-jasid"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Proverbios 14:34",
+   "he": "צְדָקָה תְרוֹמֵם־גּוֹי וְחֶסֶד לְאֻמִּים חַטָּאת",
+   "tr": "ṣᵉdāqâ tᵉrômēm gôy wᵉḥesed lᵉʾummîm ḥaṭṭāʾt",
+   "es": "La justicia engrandece a la nación; mas el pecado es afrenta de las naciones",
+   "palabras": [
+    [
+     "צְדָקָה",
+     "ṣᵉdāqâ",
+     "justicia"
+    ],
+    [
+     "תְרוֹמֵם־גּוֹי",
+     "tᵉrômēm gôy",
+     "exalta a una nación: polel de רום"
+    ],
+    [
+     "וְחֶסֶד",
+     "wᵉḥesed",
+     "y afrenta (¡no «misericordia»!)"
+    ],
+    [
+     "לְאֻמִּים",
+     "lᵉʾummîm",
+     "de los pueblos"
+    ],
+    [
+     "חַטָּאת",
+     "ḥaṭṭāʾt",
+     "(es) el pecado"
+    ]
+   ],
+   "titulo": "Un ḥesed que no es misericordia"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Dos palabras con el mismo número",
+   "html": "<p>Aquí חֶסֶד significa «<b>afrenta, vergüenza</b>». Es un <b>homónimo</b> raro: se escribe igual que חֶסֶד, «amor leal», y Strong dio a las dos el mismo número, <b>H2617</b>.</p><p>El TAHOT las separa con letras: <b>H2617A</b>, «amor leal», y <b>H2617B</b>, «afrenta». Quien mirara solo el número podría predicar lo contrario de lo que dice el proverbio.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Para qué sirve la letra en H2617A y H2617B?",
+   "opciones": [
+    "Para separar homónimos o sentidos distintos",
+    "Para indicar masculino y femenino",
+    "Para indicar el versículo"
+   ],
+   "correcta": 0,
+   "explica": "Es una ampliación moderna de la numeración de Strong."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Tres errores que conviene evitar",
+   "html": "<ul><li><b>Elegir a gusto</b>: tomar de la lista el sentido que más nos agrada. El contexto elige, no el predicador.</li><li><b>Sumarlo todo</b>: suponer que la palabra significa a la vez todo lo que aparece en la entrada.</li><li><b>Confundir glosa con definición</b>: «palabra» es una traducción rápida de אִמְרָה, no una explicación.</li></ul><div class='puente'>En tu investigación de Salmo 119:38, el dossier usa <b>H6965I</b>: la letra señala la acepción «establecer, confirmar, cumplir». Esa letra ya es una <b>interpretación</b> del contexto, hecha por los editores. Es útil, pero se puede discutir.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Una entrada tiene ocho sentidos. ¿Cuántos tiene la palabra en un versículo dado?",
+   "opciones": [
+    "Normalmente uno, el que pide el contexto",
+    "Los ocho a la vez",
+    "El primero de la lista"
+   ],
+   "correcta": 0,
+   "explica": "Salvo un juego de palabras intencionado, el contexto selecciona uno."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "El número te lleva a la puerta; el molde, a la habitación correcta; el contexto, a la respuesta."
+}

@@ -1,0 +1,415 @@
+{
+ "id": "l54",
+ "titulo": "Etiquetas morfológicas (TAHOT)",
+ "tarjetas": [
+  {
+   "id": "k-regel",
+   "frente": "רֶגֶל",
+   "atras": "pie",
+   "tr": "regel",
+   "nota": "HNcfsa. Con sufijo: רַגְלִי, «mi pie»."
+  },
+  {
+   "id": "k-netiba",
+   "frente": "נְתִיבָה",
+   "atras": "senda, sendero",
+   "tr": "nᵉtîbâ",
+   "nota": "HNcfsa. Con sufijo: נְתִיבָתִי."
+  },
+  {
+   "id": "k-pe",
+   "frente": "פֶּה",
+   "atras": "boca",
+   "tr": "peh",
+   "nota": "Constructo y con sufijo: פִּי."
+  },
+  {
+   "id": "k-maase",
+   "frente": "מַעֲשֶׂה",
+   "atras": "obra, hecho",
+   "tr": "maʿăśeh",
+   "nota": "De עשׂה, «hacer»."
+  },
+  {
+   "id": "k-em",
+   "frente": "אֵם",
+   "atras": "madre",
+   "tr": "ʾēm",
+   "nota": "Con sufijo: אִמּוֹ, «su madre»."
+  },
+  {
+   "id": "k-dam",
+   "frente": "דָּם",
+   "atras": "sangre",
+   "tr": "dām",
+   "nota": "Constructo: דַּם."
+  },
+  {
+   "id": "k-tson",
+   "frente": "צֹאן",
+   "atras": "rebaño, ovejas",
+   "tr": "ṣōʾn",
+   "nota": "Nombre colectivo."
+  },
+  {
+   "id": "k-ketab",
+   "frente": "כָּתַב",
+   "atras": "escribió",
+   "tr": "kātab",
+   "nota": "HVqp3ms."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "El código completo",
+   "html": "<p>Desde la lección 9 has visto etiquetas sueltas. Ahora las leerás enteras.</p><p>Una etiqueta se lee <b>de izquierda a derecha</b>, de lo general a lo particular:</p><ul><li><b>1.</b> Idioma: <b>H</b> hebreo, <b>A</b> arameo.</li><li><b>2.</b> Clase de palabra.</li><li><b>3.</b> Detalles propios de esa clase.</li></ul><p>La barra <b>/</b> separa las piezas unidas en una sola palabra gráfica.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Segunda letra",
+   "titulo": "La clase de palabra",
+   "columnas": [
+    "Letra",
+    "Clase",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "V",
+     "verbo",
+     "כָּתַב"
+    ],
+    [
+     "N",
+     "sustantivo",
+     "רֶגֶל"
+    ],
+    [
+     "A",
+     "adjetivo o numeral",
+     "גָּדוֹל"
+    ],
+    [
+     "P",
+     "pronombre",
+     "אֲנִי"
+    ],
+    [
+     "R",
+     "preposición",
+     "לְ"
+    ],
+    [
+     "C",
+     "conjunción",
+     "וְ"
+    ],
+    [
+     "D",
+     "adverbio",
+     "שָׁם"
+    ],
+    [
+     "T",
+     "partícula",
+     "לֹא"
+    ],
+    [
+     "S",
+     "sufijo",
+     "־ִי"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué clase de palabra es HR/Ncfsc/Sp1bs?",
+   "opciones": [
+    "Preposición + sustantivo + sufijo",
+    "Verbo + sufijo",
+    "Artículo + adjetivo"
+   ],
+   "correcta": 0,
+   "explica": "R = preposición, N = sustantivo, S = sufijo."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Sustantivos",
+   "titulo": "Ncfsc, letra por letra",
+   "columnas": [
+    "Letra",
+    "Posición",
+    "Opciones"
+   ],
+   "filas": [
+    [
+     "N",
+     "clase",
+     "sustantivo"
+    ],
+    [
+     "c",
+     "tipo",
+     "c común · p propio"
+    ],
+    [
+     "f",
+     "género",
+     "m · f · b ambos"
+    ],
+    [
+     "s",
+     "número",
+     "s singular · p plural · d dual"
+    ],
+    [
+     "c",
+     "estado",
+     "a absoluto · c constructo"
+    ]
+   ],
+   "despues": "Cuidado: la <b>c</b> significa «común» en la segunda posición y «constructo» en la última. La posición manda."
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Verbos",
+   "titulo": "Vhv2ms, letra por letra",
+   "columnas": [
+    "Letra",
+    "Posición",
+    "Opciones"
+   ],
+   "filas": [
+    [
+     "V",
+     "clase",
+     "verbo"
+    ],
+    [
+     "h",
+     "molde",
+     "q N p P h H t"
+    ],
+    [
+     "v",
+     "conjugación",
+     "p i w q v j r s…"
+    ],
+    [
+     "2",
+     "persona",
+     "1 · 2 · 3"
+    ],
+    [
+     "m",
+     "género",
+     "m · f · c común"
+    ],
+    [
+     "s",
+     "número",
+     "s · p"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Conjugación",
+   "titulo": "La letra que sigue al molde",
+   "columnas": [
+    "Letra",
+    "Conjugación"
+   ],
+   "filas": [
+    [
+     "p",
+     "perfecto"
+    ],
+    [
+     "i",
+     "imperfecto"
+    ],
+    [
+     "w",
+     "wayyiqtol"
+    ],
+    [
+     "q",
+     "weqatal"
+    ],
+    [
+     "v",
+     "imperativo"
+    ],
+    [
+     "j",
+     "yusivo"
+    ],
+    [
+     "c + persona",
+     "cohortativo"
+    ],
+    [
+     "r · s",
+     "participio activo · pasivo"
+    ],
+    [
+     "cc · aa",
+     "infinitivo constructo · absoluto"
+    ]
+   ],
+   "despues": "Ojo con la <b>q</b>: justo después de la V es «qal»; una posición más allá es «weqatal». <b>Vqq</b> es, por tanto, qal weqatal."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa HVqw3ms?",
+   "opciones": [
+    "Qal wayyiqtol, 3ª masculino singular",
+    "Qal weqatal, 3ª masculino singular",
+    "Piel imperfecto, 3ª masculino singular"
+   ],
+   "correcta": 0,
+   "explica": "q = qal; w = wayyiqtol. Por ejemplo, וַיֹּאמֶר."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la etiqueta de «hifil imperativo, 2ª masculino singular»?",
+   "opciones": [
+    "HVhv2ms",
+    "HVHi2ms",
+    "HVpv2fs",
+    "HVhp2ms"
+   ],
+   "correcta": 0,
+   "explica": "h = hifil, v = imperativo. Es la de הָקֵם."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "k-regel",
+    "k-netiba",
+    "k-pe",
+    "k-maase",
+    "k-em",
+    "k-dam",
+    "k-tson",
+    "k-ketab"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:105",
+   "he": "נֵר־לְרַגְלִי דְבָרֶךָ וְאוֹר לִנְתִיבָתִי",
+   "tr": "nēr lᵉraglî dᵉbārekā wᵉʾôr lintîbātî",
+   "es": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino",
+   "palabras": [
+    [
+     "נֵר",
+     "nēr",
+     "lámpara · HNcmsa"
+    ],
+    [
+     "לְרַגְלִי",
+     "lᵉraglî",
+     "para mi pie · HR/​Ncfsc/​Sp1bs"
+    ],
+    [
+     "דְבָרֶךָ",
+     "dᵉbārekā",
+     "tu palabra · HNcmsc/​Sp2ms"
+    ],
+    [
+     "וְאוֹר",
+     "wᵉʾôr",
+     "y luz · HC/​Ncfsa"
+    ],
+    [
+     "לִנְתִיבָתִי",
+     "lintîbātî",
+     "para mi senda · HR/​Ncfsc/​Sp1bs"
+    ]
+   ],
+   "titulo": "Un versículo con todas sus etiquetas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Lo que la etiqueta te deja ver",
+   "html": "<p>Dos detalles que el español esconde:</p><ul><li><b>Singular</b>: «mi <b>pie</b>», no «mis pies» (la <b>s</b> de Ncf<b>s</b>c). Una lámpara de aceite alumbra el próximo paso, no todo el camino.</li><li><b>Sin verbo</b>: no hay ninguna V en el versículo. Es una oración nominal, y «lámpara» va primero, con énfasis.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 119:105, ¿qué indica la falta de una etiqueta V?",
+   "opciones": [
+    "Que es una oración nominal, sin verbo escrito",
+    "Que falta una palabra en el manuscrito",
+    "Que el verbo es un sufijo"
+   ],
+   "correcta": 0,
+   "explica": "El español añade «es»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:38",
+   "he": "הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ אֲשֶׁר לְיִרְאָתֶךָ",
+   "tr": "hāqēm lᵉʿabdᵉkā ʾimrātekā ʾăšer lᵉyirʾātekā",
+   "es": "Confirma tu palabra a tu siervo, que te teme",
+   "palabras": [
+    [
+     "הָקֵם",
+     "hāqēm",
+     "confirma · HVhv2ms"
+    ],
+    [
+     "לְעַבְדְּךָ",
+     "lᵉʿabdᵉkā",
+     "a tu siervo · HR/​Ncmsc/​Sp2ms"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "tu palabra · HNcfsc/​Sp2ms"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que, la cual · HTr"
+    ],
+    [
+     "לְיִרְאָתֶךָ",
+     "lᵉyirʾātekā",
+     "para tu temor · HR/​Vqcc/​Sp2ms"
+    ]
+   ],
+   "titulo": "Salmo 119:38, entero",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Las etiquetas también interpretan",
+   "html": "<p>Mira la última palabra. El TAHOT etiqueta לְיִרְאָתֶךָ como <b>infinitivo</b> (Vqcc, «temerte»), mientras que su propio léxico la presenta como <b>sustantivo</b>, יִרְאָה, «temor». Las dos descripciones son posibles, porque la forma es la misma.</p><p>Tampoco la etiqueta resuelve el debate de tu investigación: אֲשֶׁר es solo «partícula relativa». No dice si se refiere a <b>tu siervo</b> o a <b>tu palabra</b>.</p><div class='puente'>Una etiqueta es el <b>análisis de una persona</b>, muy valioso, pero no parte del texto inspirado. Otro proyecto libre, el <b>OSHB</b>, usa un código casi igual con pequeñas diferencias: por ejemplo, marca el infinitivo constructo con una sola c y el polel con una o. Mira siempre la leyenda de cada herramienta.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Dos herramientas etiquetan una forma de manera distinta. ¿Qué conviene hacer?",
+   "opciones": [
+    "Ver si la forma admite ambos análisis y mirar el contexto",
+    "Descartar las dos",
+    "Elegir la más nueva"
+   ],
+   "correcta": 0,
+   "explica": "Las etiquetas son decisiones de expertos; a veces la forma es ambigua."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Ya no es un código secreto: es una descripción abreviada que puedes leer, comprobar y, cuando hace falta, discutir."
+}

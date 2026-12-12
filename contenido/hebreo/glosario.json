@@ -92,6 +92,10 @@
   { "termino": "Hapax legomenon", "idea": "Palabra que aparece una sola vez en el AT.", "lecciones": [57] },
   { "termino": "Cognado", "idea": "Palabra emparentada en otra lengua semítica (arameo, acadio, ugarítico, árabe).", "lecciones": [57] },
   { "termino": "Lectura pictográfica paleo-hebrea", "idea": "Lectura ilustrativa de las formas antiguas de las letras; no sirve como prueba del significado.", "lecciones": [57] },
+  { "termino": "Homónimos", "idea": "Palabras distintas que se escriben igual, como los dos חֶסֶד: «amor leal» y «afrenta».", "lecciones": [53] },
+  { "termino": "OSHB", "idea": "Open Scriptures Hebrew Bible: otro texto hebreo libre con etiquetas, de código parecido al del TAHOT.", "lecciones": [54] },
+  { "termino": "Qumrán", "idea": "Lugar junto al mar Muerto donde se hallaron rollos hebreos de los siglos III a. C. a I d. C.", "lecciones": [56] },
+  { "termino": "Inclusión", "idea": "Recurso por el que un texto empieza y termina con las mismas palabras (Salmos 8 y 103).", "lecciones": [58] },
   { "termino": "Paralelismo", "idea": "Dos líneas poéticas que se responden: sinonímico, antitético o sintético.", "lecciones": [58] },
   { "termino": "Acróstico", "idea": "Cada estrofa o línea empieza con una letra del alefato, en orden (Salmo 119).", "lecciones": [2, 58] },
   { "termino": "Quiasmo", "idea": "Estructura en espejo: A-B-B'-A'.", "lecciones": [58] }

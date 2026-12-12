@@ -1,0 +1,240 @@
+{
+ "id": "l18",
+ "titulo": "Demostrativos, interrogativos y אֲשֶׁר",
+ "tarjetas": [
+  {
+   "id": "ze",
+   "frente": "זֶה",
+   "atras": "este, esto",
+   "tr": "zeh",
+   "nota": "Masculino singular."
+  },
+  {
+   "id": "zot",
+   "frente": "זֹאת",
+   "atras": "esta, esto",
+   "tr": "zōʾt",
+   "nota": "Femenino singular."
+  },
+  {
+   "id": "ele",
+   "frente": "אֵלֶּה",
+   "atras": "estos, estas",
+   "tr": "ʾēlleh",
+   "nota": "Plural para ambos géneros."
+  },
+  {
+   "id": "mi",
+   "frente": "מִי",
+   "atras": "¿quién?",
+   "tr": "mî",
+   "nota": "No confundir con el «mi» español."
+  },
+  {
+   "id": "ma",
+   "frente": "מָה",
+   "atras": "¿qué?, ¡cuán!",
+   "tr": "mâ",
+   "nota": "También מַה y מֶה."
+  },
+  {
+   "id": "lama",
+   "frente": "לָמָּה",
+   "atras": "¿por qué?",
+   "tr": "lāmmâ",
+   "nota": "לְ + מָה: «¿para qué?»."
+  },
+  {
+   "id": "halo",
+   "frente": "הֲלֹא",
+   "atras": "¿acaso no?",
+   "tr": "hălōʾ",
+   "nota": "הֲ interrogativa + לֹא."
+  },
+  {
+   "id": "enosh",
+   "frente": "אֱנוֹשׁ",
+   "atras": "hombre, ser humano (frágil)",
+   "tr": "ʾĕnôš",
+   "nota": "Frecuente en la poesía."
+  },
+  {
+   "id": "maqom",
+   "frente": "מָקוֹם",
+   "atras": "lugar",
+   "tr": "māqôm"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Este, esta, estos",
+   "html": "<p>Los demostrativos señalan. El hebreo tiene tres formas para lo cercano:</p><ul><li><b>זֶה</b> «este» (masculino)</li><li><b>זֹאת</b> «esta» (femenino)</li><li><b>אֵלֶּה</b> «estos, estas» (plural)</li></ul><p>Para lo lejano («aquel, aquella») usa los pronombres de la lección anterior con artículo: הַהוּא, הַהִיא, הָהֵם.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La misma regla del adjetivo",
+   "titulo": "¿Acompaña o afirma?",
+   "columnas": [
+    "Hebreo",
+    "Función",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "הַיּוֹם הַזֶּה",
+     "Detrás y con artículo: acompaña",
+     "este día"
+    ],
+    [
+     "זֶה הַיּוֹם",
+     "Delante y sin artículo: afirma",
+     "este es el día"
+    ],
+    [
+     "הַיּוֹם הַהוּא",
+     "Detrás y con artículo: acompaña",
+     "aquel día"
+    ]
+   ],
+   "despues": "Los profetas repiten בַּיּוֹם הַהוּא, «en aquel día», para anunciar la intervención de Dios."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta frase?",
+   "opciones": [
+    "esta ciudad",
+    "esta es la ciudad",
+    "aquella ciudad"
+   ],
+   "correcta": 0,
+   "explica": "Va detrás y lleva artículo, como un adjetivo atributivo.",
+   "mostrar": "הָעִיר הַזֹּאת"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 118:24",
+   "he": "זֶה־הַיּוֹם עָשָׂה יְהוָה",
+   "tr": "zeh hayyôm ʿāśâ YHWH",
+   "es": "Este es el día que hizo Jehová",
+   "nota": "זֶה va delante y sin artículo: «<b>este es</b> el día». La palabra «que» no está en el hebreo: es una cláusula relativa sin אֲשֶׁר, algo común en la poesía."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Preguntar en hebreo",
+   "html": "<p>El hebreo bíblico no tenía signos de interrogación. La pregunta se reconoce por una palabra:</p><ul><li><b>מִי</b> «¿quién?»</li><li><b>מָה</b> «¿qué?». Cambia su vocal según lo que sigue: מַה, מֶה.</li><li><b>לָמָּה</b> «¿por qué?»</li><li><b>הֲ</b>, pegada al inicio: convierte la frase en pregunta de sí o no. הֲלֹא es «¿acaso <b>no</b>…?», y espera un «sí».</li></ul><div class='nota'>No confundas הֲ interrogativa (normalmente con jatef pataj) con הַ artículo (pataj y daguesh fuerte).</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 8:4",
+   "he": "מָה־אֱנוֹשׁ כִּי־תִזְכְּרֶנּוּ",
+   "tr": "mâ ʾĕnôš kî tizkᵉrennû",
+   "es": "¿Qué es el hombre, para que tengas de él memoria?",
+   "nota": "מָה־אֱנוֹשׁ es una oración nominal de dos palabras: «¿qué (es) el hombre?». אֱנוֹשׁ suele presentar al ser humano en su fragilidad. En la Biblia hebrea es el versículo 5, porque el título del salmo cuenta como versículo 1."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "¿quién?",
+    "¿qué?",
+    "mi",
+    "¿por qué?"
+   ],
+   "correcta": 0,
+   "explica": "mî = «¿quién?»; mâ = «¿qué?».",
+   "mostrar": "מִי"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Miqueas 6:8",
+   "he": "הִגִּיד לְךָ אָדָם מַה־טּוֹב",
+   "tr": "higgîd lᵉkā ʾādām mah ṭṭôb",
+   "es": "Oh hombre, él te ha declarado lo que es bueno",
+   "nota": "Aquí מַה introduce una pregunta indirecta: «<b>qué</b> (es) bueno». El daguesh de טּוֹב aparece por influencia de la palabra anterior."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "אֲשֶׁר: que, el cual",
+   "html": "<p>La conoces desde la lección 5. <b>אֲשֶׁר</b> introduce una <b>cláusula relativa</b>: una oración que describe a un sustantivo anterior, su <b>antecedente</b>.</p><p>Nunca cambia de forma. No indica género, número ni función, así que por sí sola no aclara a qué palabra se refiere. Generalmente el antecedente es el sustantivo que va justo antes, pero no siempre.</p><p>En Salmo 1:1 era sencillo: הָאִישׁ <b>אֲשֶׁר</b> לֹא הָלַךְ, «el hombre <b>que</b> no anduvo».</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "ze",
+    "zot",
+    "ele",
+    "mi",
+    "ma",
+    "lama",
+    "halo",
+    "enosh",
+    "maqom"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:38",
+   "he": "הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ אֲשֶׁר לְיִרְאָתֶךָ",
+   "tr": "hāqēm lᵉʿabdᵉkā ʾimrātekā ʾăšer lᵉyirʾātekā",
+   "es": "Confirma a tu siervo tu palabra, que (es) para tu temor",
+   "palabras": [
+    [
+     "הָקֵם",
+     "hāqēm",
+     "confirma, haz firme"
+    ],
+    [
+     "לְעַבְדְּךָ",
+     "lᵉʿabdᵉkā",
+     "a tu siervo"
+    ],
+    [
+     "אִמְרָתֶךָ",
+     "ʾimrātekā",
+     "tu palabra, tu promesa"
+    ],
+    [
+     "אֲשֶׁר",
+     "ʾăšer",
+     "que, el cual, la cual"
+    ],
+    [
+     "לְיִרְאָתֶךָ",
+     "lᵉyirʾātekā",
+     "para tu temor"
+    ]
+   ],
+   "titulo": "El debate del Salmo 119:38",
+   "etiqueta": "Puente con los análisis"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Una palabra invariable, dos lecturas",
+   "html": "<p>La cláusula אֲשֶׁר לְיִרְאָתֶךָ no tiene verbo y אֲשֶׁר no aclara su antecedente. Por eso las versiones difieren:</p><ul><li><b>Se refiere a la palabra</b>, que está justo antes: «tu palabra, <b>que</b> lleva a temerte».</li><li><b>Se refiere al siervo</b>: «tu siervo, <b>que</b> te teme». Así lo entiende la Reina-Valera 1960.</li></ul><div class='puente'>Tu análisis llama a esto una «cláusula relativa elíptica», es decir, sin verbo, y lo presenta como el debate central del versículo. Ahora puedes ver en el hebreo de dónde nace la discusión.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué אֲשֶׁר permite dos lecturas en Salmo 119:38?",
+   "opciones": [
+    "Porque no cambia de forma y no indica su antecedente",
+    "Porque está en plural",
+    "Porque tiene dos significados opuestos"
+   ],
+   "correcta": 0,
+   "explica": "Es invariable: no marca género ni número, así que el lector decide por el orden y el contexto."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Ya puedes seguir en el hebreo el debate central de tu investigación del Salmo 119:38."
+}

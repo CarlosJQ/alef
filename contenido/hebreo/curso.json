@@ -21,11 +21,11 @@
       { "id": "l14", "n": 14, "titulo": "La conjunción וְ · lectura de Salmo 1:1", "disponible": true }
     ]},
     { "id": "m03", "titulo": "La frase nominal", "lecciones": [
-      { "id": "l15", "n": 15, "titulo": "El adjetivo" },
-      { "id": "l16", "n": 16, "titulo": "La oración nominal" },
-      { "id": "l17", "n": 17, "titulo": "Pronombres personales" },
-      { "id": "l18", "n": 18, "titulo": "Demostrativos, interrogativos y אֲשֶׁר" },
-      { "id": "l19", "n": 19, "titulo": "Negación y existencia · lectura de Salmo 23:1" }
+      { "id": "l15", "n": 15, "titulo": "El adjetivo", "disponible": true },
+      { "id": "l16", "n": 16, "titulo": "La oración nominal", "disponible": true },
+      { "id": "l17", "n": 17, "titulo": "Pronombres personales", "disponible": true },
+      { "id": "l18", "n": 18, "titulo": "Demostrativos, interrogativos y אֲשֶׁר", "disponible": true },
+      { "id": "l19", "n": 19, "titulo": "Negación y existencia · lectura de Salmo 23:1", "disponible": true }
     ]},
     { "id": "m04", "titulo": "Estado constructo y sufijos", "lecciones": [
       { "id": "l20", "n": 20, "titulo": "El estado constructo" },

@@ -13,7 +13,7 @@ LIBROS = {'Génesis':'Gen','Éxodo':'Exo','Levítico':'Lev','Números':'Num','De
 
 def limpiar(s):
     s = unicodedata.normalize('NFD', s)
-    s = re.sub('[֑-ֽ֯׀׃ׅׄ͏‍⁠]', '', s)
+    s = re.sub('[֑-ֽ֯׀׃ֿׅׄ͏‍⁠]', '', s)
     return s.replace('ֺ', 'ֹ')
 
 def cargar(carpeta):

@@ -1,0 +1,261 @@
+{
+ "id": "l16",
+ "titulo": "La oración nominal",
+ "tarjetas": [
+  {
+   "id": "ejad",
+   "frente": "אֶחָד",
+   "atras": "uno, único",
+   "tr": "ʾeḥād",
+   "nota": "«Jehová uno es» (Deuteronomio 6:4)."
+  },
+  {
+   "id": "ner",
+   "frente": "נֵר",
+   "atras": "lámpara",
+   "tr": "nēr"
+  },
+  {
+   "id": "kabod",
+   "frente": "כָּבוֹד",
+   "atras": "gloria, peso, honra",
+   "tr": "kābôd",
+   "nota": "De la raíz «ser pesado»."
+  },
+  {
+   "id": "haya",
+   "frente": "הָיָה",
+   "atras": "fue, llegó a ser",
+   "tr": "hāyâ",
+   "nota": "El verbo «ser» del pasado y del futuro; en presente no se usa."
+  },
+  {
+   "id": "shema",
+   "frente": "שְׁמַע",
+   "atras": "escucha, oye",
+   "tr": "šᵉmaʿ",
+   "nota": "Imperativo. Da nombre a la confesión de Deuteronomio 6:4."
+  },
+  {
+   "id": "melo",
+   "frente": "מְלֹא",
+   "atras": "plenitud, lo que llena",
+   "tr": "mᵉlōʾ"
+  },
+  {
+   "id": "laadam",
+   "frente": "לָאָדָם",
+   "atras": "al hombre",
+   "tr": "lāʾādām",
+   "nota": "לְ + הָאָדָם. Ante א, qamets."
+  },
+  {
+   "id": "yhwh-ejad",
+   "frente": "יְהוָה אֶחָד",
+   "atras": "YHWH es uno",
+   "tr": "YHWH ʾeḥād",
+   "nota": "Oración nominal: sin verbo."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Oraciones sin verbo",
+   "html": "<p>Ya leíste varias: אַתָּה הָאִישׁ, «tú <b>eres</b> el hombre»; כִּי־טוֹב יְהוָה, «que <b>es</b> bueno Jehová». En ninguna hay un verbo.</p><p>Se llaman <b>oraciones nominales</b>: unen un sujeto y un predicado directamente, poniendo uno al lado del otro. El hebreo las usa constantemente para decir qué <b>es</b> algo o alguien, cómo es o dónde está.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Tres clases",
+   "titulo": "Qué puede ser el predicado",
+   "columnas": [
+    "Predicado",
+    "Ejemplo",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "Un sustantivo",
+     "אַתָּה הָאִישׁ",
+     "Tú eres el hombre"
+    ],
+    [
+     "Un adjetivo",
+     "צַדִּיק אַתָּה",
+     "Justo eres tú"
+    ],
+    [
+     "Una preposición",
+     "לַיהוָה הָאָרֶץ",
+     "De Yahveh es la tierra"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué le falta a una oración nominal, comparada con el español?",
+   "opciones": [
+    "El verbo «ser»",
+    "El sujeto",
+    "El artículo"
+   ],
+   "correcta": 0,
+   "explica": "Sujeto y predicado van juntos, sin verbo. «Es» lo añade el traductor."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 24:1",
+   "he": "לַיהוָה הָאָרֶץ וּמְלוֹאָהּ",
+   "tr": "la-YHWH hāʾāreṣ ûmᵉlôʾāh",
+   "es": "De Jehová es la tierra y su plenitud",
+   "nota": "La preposición לְ expresa <b>pertenencia</b>: «para Yahveh (es) la tierra». El hebreo no tiene un verbo «tener» o «pertenecer»; usa esta construcción. Y fíjate en el mappiq de מְלוֹאָהּ: es el «su (de ella)» que viste en la lección 6."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo expresa el hebreo que algo pertenece a alguien?",
+   "opciones": [
+    "Con la preposición לְ",
+    "Con el verbo «tener»",
+    "Con el artículo"
+   ],
+   "correcta": 0,
+   "explica": "La-YHWH hāʾāreṣ: «para Yahveh, la tierra» = la tierra es de Yahveh."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El orden",
+   "titulo": "Lo primero recibe el énfasis",
+   "html": "<p>El orden más común es sujeto + predicado. Cuando el predicado va <b>delante</b>, suele llevar énfasis o ser la información nueva:</p><ul><li><b>לַיהוָה</b> הָאָרֶץ: es <b>de Yahveh</b>, y de nadie más.</li><li><b>צַדִּיק</b> אַתָּה: <b>justo</b> eres tú.</li></ul><p>Es una tendencia, no una ley: el contexto tiene la última palabra.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:105",
+   "he": "נֵר־לְרַגְלִי דְבָרֶךָ וְאוֹר לִנְתִיבָתִי",
+   "tr": "nēr lᵉraglî dᵉbārekā wᵉʾôr lintîbātî",
+   "es": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino",
+   "palabras": [
+    [
+     "נֵר",
+     "nēr",
+     "lámpara (predicado, en primer lugar)"
+    ],
+    [
+     "לְרַגְלִי",
+     "lᵉraglî",
+     "para mi pie: לְ + רֶגֶל + «mi»"
+    ],
+    [
+     "דְבָרֶךָ",
+     "dᵉbārekā",
+     "tu palabra (sujeto), en forma pausal"
+    ],
+    [
+     "וְאוֹר",
+     "wᵉʾôr",
+     "y luz"
+    ],
+    [
+     "לִנְתִיבָתִי",
+     "lintîbātî",
+     "para mi senda: לְ + נְתִיבָה + «mi»"
+    ]
+   ],
+   "titulo": "Una oración nominal muy conocida"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 119:105, ¿cuál es el sujeto?",
+   "opciones": [
+    "דְבָרֶךָ, «tu palabra»",
+    "נֵר, «lámpara»",
+    "לְרַגְלִי, «para mi pie»"
+   ],
+   "correcta": 0,
+   "explica": "Se habla de la palabra y se afirma que es lámpara. El predicado va delante, con énfasis."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "¿Y si es pasado o futuro?",
+   "html": "<p>La oración nominal <b>no indica tiempo</b>: lo da el contexto. Puede ser «es», «era» o «será».</p><p>Cuando el hebreo quiere dejar claro el tiempo, usa el verbo <b>הָיָה</b> <i>hāyâ</i>, «ser, llegar a ser». En Génesis 1:2, «la tierra <b>estaba</b> desordenada y vacía» sí tiene verbo: הָיְתָה.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "ejad",
+    "ner",
+    "kabod",
+    "haya",
+    "shema",
+    "melo",
+    "laadam",
+    "yhwh-ejad"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Deuteronomio 6:4",
+   "he": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+   "tr": "šᵉmaʿ yiśrāʾēl YHWH ʾĕlōhênû YHWH ʾeḥād",
+   "es": "Oye, Israel: Jehová nuestro Dios, Jehová uno es",
+   "palabras": [
+    [
+     "שְׁמַע",
+     "šᵉmaʿ",
+     "escucha"
+    ],
+    [
+     "יִשְׂרָאֵל",
+     "yiśrāʾēl",
+     "Israel"
+    ],
+    [
+     "יְהוָה",
+     "YHWH",
+     "Yahveh"
+    ],
+    [
+     "אֱלֹהֵינוּ",
+     "ʾĕlōhênû",
+     "nuestro Dios"
+    ],
+    [
+     "יְהוָה",
+     "YHWH",
+     "Yahveh"
+    ],
+    [
+     "אֶחָד",
+     "ʾeḥād",
+     "uno, único"
+    ]
+   ],
+   "titulo": "El Shemá"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Por qué el Shemá se traduce de varias maneras",
+   "html": "<p>Después de «Oye, Israel» hay cuatro palabras y <b>ningún verbo</b>. El traductor decide dónde poner «es»:</p><ul><li>«Yahveh nuestro Dios, Yahveh <b>es</b> uno».</li><li>«Yahveh <b>es</b> nuestro Dios, Yahveh <b>es</b> uno».</li><li>«Yahveh <b>es</b> nuestro Dios, Yahveh solo».</li></ul><p>Todas son gramaticalmente posibles, y todas excluyen a cualquier otro dios.</p><div class='puente'>Cuando un análisis diga «cláusula nominal», «oración sin verbo» o «cópula implícita», se refiere a esto. La <b>cópula</b> es el verbo «ser» que une sujeto y predicado. En las traducciones literales suele ir entre corchetes: «Yahveh [es] mi pastor».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En una traducción literal lees «Yahveh [es] uno». ¿Qué indican los corchetes?",
+   "opciones": [
+    "Que «es» no está escrito en el hebreo",
+    "Que la palabra es dudosa en los manuscritos",
+    "Que «es» lleva énfasis"
+   ],
+   "correcta": 0,
+   "explica": "Es la cópula implícita de la oración nominal."
+  },
+  {
+   "tipo": "quiz",
+   "n": 6,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Cuando una frase hebrea parezca incompleta, prueba a añadir «es». Muchas veces eso era todo."
+}

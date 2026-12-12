@@ -1,0 +1,240 @@
+{
+ "id": "l15",
+ "titulo": "El adjetivo",
+ "tarjetas": [
+  {
+   "id": "gadol",
+   "frente": "גָּדוֹל",
+   "atras": "grande",
+   "tr": "gādôl",
+   "nota": "Femenino: גְּדוֹלָה gᵉdôlâ."
+  },
+  {
+   "id": "qaton",
+   "frente": "קָטֹן",
+   "atras": "pequeño",
+   "tr": "qāṭōn",
+   "nota": "También se escribe קָטָן qāṭān."
+  },
+  {
+   "id": "qadosh",
+   "frente": "קָדוֹשׁ",
+   "atras": "santo, apartado",
+   "tr": "qādôš",
+   "nota": "Femenino: קְדוֹשָׁה."
+  },
+  {
+   "id": "jadash",
+   "frente": "חָדָשׁ",
+   "atras": "nuevo",
+   "tr": "ḥādāš",
+   "nota": "«Cantad a Jehová cántico nuevo» (Salmo 96:1)."
+  },
+  {
+   "id": "tsaddiq",
+   "frente": "צַדִּיק",
+   "atras": "justo",
+   "tr": "ṣaddîq",
+   "nota": "Unas 200 veces en el AT."
+  },
+  {
+   "id": "yashar",
+   "frente": "יָשָׁר",
+   "atras": "recto",
+   "tr": "yāšār"
+  },
+  {
+   "id": "zaqen",
+   "frente": "זָקֵן",
+   "atras": "viejo, anciano",
+   "tr": "zāqēn",
+   "nota": "También como sustantivo: «los ancianos» del pueblo."
+  },
+  {
+   "id": "yafe",
+   "frente": "יָפֶה",
+   "atras": "hermoso",
+   "tr": "yāpeh",
+   "nota": "Femenino: יָפָה yāpâ."
+  },
+  {
+   "id": "rab",
+   "frente": "רַב",
+   "atras": "mucho, numeroso",
+   "tr": "rab",
+   "nota": "Plural: רַבִּים rabbîm, «muchos»."
+  },
+  {
+   "id": "shir",
+   "frente": "שִׁיר",
+   "atras": "canto, cántico",
+   "tr": "šîr"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 3",
+   "titulo": "De las palabras a las frases",
+   "html": "<p>En el Módulo 2 aprendiste a reconocer un sustantivo y lo que lleva pegado. En este vas a unir palabras para formar <b>frases y oraciones completas</b>, y terminarás leyendo Salmo 23:1.</p><p>Empezamos con el <b>adjetivo</b>, que hace dos trabajos distintos:</p><ul><li><b>Atributivo</b>: acompaña al sustantivo. «El hombre <b>justo</b>».</li><li><b>Predicativo</b>: afirma algo de él. «El hombre <b>es justo</b>».</li></ul><p>El español los distingue con el verbo «ser». El hebreo, con el orden y el artículo.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Las formas",
+   "titulo": "El adjetivo concuerda",
+   "columnas": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Masculino",
+     "טוֹב",
+     "טוֹבִים"
+    ],
+    [
+     "Femenino",
+     "טוֹבָה",
+     "טוֹבוֹת"
+    ]
+   ],
+   "despues": "Son las mismas terminaciones del sustantivo. El adjetivo concuerda con el <b>género real</b> del sustantivo, no con su terminación."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "אֶרֶץ («tierra») es femenina. ¿Cómo se dice «una tierra buena»?",
+   "opciones": [
+    "אֶרֶץ טוֹבָה",
+    "אֶרֶץ טוֹב",
+    "אֶרֶץ טוֹבִים"
+   ],
+   "correcta": 0,
+   "explica": "El adjetivo concuerda con el género real: femenino singular, ṭôbâ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Primer uso",
+   "titulo": "Atributivo: va detrás y copia el artículo",
+   "html": "<p>El adjetivo atributivo va <b>después</b> del sustantivo y concuerda con él en género, número y <b>determinación</b>. Si el sustantivo lleva artículo, el adjetivo también:</p><ul><li>שִׁיר חָדָשׁ, «<b>un</b> canto nuevo»</li><li>הַשִּׁיר הֶחָדָשׁ, «<b>el</b> canto nuevo» (literalmente, «el canto, el nuevo»)</li></ul>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 96:1",
+   "he": "שִׁירוּ לַיהוָה שִׁיר חָדָשׁ",
+   "tr": "šîrû la-YHWH šîr ḥādāš",
+   "es": "Cantad a Jehová cántico nuevo",
+   "nota": "שִׁיר חָדָשׁ no lleva artículo: «<b>un</b> cántico nuevo». La primera palabra, שִׁירוּ, es el verbo «cantad», de la misma raíz."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Jonás 1:2",
+   "he": "אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה",
+   "tr": "ʾel nînᵉwēh hāʿîr haggᵉdôlâ",
+   "es": "a Nínive, la gran ciudad",
+   "nota": "Sustantivo y adjetivo llevan artículo: «la ciudad, la grande». Y הַגְּדוֹלָה es femenino porque עִיר lo es, aunque no lleve la marca."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se dice «el día bueno»?",
+   "opciones": [
+    "הַיּוֹם הַטּוֹב",
+    "הַיּוֹם טוֹב",
+    "יוֹם טוֹב",
+    "טוֹב הַיּוֹם"
+   ],
+   "correcta": 0,
+   "explica": "Atributivo: detrás del sustantivo y con el mismo artículo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Segundo uso",
+   "titulo": "Predicativo: nunca lleva artículo",
+   "html": "<p>El adjetivo predicativo afirma algo del sustantivo. Concuerda en género y número, pero <b>no lleva artículo</b>, aunque el sustantivo sea definido. Muchas veces va delante:</p><p style='text-align:center'>טוֹב הַדָּבָר, «la palabra <b>es</b> buena»</p><p>En hebreo no hay ningún verbo ahí: tú añades «es» al traducir.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "La clave",
+   "titulo": "Compara",
+   "columnas": [
+    "Hebreo",
+    "Función",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "הַדָּבָר הַטּוֹב",
+     "Atributivo: los dos con artículo",
+     "la palabra buena"
+    ],
+    [
+     "טוֹב הַדָּבָר",
+     "Predicativo: adjetivo sin artículo",
+     "la palabra es buena"
+    ],
+    [
+     "דָּבָר טוֹב",
+     "Ambiguo: decide el contexto",
+     "una palabra buena · una palabra es buena"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta frase?",
+   "opciones": [
+    "la ciudad es grande",
+    "la ciudad grande",
+    "una ciudad grande"
+   ],
+   "correcta": 0,
+   "explica": "El sustantivo tiene artículo y el adjetivo no: es predicativo, y se añade «es».",
+   "mostrar": "גְּדוֹלָה הָעִיר"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 34:8",
+   "he": "כִּי־טוֹב יְהוָה",
+   "tr": "kî ṭôb YHWH",
+   "es": "que es bueno Jehová",
+   "nota": "Predicativo: el nombre propio es definido y טוֹב no lleva artículo. El adjetivo va primero y recibe el énfasis."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:137",
+   "he": "צַדִּיק אַתָּה יְהוָה וְיָשָׁר מִשְׁפָּטֶיךָ",
+   "tr": "ṣaddîq ʾattâ YHWH wᵉyāšār mišpāṭeykā",
+   "es": "Justo eres tú, oh Jehová, y rectos tus juicios",
+   "nota": "Dos adjetivos predicativos, ambos delante. El segundo, יָשָׁר, está en singular aunque «juicios» es plural: cuando el predicado va primero, el hebreo a veces no marca la concordancia."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gadol",
+    "qaton",
+    "qadosh",
+    "jadash",
+    "tsaddiq",
+    "yashar",
+    "zaqen",
+    "yafe",
+    "rab",
+    "shir"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Adjetivos que funcionan como sustantivos",
+   "html": "<p>Un adjetivo puede ir solo y hacer de sustantivo: צַדִּיק, «<b>un</b> justo»; רְשָׁעִים, «<b>los</b> malvados». Los análisis lo llaman <b>adjetivo sustantivado</b>.</p><div class='puente'>En el TAHOT, la primera A es «adjetivo». חָדָשׁ es <b>HAamsa</b>: hebreo, adjetivo (A), de tipo calificativo (a), masculino (m), singular (s), absoluto (a).</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Regla de oro: si los dos llevan artículo, acompaña («el bueno»); si solo lo lleva el sustantivo, afirma («es bueno»)."
+}

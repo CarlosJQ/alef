@@ -1,0 +1,252 @@
+{
+ "id": "l17",
+ "titulo": "Pronombres personales",
+ "tarjetas": [
+  {
+   "id": "ani",
+   "frente": "אֲנִי",
+   "atras": "yo",
+   "tr": "ʾănî",
+   "nota": "Cerca de 900 veces en el AT."
+  },
+  {
+   "id": "anoki",
+   "frente": "אָנֹכִי",
+   "atras": "yo",
+   "tr": "ʾānōkî",
+   "nota": "Forma larga de אֲנִי; mismo significado."
+  },
+  {
+   "id": "atta",
+   "frente": "אַתָּה",
+   "atras": "tú (masculino)",
+   "tr": "ʾattâ",
+   "nota": "Daguesh fuerte en תּ: tt."
+  },
+  {
+   "id": "att",
+   "frente": "אַתְּ",
+   "atras": "tú (femenino)",
+   "tr": "ʾatt"
+  },
+  {
+   "id": "hu",
+   "frente": "הוּא",
+   "atras": "él; aquel",
+   "tr": "hûʾ"
+  },
+  {
+   "id": "hi",
+   "frente": "הִיא",
+   "atras": "ella; aquella",
+   "tr": "hîʾ",
+   "nota": "En el Pentateuco casi siempre se escribe הִוא."
+  },
+  {
+   "id": "anajnu",
+   "frente": "אֲנַחְנוּ",
+   "atras": "nosotros, nosotras",
+   "tr": "ʾănaḥnû"
+  },
+  {
+   "id": "attem",
+   "frente": "אַתֶּם",
+   "atras": "vosotros, ustedes",
+   "tr": "ʾattem"
+  },
+  {
+   "id": "hem",
+   "frente": "הֵם",
+   "atras": "ellos; aquellos",
+   "tr": "hēm",
+   "nota": "También הֵמָּה hēmmâ."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Yo, tú, él",
+   "html": "<p>Los <b>pronombres personales independientes</b> son palabras sueltas y funcionan como <b>sujeto</b>: «yo, tú, él…». Para decir «me, mi, conmigo» el hebreo usa sufijos, que verás en el Módulo 4.</p><p>El hebreo distingue el género también en la segunda persona: hay un «tú» para el hombre y otro para la mujer.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "etiqueta": "Para memorizar",
+   "titulo": "Los pronombres",
+   "columnas": [
+    "Persona",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "1ª",
+     "אֲנִי / אָנֹכִי yo",
+     "אֲנַחְנוּ nosotros"
+    ],
+    [
+     "2ª masc.",
+     "אַתָּה tú",
+     "אַתֶּם vosotros"
+    ],
+    [
+     "2ª fem.",
+     "אַתְּ tú",
+     "אַתֵּנָה vosotras"
+    ],
+    [
+     "3ª masc.",
+     "הוּא él",
+     "הֵם / הֵמָּה ellos"
+    ],
+    [
+     "3ª fem.",
+     "הִיא ella",
+     "הֵנָּה ellas"
+    ]
+   ],
+   "despues": "Truco: las primeras personas empiezan con אֲנ־ o אָנ־, las segundas con אַתּ־ y las terceras con ה. אַתֵּנָה aparece muy pocas veces."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los más frecuentes",
+   "ids": [
+    "ani",
+    "anoki",
+    "atta",
+    "att",
+    "hu",
+    "hi",
+    "anajnu",
+    "attem",
+    "hem"
+   ],
+   "despues": "Cuidado con los falsos amigos: הוּא suena <i>hu</i> y es «él»; הִיא suena <i>hi</i> y es «ella»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "opciones": [
+    "ella",
+    "él",
+    "ellos",
+    "yo"
+   ],
+   "correcta": 0,
+   "explica": "hîʾ = «ella»; hûʾ = «él».",
+   "mostrar": "הִיא"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada pronombre con su significado.",
+   "pares": [
+    [
+     "אָנֹכִי",
+     "yo"
+    ],
+    [
+     "אַתָּה",
+     "tú (hombre)"
+    ],
+    [
+     "אַתְּ",
+     "tú (mujer)"
+    ],
+    [
+     "הוּא",
+     "él"
+    ],
+    [
+     "אֲנַחְנוּ",
+     "nosotros"
+    ],
+    [
+     "הֵם",
+     "ellos"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 119:94",
+   "he": "לְךָ־אֲנִי הוֹשִׁיעֵנִי",
+   "tr": "lᵉkā ʾănî hôšîʿēnî",
+   "es": "Tuyo soy yo, sálvame",
+   "nota": "Oración nominal de pertenencia: «para ti (soy) yo». לְךָ va primero, con énfasis: <b>tuyo</b> soy. El salmista apoya su ruego en esa pertenencia."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En לְךָ־אֲנִי, ¿qué palabra recibe el énfasis por ir primero?",
+   "opciones": [
+    "לְךָ, «tuyo»",
+    "אֲנִי, «yo»"
+   ],
+   "correcta": 0,
+   "explica": "El predicado va delante: «tuyo soy yo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Uso 1",
+   "titulo": "El pronombre como refuerzo",
+   "html": "<p>El verbo hebreo ya indica la persona, igual que en español («amo» = yo amo). Por eso, cuando aparece además el pronombre, muchas veces hay <b>énfasis o contraste</b>: «yo mismo», «tú, en cambio».</p><p>En Génesis 3:12, Adán dice de la mujer: הִוא נָתְנָה־לִּי, «<b>ella</b> me dio». El verbo ya decía «ella dio»; el pronombre señala a la culpable.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Uso 2",
+   "titulo": "El pronombre en lugar de «es»",
+   "html": "<p>En una oración nominal, el pronombre de tercera persona puede aparecer entre el sujeto y el predicado. Retoma al sujeto y lo destaca: «Yahveh, <b>él</b> es…». A veces equivale sencillamente a «es».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Reyes 18:39",
+   "he": "יְהוָה הוּא הָאֱלֹהִים יְהוָה הוּא הָאֱלֹהִים",
+   "tr": "YHWH hûʾ hāʾĕlōhîm YHWH hûʾ hāʾĕlōhîm",
+   "es": "¡Jehová es el Dios, Jehová es el Dios!",
+   "nota": "El grito del pueblo en el monte Carmelo. Cada detalle cuenta: הוּא, «<b>él</b>» (y no Baal), y el artículo de הָאֱלֹהִים, «<b>el</b> Dios», el único verdadero. Puedes leerlo entero.",
+   "titulo": "La confesión del Carmelo"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué aporta הוּא en יְהוָה הוּא הָאֱלֹהִים?",
+   "opciones": [
+    "Destaca al sujeto: «Yahveh, él es el Dios»",
+    "Indica tiempo pasado",
+    "Convierte la frase en pregunta"
+   ],
+   "correcta": 0,
+   "explica": "Retoma a Yahveh y lo contrasta con los demás dioses."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Detalle de lectura",
+   "titulo": "הִוא: otro qeré perpetuo",
+   "html": "<p>En el Pentateuco, «ella» se escribe casi siempre <b>הִוא</b>, con ו, pero con la vocal de הִיא. Se lee <i>hîʾ</i>. Es un <b>qeré perpetuo</b>, como el nombre divino de la lección 8: las consonantes dicen una cosa y las vocales avisan cómo leer.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Persona, género y número en tres letras",
+   "html": "<p>Los análisis abrevian así: <b>3ms</b> es «tercera persona, masculino, singular». Las mismas abreviaturas se usarán para los verbos.</p><ul><li><b>1cs</b>: primera persona, común, singular (yo). «Común» significa que sirve para hombre y mujer.</li><li><b>2ms</b>: tú, hombre. <b>2fs</b>: tú, mujer.</li><li><b>3mp</b>: ellos.</li></ul><div class='puente'>En el TAHOT los pronombres llevan <b>Pp</b>: הוּא es HPp3ms. El TAHOT escribe la primera persona con b («ambos») en vez de c: אֲנִי es HPp<b>1bs</b>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿A qué pronombre corresponde «2ms»?",
+   "opciones": [
+    "אַתָּה",
+    "אַתְּ",
+    "הוּא",
+    "אֲנִי"
+   ],
+   "correcta": 0,
+   "explica": "Segunda persona, masculino, singular: «tú», dicho a un hombre."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "Memoriza bien estos pronombres: verás sus huellas en los sufijos y en las formas del verbo."
+}

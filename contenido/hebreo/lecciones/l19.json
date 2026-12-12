@@ -1,0 +1,255 @@
+{
+ "id": "l19",
+ "titulo": "Negación y existencia · lectura de Salmo 23:1",
+ "tarjetas": [
+  {
+   "id": "al-neg",
+   "frente": "אַל",
+   "atras": "no (en ruegos y mandatos)",
+   "tr": "ʾal",
+   "nota": "No confundir con אֶל ʾel, «a, hacia»."
+  },
+  {
+   "id": "en",
+   "frente": "אֵין",
+   "atras": "no hay, no existe",
+   "tr": "ʾên",
+   "nota": "La forma independiente es אַיִן."
+  },
+  {
+   "id": "yesh",
+   "frente": "יֵשׁ",
+   "atras": "hay, existe",
+   "tr": "yēš",
+   "nota": "Lo contrario de אֵין."
+  },
+  {
+   "id": "nabal",
+   "frente": "נָבָל",
+   "atras": "necio, insensato",
+   "tr": "nābāl",
+   "nota": "Más una falta moral que de inteligencia."
+  },
+  {
+   "id": "magen",
+   "frente": "מָגֵן",
+   "atras": "escudo",
+   "tr": "māgēn"
+  },
+  {
+   "id": "mizmor",
+   "frente": "מִזְמוֹר",
+   "atras": "salmo",
+   "tr": "mizmôr",
+   "nota": "Aparece en el título de 57 salmos."
+  },
+  {
+   "id": "roe",
+   "frente": "רֹעֶה",
+   "atras": "pastor",
+   "tr": "rōʿeh",
+   "nota": "Literalmente, «el que pastorea». רֹעִי es «mi pastor»."
+  },
+  {
+   "id": "ejsar",
+   "frente": "אֶחְסָר",
+   "atras": "me faltará, carezco",
+   "tr": "ʾeḥsār",
+   "nota": "De la raíz חסר, «faltar, carecer»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Tres maneras de decir «no»",
+   "html": "<p>El hebreo reparte el «no» entre tres palabras:</p><ul><li><b>לֹא</b> <i>lōʾ</i>: niega un hecho o prohíbe de manera firme.</li><li><b>אַל</b> <i>ʾal</i>: niega un deseo, un ruego o un mandato para una situación concreta.</li><li><b>אֵין</b> <i>ʾên</i>: niega la existencia, «no hay».</li></ul>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Éxodo 20:13",
+   "he": "לֹא תִּרְצָח",
+   "tr": "lōʾ tirṣāḥ",
+   "es": "No matarás",
+   "nota": "Los mandamientos usan <b>לֹא</b>, la negación de las normas permanentes. Es una prohibición general: no solo «no mates ahora»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 15:1",
+   "he": "אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ",
+   "tr": "ʾal tîrāʾ ʾabrām ʾānōkî māgēn lāk",
+   "es": "No temas, Abram; yo soy tu escudo",
+   "nota": "Aquí se usa <b>אַל</b>: un ruego para ese momento y ese temor. Le sigue una oración nominal que ya entiendes: אָנֹכִי מָגֵן, «yo (soy) escudo»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué negación se usa en una prohibición permanente, como «No matarás»?",
+   "opciones": [
+    "לֹא",
+    "אַל",
+    "אֵין"
+   ],
+   "correcta": 0,
+   "explica": "lōʾ expresa la norma general; ʾal, un ruego o mandato para el momento."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Matiz",
+   "titulo": "Una buena pista, no una regla de hierro",
+   "html": "<p>La diferencia entre לֹא y אַל es real, pero no conviene exagerarla al enseñar. Proverbios, por ejemplo, usa אַל en consejos que valen para toda la vida: «<b>no</b> te apoyes en tu propia prudencia» (Proverbios 3:5) lleva אַל.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Hay y no hay: יֵשׁ y אֵין",
+   "html": "<p>Para afirmar o negar que algo existe o está presente, el hebreo usa dos palabras opuestas:</p><p style='text-align:center'>יֵשׁ «hay, existe» · אֵין «no hay, no existe»</p><p>No son verbos y no cambian con el tiempo: pueden ser «hay», «había» o «habrá». Con לְ expresan «tener»: יֵשׁ לִי, «hay para mí» = «tengo».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Génesis 28:16",
+   "he": "יֵשׁ יְהוָה בַּמָּקוֹם הַזֶּה",
+   "tr": "yēš YHWH bammāqôm hazzeh",
+   "es": "Jehová está en este lugar",
+   "nota": "Jacob despierta en Betel. Reconoces todo: יֵשׁ «está presente», בַּמָּקוֹם «en el lugar» (con el artículo escondido) y הַזֶּה «este»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 14:1",
+   "he": "אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים",
+   "tr": "ʾāmar nābāl bᵉlibbô ʾên ʾĕlōhîm",
+   "es": "Dice el necio en su corazón: No hay Dios",
+   "nota": "אֵין אֱלֹהִים es todo lo que dice el necio. La palabra נָבָל describe a un insensato moral; el salmo continúa hablando de su conducta corrompida, no de su capacidad intelectual."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta frase?",
+   "opciones": [
+    "no hay Dios",
+    "Dios no quiere",
+    "Dios no hizo",
+    "hay Dios"
+   ],
+   "correcta": 0,
+   "explica": "ʾên niega la existencia. Lo contrario sería yēš.",
+   "mostrar": "אֵין אֱלֹהִים"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su uso.",
+   "pares": [
+    [
+     "לֹא",
+     "niega un hecho; prohíbe"
+    ],
+    [
+     "אַל",
+     "«no» en un ruego"
+    ],
+    [
+     "אֵין",
+     "no hay"
+    ],
+    [
+     "יֵשׁ",
+     "hay"
+    ],
+    [
+     "אֶל",
+     "a, hacia"
+    ]
+   ],
+   "explica": ""
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "al-neg",
+    "en",
+    "yesh",
+    "nabal",
+    "magen",
+    "mizmor",
+    "roe",
+    "ejsar"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura",
+   "titulo": "Salmo 23:1",
+   "html": "<p>Este salmo lleva el título מִזְמוֹר לְדָוִד, «Salmo de David». El versículo tiene solo <b>cuatro palabras más</b>: una oración nominal y una oración negada, los dos temas de este módulo.</p><p>Léelo en voz alta antes de ver la explicación.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Salmo 23:1",
+   "he": "יְהוָה רֹעִי לֹא אֶחְסָר",
+   "tr": "YHWH rōʿî lōʾ ʾeḥsār",
+   "es": "Jehová es mi pastor; nada me faltará",
+   "palabras": [
+    [
+     "יְהוָה",
+     "YHWH",
+     "Yahveh (se lee ʾădōnāy)"
+    ],
+    [
+     "רֹעִי",
+     "rōʿî",
+     "mi pastor: רֹעֶה + ־ִי «mi»"
+    ],
+    [
+     "לֹא",
+     "lōʾ",
+     "no"
+    ],
+    [
+     "אֶחְסָר",
+     "ʾeḥsār",
+     "careceré, carezco (primera persona)"
+    ]
+   ],
+   "titulo": "Cuatro palabras"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué clase de oración es יְהוָה רֹעִי?",
+   "opciones": [
+    "Nominal: no tiene verbo",
+    "Verbal, en pasado",
+    "Negativa"
+   ],
+   "correcta": 0,
+   "explica": "Sujeto (Yahveh) y predicado (mi pastor), sin verbo: «Yahveh [es] mi pastor»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Salmo 23:1, ¿qué palabra de «nada me faltará» no está en el hebreo?",
+   "opciones": [
+    "nada",
+    "no",
+    "faltará"
+   ],
+   "correcta": 0,
+   "explica": "El hebreo dice solo «no careceré». «Nada» es una buena manera de expresarlo en español."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Lo que el hebreo deja ver",
+   "html": "<ul><li><b>Sin tiempo.</b> «Yahveh mi pastor» no dice «es», «fue» ni «será». Lo afirma sin límite de tiempo.</li><li><b>Una sola consonante para «mi».</b> Toda la confianza del salmo cabe en la ־ִי de רֹעִי: no solo «<b>un</b> pastor», sino «<b>mi</b> pastor».</li><li><b>Primera persona.</b> אֶחְסָר significa literalmente «no <b>careceré</b>». También puede traducirse en presente: «no carezco». Por qué el mismo verbo admite ambos tiempos es el tema de la lección 28.</li></ul>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Leer la etiqueta de una negación",
+   "html": "<div class='puente'>En el TAHOT, las partículas llevan <b>T</b>: Tn es negación (לֹא, אַל), Tr es relativo (אֲשֶׁר), Tm es demostrativo (זֶה), Ti es interrogativo (הֲ) y Td es artículo. Los pronombres interrogativos מִי y מָה son <b>Pi</b>.</div><p>Así, לֹא es HTn: «hebreo, partícula, negación». Cada vez quedan menos códigos por descubrir.</p>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra hebrea?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 3! Leíste Salmo 23:1 palabra por palabra. En el Módulo 4 verás el estado constructo y los sufijos, como la ־ִי de «mi pastor»."
+}

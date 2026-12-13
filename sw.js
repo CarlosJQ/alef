@@ -1,6 +1,6 @@
 /* Service worker: guarda la app para usarla sin conexión.
    Al publicar contenido nuevo, cambia VERSION y ajusta el número de lecciones de cada curso en ARCHIVOS. */
-const VERSION = 'alef-v13';
+const VERSION = 'alef-v14';
 const lecciones = (curso, letra, n) => Array.from({ length: n }, (_, i) => `contenido/${curso}/lecciones/${letra}${String(i + 1).padStart(2, '0')}.json`);
 const ARCHIVOS = [
   './', 'index.html', 'css/app.css', 'js/config.js', 'js/cuentas.js', 'js/app.js', 'manifest.webmanifest',

@@ -368,3 +368,8 @@ th .he.gr { text-transform: none; letter-spacing: 0; font-size: 1.25em; }
   .tabla-envoltura table { font-size: .9rem; }
   .tabla-envoltura th, .tabla-envoltura td { padding: 8px 4px; }
 }
+
+/* Tarjetas con letras latinas (siglas, términos): sin fuente ni dirección hebrea */
+.he.lat { font-family: inherit; direction: ltr; line-height: 1.4; font-size: 1em; }
+.letra > .he.lat { font-size: 1.3rem; font-weight: 600; line-height: 2; }
+.he.enorme.lat { font-size: clamp(2rem, 8vw, 3.6rem); font-weight: 600; }

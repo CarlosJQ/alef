@@ -80,7 +80,8 @@ const HEB = '[\u0591-\u05f4\ufb1d-\ufb4f]+(?:[ \u00a0\u05be]+[\u0591-\u05f4\ufb1
 const GRI = '[\u0370-\u03ff\u1f00-\u1fff][\u0300-\u036f\u0370-\u03ff\u1f00-\u1fff\u2019]*';
 const ORIGINAL = new RegExp(`${HEB}|${GRI}(?:[,.;·]?[ \u00a0]+${GRI})*`, 'g');
 const esOriginal = s => /[\u05d0-\u05ea\ufb1d-\ufb4f\u0370-\u03ff\u1f00-\u1fff]/.test(s);
-const atributos = (txt, extra = '') => /[\u0370-\u03ff\u1f00-\u1fff]/.test(txt) ? `class="he gr ${extra}${txt.length > 6 ? ' larga' : ''}${Math.max(...txt.split(' ').map(x => x.length)) > 10 ? ' larguisima' : ''}" lang="grc"` : `class="he ${extra}${txt.replace(/[^\u05d0-\u05ea]/g, '').length > 6 ? ' larga' : ''}" lang="he"`;
+const atributos = (txt, extra = '') => !esOriginal(txt) ? `class="he lat ${extra}" lang="es"`
+  : /[\u0370-\u03ff\u1f00-\u1fff]/.test(txt) ? `class="he gr ${extra}${txt.length > 6 ? ' larga' : ''}${Math.max(...txt.split(' ').map(x => x.length)) > 10 ? ' larguisima' : ''}" lang="grc"` : `class="he ${extra}${txt.replace(/[^\u05d0-\u05ea]/g, '').length > 6 ? ' larga' : ''}" lang="he"`;
 const original = (txt, extra) => `<span ${atributos(txt, extra)}>${esc(txt)}</span>`;
 
 /* Envuelve cada tramo de hebreo o griego en <span class="he"> (o "he gr") para darle fuente y dirección correctas.

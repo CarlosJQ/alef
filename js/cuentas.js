@@ -225,7 +225,7 @@ async function comprobarAdmin() {
 }
 
 async function entrar(d, correo, nombre) {
-  S = { uid: d.localId, correo: d.email || correo, nombre: nombre || d.displayName || (d.email || correo).split('@')[0], refresco: d.refreshToken };
+  S = { uid: d.localId, correo: (d.email || correo).toLowerCase(), nombre: nombre || d.displayName || (d.email || correo).split('@')[0], refresco: d.refreshToken };
   if (nombre) S.nombreNuevo = true;
   ficha = { t: d.idToken, hasta: Date.now() + (d.expiresIn - 120) * 1000 };
   guardarSesion();
@@ -284,7 +284,7 @@ function vistaCuenta(modo) {
   const f = $('#f-cuenta'), aviso = $('#aviso'), boton = $('button', f);
   f.onsubmit = async ev => {
     ev.preventDefault();
-    const correo = f.correo.value.trim(), nombre = nueva ? f.nombre.value.trim() : '';
+    const correo = f.correo.value.trim().toLowerCase(), nombre = nueva ? f.nombre.value.trim() : '';
     if (nueva && !nombre) { aviso.textContent = 'Escribe tu nombre.'; return; }
     boton.disabled = true; aviso.textContent = '';
     try {
@@ -295,7 +295,7 @@ function vistaCuenta(modo) {
   };
   const o = $('#olvido');
   if (o) o.onclick = async () => {
-    const correo = f.correo.value.trim();
+    const correo = f.correo.value.trim().toLowerCase();
     if (!correo) { aviso.textContent = 'Escribe primero tu correo y vuelve a tocar «Olvidé mi contraseña».'; f.correo.focus(); return; }
     try { await pedirAuth('sendOobCode', { requestType: 'PASSWORD_RESET', email: correo }); }
     catch (e) { if (e.codigo !== 'EMAIL_NOT_FOUND') { aviso.textContent = mensaje(e); return; } }

@@ -1,0 +1,225 @@
+{
+ "id": "g03",
+ "titulo": "Letras que engañan y las mayúsculas",
+ "tarjetas": [
+  {
+   "id": "gr:nomos",
+   "frente": "νόμος",
+   "atras": "ley",
+   "tr": "nomos",
+   "nota": "De ahí «autonomía» y «economía»."
+  },
+  {
+   "id": "gr:nyn",
+   "frente": "νῦν",
+   "atras": "ahora",
+   "tr": "nyn",
+   "nota": "Empieza y termina con ny, no con v."
+  },
+  {
+   "id": "gr:christos",
+   "frente": "Χριστός",
+   "atras": "Cristo, ungido",
+   "tr": "Christos",
+   "nota": "Empieza con chi (j) y rho (r). Traduce el hebreo «Mesías»."
+  },
+  {
+   "id": "gr:petros",
+   "frente": "Πέτρος",
+   "atras": "Pedro",
+   "tr": "Petros",
+   "nota": "Emparentado con πέτρα, «roca»."
+  },
+  {
+   "id": "gr:zoe",
+   "frente": "ζωή",
+   "atras": "vida",
+   "tr": "zōē",
+   "nota": "De ahí «zoología»."
+  },
+  {
+   "id": "gr:phos",
+   "frente": "φῶς",
+   "atras": "luz",
+   "tr": "phōs",
+   "nota": "De ahí «fósforo» y «fotografía»."
+  },
+  {
+   "id": "gr:psyche",
+   "frente": "ψυχή",
+   "atras": "alma, vida",
+   "tr": "psychē",
+   "nota": "De ahí «psicología»."
+  },
+  {
+   "id": "gr:kardia",
+   "frente": "καρδία",
+   "atras": "corazón",
+   "tr": "kardia",
+   "nota": "De ahí «cardíaco»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "Falsas amigas",
+   "html": "<p>Algunas letras griegas se parecen a las nuestras, pero <b>suenan de otra manera</b>. Casi todos los errores de lectura del principio vienen de ellas. Vale la pena dedicarles una lección entera.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Se parecen, pero no son",
+   "columnas": [
+    "Griega",
+    "Parece",
+    "Es",
+    "Suena"
+   ],
+   "filas": [
+    [
+     "ν",
+     "v",
+     "ny",
+     "n"
+    ],
+    [
+     "ρ",
+     "p",
+     "rho",
+     "r"
+    ],
+    [
+     "η",
+     "n",
+     "eta",
+     "e larga"
+    ],
+    [
+     "χ",
+     "x",
+     "chi",
+     "j"
+    ],
+    [
+     "ω",
+     "w",
+     "omega",
+     "o larga"
+    ],
+    [
+     "υ",
+     "u, v",
+     "ípsilon",
+     "ü"
+    ]
+   ],
+   "etiqueta": "Para recordar"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee esta palabra?",
+   "mostrar": "νόμος",
+   "opciones": [
+    "nomos",
+    "vomos",
+    "nomoz"
+   ],
+   "correcta": 0,
+   "explica": "νόμος es «ley». La primera letra es una ny."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Con qué sonido empieza esta palabra?",
+   "mostrar": "ῥῆμα",
+   "opciones": [
+    "r",
+    "p",
+    "b"
+   ],
+   "correcta": 0,
+   "explica": "La primera letra es rho, que suena r. La palabra es ῥῆμα, «dicho, palabra»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Iguales por fuera",
+   "titulo": "ν y υ",
+   "html": "<p>La pareja más difícil es <b>ν</b> (ny) y <b>υ</b> (ípsilon). Fíjate en la base: la ny termina en <b>punta</b>; la ípsilon es <b>redonda</b>, como una copa.</p><p>Aquí están las dos juntas: νῦν, «ahora». La del centro es la ípsilon.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta palabra, ¿cuál es la segunda letra?",
+   "mostrar": "ψυχή",
+   "opciones": [
+    "Ípsilon",
+    "Ny",
+    "Omega"
+   ],
+   "correcta": 0,
+   "explica": "ψ-υ-χ-ή: psi, ípsilon, chi, eta. Significa «alma» o «vida»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Mayúsculas",
+   "titulo": "También hay mayúsculas engañosas",
+   "html": "<p>Muchas son iguales a las nuestras y suenan igual: Α, Β, Ε, Ι, Κ, Μ, Ο, Τ. Ojo con estas:</p><p><b>Η</b> es eta (e larga), no hache.<br><b>Ρ</b> es rho (r), no pe.<br><b>Χ</b> es chi (j), no equis.<br><b>Υ</b> es ípsilon.<br><b>Ν</b> sí es n.</p><div class='puente'>En los manuscritos más antiguos del Nuevo Testamento todo está en mayúsculas y sin espacios entre las palabras. Por eso los análisis los llaman <b>unciales</b> o «mayúsculos». La escritura en minúsculas se extendió desde el siglo IX.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En muchos símbolos cristianos aparecen juntas Χ y Ρ. ¿Qué son?",
+   "opciones": [
+    "Chi y rho, el comienzo de «Cristo»",
+    "Equis y pe, las iniciales de «paz»",
+    "Chi y pi, el comienzo de «Pedro»"
+   ],
+   "correcta": 0,
+   "explica": "Son las dos primeras letras de Χριστός. Ese monograma se llama crismón."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras para practicar",
+   "ids": [
+    "gr:nomos",
+    "gr:nyn",
+    "gr:christos",
+    "gr:petros",
+    "gr:zoe",
+    "gr:phos",
+    "gr:psyche",
+    "gr:kardia"
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su sentido.",
+   "pares": [
+    [
+     "ζωή",
+     "vida"
+    ],
+    [
+     "φῶς",
+     "luz"
+    ],
+    [
+     "νόμος",
+     "ley"
+    ],
+    [
+     "καρδία",
+     "corazón"
+    ],
+    [
+     "ψυχή",
+     "alma"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Si una palabra no te suena, revisa primero si hay una «falsa amiga»: ν, ρ, η, χ, ω."
+}

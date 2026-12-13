@@ -1,0 +1,214 @@
+{
+ "id": "g01",
+ "titulo": "El griego del Nuevo Testamento y las primeras letras",
+ "tarjetas": [
+  {
+   "id": "gr:alfa",
+   "frente": "Α α",
+   "atras": "Alfa",
+   "tr": "a",
+   "nota": "a, como en «casa»."
+  },
+  {
+   "id": "gr:beta",
+   "frente": "Β β",
+   "atras": "Beta",
+   "tr": "b",
+   "nota": "b, como en «bueno»."
+  },
+  {
+   "id": "gr:gamma",
+   "frente": "Γ γ",
+   "atras": "Gamma",
+   "tr": "g",
+   "nota": "g suave, como en «gato», también ante e, i."
+  },
+  {
+   "id": "gr:delta",
+   "frente": "Δ δ",
+   "atras": "Delta",
+   "tr": "d",
+   "nota": "d, como en «dedo»."
+  },
+  {
+   "id": "gr:epsilon",
+   "frente": "Ε ε",
+   "atras": "Épsilon",
+   "tr": "e",
+   "nota": "e breve, como en «mesa»."
+  },
+  {
+   "id": "gr:zeta",
+   "frente": "Ζ ζ",
+   "atras": "Zeta",
+   "tr": "z",
+   "nota": "ds, como en «Edson». No es la z española."
+  },
+  {
+   "id": "gr:eta",
+   "frente": "Η η",
+   "atras": "Eta",
+   "tr": "ē",
+   "nota": "e larga. ¡La minúscula parece una n, y la mayúscula una H!"
+  },
+  {
+   "id": "gr:theta",
+   "frente": "Θ θ",
+   "atras": "Theta",
+   "tr": "th",
+   "nota": "Como la z de España o la th inglesa de «think»."
+  },
+  {
+   "id": "gr:iota",
+   "frente": "Ι ι",
+   "atras": "Iota",
+   "tr": "i",
+   "nota": "i. La minúscula no lleva punto."
+  },
+  {
+   "id": "gr:kappa",
+   "frente": "Κ κ",
+   "atras": "Kappa",
+   "tr": "k",
+   "nota": "k, como en «casa»."
+  },
+  {
+   "id": "gr:lambda",
+   "frente": "Λ λ",
+   "atras": "Lambda",
+   "tr": "l",
+   "nota": "l, como en «luz»."
+  },
+  {
+   "id": "gr:my",
+   "frente": "Μ μ",
+   "atras": "My",
+   "tr": "m",
+   "nota": "m. Su nombre se lee «mi»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Bienvenida",
+   "titulo": "La lengua del Nuevo Testamento",
+   "html": "<p>Los 27 libros del Nuevo Testamento nos llegaron en <b>griego</b>. No es el griego de los grandes poetas, sino el <b>koiné</b> («común»): la lengua que se hablaba en los mercados, las cartas y los viajes por todo el Mediterráneo oriental, más o menos entre los años 300 a. C. y 300 d. C.</p><p>Gracias a esa lengua compartida, una carta escrita en Corinto podía leerse en Roma.</p><div class='puente'>Cuando un análisis dice «en el griego koiné esta palabra…», se refiere al uso corriente de aquella época, no al griego clásico ni al moderno.</div>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Buenas noticias",
+   "titulo": "Ya conoces parte del camino",
+   "html": "<p>El griego se lee <b>de izquierda a derecha</b>, como el español, y tiene <b>24 letras</b>, con mayúsculas y minúsculas. A diferencia del hebreo, <b>las vocales son letras</b> y siempre se escriben.</p><p>Además, muchas palabras españolas vienen del griego. La misma palabra <i>alfabeto</i> sale de sus dos primeras letras: <b>alfa</b> y <b>beta</b>.</p><p>Aprende sobre todo las <b>minúsculas</b>: las ediciones actuales usan la mayúscula solo al comenzar un párrafo o una cita y en los nombres propios.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las seis primeras",
+   "ids": [
+    "gr:alfa",
+    "gr:beta",
+    "gr:gamma",
+    "gr:delta",
+    "gr:epsilon",
+    "gr:zeta"
+   ],
+   "despues": "Nuestra columna de <i>sonido</i> sigue la pronunciación de <b>Erasmo</b>, la que se enseña en la mayoría de los seminarios. El griego moderno suena distinto, pero esta ayuda a recordar cómo se escribe cada palabra."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué letra es esta?",
+   "mostrar": "γ",
+   "opciones": [
+    "Gamma (g)",
+    "Ípsilon (y)",
+    "Beta (b)"
+   ],
+   "correcta": 0,
+   "explica": "La gamma baja de la línea y suena como la g de «gato»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué letra es esta?",
+   "mostrar": "δ",
+   "opciones": [
+    "Delta (d)",
+    "Beta (b)",
+    "Alfa (a)"
+   ],
+   "correcta": 0,
+   "explica": "La delta minúscula es como una d redonda con la cola hacia arriba."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las seis siguientes",
+   "ids": [
+    "gr:eta",
+    "gr:theta",
+    "gr:iota",
+    "gr:kappa",
+    "gr:lambda",
+    "gr:my"
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "La letra η suena…",
+   "opciones": [
+    "e larga",
+    "n",
+    "h"
+   ],
+   "correcta": 0,
+   "explica": "Parece una n, pero es la eta: una e larga. En la transliteración se escribe ē."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos letras, un sonido",
+   "titulo": "Épsilon y eta",
+   "html": "<p>El griego tiene <b>dos letras para la e</b>: ε (breve) y η (larga). La transliteración las distingue con una raya: <b>e</b> y <b>ē</b>.</p><p>No es un detalle menor: muchas veces la diferencia entre una y otra cambia la forma de la palabra.</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada minúscula con su nombre.",
+   "pares": [
+    [
+     "ζ",
+     "Zeta"
+    ],
+    [
+     "θ",
+     "Theta"
+    ],
+    [
+     "λ",
+     "Lambda"
+    ],
+    [
+     "μ",
+     "My"
+    ],
+    [
+     "κ",
+     "Kappa"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo suena la ζ?",
+   "opciones": [
+    "ds",
+    "z de España",
+    "j"
+   ],
+   "correcta": 0,
+   "explica": "La zeta suena ds. El sonido de la z española corresponde a la theta, θ."
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué letra es?",
+   "preguntaInversa": "¿Cuál es la letra?"
+  }
+ ],
+ "cierre": "Ya conoces la mitad del alfabeto griego. Mañana el repaso te preguntará por estas letras."
+}

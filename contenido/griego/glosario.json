@@ -1,0 +1,375 @@
+[
+ {
+  "termino": "Griego koiné",
+  "idea": "La lengua común del Mediterráneo oriental en tiempos del Nuevo Testamento.",
+  "lecciones": [
+   1
+  ]
+ },
+ {
+  "termino": "Transliteración (ē ō ph ch)",
+  "idea": "Griego escrito con letras latinas; la raya indica vocal larga.",
+  "lecciones": [
+   7
+  ]
+ },
+ {
+  "termino": "Uncial o mayúsculo",
+  "idea": "Manuscrito antiguo copiado en letras mayúsculas, casi sin espacios.",
+  "lecciones": [
+   3,
+   56
+  ]
+ },
+ {
+  "termino": "Minúsculo",
+  "idea": "Manuscrito en letra minúscula y ligada; se extiende desde el siglo IX.",
+  "lecciones": [
+   3,
+   56
+  ]
+ },
+ {
+  "termino": "Diptongo",
+  "idea": "Dos vocales en una sola sílaba; la segunda es ι o υ.",
+  "lecciones": [
+   4
+  ]
+ },
+ {
+  "termino": "Iota suscrita",
+  "idea": "Iota pequeña debajo de ᾳ ῃ ῳ; a menudo señala el dativo.",
+  "lecciones": [
+   4,
+   12
+  ]
+ },
+ {
+  "termino": "Espíritu suave y áspero",
+  "idea": "Signo sobre la vocal inicial; el áspero añade una h.",
+  "lecciones": [
+   5
+  ]
+ },
+ {
+  "termino": "Nomina sacra",
+  "idea": "Abreviaturas con que los copistas escribían los nombres sagrados.",
+  "lecciones": [
+   8
+  ]
+ },
+ {
+  "termino": "Caso",
+  "idea": "Función de la palabra en la frase, señalada por su terminación.",
+  "lecciones": [
+   9
+  ]
+ },
+ {
+  "termino": "Nominativo",
+  "idea": "Caso del sujeto.",
+  "lecciones": [
+   9
+  ]
+ },
+ {
+  "termino": "Acusativo",
+  "idea": "Caso del objeto directo: a quién o qué afecta la acción.",
+  "lecciones": [
+   9
+  ]
+ },
+ {
+  "termino": "Artículo",
+  "idea": "ὁ, ἡ, τό: «el, la, lo». El griego no tiene «un».",
+  "lecciones": [
+   10
+  ]
+ },
+ {
+  "termino": "Genitivo",
+  "idea": "Caso que suele traducirse «de»: posesión, origen o cualidad.",
+  "lecciones": [
+   11,
+   23
+  ]
+ },
+ {
+  "termino": "Dativo",
+  "idea": "Caso que suele traducirse «a, para, en, con».",
+  "lecciones": [
+   12,
+   24
+  ]
+ },
+ {
+  "termino": "Vocativo",
+  "idea": "Caso para llamar a alguien: «¡Padre!».",
+  "lecciones": [
+   12
+  ]
+ },
+ {
+  "termino": "Declinación",
+  "idea": "Grupo de palabras que comparten terminaciones.",
+  "lecciones": [
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "Atributivo / predicativo",
+  "idea": "«El buen pastor» / «el pastor es bueno».",
+  "lecciones": [
+   15
+  ]
+ },
+ {
+  "termino": "Genitivo subjetivo / objetivo",
+  "idea": "«El amor de Dios»: el que Dios tiene, o el que se tiene a Dios.",
+  "lecciones": [
+   23
+  ]
+ },
+ {
+  "termino": "Lema",
+  "idea": "Forma con que una palabra aparece en el diccionario.",
+  "lecciones": [
+   25
+  ]
+ },
+ {
+  "termino": "Indicativo",
+  "idea": "Modo que presenta la acción como un hecho.",
+  "lecciones": [
+   26
+  ]
+ },
+ {
+  "termino": "Voz activa, media y pasiva",
+  "idea": "Quién realiza la acción y a quién afecta.",
+  "lecciones": [
+   27
+  ]
+ },
+ {
+  "termino": "Deponente",
+  "idea": "Verbo de forma media o pasiva que traducimos como activo; hoy muchos prefieren llamarlo «medio».",
+  "lecciones": [
+   27
+  ]
+ },
+ {
+  "termino": "Imperfecto",
+  "idea": "Pasado visto en desarrollo: «hacía, estaba haciendo».",
+  "lecciones": [
+   28
+  ]
+ },
+ {
+  "termino": "Aumento",
+  "idea": "La ε- que marca el pasado en el indicativo.",
+  "lecciones": [
+   28
+  ]
+ },
+ {
+  "termino": "Aspecto",
+  "idea": "Cómo se mira la acción: en desarrollo, como un todo o en su resultado.",
+  "lecciones": [
+   30
+  ]
+ },
+ {
+  "termino": "Aoristo",
+  "idea": "Presenta la acción como un todo, sin decir cuánto duró.",
+  "lecciones": [
+   32,
+   37
+  ]
+ },
+ {
+  "termino": "Pasivo divino",
+  "idea": "Pasivo sin agente expreso en el que se entiende que Dios actúa.",
+  "lecciones": [
+   34
+  ]
+ },
+ {
+  "termino": "Perfecto",
+  "idea": "Acción completa cuyo resultado permanece: «está escrito».",
+  "lecciones": [
+   35
+  ]
+ },
+ {
+  "termino": "Pluscuamperfecto",
+  "idea": "El resultado ya permanecía en un momento pasado.",
+  "lecciones": [
+   36
+  ]
+ },
+ {
+  "termino": "Subjuntivo",
+  "idea": "Modo de lo posible o deseado; frecuente con ἵνα.",
+  "lecciones": [
+   39
+  ]
+ },
+ {
+  "termino": "ἵνα",
+  "idea": "«Para que»: suele introducir propósito; a veces, resultado o contenido.",
+  "lecciones": [
+   40
+  ]
+ },
+ {
+  "termino": "οὐ μή",
+  "idea": "Doble negación con subjuntivo: «de ningún modo».",
+  "lecciones": [
+   40
+  ]
+ },
+ {
+  "termino": "Imperativo",
+  "idea": "Modo del mandato o la petición.",
+  "lecciones": [
+   41
+  ]
+ },
+ {
+  "termino": "Infinitivo",
+  "idea": "Forma verbal que funciona como sustantivo.",
+  "lecciones": [
+   42
+  ]
+ },
+ {
+  "termino": "Participio",
+  "idea": "Adjetivo verbal: «el que cree», «sabiendo».",
+  "lecciones": [
+   43,
+   44
+  ]
+ },
+ {
+  "termino": "Genitivo absoluto",
+  "idea": "Participio y sustantivo en genitivo, separados del resto: «estando él hablando…».",
+  "lecciones": [
+   45
+  ]
+ },
+ {
+  "termino": "Construcción perifrástica",
+  "idea": "«Ser» + participio: «están salvados» (Ef 2:8).",
+  "lecciones": [
+   45
+  ]
+ },
+ {
+  "termino": "Verbo contracto",
+  "idea": "Verbo cuya raíz termina en α, ε u ο y se funde con la terminación.",
+  "lecciones": [
+   47
+  ]
+ },
+ {
+  "termino": "Número Strong (G4957)",
+  "idea": "Número de entrada en la concordancia de Strong; G es griego.",
+  "lecciones": [
+   53
+  ]
+ },
+ {
+  "termino": "BDAG / Thayer / Abbott-Smith",
+  "idea": "Léxicos del griego del Nuevo Testamento.",
+  "lecciones": [
+   53
+  ]
+ },
+ {
+  "termino": "TAGNT",
+  "idea": "Texto griego etiquetado de STEPBible, usado para cotejar este curso.",
+  "lecciones": [
+   54
+  ]
+ },
+ {
+  "termino": "V-API-3S",
+  "idea": "Etiqueta: verbo, aoristo, pasivo, indicativo, 3ª singular.",
+  "lecciones": [
+   54
+  ]
+ },
+ {
+  "termino": "NA28 / UBS5",
+  "idea": "Ediciones críticas actuales del Nuevo Testamento griego.",
+  "lecciones": [
+   55
+  ]
+ },
+ {
+  "termino": "Textus Receptus",
+  "idea": "Tradición impresa del siglo XVI, base de la Reina-Valera antigua.",
+  "lecciones": [
+   55
+  ]
+ },
+ {
+  "termino": "Texto bizantino",
+  "idea": "La forma del texto presente en la mayoría de los manuscritos.",
+  "lecciones": [
+   55
+  ]
+ },
+ {
+  "termino": "Variante textual",
+  "idea": "Diferencia entre manuscritos en un mismo lugar.",
+  "lecciones": [
+   56
+  ]
+ },
+ {
+  "termino": "LXX (Septuaginta)",
+  "idea": "Antigua traducción griega del Antiguo Testamento.",
+  "lecciones": [
+   8,
+   57
+  ]
+ },
+ {
+  "termino": "Hapax legomenon",
+  "idea": "Palabra que aparece una sola vez.",
+  "lecciones": [
+   57
+  ]
+ },
+ {
+  "termino": "Campo semántico",
+  "idea": "Conjunto de palabras de sentido relacionado.",
+  "lecciones": [
+   57
+  ]
+ },
+ {
+  "termino": "Falacia etimológica",
+  "idea": "Creer que el origen de una palabra decide su sentido en el texto.",
+  "lecciones": [
+   57
+  ]
+ },
+ {
+  "termino": "Prótasis / apódosis",
+  "idea": "En una condicional, el «si…» y su consecuencia.",
+  "lecciones": [
+   58
+  ]
+ },
+ {
+  "termino": "Quiasmo",
+  "idea": "Estructura en espejo A-B-B’-A’.",
+  "lecciones": [
+   58
+  ]
+ }
+]

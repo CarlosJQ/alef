@@ -1,0 +1,239 @@
+{
+ "id": "g02",
+ "titulo": "Las demás letras y la sigma final",
+ "tarjetas": [
+  {
+   "id": "gr:ny",
+   "frente": "Ν ν",
+   "atras": "Ny",
+   "tr": "n",
+   "nota": "n. ¡La minúscula parece una v! Su nombre se lee «ni»."
+  },
+  {
+   "id": "gr:xi",
+   "frente": "Ξ ξ",
+   "atras": "Xi",
+   "tr": "x",
+   "nota": "ks, como la x de «examen»."
+  },
+  {
+   "id": "gr:omicron",
+   "frente": "Ο ο",
+   "atras": "Ómicron",
+   "tr": "o",
+   "nota": "o breve, como en «todo»."
+  },
+  {
+   "id": "gr:pi",
+   "frente": "Π π",
+   "atras": "Pi",
+   "tr": "p",
+   "nota": "p, como en «pan»."
+  },
+  {
+   "id": "gr:rho",
+   "frente": "Ρ ρ",
+   "atras": "Rho",
+   "tr": "r",
+   "nota": "r. ¡Parece una p!"
+  },
+  {
+   "id": "gr:sigma",
+   "frente": "Σ σ/ς",
+   "atras": "Sigma",
+   "tr": "s",
+   "nota": "s. La forma ς se usa solo al final de la palabra."
+  },
+  {
+   "id": "gr:tau",
+   "frente": "Τ τ",
+   "atras": "Tau",
+   "tr": "t",
+   "nota": "t, como en «tierra»."
+  },
+  {
+   "id": "gr:ypsilon",
+   "frente": "Υ υ",
+   "atras": "Ípsilon",
+   "tr": "y / u",
+   "nota": "Como la u francesa o la ü alemana: labios de u, sonido i."
+  },
+  {
+   "id": "gr:phi",
+   "frente": "Φ φ",
+   "atras": "Phi",
+   "tr": "ph",
+   "nota": "f, como en «fe»."
+  },
+  {
+   "id": "gr:chi",
+   "frente": "Χ χ",
+   "atras": "Chi",
+   "tr": "ch",
+   "nota": "j, como en «hijo». ¡No es una equis!"
+  },
+  {
+   "id": "gr:psi",
+   "frente": "Ψ ψ",
+   "atras": "Psi",
+   "tr": "ps",
+   "nota": "ps, como en «cápsula»."
+  },
+  {
+   "id": "gr:omega",
+   "frente": "Ω ω",
+   "atras": "Omega",
+   "tr": "ō",
+   "nota": "o larga. La minúscula parece una w."
+  },
+  {
+   "id": "gr:logos",
+   "frente": "λόγος",
+   "atras": "palabra, mensaje",
+   "tr": "logos",
+   "nota": "De ahí «lógica», «diálogo» y «teología»."
+  },
+  {
+   "id": "gr:theos",
+   "frente": "θεός",
+   "atras": "Dios",
+   "tr": "theos",
+   "nota": "De ahí «teología»."
+  },
+  {
+   "id": "gr:kosmos",
+   "frente": "κόσμος",
+   "atras": "mundo",
+   "tr": "kosmos",
+   "nota": "De ahí «cosmos» y «cosmopolita»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "tarjetas",
+   "titulo": "De ny a sigma",
+   "ids": [
+    "gr:ny",
+    "gr:xi",
+    "gr:omicron",
+    "gr:pi",
+    "gr:rho",
+    "gr:sigma"
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué letra es esta?",
+   "mostrar": "ν",
+   "opciones": [
+    "Ny (n)",
+    "Ípsilon (y)",
+    "Una v"
+   ],
+   "correcta": 0,
+   "explica": "La ny minúscula termina en punta, pero suena n. El griego del Nuevo Testamento no tiene la letra v."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una sola letra, dos formas",
+   "titulo": "La sigma final",
+   "html": "<p>La sigma minúscula se escribe <b>σ</b> al comienzo o en medio de la palabra, y <b>ς</b> cuando es la última letra. Suenan igual.</p><p>Mira las dos en una sola palabra: κόσμος, «mundo».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál está bien escrita?",
+   "opciones": [
+    "λόγος",
+    "λόγοσ",
+    "λόγοζ"
+   ],
+   "correcta": 0,
+   "explica": "Al final de la palabra va la sigma final: ς."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "De tau a omega",
+   "ids": [
+    "gr:tau",
+    "gr:ypsilon",
+    "gr:phi",
+    "gr:chi",
+    "gr:psi",
+    "gr:omega"
+   ],
+   "despues": "«Yo soy el Alfa y la Omega» (Apocalipsis 1:8): la primera y la última letra. El Señor es el principio y el fin de todo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo suena χ?",
+   "opciones": [
+    "j",
+    "x (ks)",
+    "ch de «chico»"
+   ],
+   "correcta": 0,
+   "explica": "La chi suena como nuestra j. En la transliteración se escribe ch, pero no se lee como en «chico»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos letras, un sonido",
+   "titulo": "Ómicron y omega",
+   "html": "<p>Igual que con la e, hay <b>dos letras para la o</b>. Sus nombres lo explican: <i>o micron</i> es «o pequeña» (ο, breve) y <i>o mega</i> es «o grande» (ω, larga).</p><p>La transliteración escribe <b>o</b> y <b>ō</b>.</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada letra con su transliteración.",
+   "pares": [
+    [
+     "φ",
+     "ph"
+    ],
+    [
+     "χ",
+     "ch"
+    ],
+    [
+     "ψ",
+     "ps"
+    ],
+    [
+     "ω",
+     "ō"
+    ],
+    [
+     "ξ",
+     "x"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tus primeras palabras",
+   "ids": [
+    "gr:logos",
+    "gr:theos",
+    "gr:kosmos"
+   ],
+   "intro": "Ya puedes leerlas letra por letra. No te preocupes todavía por la rayita de encima: es el acento y marca la sílaba fuerte."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa θεός?",
+   "mostrar": "θεός",
+   "opciones": [
+    "Dios",
+    "mundo",
+    "palabra"
+   ],
+   "correcta": 0,
+   "explica": "De θεός vienen «teología» y «ateo»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué es?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "¡Ya conoces las 24 letras! A partir de ahora todo el griego que veas se puede leer."
+}

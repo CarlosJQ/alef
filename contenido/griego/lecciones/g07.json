@@ -1,0 +1,293 @@
+{
+ "id": "g07",
+ "titulo": "Sílabas y transliteración",
+ "tarjetas": [
+  {
+   "id": "gr:anthropos",
+   "frente": "ἄνθρωπος",
+   "atras": "ser humano, hombre",
+   "tr": "anthrōpos",
+   "nota": "De ahí «antropología»."
+  },
+  {
+   "id": "gr:hamartia",
+   "frente": "ἁμαρτία",
+   "atras": "pecado",
+   "tr": "hamartia",
+   "nota": "De ahí «hamartiología», la doctrina del pecado."
+  },
+  {
+   "id": "gr:soma",
+   "frente": "σῶμα",
+   "atras": "cuerpo",
+   "tr": "sōma",
+   "nota": "De ahí «psicosomático»."
+  },
+  {
+   "id": "gr:agape",
+   "frente": "ἀγάπη",
+   "atras": "amor",
+   "tr": "agapē",
+   "nota": "El amor que se entrega; así se describe el amor de Dios."
+  },
+  {
+   "id": "gr:pistis",
+   "frente": "πίστις",
+   "atras": "fe, confianza, fidelidad",
+   "tr": "pistis",
+   "nota": "Según el contexto, la confianza o la fidelidad."
+  },
+  {
+   "id": "gr:charis",
+   "frente": "χάρις",
+   "atras": "gracia, favor",
+   "tr": "charis",
+   "nota": "De ahí «carisma»."
+  },
+  {
+   "id": "gr:eirene",
+   "frente": "εἰρήνη",
+   "atras": "paz",
+   "tr": "eirēnē",
+   "nota": "De ahí el nombre «Irene»."
+  },
+  {
+   "id": "gr:ekklesia",
+   "frente": "ἐκκλησία",
+   "atras": "iglesia, asamblea",
+   "tr": "ekklēsia",
+   "nota": "Se usaba para la reunión de los ciudadanos."
+  },
+  {
+   "id": "gr:aletheia",
+   "frente": "ἀλήθεια",
+   "atras": "verdad",
+   "tr": "alētheia",
+   "nota": "Está en Juan 14:6."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Leer por partes",
+   "titulo": "La sílaba",
+   "html": "<p>Una palabra griega tiene <b>tantas sílabas como vocales o diptongos</b>. Si la palabra es larga, divídela y léela despacio:</p><p>ἄν-θρω-πος → án-thrō-pos<br>ἐκ-κλη-σί-α → ek-klē-sí-a</p><p>Pronuncia con más fuerza la sílaba que lleva el acento.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuántas sílabas tiene esta palabra?",
+   "mostrar": "εἰρήνη",
+   "opciones": [
+    "Tres",
+    "Cuatro",
+    "Cinco"
+   ],
+   "correcta": 0,
+   "explica": "εἰ-ρή-νη: el diptongo ει cuenta como una sola. Significa «paz»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuántas sílabas tiene esta palabra?",
+   "mostrar": "ἀλήθεια",
+   "opciones": [
+    "Cuatro",
+    "Tres",
+    "Cinco"
+   ],
+   "correcta": 0,
+   "explica": "ἀ-λή-θει-α. El diptongo ει cuenta como una."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Griego con letras latinas",
+   "titulo": "Para qué sirve la transliteración",
+   "html": "<p>Los comentarios escriben a menudo el griego con nuestras letras: <i>hamartia, synestaurōthē</i>. Eso es <b>transliterar</b>. Si conoces el sistema, puedes volver a la palabra griega.</p><p>La mayoría de las letras son obvias. Las que hay que recordar están en la tabla siguiente.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las que hay que recordar",
+   "columnas": [
+    "Griego",
+    "Se escribe",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "η",
+     "ē",
+     "εἰρήνη · eirēnē"
+    ],
+    [
+     "ω",
+     "ō",
+     "ζωή · zōē"
+    ],
+    [
+     "θ",
+     "th",
+     "θεός · theos"
+    ],
+    [
+     "φ",
+     "ph",
+     "φῶς · phōs"
+    ],
+    [
+     "χ",
+     "ch",
+     "χάρις · charis"
+    ],
+    [
+     "ψ",
+     "ps",
+     "ψυχή · psychē"
+    ],
+    [
+     "υ sola",
+     "y",
+     "ψυχή · psychē"
+    ],
+    [
+     "υ en diptongo",
+     "u",
+     "δοῦλος · doulos"
+    ],
+    [
+     "γγ",
+     "ng",
+     "ἄγγελος · angelos"
+    ],
+    [
+     "῾",
+     "h",
+     "ἅγιος · hagios"
+    ],
+    [
+     "ῥ",
+     "rh",
+     "ῥῆμα · rhēma"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué palabra griega es «charis»?",
+   "opciones": [
+    "χάρις",
+    "κάρις",
+    "χάρης"
+   ],
+   "correcta": 0,
+   "explica": "ch es chi, e i es iota. Significa «gracia»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la transliteración correcta?",
+   "mostrar": "ψυχή",
+   "opciones": [
+    "psychē",
+    "psuche",
+    "psykē"
+   ],
+   "correcta": 0,
+   "explica": "υ sola es y; χ es ch; η es ē."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué letra hay detrás de la raya en ē y ō?",
+   "opciones": [
+    "Eta y omega, las vocales largas",
+    "Épsilon y ómicron",
+    "Vocales con acento"
+   ],
+   "correcta": 0,
+   "explica": "La raya indica vocal larga: η y ω. El acento no suele escribirse en la transliteración."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:anthropos",
+    "gr:hamartia",
+    "gr:soma",
+    "gr:agape",
+    "gr:pistis",
+    "gr:charis",
+    "gr:eirene",
+    "gr:ekklesia",
+    "gr:aletheia"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη",
+   "tr": "ho palaios hēmōn anthrōpos synestaurōthē",
+   "es": "nuestro viejo hombre fue crucificado juntamente con él",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "παλαιὸς",
+     "palaios",
+     "viejo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre"
+    ],
+    [
+     "συνεσταυρώθη",
+     "synestaurōthē",
+     "fue crucificado con"
+    ]
+   ],
+   "titulo": "Del griego a la transliteración",
+   "nota": "Así aparece en los análisis: <i>synestaurōthē</i>. Puedes reconocer cada letra: σ-υ-ν-ε-σ-τ-αυ-ρ-ώ-θ-η. Las palabras «con él» se entienden por el versículo."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une la transliteración con su sentido.",
+   "pares": [
+    [
+     "hamartia",
+     "pecado"
+    ],
+    [
+     "pistis",
+     "fe"
+    ],
+    [
+     "agapē",
+     "amor"
+    ],
+    [
+     "eirēnē",
+     "paz"
+    ],
+    [
+     "sōma",
+     "cuerpo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Ya puedes leer las transliteraciones de cualquier análisis y saber qué letras griegas hay detrás."
+}

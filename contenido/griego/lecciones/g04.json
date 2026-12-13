@@ -1,0 +1,277 @@
+{
+ "id": "g04",
+ "titulo": "Vocales, diptongos e iota suscrita",
+ "tarjetas": [
+  {
+   "id": "gr:ai",
+   "frente": "αι",
+   "atras": "ai",
+   "tr": "ai",
+   "nota": "Como en «aire»."
+  },
+  {
+   "id": "gr:ei",
+   "frente": "ει",
+   "atras": "ei",
+   "tr": "ei",
+   "nota": "Como en «peine»."
+  },
+  {
+   "id": "gr:oi",
+   "frente": "οι",
+   "atras": "oi",
+   "tr": "oi",
+   "nota": "Como en «oiga»."
+  },
+  {
+   "id": "gr:ou",
+   "frente": "ου",
+   "atras": "u",
+   "tr": "ou",
+   "nota": "¡Suena u, como en «luz»! Es el único que cambia del todo."
+  },
+  {
+   "id": "gr:au",
+   "frente": "αυ",
+   "atras": "au",
+   "tr": "au",
+   "nota": "Como en «causa»."
+  },
+  {
+   "id": "gr:eu",
+   "frente": "ευ",
+   "atras": "eu",
+   "tr": "eu",
+   "nota": "Como en «Europa»."
+  },
+  {
+   "id": "gr:ui",
+   "frente": "υι",
+   "atras": "ui",
+   "tr": "ui",
+   "nota": "Como en «cuida». Aparece en υἱός, «hijo»."
+  },
+  {
+   "id": "gr:kai",
+   "frente": "καί",
+   "atras": "y, también",
+   "tr": "kai",
+   "nota": "La conjunción más frecuente del Nuevo Testamento."
+  },
+  {
+   "id": "gr:pater",
+   "frente": "πατήρ",
+   "atras": "padre",
+   "tr": "patēr",
+   "nota": "Compara con «paterno»."
+  },
+  {
+   "id": "gr:ouranos",
+   "frente": "οὐρανός",
+   "atras": "cielo",
+   "tr": "ouranos",
+   "nota": "De ahí «Urano»."
+  },
+  {
+   "id": "gr:pneuma",
+   "frente": "πνεῦμα",
+   "atras": "espíritu, viento, aliento",
+   "tr": "pneuma",
+   "nota": "De ahí «neumático» y «neumonía»."
+  },
+  {
+   "id": "gr:doulos",
+   "frente": "δοῦλος",
+   "atras": "esclavo, siervo",
+   "tr": "doulos",
+   "nota": "Así se llama Pablo a sí mismo en Romanos 1:1."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "tabla",
+   "titulo": "Las siete vocales",
+   "columnas": [
+    "Breve",
+    "Larga",
+    "Transliteración"
+   ],
+   "filas": [
+    [
+     "ε",
+     "η",
+     "e · ē"
+    ],
+    [
+     "ο",
+     "ω",
+     "o · ō"
+    ],
+    [
+     "α",
+     "α",
+     "a (puede ser breve o larga)"
+    ],
+    [
+     "ι",
+     "ι",
+     "i (puede ser breve o larga)"
+    ],
+    [
+     "υ",
+     "υ",
+     "y (puede ser breve o larga)"
+    ]
+   ],
+   "etiqueta": "Vocales",
+   "intro": "Dos pares se distinguen por la letra; las otras tres se escriben igual cuando son breves y cuando son largas."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos vocales juntas",
+   "titulo": "Los diptongos",
+   "html": "<p>Un <b>diptongo</b> son dos vocales que se pronuncian en una sola sílaba. En griego la segunda siempre es <b>ι</b> o <b>υ</b>.</p><p>Casi todos se leen como en español. El que hay que memorizar es <b>ου</b>, que suena simplemente <b>u</b>.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los diptongos",
+   "ids": [
+    "gr:ai",
+    "gr:ei",
+    "gr:oi",
+    "gr:ou",
+    "gr:au",
+    "gr:eu",
+    "gr:ui"
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee esta palabra?",
+   "mostrar": "δοῦλος",
+   "opciones": [
+    "dúlos",
+    "dóulos",
+    "dólus"
+   ],
+   "correcta": 0,
+   "explica": "ου suena u: dúlos, «esclavo» o «siervo». La transliteración escribe doulos, letra por letra."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas combinaciones es un diptongo?",
+   "opciones": [
+    "ευ",
+    "εα",
+    "ιω"
+   ],
+   "correcta": 0,
+   "explica": "La segunda vocal de un diptongo es siempre ι o υ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una letra pequeña",
+   "titulo": "La iota suscrita",
+   "html": "<p>A veces verás una iota diminuta <b>debajo</b> de una vocal larga: <b>ᾳ, ῃ, ῳ</b>. Se llama <b>iota suscrita</b> («escrita debajo»).</p><p>No se pronuncia, pero importa mucho: suele ser la marca de un <b>caso</b>, el dativo, que aprenderás en el Módulo 2.</p><p>Compara ἁμαρτία, «pecado», con ἁμαρτίᾳ, «al pecado» (Romanos 6:6). Suenan igual y no significan lo mismo.</p><div class='puente'>En los análisis del proyecto la iota suscrita no aparece en la transliteración: ἁμαρτίᾳ se escribe <i>hamartia</i>. Otros autores la indican con una i (<i>hamartiai</i>) o con un gancho debajo de la vocal.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Dónde está la iota suscrita?",
+   "mostrar": "ἀρχῇ",
+   "opciones": [
+    "Debajo de la última vocal",
+    "Encima de la primera vocal",
+    "No hay ninguna"
+   ],
+   "correcta": 0,
+   "explica": "La η final lleva una iota debajo: ῇ. La palabra significa «principio», en dativo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras con diptongo",
+   "ids": [
+    "gr:kai",
+    "gr:ouranos",
+    "gr:pneuma",
+    "gr:doulos",
+    "gr:pater"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "πατήρ no tiene diptongo, pero lo necesitas para el versículo que sigue."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:9",
+   "he": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς",
+   "tr": "Pater hēmōn ho en tois ouranois",
+   "es": "Padre nuestro que estás en los cielos",
+   "palabras": [
+    [
+     "Πάτερ",
+     "Pater",
+     "Padre (al llamarlo)"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τοῖς",
+     "tois",
+     "los"
+    ],
+    [
+     "οὐρανοῖς",
+     "ouranois",
+     "cielos"
+    ]
+   ],
+   "titulo": "El comienzo del Padrenuestro",
+   "nota": "Literalmente: «Padre de nosotros, el que [está] en los cielos». Encontraste tres diptongos: οι dos veces y ου."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su sentido.",
+   "pares": [
+    [
+     "καί",
+     "y"
+    ],
+    [
+     "πνεῦμα",
+     "espíritu"
+    ],
+    [
+     "οὐρανός",
+     "cielo"
+    ],
+    [
+     "πατήρ",
+     "padre"
+    ],
+    [
+     "δοῦλος",
+     "siervo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Cómo suena o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Regla de oro: ου suena u. Y fíjate siempre si hay una iota escondida debajo."
+}

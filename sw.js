@@ -1,11 +1,12 @@
 /* Service worker: guarda la app para usarla sin conexión.
-   Al publicar contenido nuevo, cambia VERSION y ajusta el número de lecciones (length) en ARCHIVOS. */
-const VERSION = 'alef-v12';
+   Al publicar contenido nuevo, cambia VERSION y ajusta el número de lecciones de cada curso en ARCHIVOS. */
+const VERSION = 'alef-v13';
+const lecciones = (curso, letra, n) => Array.from({ length: n }, (_, i) => `contenido/${curso}/lecciones/${letra}${String(i + 1).padStart(2, '0')}.json`);
 const ARCHIVOS = [
   './', 'index.html', 'css/app.css', 'js/config.js', 'js/cuentas.js', 'js/app.js', 'manifest.webmanifest',
   'img/icono.svg', 'img/icono-180.png', 'img/icono-192.png', 'img/icono-512.png',
-  'contenido/hebreo/curso.json', 'contenido/hebreo/alefato.json', 'contenido/hebreo/glosario.json',
-  ...Array.from({ length: 63 }, (_, i) => `contenido/hebreo/lecciones/l${String(i + 1).padStart(2, '0')}.json`),
+  ...['hebreo', 'griego'].flatMap(c => ['curso', 'alfabeto', 'glosario'].map(a => `contenido/${c}/${a}.json`)),
+  ...lecciones('hebreo', 'l', 63), ...lecciones('griego', 'g', 8),
 ];
 
 self.addEventListener('install', e => {

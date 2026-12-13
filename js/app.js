@@ -1,8 +1,32 @@
 'use strict';
-/* Alef · motor de la app. El contenido vive en contenido/<idioma>/ y este archivo no sabe de hebreo
-   más allá de cómo mostrarlo: el mismo motor servirá para el griego. */
+/* Alef · motor de la app. El contenido vive en contenido/<curso>/; aquí solo está lo que cambia de un curso a otro.
+   Las lecciones de griego son g01, g02… y sus tarjetas empiezan por «gr:», para convivir en el mismo avance. */
 
-const BASE = 'contenido/hebreo/';
+const CURSOS = {
+  hebreo: {
+    nombre: 'Hebreo', letra: 'א', voz: /^(he|iw)/i, avisoVoz: 'pronunciación israelí moderna',
+    alfabeto: 'Alefato', letras: 'אב', buscar: 'piel, constructo, LXX…',
+    saludo: ['שָׁלוֹם', 'šālôm · «paz»'], bien: ['טוֹב', 'ṭôb · «bueno»'], animo: ['חֲזַק', 'ḥăzaq · «¡sé fuerte!»'],
+  },
+  griego: {
+    nombre: 'Griego', letra: 'Ω', voz: /^el/i, avisoVoz: 'griego moderno: suena distinto a la pronunciación del curso',
+    alfabeto: 'Alfabeto', letras: 'αβ', buscar: 'aoristo, genitivo, TAGNT…',
+    saludo: ['χάρις', 'charis · «gracia»'], bien: ['καλόν', 'kalon · «bueno»'], animo: ['ἀνδρίζεσθε', 'andrizesthe · «¡tengan valor!» (1 Co 16:13)'],
+  },
+};
+const cursoActual = () => CURSOS[E.ajustes.curso] ? E.ajustes.curso : 'hebreo';
+const C = () => CURSOS[cursoActual()];
+const cursoDeLeccion = id => /^g\d/.test(id) ? 'griego' : 'hebreo';
+const cursoDeTarjeta = id => id.startsWith('gr:') ? 'griego' : 'hebreo';
+const misTarjetas = () => Object.keys(E.tarjetas).filter(id => cursoDeTarjeta(id) === cursoActual());
+function elegirCurso(c) {
+  if (c === cursoActual()) return;
+  E.ajustes.curso = c; guardarLocal(); pintarCurso();
+}
+function pintarCurso() {             // la barra de navegación y la marca siguen al curso elegido
+  $('#nav-alfabeto').innerHTML = `${original(C().letras)}${C().alfabeto}`;
+}
+
 const app = document.getElementById('app');
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -14,7 +38,7 @@ const estadoInicial = () => ({
   lecciones: {},            // id -> { completada, mejor, fecha }
   tarjetas: {},             // id -> { f, a, tr, nota, ef, iv, n, vence, m }
   racha: { ultimo: null, dias: 0 },
-  ajustes: { audio: true },
+  ajustes: { audio: true, audioGriego: false, curso: 'hebreo' },
 });
 let E = cargarEstado();
 
@@ -52,13 +76,18 @@ function pintarRacha() {
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const barajar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const HEB = /[֑-״יִ-ﭏ]+(?:[  ־]+[֑-״יִ-ﭏ]+)*/g;
+const HEB = '[\u0591-\u05f4\ufb1d-\ufb4f]+(?:[ \u00a0\u05be]+[\u0591-\u05f4\ufb1d-\ufb4f]+)*';
+const GRI = '[\u0370-\u03ff\u1f00-\u1fff][\u0300-\u036f\u0370-\u03ff\u1f00-\u1fff\u2019]*';
+const ORIGINAL = new RegExp(`${HEB}|${GRI}(?:[,.;·]?[ \u00a0]+${GRI})*`, 'g');
+const esOriginal = s => /[\u05d0-\u05ea\ufb1d-\ufb4f\u0370-\u03ff\u1f00-\u1fff]/.test(s);
+const atributos = (txt, extra = '') => /[\u0370-\u03ff\u1f00-\u1fff]/.test(txt) ? `class="he gr ${extra}${txt.length > 6 ? ' larga' : ''}" lang="grc"` : `class="he ${extra}" lang="he"`;
+const original = (txt, extra) => `<span ${atributos(txt, extra)}>${esc(txt)}</span>`;
 
-/* Envuelve cada tramo de texto hebreo en <span class="he"> para darle fuente y dirección correctas.
-   Así el contenido se escribe en texto normal, sin marcar a mano cada palabra hebrea. */
-function envolverHebreo(raiz) {
+/* Envuelve cada tramo de hebreo o griego en <span class="he"> (o "he gr") para darle fuente y dirección correctas.
+   Así el contenido se escribe en texto normal, sin marcar a mano cada palabra. */
+function envolverOriginal(raiz) {
   const w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, {
-    acceptNode: n => (!n.parentElement.closest('.he, script, style, textarea, input') && /[א-תיִ-ﭏ]/.test(n.data))
+    acceptNode: n => (!n.parentElement.closest('.he, script, style, textarea, input') && esOriginal(n.data))
       ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT,
   });
   const nodos = [];
@@ -66,10 +95,11 @@ function envolverHebreo(raiz) {
   for (const n of nodos) {
     const frag = document.createDocumentFragment();
     let ult = 0;
-    n.data.replace(HEB, (m, pos) => {
+    n.data.replace(ORIGINAL, (m, pos) => {
       if (pos > ult) frag.append(n.data.slice(ult, pos));
       const s = document.createElement('span');
-      s.className = 'he'; s.lang = 'he'; s.textContent = m;
+      const g = /[\u0370-\u03ff\u1f00-\u1fff]/.test(m);
+      s.className = g ? 'he gr' : 'he'; s.lang = g ? 'grc' : 'he'; s.textContent = m;
       frag.append(s);
       ult = pos + m.length;
     });
@@ -77,18 +107,21 @@ function envolverHebreo(raiz) {
     n.replaceWith(frag);
   }
 }
-function mostrar(html) { app.innerHTML = html; envolverHebreo(app); }
+function mostrar(html) { app.innerHTML = html; envolverOriginal(app); }
 
-/* ---------------- Audio (voz del sistema, si hay una en hebreo) ---------------- */
+/* ---------------- Audio (voz del sistema, si hay una en el idioma del curso) ----------------
+   En griego empieza apagado: las voces son de griego moderno y no pronuncian como enseña el curso. */
 
-let vozHe = null;
-function buscarVoz() { vozHe = speechSynthesis.getVoices().find(v => /^he/i.test(v.lang)) || null; }
+let voces = [];
+const buscarVoz = () => { voces = speechSynthesis.getVoices(); };
 if ('speechSynthesis' in window) { buscarVoz(); speechSynthesis.onvoiceschanged = buscarVoz; }
-const hayAudio = () => vozHe && E.ajustes.audio;
+const voz = () => voces.find(v => C().voz.test(v.lang)) || null;
+const claveAudio = () => cursoActual() === 'griego' ? 'audioGriego' : 'audio';
+const hayAudio = () => !!E.ajustes[claveAudio()] && !!voz();
 function hablar(txt) {
   if (!hayAudio()) return;
   const u = new SpeechSynthesisUtterance(txt);
-  u.voice = vozHe; u.lang = vozHe.lang; u.rate = .75;
+  u.voice = voz(); u.lang = u.voice.lang; u.rate = .75;
   speechSynthesis.cancel(); speechSynthesis.speak(u);
 }
 const botonAudio = (txt, tts) => hayAudio() ? `<button class="audio" data-hablar="${esc(tts || txt)}" aria-label="Escuchar">🔊</button>` : '';
@@ -97,22 +130,23 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-habl
 /* ---------------- Datos ---------------- */
 
 const cache = {};
-async function cargarJSON(ruta) {
+async function cargarJSON(archivo, curso = cursoActual()) {
+  const ruta = `contenido/${curso}/${archivo}`;
   if (!cache[ruta]) {
-    const r = await fetch(BASE + ruta);
-    if (!r.ok) throw new Error(`No se encontró ${ruta}`);
+    const r = await fetch(ruta);
+    if (!r.ok) throw new Error(`No se encontró ${archivo}`);
     cache[ruta] = await r.json();
   }
   return cache[ruta];
 }
-async function todasLasLecciones() {
-  const curso = await cargarJSON('curso.json');
+async function todasLasLecciones(c) {
+  const curso = await cargarJSON('curso.json', c);
   return curso.modulos.flatMap(m => m.lecciones.map(l => ({ ...l, modulo: m })));
 }
 
 /* ---------------- Router ---------------- */
 
-const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alefato: vistaAlefato, glosario: vistaGlosario, ajustes: vistaAjustes, cuenta: vistaCuenta, grupo: vistaGrupo };
+const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alfabeto: vistaAlfabeto, alefato: vistaAlfabeto, glosario: vistaGlosario, ajustes: vistaAjustes, cuenta: vistaCuenta, grupo: vistaGrupo };
 async function router() {
   const [r, arg] = location.hash.replace(/^#\/?/, '').split('/');
   document.body.classList.toggle('en-leccion', r === 'leccion');
@@ -135,7 +169,7 @@ async function vistaInicio() {
   const sig = disp.find(l => !E.lecciones[l.id]?.completada);
   const hechas = disp.filter(l => E.lecciones[l.id]?.completada).length;
   const pend = pendientes().length;
-  const total = Object.keys(E.tarjetas).length;
+  const total = misTarjetas().length;
 
   const modulo = (m, k) => {
     const abierto = sig && sig.modulo.id === m.id;
@@ -158,21 +192,24 @@ async function vistaInicio() {
   };
 
   mostrar(`
+    <div class="cursos" role="group" aria-label="Curso">${Object.entries(CURSOS).map(([k, c]) =>
+      `<button data-curso="${k}" aria-pressed="${k === cursoActual()}">${original(c.letra)} ${c.nombre}</button>`).join('')}</div>
     <section class="card hero">
-      <span class="he grande">שָׁלוֹם</span>
-      <p class="tr">šālôm · «paz»</p>
+      ${original(C().saludo[0], 'grande')}
+      <p class="tr">${C().saludo[1]}</p>
       <div class="estadisticas">
         <div><b>${hechas}</b><span>lecciones</span></div>
         <div><b>${total}</b><span>tarjetas</span></div>
         <div><b>${rachaActual()}</b><span>días seguidos</span></div>
       </div>
       ${sig ? `<a class="btn primario" href="#/leccion/${sig.id}">${hechas ? 'Continuar' : 'Empezar'} · Lección ${sig.n}: ${esc(sig.titulo)}</a>`
-            : `<p>¡Completaste todas las lecciones! Sigue con el repaso diario para no olvidarlas.</p>`}
+            : `<p>¡Completaste todas las lecciones${disp.length < todas.length ? ' disponibles! Pronto habrá más.' : '!'} Sigue con el repaso diario para no olvidarlas.</p>`}
       ${pend ? `<a class="btn" href="#/repaso">Repasar ${pend} ${pend === 1 ? 'tarjeta' : 'tarjetas'}</a>` : ''}
     </section>
     <h2>${esc(curso.titulo)}</h2>
     <div class="modulos">${curso.modulos.map(modulo).join('')}</div>
   `);
+  $$('[data-curso]').forEach(b => b.onclick = () => { elegirCurso(b.dataset.curso); router(); });
 }
 
 /* ---------------- Lección ---------------- */
@@ -201,7 +238,7 @@ function expandirPasos(L) {
         etiqueta: 'Repaso rápido',
         pregunta: inverso ? (p.preguntaInversa || '¿Cuál corresponde?') : (p.pregunta || '¿Qué es esto?'),
         mostrar: inverso ? t.atras : t.frente,
-        mostrarHebreo: !inverso,
+        mostrarOriginal: !inverso,
         opciones: ops.map(lado),
         correcta: ops.indexOf(t),
         explica: [t.tr && `${t.frente} · ${t.tr}.`, t.nota].filter(Boolean).join(' '),
@@ -212,6 +249,7 @@ function expandirPasos(L) {
 }
 
 async function vistaLeccion(id) {
+  elegirCurso(cursoDeLeccion(id));
   const todas = await todasLasLecciones();
   const meta = todas.find(l => l.id === id);
   if (!meta || !meta.disponible) throw new Error('Esta lección todavía no está disponible.');
@@ -235,7 +273,7 @@ async function vistaLeccion(id) {
       btn.disabled = false;
     };
     PASOS[p.tipo](cont, p, listo, L);
-    envolverHebreo(cont);
+    envolverOriginal(cont);
     btn.onclick = () => { i++; pintar(); window.scrollTo(0, 0); };
   };
 
@@ -278,7 +316,7 @@ const PASOS = {
       ${p.titulo ? `<h2>${esc(p.titulo)}</h2>` : ''}${p.intro ? `<p>${p.intro}</p>` : ''}
       <div class="rejilla">${lista.map(t => `
         <div class="letra">${botonAudio(t.frente, t.audio)}
-          <span class="he" lang="he">${esc(t.frente)}</span>
+          ${original(t.frente)}
           <b>${esc(t.atras)}</b>${t.tr ? `<span class="tr">${esc(t.tr)}</span>` : ''}
           ${t.nota ? `<small>${esc(t.nota)}</small>` : ''}</div>`).join('')}</div>
       ${p.despues ? `<div class="nota">${p.despues}</div>` : ''}`;
@@ -297,12 +335,12 @@ const PASOS = {
     c.innerHTML = `<span class="etiqueta">${esc(p.etiqueta || 'Texto bíblico')}</span>
       ${p.titulo ? `<h2>${esc(p.titulo)}</h2>` : ''}
       ${p.ref ? `<p class="ejemplo-ref">${esc(p.ref)}</p>` : ''}
-      <span class="he verso" lang="he">${esc(p.he)}</span>
+      ${original(p.he, 'verso')}
       <p style="text-align:center">${botonAudio(p.he, p.audio)}</p>
       ${p.tr ? `<p class="ejemplo-tr tr">${esc(p.tr)}</p>` : ''}
       ${p.es ? `<p class="ejemplo-es">«${esc(p.es)}»</p>` : ''}
       ${p.palabras ? `<div class="tabla-envoltura desglose"><table>
-        <thead><tr><th>Hebreo</th><th>Transliteración</th><th>Sentido</th></tr></thead>
+        <thead><tr><th>${C().nombre}</th><th>Transliteración</th><th>Sentido</th></tr></thead>
         <tbody>${p.palabras.map(([h, t, s]) => `<tr><td>${esc(h)}</td><td class="tr">${esc(t)}</td><td>${esc(s)}</td></tr>`).join('')}</tbody>
       </table></div>` : ''}
       ${p.nota ? `<div class="nota">${p.nota}</div>` : ''}`;
@@ -311,8 +349,8 @@ const PASOS = {
   opcion(c, p, listo) {
     c.innerHTML = `<span class="etiqueta">${esc(p.etiqueta || 'Ejercicio')}</span>
       <p class="pregunta">${esc(p.pregunta)}</p>
-      ${p.mostrar ? (p.mostrarHebreo !== false && /[א-ת]/.test(p.mostrar)
-        ? `<span class="he enorme" lang="he">${esc(p.mostrar)}</span><p style="text-align:center">${botonAudio(p.mostrar)}</p>`
+      ${p.mostrar ? (p.mostrarOriginal !== false && esOriginal(p.mostrar)
+        ? `${original(p.mostrar, 'enorme')}<p style="text-align:center">${botonAudio(p.mostrar)}</p>`
         : `<p style="text-align:center;font-size:1.25rem;font-weight:600">${esc(p.mostrar)}</p>`) : ''}
       <div class="opciones">${p.opciones.map((o, k) => `<button class="opcion" data-k="${k}"><span class="tecla">${k + 1}</span>${esc(o)}</button>`).join('')}</div>
       <div id="retro"></div>`;
@@ -324,7 +362,7 @@ const PASOS = {
       const r = $('#retro', c);
       r.className = `retro ${ok ? 'bien' : 'mal'}`;
       r.innerHTML = `<b>${ok ? '¡Correcto!' : 'No exactamente.'}</b>${p.explica ? esc(p.explica) : ''}`;
-      envolverHebreo(r);
+      envolverOriginal(r);
       listo(ok);
     });
   },
@@ -376,7 +414,7 @@ function agregarTarjetas(lista) {
   }
   return n;
 }
-const pendientes = () => Object.entries(E.tarjetas).filter(([, t]) => t.vence <= hoy()).map(([id]) => id);
+const pendientes = () => misTarjetas().filter(id => E.tarjetas[id].vence <= hoy());
 
 function calificar(t, q) {           // q: 1 otra vez · 3 difícil · 4 bien · 5 fácil
   if (q < 3) { t.n = 0; t.iv = 0; }
@@ -391,13 +429,13 @@ function calificar(t, q) {           // q: 1 otra vez · 3 difícil · 4 bien ·
 
 function vistaRepaso(modo) {
   const libre = modo === 'libre';
-  let cola = libre ? barajar(Object.keys(E.tarjetas)).slice(0, 12) : barajar(pendientes());
+  let cola = libre ? barajar(misTarjetas()).slice(0, 12) : barajar(pendientes());
   let hechas = 0;
 
   if (!cola.length) {
-    const total = Object.keys(E.tarjetas).length;
+    const total = misTarjetas().length;
     return mostrar(`<div class="card" style="text-align:center">
-      <span class="he grande">טוֹב</span><p class="tr">ṭôb · «bueno»</p>
+      ${original(C().bien[0], 'grande')}<p class="tr">${C().bien[1]}</p>
       <h2>${total ? 'No tienes tarjetas pendientes hoy' : 'Aún no tienes tarjetas'}</h2>
       <p class="muted">${total ? 'Vuelve mañana o practica sin afectar tu calendario de repaso.' : 'Completa una lección y sus palabras y letras aparecerán aquí.'}</p>
       ${total ? `<a class="btn" href="#/repaso/libre" onclick="setTimeout(router)">Práctica libre</a>` : `<a class="btn primario" href="#/">Ir a las lecciones</a>`}
@@ -408,15 +446,15 @@ function vistaRepaso(modo) {
     if (!cola.length) {
       if (!libre) marcarRacha();
       return mostrar(`<div class="card" style="text-align:center">
-        <span class="he grande">חֲזַק</span><p class="tr">ḥăzaq · «¡sé fuerte!»</p>
+        ${original(C().animo[0], 'grande')}<p class="tr">${C().animo[1]}</p>
         <h2>Repaso terminado</h2><p>Repasaste ${hechas} ${hechas === 1 ? 'tarjeta' : 'tarjetas'}.</p>
         <a class="btn primario" href="#/">Volver al inicio</a></div>`);
     }
     const id = cola[0], t = E.tarjetas[id];
     mostrar(`
-      <p class="muted chico" style="text-align:center">${libre ? 'Práctica libre · ' : ''}Quedan ${cola.length}</p>
+      <p class="muted chico" style="text-align:center">${C().nombre} · ${libre ? 'Práctica libre · ' : ''}Quedan ${cola.length}</p>
       <div class="card tarjeta-repaso">
-        <span class="he enorme" lang="he">${esc(t.f)}</span>
+        ${original(t.f, 'enorme')}
         <p>${botonAudio(t.f, t.audio)}</p>
         <div id="resp" hidden class="respuesta">
           <b>${esc(t.a)}</b>${t.tr ? `<span class="tr">${esc(t.tr)}</span>` : ''}
@@ -443,24 +481,24 @@ function vistaRepaso(modo) {
   pintar();
 }
 
-/* ---------------- Alefato (consulta) ---------------- */
+/* ---------------- Alefato y alfabeto (consulta) ---------------- */
 
-async function vistaAlefato() {
-  const A = await cargarJSON('alefato.json');
+async function vistaAlfabeto() {
+  const A = await cargarJSON('alfabeto.json');
   mostrar(`
-    <h2>Alefato</h2>
-    <p class="muted">Las 22 consonantes, sus formas finales y las vocales. La transliteración es la que usan los análisis léxicos.</p>
+    <h2>${esc(A.titulo)}</h2>
+    <p class="muted">${esc(A.intro)}</p>
     <div class="card"><div class="rejilla">${A.letras.map(l => `
       <div class="letra">${botonAudio(l.he, l.audio)}
-        <span class="he" lang="he">${esc(l.he)}${l.final ? ` <small style="display:inline;font-size:.6em">${esc(l.final)}</small>` : ''}</span>
+        <span ${atributos(l.he)}>${esc(l.he)}${l.final ? ` <small style="display:inline;font-size:.6em">${esc(l.final)}</small>` : ''}</span>
         <b>${esc(l.nombre)}</b><span class="tr">${esc(l.tr)}</span><small>${esc(l.sonido)}</small></div>`).join('')}
     </div></div>
-    <h2>Vocales</h2>
+    <h2>${esc(A.tituloVocales)}</h2>
     <div class="card"><div class="tabla-envoltura"><table>
       <thead><tr><th>Signo</th><th>Nombre</th><th>Translit.</th><th>Suena</th></tr></thead>
       <tbody>${A.vocales.map(v => `<tr><td>${esc(v.he)}</td><td>${esc(v.nombre)}</td><td class="tr">${esc(v.tr)}</td><td>${esc(v.sonido)}</td></tr>`).join('')}</tbody>
     </table></div></div>
-    <h2>Otros signos</h2>
+    <h2>${esc(A.tituloSignos)}</h2>
     <div class="card"><div class="tabla-envoltura"><table>
       <tbody>${A.signos.map(s => `<tr><td>${esc(s.he)}</td><td><b>${esc(s.nombre)}</b><br><span class="muted chico">${esc(s.uso)}</span></td></tr>`).join('')}</tbody>
     </table></div></div>`);
@@ -483,7 +521,7 @@ async function vistaGlosario() {
   mostrar(`
     <h2>Glosario del análisis léxico</h2>
     <p class="muted">Los términos que aparecen en los análisis de versículos, con la lección donde se aprenden.</p>
-    <input class="buscar" type="search" placeholder="Buscar un término (piel, constructo, LXX…)" id="q">
+    <input class="buscar" type="search" placeholder="Buscar un término (${C().buscar})" id="q">
     <div class="card" id="lista">${G.map(fila).join('')}</div>`);
   const sinTildes = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
   $('#q').oninput = e => {
@@ -494,18 +532,20 @@ async function vistaGlosario() {
 
 /* ---------------- Ajustes ---------------- */
 
+const hayGriego = () => Object.keys(E.lecciones).some(id => cursoDeLeccion(id) === 'griego');
+
 function vistaAjustes() {
   const nT = Object.keys(E.tarjetas).length, nL = Object.values(E.lecciones).filter(l => l.completada).length;
   mostrar(`
     <h2>Ajustes</h2>
     ${tarjetaCuenta()}
     <div class="card">
-      <label class="ajuste"><span><b>Audio</b><br><span class="muted chico">${vozHe ? `Voz del sistema: ${esc(vozHe.name)} (pronunciación israelí moderna).` : 'Este dispositivo no tiene una voz en hebreo instalada.'}</span></span>
-        <input type="checkbox" id="audio" ${E.ajustes.audio ? 'checked' : ''}></label>
+      <label class="ajuste"><span><b>Audio en ${C().nombre.toLowerCase()}</b><br><span class="muted chico">${voz() ? `Voz del sistema: ${esc(voz().name)} (${C().avisoVoz}).` : `Este dispositivo no tiene una voz en ${C().nombre.toLowerCase()} instalada.`}</span></span>
+        <input type="checkbox" id="audio" ${E.ajustes[claveAudio()] ? 'checked' : ''}></label>
     </div>
     <div class="card">
       <h3>Tu progreso</h3>
-      <p class="muted chico">${nL} lecciones completadas y ${nT} tarjetas. ${S ? 'Se guarda en este dispositivo y en tu cuenta.' : 'Se guarda solo en este dispositivo: haz un respaldo para pasarlo a otro.'}</p>
+      <p class="muted chico">${nL} lecciones completadas y ${nT} tarjetas${hayGriego() ? ', entre hebreo y griego' : ''}. ${S ? 'Se guarda en este dispositivo y en tu cuenta.' : 'Se guarda solo en este dispositivo: haz un respaldo para pasarlo a otro.'}</p>
       <div class="fila-botones">
         <button class="btn" id="exportar">Exportar respaldo</button>
         <label class="btn" for="archivo">Importar respaldo</label>
@@ -515,9 +555,9 @@ function vistaAjustes() {
     </div>
     <div class="card">
       <h3>Acerca de</h3>
-      <p class="chico">Alef enseña hebreo bíblico para leer el texto del Antiguo Testamento y entender los análisis léxicos de los versículos. Texto hebreo cotejado con TAHOT, de STEPBible.org (CC BY 4.0), basado en el códice de Leningrado. Fuente: Noto Serif Hebrew (SIL OFL).</p>
+      <p class="chico">Alef enseña hebreo y griego bíblico para leer el texto de la Biblia y entender los análisis léxicos de los versículos. Textos cotejados con TAHOT (hebreo, basado en el códice de Leningrado) y TAGNT (griego), de STEPBible.org (CC BY 4.0). Fuentes: Noto Serif Hebrew y Gentium Plus (SIL OFL).</p>
     </div>`);
-  $('#audio').onchange = e => { E.ajustes.audio = e.target.checked; guardar(); };
+  $('#audio').onchange = e => { E.ajustes[claveAudio()] = e.target.checked; guardar(); };
   $('#exportar').onclick = () => {
     const blob = new Blob([JSON.stringify(E, null, 1)], { type: 'application/json' });
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `alef-respaldo-${hoy()}.json` });
@@ -532,7 +572,7 @@ function vistaAjustes() {
     } catch { alert('El archivo no es un respaldo válido de Alef.'); }
   };
   $('#borrar').onclick = () => {
-    if (confirm(`¿Borrar todas tus lecciones completadas y tarjetas${S ? ', también en tu cuenta y en tus otros dispositivos' : ''}? Esta acción no se puede deshacer.`)) {
+    if (confirm(`¿Borrar todas tus lecciones completadas y tarjetas${hayGriego() ? ', de hebreo y de griego' : ''}${S ? ', también en tu cuenta y en tus otros dispositivos' : ''}? Esta acción no se puede deshacer.`)) {
       E = { ...estadoInicial(), desde: Date.now() }; guardar(); location.hash = '#/';
     }
   };
@@ -556,6 +596,7 @@ document.addEventListener('keydown', e => {
 /* ---------------- Arranque ---------------- */
 
 pintarRacha();
+pintarCurso();
 router();
 iniciarCuentas();
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

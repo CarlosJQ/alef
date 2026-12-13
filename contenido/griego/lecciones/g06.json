@@ -1,0 +1,257 @@
+{
+ "id": "g06",
+ "titulo": "Acentos y puntuación",
+ "tarjetas": [
+  {
+   "id": "gr:agudo",
+   "frente": "ά",
+   "atras": "Acento agudo",
+   "tr": "´",
+   "nota": "Marca la sílaba fuerte."
+  },
+  {
+   "id": "gr:grave",
+   "frente": "ὰ",
+   "atras": "Acento grave",
+   "tr": "`",
+   "nota": "Reemplaza al agudo en la última sílaba cuando sigue otra palabra."
+  },
+  {
+   "id": "gr:circunflejo",
+   "frente": "ᾶ",
+   "atras": "Acento circunflejo",
+   "tr": "˜",
+   "nota": "Solo va sobre vocales largas y diptongos."
+  },
+  {
+   "id": "gr:pregunta",
+   "frente": ";",
+   "atras": "Signo de pregunta",
+   "tr": "?",
+   "nota": "¡Parece un punto y coma!"
+  },
+  {
+   "id": "gr:punto-alto",
+   "frente": "·",
+   "atras": "Punto alto",
+   "tr": ";",
+   "nota": "Equivale a nuestro punto y coma o dos puntos."
+  },
+  {
+   "id": "gr:tis-quien",
+   "frente": "τίς",
+   "atras": "¿quién?",
+   "tr": "tis",
+   "nota": "Con acento agudo: pregunta."
+  },
+  {
+   "id": "gr:tis-alguien",
+   "frente": "τις",
+   "atras": "alguien, alguno",
+   "tr": "tis",
+   "nota": "Sin acento propio: indefinido."
+  },
+  {
+   "id": "gr:ei-si",
+   "frente": "εἰ",
+   "atras": "si (condición)",
+   "tr": "ei",
+   "nota": "Espíritu suave, sin acento."
+  },
+  {
+   "id": "gr:ei-eres",
+   "frente": "εἶ",
+   "atras": "eres",
+   "tr": "ei",
+   "nota": "Con circunflejo."
+  },
+  {
+   "id": "gr:he-la",
+   "frente": "ἡ",
+   "atras": "la",
+   "tr": "hē",
+   "nota": "Artículo femenino: espíritu áspero."
+  },
+  {
+   "id": "gr:e-o",
+   "frente": "ἤ",
+   "atras": "o",
+   "tr": "ē",
+   "nota": "Espíritu suave y acento."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La rayita de encima",
+   "titulo": "Tres acentos, una sola función",
+   "html": "<p>Casi toda palabra griega lleva un acento. Hay tres: <b>agudo</b> (ά), <b>grave</b> (ὰ) y <b>circunflejo</b> (ᾶ).</p><p>En su origen indicaban el tono musical de la voz. Hoy los leemos igual: <b>marcan la sílaba fuerte</b>.</p><p>No necesitas aprender las reglas para colocarlos. Basta con leerlos y fijarte cuando distinguen dos palabras.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los acentos",
+   "ids": [
+    "gr:agudo",
+    "gr:grave",
+    "gr:circunflejo"
+   ],
+   "despues": "θεός aparece como θεὸς en medio de una frase. Es la misma palabra: el agudo final se vuelve grave porque sigue otra palabra. En los diccionarios la verás con agudo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En el texto encuentras esta palabra. ¿Cómo la buscarías en un diccionario?",
+   "mostrar": "θεὸς",
+   "opciones": [
+    "θεός",
+    "θεὸς",
+    "θέος"
+   ],
+   "correcta": 0,
+   "explica": "El acento grave vuelve a ser agudo cuando la palabra está sola."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Casi iguales, pero distintas",
+   "columnas": [
+    "Una",
+    "Otra"
+   ],
+   "filas": [
+    [
+     "τίς · ¿quién?",
+     "τις · alguien"
+    ],
+    [
+     "εἰ · si",
+     "εἶ · eres"
+    ],
+    [
+     "ἡ · la",
+     "ἤ · o"
+    ],
+    [
+     "ἐν · en",
+     "ἕν · uno"
+    ]
+   ],
+   "etiqueta": "Atención",
+   "intro": "Aquí el acento o el espíritu cambia el sentido."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "mostrar": "εἶ",
+   "opciones": [
+    "eres",
+    "si (condición)",
+    "o"
+   ],
+   "correcta": 0,
+   "explica": "Con circunflejo es el verbo: εἶ, «eres». Sin acento, εἰ, es «si»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta palabra?",
+   "mostrar": "τίς",
+   "opciones": [
+    "¿quién?",
+    "alguien",
+    "la"
+   ],
+   "correcta": 0,
+   "explica": "Con acento agudo, τίς pregunta: «¿quién?»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Signos de lectura",
+   "titulo": "La puntuación",
+   "html": "<p>La coma y el punto son como los nuestros. Cambian dos:</p><p><b>;</b> es el <b>signo de pregunta</b>. No hay signo de apertura.<br><b>·</b> (punto alto) equivale a nuestro <b>punto y coma</b> o a los <b>dos puntos</b>.</p><div class='puente'>Los manuscritos más antiguos casi no tienen acentos ni puntuación: los pusieron copistas y editores posteriores. Por eso un comentario puede discutir si una frase es pregunta o afirmación, o dónde va una coma.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos signos nuevos",
+   "ids": [
+    "gr:pregunta",
+    "gr:punto-alto"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 16:15",
+   "he": "ὑμεῖς δὲ τίνα με λέγετε εἶναι;",
+   "tr": "hymeis de tina me legete einai?",
+   "es": "Y ustedes, ¿quién dicen que soy yo?",
+   "palabras": [
+    [
+     "ὑμεῖς",
+     "hymeis",
+     "ustedes"
+    ],
+    [
+     "δὲ",
+     "de",
+     "y, pero"
+    ],
+    [
+     "τίνα",
+     "tina",
+     "¿a quién?"
+    ],
+    [
+     "με",
+     "me",
+     "a mí"
+    ],
+    [
+     "λέγετε",
+     "legete",
+     "dicen"
+    ],
+    [
+     "εἶναι",
+     "einai",
+     "ser"
+    ]
+   ],
+   "titulo": "La pregunta de Jesús",
+   "nota": "El «;» final es el signo de pregunta. Pedro responde en el versículo siguiente: «Tú <b>eres</b> (εἶ) el Cristo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Letras que se caen",
+   "titulo": "El apóstrofo",
+   "html": "<p>Cuando una palabra corta termina en vocal y la siguiente empieza con vocal, la primera puede perder la suya. Un <b>apóstrofo</b> señala el hueco, como en «pa’ arriba».</p><p>En Juan 1:3, δι’ αὐτοῦ, «por medio de él», es διά + αὐτοῦ.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica el «;» al final de una frase griega?",
+   "opciones": [
+    "Que es una pregunta",
+    "Que sigue una enumeración",
+    "Que hay una pausa breve"
+   ],
+   "correcta": 0,
+   "explica": "El punto y coma griego es nuestro signo de interrogación."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:tis-quien",
+    "gr:tis-alguien",
+    "gr:ei-si",
+    "gr:ei-eres",
+    "gr:he-la",
+    "gr:e-o"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Los acentos marcan la sílaba fuerte. Y recuerda: «;» pregunta."
+}

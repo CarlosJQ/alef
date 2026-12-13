@@ -1,0 +1,285 @@
+{
+ "id": "g05",
+ "titulo": "Los espíritus y la gamma nasal",
+ "tarjetas": [
+  {
+   "id": "gr:esp-suave",
+   "frente": "᾿",
+   "atras": "Espíritu suave",
+   "tr": "—",
+   "nota": "No se pronuncia. Se abre hacia la izquierda, como una coma."
+  },
+  {
+   "id": "gr:esp-aspero",
+   "frente": "῾",
+   "atras": "Espíritu áspero",
+   "tr": "h",
+   "nota": "Suena como una h aspirada, una j suave."
+  },
+  {
+   "id": "gr:en",
+   "frente": "ἐν",
+   "atras": "en",
+   "tr": "en",
+   "nota": "Preposición muy frecuente. Espíritu suave."
+  },
+  {
+   "id": "gr:hen",
+   "frente": "ἕν",
+   "atras": "uno (una cosa)",
+   "tr": "hen",
+   "nota": "Espíritu áspero: hen."
+  },
+  {
+   "id": "gr:ho",
+   "frente": "ὁ",
+   "atras": "el",
+   "tr": "ho",
+   "nota": "Artículo masculino. Espíritu áspero: ho."
+  },
+  {
+   "id": "gr:ego",
+   "frente": "ἐγώ",
+   "atras": "yo",
+   "tr": "egō",
+   "nota": "De ahí «egoísmo» y «ego»."
+  },
+  {
+   "id": "gr:hodos",
+   "frente": "ὁδός",
+   "atras": "camino",
+   "tr": "hodos",
+   "nota": "De ahí «éxodo» (salida) y «método»."
+  },
+  {
+   "id": "gr:hagios",
+   "frente": "ἅγιος",
+   "atras": "santo",
+   "tr": "hagios",
+   "nota": "De ahí «hagiografía», vida de los santos."
+  },
+  {
+   "id": "gr:hyios",
+   "frente": "υἱός",
+   "atras": "hijo",
+   "tr": "hyios",
+   "nota": "El espíritu va sobre la segunda vocal del diptongo."
+  },
+  {
+   "id": "gr:angelos",
+   "frente": "ἄγγελος",
+   "atras": "mensajero, ángel",
+   "tr": "angelos",
+   "nota": "γγ suena ng: ánguelos."
+  },
+  {
+   "id": "gr:euangelion",
+   "frente": "εὐαγγέλιον",
+   "atras": "evangelio, buena noticia",
+   "tr": "euangelion",
+   "nota": "εὐ, «bien», + ἄγγελος, «mensajero»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Un signo obligatorio",
+   "titulo": "Los espíritus",
+   "html": "<p>Toda palabra que empieza con <b>vocal</b> lleva encima un signo pequeño llamado <b>espíritu</b> (en griego, «aliento»).</p><p><b>Suave</b> (᾿): no se pronuncia. ἐν se lee <i>en</i>.<br><b>Áspero</b> (῾): añade una h aspirada. ἕν se lee <i>hen</i>.</p><p>Truco: el áspero se abre hacia la derecha, como una <b>c</b>; el suave se curva al revés, como una coma o apóstrofo.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los dos espíritus",
+   "ids": [
+    "gr:esp-suave",
+    "gr:esp-aspero"
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se translitera esta palabra?",
+   "mostrar": "ὁδός",
+   "opciones": [
+    "hodos",
+    "odos",
+    "rodos"
+   ],
+   "correcta": 0,
+   "explica": "Lleva espíritu áspero, así que empieza con h: hodos, «camino»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se translitera esta palabra?",
+   "mostrar": "ἐγώ",
+   "opciones": [
+    "egō",
+    "hegō",
+    "ego"
+   ],
+   "correcta": 0,
+   "explica": "El espíritu es suave (sin h) y la última letra es omega (ō)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un solo signo cambia la palabra",
+   "titulo": "«En» y «uno»",
+   "html": "<p>Compara estas dos palabras:</p><p><b>ἐν</b> (en) = «en»<br><b>ἕν</b> (hen) = «uno»</p><p>Las letras son las mismas. Solo cambian el espíritu y el acento. «Yo y el Padre <b>uno</b> somos» (Juan 10:30) usa la segunda: ἕν.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de las dos significa «uno»?",
+   "opciones": [
+    "ἕν",
+    "ἐν"
+   ],
+   "correcta": 0,
+   "explica": "ἕν, con espíritu áspero. Está en neutro: «una sola cosa»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Dónde se escribe el espíritu",
+   "columnas": [
+    "Caso",
+    "Lugar",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Vocal minúscula",
+     "encima",
+     "ἐγώ"
+    ],
+    [
+     "Vocal mayúscula",
+     "delante",
+     "Ἐν"
+    ],
+    [
+     "Diptongo",
+     "sobre la segunda vocal",
+     "υἱός"
+    ],
+    [
+     "ρ inicial",
+     "encima; siempre áspero",
+     "ῥῆμα"
+    ]
+   ],
+   "etiqueta": "Detalles",
+   "despues": "La ρ inicial se translitera rh: ῥῆμα, rhēma. Y la υ inicial también lleva siempre espíritu áspero."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un sonido escondido",
+   "titulo": "La gamma nasal",
+   "html": "<p>Cuando la γ va delante de otra <b>γ</b>, o de <b>κ, ξ, χ</b>, suena <b>n</b>. Por eso ἄγγελος se lee <i>ánguelos</i> y se translitera <b>angelos</b>.</p><p>De esa palabra viene <b>εὐαγγέλιον</b>, «buena noticia»: evangelio.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se translitera esta palabra?",
+   "mostrar": "ἄγγελος",
+   "opciones": [
+    "angelos",
+    "aggelos",
+    "hangelos"
+   ],
+   "correcta": 0,
+   "explica": "γγ se translitera ng, y el espíritu es suave."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:en",
+    "gr:hen",
+    "gr:ho",
+    "gr:ego",
+    "gr:hodos",
+    "gr:hagios",
+    "gr:hyios",
+    "gr:angelos",
+    "gr:euangelion"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 14:6",
+   "he": "ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή",
+   "tr": "egō eimi hē hodos kai hē alētheia kai hē zōē",
+   "es": "Yo soy el camino, y la verdad, y la vida",
+   "palabras": [
+    [
+     "ἐγώ",
+     "egō",
+     "yo"
+    ],
+    [
+     "εἰμι",
+     "eimi",
+     "soy"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el / la (femenino)"
+    ],
+    [
+     "ὁδὸς",
+     "hodos",
+     "camino"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἀλήθεια",
+     "alētheia",
+     "verdad"
+    ],
+    [
+     "ζωή",
+     "zōē",
+     "vida"
+    ]
+   ],
+   "titulo": "Busca los espíritus",
+   "nota": "Tienen espíritu áspero ἡ (hē) y ὁδὸς (hodos). «Camino» es femenino en griego: por eso lleva ἡ."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su sentido.",
+   "pares": [
+    [
+     "ὁδός",
+     "camino"
+    ],
+    [
+     "ἅγιος",
+     "santo"
+    ],
+    [
+     "υἱός",
+     "hijo"
+    ],
+    [
+     "ἄγγελος",
+     "mensajero"
+    ],
+    [
+     "ἐγώ",
+     "yo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Antes de leer una palabra que empieza con vocal, mira su espíritu: ¿lleva h o no?"
+}

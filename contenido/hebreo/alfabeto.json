@@ -1,0 +1,299 @@
+{
+ "titulo": "Alefato",
+ "intro": "Las 22 consonantes, sus formas finales y las vocales. La transliteración es la que usan los análisis léxicos.",
+ "tituloVocales": "Vocales",
+ "tituloSignos": "Otros signos",
+ "letras": [
+  {
+   "he": "א",
+   "nombre": "Álef",
+   "tr": "ʾ",
+   "sonido": "Muda; sostiene una vocal",
+   "audio": "אָלֶף"
+  },
+  {
+   "he": "ב",
+   "nombre": "Bet",
+   "tr": "b",
+   "sonido": "בּ b · ב v",
+   "audio": "בֵּית"
+  },
+  {
+   "he": "ג",
+   "nombre": "Guímel",
+   "tr": "g",
+   "sonido": "g de «gato»",
+   "audio": "גִּימֶל"
+  },
+  {
+   "he": "ד",
+   "nombre": "Dálet",
+   "tr": "d",
+   "sonido": "d",
+   "audio": "דָּלֶת"
+  },
+  {
+   "he": "ה",
+   "nombre": "He",
+   "tr": "h",
+   "sonido": "h aspirada suave",
+   "audio": "הֵא"
+  },
+  {
+   "he": "ו",
+   "nombre": "Waw",
+   "tr": "w",
+   "sonido": "w (hoy, v)",
+   "audio": "וָו"
+  },
+  {
+   "he": "ז",
+   "nombre": "Záyin",
+   "tr": "z",
+   "sonido": "z sonora",
+   "audio": "זַיִן"
+  },
+  {
+   "he": "ח",
+   "nombre": "Jet",
+   "tr": "ḥ",
+   "sonido": "j suave, de garganta",
+   "audio": "חֵית"
+  },
+  {
+   "he": "ט",
+   "nombre": "Tet",
+   "tr": "ṭ",
+   "sonido": "t",
+   "audio": "טֵית"
+  },
+  {
+   "he": "י",
+   "nombre": "Yod",
+   "tr": "y",
+   "sonido": "y de «yo»",
+   "audio": "יוֹד"
+  },
+  {
+   "he": "כ",
+   "final": "ך",
+   "nombre": "Kaf",
+   "tr": "k",
+   "sonido": "כּ k · כ j",
+   "audio": "כַּף"
+  },
+  {
+   "he": "ל",
+   "nombre": "Lámed",
+   "tr": "l",
+   "sonido": "l",
+   "audio": "לָמֶד"
+  },
+  {
+   "he": "מ",
+   "final": "ם",
+   "nombre": "Mem",
+   "tr": "m",
+   "sonido": "m",
+   "audio": "מֵם"
+  },
+  {
+   "he": "נ",
+   "final": "ן",
+   "nombre": "Nun",
+   "tr": "n",
+   "sonido": "n",
+   "audio": "נוּן"
+  },
+  {
+   "he": "ס",
+   "nombre": "Sámej",
+   "tr": "s",
+   "sonido": "s",
+   "audio": "סָמֶךְ"
+  },
+  {
+   "he": "ע",
+   "nombre": "Áyin",
+   "tr": "ʿ",
+   "sonido": "Gutural; hoy, muda",
+   "audio": "עַיִן"
+  },
+  {
+   "he": "פ",
+   "final": "ף",
+   "nombre": "Pe",
+   "tr": "p",
+   "sonido": "פּ p · פ f",
+   "audio": "פֵּא"
+  },
+  {
+   "he": "צ",
+   "final": "ץ",
+   "nombre": "Tsade",
+   "tr": "ṣ",
+   "sonido": "ts",
+   "audio": "צָדִי"
+  },
+  {
+   "he": "ק",
+   "nombre": "Qof",
+   "tr": "q",
+   "sonido": "k profunda",
+   "audio": "קוֹף"
+  },
+  {
+   "he": "ר",
+   "nombre": "Resh",
+   "tr": "r",
+   "sonido": "r suave",
+   "audio": "רֵישׁ"
+  },
+  {
+   "he": "שׂ",
+   "nombre": "Sin",
+   "tr": "ś",
+   "sonido": "s (punto a la izquierda)",
+   "audio": "שִׂין"
+  },
+  {
+   "he": "שׁ",
+   "nombre": "Shin",
+   "tr": "š",
+   "sonido": "sh (punto a la derecha)",
+   "audio": "שִׁין"
+  },
+  {
+   "he": "ת",
+   "nombre": "Tav",
+   "tr": "t",
+   "sonido": "t",
+   "audio": "תָּו"
+  }
+ ],
+ "vocales": [
+  {
+   "he": "מָ",
+   "nombre": "Qamets",
+   "tr": "ā",
+   "sonido": "a (larga)"
+  },
+  {
+   "he": "מַ",
+   "nombre": "Pataj",
+   "tr": "a",
+   "sonido": "a (breve)"
+  },
+  {
+   "he": "מֵ",
+   "nombre": "Tsere",
+   "tr": "ē",
+   "sonido": "e (larga)"
+  },
+  {
+   "he": "מֵי",
+   "nombre": "Tsere con yod",
+   "tr": "ê",
+   "sonido": "e (larga)"
+  },
+  {
+   "he": "מֶ",
+   "nombre": "Segol",
+   "tr": "e",
+   "sonido": "e (breve)"
+  },
+  {
+   "he": "מִי",
+   "nombre": "Jireq con yod",
+   "tr": "î",
+   "sonido": "i (larga)"
+  },
+  {
+   "he": "מִ",
+   "nombre": "Jireq",
+   "tr": "i",
+   "sonido": "i (breve)"
+  },
+  {
+   "he": "מֹ",
+   "nombre": "Jolem",
+   "tr": "ō",
+   "sonido": "o (larga)"
+  },
+  {
+   "he": "מוֹ",
+   "nombre": "Jolem con waw",
+   "tr": "ô",
+   "sonido": "o (larga)"
+  },
+  {
+   "he": "מָ",
+   "nombre": "Qamets jatuf",
+   "tr": "o",
+   "sonido": "o (breve, en sílaba cerrada átona)"
+  },
+  {
+   "he": "מוּ",
+   "nombre": "Shureq",
+   "tr": "û",
+   "sonido": "u (larga)"
+  },
+  {
+   "he": "מֻ",
+   "nombre": "Qibbuts",
+   "tr": "u",
+   "sonido": "u (breve)"
+  },
+  {
+   "he": "מְ",
+   "nombre": "Shevá",
+   "tr": "ᵉ / —",
+   "sonido": "e muy breve, o nada"
+  },
+  {
+   "he": "מֲ",
+   "nombre": "Jatef pataj",
+   "tr": "ă",
+   "sonido": "a muy breve"
+  },
+  {
+   "he": "מֱ",
+   "nombre": "Jatef segol",
+   "tr": "ĕ",
+   "sonido": "e muy breve"
+  },
+  {
+   "he": "מֳ",
+   "nombre": "Jatef qamets",
+   "tr": "ŏ",
+   "sonido": "o muy breve"
+  }
+ ],
+ "signos": [
+  {
+   "he": "בּ",
+   "nombre": "Daguesh",
+   "uso": "Punto dentro de la letra. Suave: cambia el sonido de ב כ פ (y marca ג ד ת). Fuerte: duplica la consonante."
+  },
+  {
+   "he": "הּ",
+   "nombre": "Mappiq",
+   "uso": "Punto en una ה final: indica que la ה se pronuncia (לָהּ lāh, «a ella»)."
+  },
+  {
+   "he": "כָּל־",
+   "nombre": "Maqqef",
+   "uso": "Guion alto que une dos palabras en una sola unidad de acento."
+  },
+  {
+   "he": "׃",
+   "nombre": "Sof pasuq",
+   "uso": "Dos puntos al final del versículo."
+  },
+  {
+   "he": "מ֑",
+   "nombre": "Atnaj",
+   "uso": "Acento que divide el versículo en dos mitades."
+  }
+ ]
+}

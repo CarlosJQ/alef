@@ -361,7 +361,8 @@ function haceCuanto(ms) {
 async function vistaGrupo() {
   if (!S) { location.hash = '#/cuenta'; return; }
   mostrar('<p class="cargando">Cargando…</p>');
-  const todas = (await todasLasLecciones()).filter(l => l.disponible);
+  const cursos = await Promise.all(Object.entries(CURSOS).map(async ([id, c]) => ({ nombre: c.nombre, lecciones: (await todasLasLecciones(id)).filter(l => l.disponible) })));
+  const todas = cursos.flatMap(c => c.lecciones);
   const personas = [];
   let pagina = '';
   try {
@@ -383,16 +384,19 @@ async function vistaGrupo() {
   mostrar(`<h2>Avance del grupo</h2>
     <p class="muted chico">${personas.length} ${personas.length === 1 ? 'persona' : 'personas'}. Toca un nombre para ver sus puntajes.</p>
     ${personas.map(p => {
-      const ids = Object.keys(p.notas), prom = ids.length ? Math.round(ids.reduce((s, i) => s + p.notas[i], 0) / ids.length) : 0;
-      const ult = todas.filter(l => l.id in p.notas).pop();
+      const suyos = cursos.map(c => ({ ...c, hechas: c.lecciones.filter(l => l.id in p.notas) })).filter(c => c.hechas.length);
+      const barras = suyos.length ? suyos : [{ ...cursos[0], hechas: [] }];
       return `<details class="card persona"><summary>
           <span class="persona-nombre"><b>${esc(p.nombre)}</b><small>Última visita: ${haceCuanto(p.visto)}</small></span>
-          <span class="persona-cuenta"><b>${ids.length}</b><small>de ${todas.length}</small></span>
-          <span class="barra"><div style="width:${todas.length ? ids.length / todas.length * 100 : 0}%"></div></span></summary>
+          <span class="persona-cuenta">${barras.map(c => `<span><small>${c.nombre}</small> <b>${c.hechas.length}</b> <small>de ${c.lecciones.length}</small></span>`).join('')}</span>
+          ${barras.map(c => `<span class="barra"><div style="width:${c.hechas.length / c.lecciones.length * 100}%"></div></span>`).join('')}</summary>
         <p class="chico">${esc(p.correo)}</p>
-        <p class="chico">Promedio: <b>${ids.length ? prom + '%' : '—'}</b> · Tarjetas: <b>${p.tarjetas}</b> · Días seguidos: <b>${p.racha}</b></p>
-        ${ult ? `<p class="chico">Lección más avanzada: ${ult.n}. ${esc(ult.titulo)}</p>` : '<p class="muted chico">Aún no completa ninguna lección.</p>'}
-        <div class="notas">${todas.filter(l => l.id in p.notas).map(l => `<span class="${p.notas[l.id] < 70 ? 'baja' : ''}" title="${esc(l.titulo)}"><small>${l.n}</small>${p.notas[l.id]}%</span>`).join('')}</div>
+        <p class="chico">Tarjetas: <b>${p.tarjetas}</b> · Días seguidos: <b>${p.racha}</b></p>
+        ${suyos.map(c => {
+          const ult = c.hechas.at(-1), prom = Math.round(c.hechas.reduce((x, l) => x + p.notas[l.id], 0) / c.hechas.length);
+          return `<h3>${c.nombre}</h3><p class="chico">Promedio: <b>${prom}%</b> · Lección más avanzada: ${ult.n}. ${esc(ult.titulo)}</p>
+            <div class="notas">${c.hechas.map(l => `<span class="${p.notas[l.id] < 70 ? 'baja' : ''}" title="${esc(l.titulo)}"><small>${l.n}</small>${p.notas[l.id]}%</span>`).join('')}</div>`;
+        }).join('') || '<p class="muted chico">Aún no completa ninguna lección.</p>'}
       </details>`;
     }).join('')}
     <a class="btn" href="#/ajustes">Volver</a>`);

@@ -1,0 +1,444 @@
+{
+ "idioma": "griego",
+ "titulo": "Griego bíblico",
+ "modulos": [
+  {
+   "id": "gm01",
+   "titulo": "Escritura y sonidos",
+   "lecciones": [
+    {
+     "id": "g01",
+     "n": 1,
+     "titulo": "El griego del Nuevo Testamento y las primeras letras",
+     "disponible": true
+    },
+    {
+     "id": "g02",
+     "n": 2,
+     "titulo": "Las demás letras y la sigma final",
+     "disponible": true
+    },
+    {
+     "id": "g03",
+     "n": 3,
+     "titulo": "Letras que engañan y las mayúsculas",
+     "disponible": true
+    },
+    {
+     "id": "g04",
+     "n": 4,
+     "titulo": "Vocales, diptongos e iota suscrita",
+     "disponible": true
+    },
+    {
+     "id": "g05",
+     "n": 5,
+     "titulo": "Los espíritus y la gamma nasal",
+     "disponible": true
+    },
+    {
+     "id": "g06",
+     "n": 6,
+     "titulo": "Acentos y puntuación",
+     "disponible": true
+    },
+    {
+     "id": "g07",
+     "n": 7,
+     "titulo": "Sílabas y transliteración",
+     "disponible": true
+    },
+    {
+     "id": "g08",
+     "n": 8,
+     "titulo": "Lectura: Juan 1:1 y los nombres de Jesús",
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "id": "gm02",
+   "titulo": "El sustantivo",
+   "lecciones": [
+    {
+     "id": "g09",
+     "n": 9,
+     "titulo": "Los casos: nominativo y acusativo",
+     "disponible": false
+    },
+    {
+     "id": "g10",
+     "n": 10,
+     "titulo": "Género, número y artículo",
+     "disponible": false
+    },
+    {
+     "id": "g11",
+     "n": 11,
+     "titulo": "El genitivo",
+     "disponible": false
+    },
+    {
+     "id": "g12",
+     "n": 12,
+     "titulo": "El dativo y el vocativo",
+     "disponible": false
+    },
+    {
+     "id": "g13",
+     "n": 13,
+     "titulo": "La primera declinación",
+     "disponible": false
+    },
+    {
+     "id": "g14",
+     "n": 14,
+     "titulo": "Preposiciones y sus casos · lectura de Juan 1:1–2",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm03",
+   "titulo": "La frase nominal",
+   "lecciones": [
+    {
+     "id": "g15",
+     "n": 15,
+     "titulo": "El adjetivo",
+     "disponible": false
+    },
+    {
+     "id": "g16",
+     "n": 16,
+     "titulo": "εἰμί y la oración con «ser»",
+     "disponible": false
+    },
+    {
+     "id": "g17",
+     "n": 17,
+     "titulo": "Pronombres personales y αὐτός",
+     "disponible": false
+    },
+    {
+     "id": "g18",
+     "n": 18,
+     "titulo": "Demostrativos, relativos e interrogativos",
+     "disponible": false
+    },
+    {
+     "id": "g19",
+     "n": 19,
+     "titulo": "Negación y conjunciones · lectura de 1 Juan 4:8",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm04",
+   "titulo": "Tercera declinación y usos de los casos",
+   "lecciones": [
+    {
+     "id": "g20",
+     "n": 20,
+     "titulo": "Temas en consonante",
+     "disponible": false
+    },
+    {
+     "id": "g21",
+     "n": 21,
+     "titulo": "Neutros en -μα y en -ος",
+     "disponible": false
+    },
+    {
+     "id": "g22",
+     "n": 22,
+     "titulo": "Temas en vocal; πᾶς y εἷς",
+     "disponible": false
+    },
+    {
+     "id": "g23",
+     "n": 23,
+     "titulo": "Usos del genitivo",
+     "disponible": false
+    },
+    {
+     "id": "g24",
+     "n": 24,
+     "titulo": "Usos del dativo · Romanos 6:6",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm05",
+   "titulo": "El verbo I: el sistema",
+   "lecciones": [
+    {
+     "id": "g25",
+     "n": 25,
+     "titulo": "Cómo está hecho un verbo griego",
+     "disponible": false
+    },
+    {
+     "id": "g26",
+     "n": 26,
+     "titulo": "El presente activo",
+     "disponible": false
+    },
+    {
+     "id": "g27",
+     "n": 27,
+     "titulo": "Voz media y pasiva",
+     "disponible": false
+    },
+    {
+     "id": "g28",
+     "n": 28,
+     "titulo": "El imperfecto y el aumento",
+     "disponible": false
+    },
+    {
+     "id": "g29",
+     "n": 29,
+     "titulo": "El futuro",
+     "disponible": false
+    },
+    {
+     "id": "g30",
+     "n": 30,
+     "titulo": "Aspecto, no solo tiempo",
+     "disponible": false
+    },
+    {
+     "id": "g31",
+     "n": 31,
+     "titulo": "Cómo se escribe un análisis",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm06",
+   "titulo": "El verbo II: aoristo y perfecto",
+   "lecciones": [
+    {
+     "id": "g32",
+     "n": 32,
+     "titulo": "El aoristo primero",
+     "disponible": false
+    },
+    {
+     "id": "g33",
+     "n": 33,
+     "titulo": "El aoristo segundo",
+     "disponible": false
+    },
+    {
+     "id": "g34",
+     "n": 34,
+     "titulo": "Aoristo y futuro pasivos; el pasivo divino",
+     "disponible": false
+    },
+    {
+     "id": "g35",
+     "n": 35,
+     "titulo": "El perfecto",
+     "disponible": false
+    },
+    {
+     "id": "g36",
+     "n": 36,
+     "titulo": "Perfecto medio y pasivo; pluscuamperfecto",
+     "disponible": false
+    },
+    {
+     "id": "g37",
+     "n": 37,
+     "titulo": "Lo que el aoristo dice y lo que no dice",
+     "disponible": false
+    },
+    {
+     "id": "g38",
+     "n": 38,
+     "titulo": "Lectura: Juan 3:16",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm07",
+   "titulo": "Modos, infinitivo y participio",
+   "lecciones": [
+    {
+     "id": "g39",
+     "n": 39,
+     "titulo": "El subjuntivo",
+     "disponible": false
+    },
+    {
+     "id": "g40",
+     "n": 40,
+     "titulo": "ἵνα y el propósito; οὐ μή",
+     "disponible": false
+    },
+    {
+     "id": "g41",
+     "n": 41,
+     "titulo": "El imperativo",
+     "disponible": false
+    },
+    {
+     "id": "g42",
+     "n": 42,
+     "titulo": "El infinitivo",
+     "disponible": false
+    },
+    {
+     "id": "g43",
+     "n": 43,
+     "titulo": "El participio presente",
+     "disponible": false
+    },
+    {
+     "id": "g44",
+     "n": 44,
+     "titulo": "El participio aoristo y perfecto",
+     "disponible": false
+    },
+    {
+     "id": "g45",
+     "n": 45,
+     "titulo": "Genitivo absoluto y perifrásticas",
+     "disponible": false
+    },
+    {
+     "id": "g46",
+     "n": 46,
+     "titulo": "Lectura: Mateo 28:19–20",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm08",
+   "titulo": "Verbos que cambian de forma",
+   "lecciones": [
+    {
+     "id": "g47",
+     "n": 47,
+     "titulo": "Verbos contractos",
+     "disponible": false
+    },
+    {
+     "id": "g48",
+     "n": 48,
+     "titulo": "Verbos líquidos",
+     "disponible": false
+    },
+    {
+     "id": "g49",
+     "n": 49,
+     "titulo": "Verbos en -μι",
+     "disponible": false
+    },
+    {
+     "id": "g50",
+     "n": 50,
+     "titulo": "Verbos con varias raíces",
+     "disponible": false
+    },
+    {
+     "id": "g51",
+     "n": 51,
+     "titulo": "Verbos compuestos",
+     "disponible": false
+    },
+    {
+     "id": "g52",
+     "n": 52,
+     "titulo": "De una forma desconocida al léxico",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm09",
+   "titulo": "Herramientas del análisis léxico",
+   "lecciones": [
+    {
+     "id": "g53",
+     "n": 53,
+     "titulo": "Números Strong y léxicos",
+     "disponible": false
+    },
+    {
+     "id": "g54",
+     "n": 54,
+     "titulo": "Etiquetas morfológicas",
+     "disponible": false
+    },
+    {
+     "id": "g55",
+     "n": 55,
+     "titulo": "Ediciones del Nuevo Testamento",
+     "disponible": false
+    },
+    {
+     "id": "g56",
+     "n": 56,
+     "titulo": "Crítica textual",
+     "disponible": false
+    },
+    {
+     "id": "g57",
+     "n": 57,
+     "titulo": "Frecuencia, campo semántico y falacias",
+     "disponible": false
+    },
+    {
+     "id": "g58",
+     "n": 58,
+     "titulo": "Sintaxis: condicionales, orden y quiasmo",
+     "disponible": false
+    }
+   ]
+  },
+  {
+   "id": "gm10",
+   "titulo": "Lecturas guiadas",
+   "lecciones": [
+    {
+     "id": "g59",
+     "n": 59,
+     "titulo": "Juan 1:1–5",
+     "disponible": false
+    },
+    {
+     "id": "g60",
+     "n": 60,
+     "titulo": "Mateo 6:9–13",
+     "disponible": false
+    },
+    {
+     "id": "g61",
+     "n": 61,
+     "titulo": "Efesios 2:8–10",
+     "disponible": false
+    },
+    {
+     "id": "g62",
+     "n": 62,
+     "titulo": "Romanos 6:3–6",
+     "disponible": false
+    },
+    {
+     "id": "g63",
+     "n": 63,
+     "titulo": "Examen final",
+     "disponible": false
+    }
+   ]
+  }
+ ]
+}

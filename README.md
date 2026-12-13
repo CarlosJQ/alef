@@ -1,6 +1,6 @@
-# Alef · Hebreo bíblico
+# Alef · Hebreo y griego bíblico
 
-App web instalable para aprender hebreo bíblico desde cero: lecciones cortas, ejercicios, repaso espaciado y un glosario de los términos que aparecen en los análisis léxicos de versículos del Antiguo Testamento.
+App web instalable para aprender hebreo y griego bíblico desde cero: lecciones cortas, ejercicios, repaso espaciado y un glosario de los términos que aparecen en los análisis léxicos de versículos de la Biblia.
 
 ## Cómo probarla en tu computadora
 
@@ -17,7 +17,8 @@ Luego abre <http://localhost:8000>.
 | `index.html`, `css/`, `js/app.js` | El motor: no depende del idioma |
 | `contenido/hebreo/curso.json` | Módulos y lecciones (`"disponible": true` las activa) |
 | `contenido/hebreo/lecciones/lNN.json` | Una lección: tarjetas y pasos |
-| `contenido/hebreo/alefato.json` | Tabla de consulta de letras y vocales |
+| `contenido/griego/` | El curso de griego, con la misma forma: lecciones `gNN.json` y tarjetas con id `gr:…` |
+| `contenido/hebreo/alfabeto.json` | Tabla de consulta de letras y vocales |
 | `contenido/hebreo/glosario.json` | Glosario del análisis léxico |
 | `sw.js` | Uso sin conexión. **Al añadir lecciones, sube `VERSION` y ajusta el número de lecciones en `ARCHIVOS`.** |
 
@@ -31,7 +32,7 @@ Luego abre <http://localhost:8000>.
 - `emparejar`: `pares` de dos columnas
 - `quiz`: genera `n` preguntas a partir de las tarjetas (`ids` opcional)
 
-El texto hebreo se detecta solo y se muestra con la fuente y dirección correctas.
+El texto hebreo o griego se detecta solo y se muestra con la fuente y dirección correctas.
 
 ## Progreso
 
@@ -47,4 +48,4 @@ Con `js/config.js` completo, cada persona puede crear una cuenta y su avance se 
 
 ## Fuentes
 
-Texto hebreo cotejado con TAHOT, de [STEPBible.org](https://www.stepbible.org) (CC BY 4.0), basado en el códice de Leningrado. Para repetir el cotejo: `python3 herramientas/cotejar.py CARPETA_CON_TAHOT`. Fuente tipográfica: Noto Serif Hebrew (SIL Open Font License).
+Texto hebreo cotejado con TAHOT, de [STEPBible.org](https://www.stepbible.org) (CC BY 4.0), basado en el códice de Leningrado. Para repetir el cotejo: `python3 herramientas/cotejar.py CARPETA_CON_TAHOT`. Texto griego cotejado con TAGNT, también de STEPBible.org (CC BY 4.0): `python3 herramientas/cotejar-griego.py CARPETA_CON_TAGNT`. Fuentes tipográficas: Noto Serif Hebrew y Gentium Plus (SIL Open Font License).

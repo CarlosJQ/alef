@@ -1,0 +1,285 @@
+{
+ "titulo": "Alfabeto",
+ "intro": "Las 24 letras en mayúscula y minúscula, los diptongos y los signos. La transliteración es la que usan los análisis léxicos.",
+ "tituloVocales": "Diptongos y combinaciones",
+ "tituloSignos": "Espíritus, acentos y puntuación",
+ "letras": [
+  {
+   "he": "Α α",
+   "nombre": "Alfa",
+   "tr": "a",
+   "sonido": "a, como en «casa».",
+   "audio": "α"
+  },
+  {
+   "he": "Β β",
+   "nombre": "Beta",
+   "tr": "b",
+   "sonido": "b, como en «bueno».",
+   "audio": "β"
+  },
+  {
+   "he": "Γ γ",
+   "nombre": "Gamma",
+   "tr": "g",
+   "sonido": "g suave, como en «gato», también ante e, i.",
+   "audio": "γ"
+  },
+  {
+   "he": "Δ δ",
+   "nombre": "Delta",
+   "tr": "d",
+   "sonido": "d, como en «dedo».",
+   "audio": "δ"
+  },
+  {
+   "he": "Ε ε",
+   "nombre": "Épsilon",
+   "tr": "e",
+   "sonido": "e breve, como en «mesa».",
+   "audio": "ε"
+  },
+  {
+   "he": "Ζ ζ",
+   "nombre": "Zeta",
+   "tr": "z",
+   "sonido": "ds, como en «Edson». No es la z española.",
+   "audio": "ζ"
+  },
+  {
+   "he": "Η η",
+   "nombre": "Eta",
+   "tr": "ē",
+   "sonido": "e larga. ¡La minúscula parece una n, y la mayúscula una H!",
+   "audio": "η"
+  },
+  {
+   "he": "Θ θ",
+   "nombre": "Theta",
+   "tr": "th",
+   "sonido": "Como la z de España o la th inglesa de «think».",
+   "audio": "θ"
+  },
+  {
+   "he": "Ι ι",
+   "nombre": "Iota",
+   "tr": "i",
+   "sonido": "i. La minúscula no lleva punto.",
+   "audio": "ι"
+  },
+  {
+   "he": "Κ κ",
+   "nombre": "Kappa",
+   "tr": "k",
+   "sonido": "k, como en «casa».",
+   "audio": "κ"
+  },
+  {
+   "he": "Λ λ",
+   "nombre": "Lambda",
+   "tr": "l",
+   "sonido": "l, como en «luz».",
+   "audio": "λ"
+  },
+  {
+   "he": "Μ μ",
+   "nombre": "My",
+   "tr": "m",
+   "sonido": "m. Su nombre se lee «mi».",
+   "audio": "μ"
+  },
+  {
+   "he": "Ν ν",
+   "nombre": "Ny",
+   "tr": "n",
+   "sonido": "n. ¡La minúscula parece una v! Su nombre se lee «ni».",
+   "audio": "ν"
+  },
+  {
+   "he": "Ξ ξ",
+   "nombre": "Xi",
+   "tr": "x",
+   "sonido": "ks, como la x de «examen».",
+   "audio": "ξ"
+  },
+  {
+   "he": "Ο ο",
+   "nombre": "Ómicron",
+   "tr": "o",
+   "sonido": "o breve, como en «todo».",
+   "audio": "ο"
+  },
+  {
+   "he": "Π π",
+   "nombre": "Pi",
+   "tr": "p",
+   "sonido": "p, como en «pan».",
+   "audio": "π"
+  },
+  {
+   "he": "Ρ ρ",
+   "nombre": "Rho",
+   "tr": "r",
+   "sonido": "r. ¡Parece una p!",
+   "audio": "ρ"
+  },
+  {
+   "he": "Σ σ/ς",
+   "nombre": "Sigma",
+   "tr": "s",
+   "sonido": "s. La forma ς se usa solo al final de la palabra.",
+   "audio": "σ"
+  },
+  {
+   "he": "Τ τ",
+   "nombre": "Tau",
+   "tr": "t",
+   "sonido": "t, como en «tierra».",
+   "audio": "τ"
+  },
+  {
+   "he": "Υ υ",
+   "nombre": "Ípsilon",
+   "tr": "y / u",
+   "sonido": "Como la u francesa o la ü alemana: labios de u, sonido i.",
+   "audio": "υ"
+  },
+  {
+   "he": "Φ φ",
+   "nombre": "Phi",
+   "tr": "ph",
+   "sonido": "f, como en «fe».",
+   "audio": "φ"
+  },
+  {
+   "he": "Χ χ",
+   "nombre": "Chi",
+   "tr": "ch",
+   "sonido": "j, como en «hijo». ¡No es una equis!",
+   "audio": "χ"
+  },
+  {
+   "he": "Ψ ψ",
+   "nombre": "Psi",
+   "tr": "ps",
+   "sonido": "ps, como en «cápsula».",
+   "audio": "ψ"
+  },
+  {
+   "he": "Ω ω",
+   "nombre": "Omega",
+   "tr": "ō",
+   "sonido": "o larga. La minúscula parece una w.",
+   "audio": "ω"
+  }
+ ],
+ "vocales": [
+  {
+   "he": "αι",
+   "nombre": "Alfa iota",
+   "tr": "ai",
+   "sonido": "ai, «aire»"
+  },
+  {
+   "he": "ει",
+   "nombre": "Épsilon iota",
+   "tr": "ei",
+   "sonido": "ei, «peine»"
+  },
+  {
+   "he": "οι",
+   "nombre": "Ómicron iota",
+   "tr": "oi",
+   "sonido": "oi, «oiga»"
+  },
+  {
+   "he": "υι",
+   "nombre": "Ípsilon iota",
+   "tr": "ui",
+   "sonido": "ui, «cuida»"
+  },
+  {
+   "he": "αυ",
+   "nombre": "Alfa ípsilon",
+   "tr": "au",
+   "sonido": "au, «causa»"
+  },
+  {
+   "he": "ευ",
+   "nombre": "Épsilon ípsilon",
+   "tr": "eu",
+   "sonido": "eu, «Europa»"
+  },
+  {
+   "he": "ηυ",
+   "nombre": "Eta ípsilon",
+   "tr": "ēu",
+   "sonido": "eu; poco frecuente"
+  },
+  {
+   "he": "ου",
+   "nombre": "Ómicron ípsilon",
+   "tr": "ou",
+   "sonido": "u, «luz»"
+  },
+  {
+   "he": "ᾳ ῃ ῳ",
+   "nombre": "Iota suscrita",
+   "tr": "a ē ō",
+   "sonido": "No se pronuncia"
+  },
+  {
+   "he": "γγ γκ γξ γχ",
+   "nombre": "Gamma nasal",
+   "tr": "ng nk nx nch",
+   "sonido": "n ante g, k, x, j"
+  }
+ ],
+ "signos": [
+  {
+   "he": "ἀ",
+   "nombre": "Espíritu suave",
+   "uso": "No se pronuncia. Va en la vocal inicial; en un diptongo, en la segunda."
+  },
+  {
+   "he": "ἁ",
+   "nombre": "Espíritu áspero",
+   "uso": "Suena h aspirada: ἅγιος, hagios. También en la ρ inicial: rh."
+  },
+  {
+   "he": "ά",
+   "nombre": "Acento agudo",
+   "uso": "Marca la sílaba fuerte."
+  },
+  {
+   "he": "ὰ",
+   "nombre": "Acento grave",
+   "uso": "El agudo de la última sílaba, cuando sigue otra palabra."
+  },
+  {
+   "he": "ᾶ",
+   "nombre": "Acento circunflejo",
+   "uso": "Marca la sílaba fuerte; solo en vocal larga o diptongo."
+  },
+  {
+   "he": "ϊ",
+   "nombre": "Diéresis",
+   "uso": "La vocal se pronuncia aparte, no forma diptongo."
+  },
+  {
+   "he": "δι’",
+   "nombre": "Apóstrofo",
+   "uso": "Falta una vocal final: διά pierde la α."
+  },
+  {
+   "he": ";",
+   "nombre": "Signo de pregunta",
+   "uso": "Equivale a nuestro «?»."
+  },
+  {
+   "he": "·",
+   "nombre": "Punto alto",
+   "uso": "Equivale a punto y coma o dos puntos."
+  }
+ ]
+}

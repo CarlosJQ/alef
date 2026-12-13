@@ -14,6 +14,7 @@
   --sombra: 0 1px 2px rgba(60, 45, 20, .06), 0 4px 14px rgba(60, 45, 20, .06);
   --radio: 14px;
   --hebreo: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Times New Roman', serif;
+  --griego: 'Gentium Plus', 'SBL Greek', 'Times New Roman', serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -59,6 +60,7 @@ p { margin: .5em 0; }
   font-size: 1.25em;
   line-height: 1.6;
 }
+.he.gr { font-family: var(--griego); direction: ltr; font-size: 1.12em; line-height: 1.5; }
 .he.grande { font-size: 3.2rem; line-height: 1.5; display: block; text-align: center; }
 .he.enorme { font-size: 5rem; line-height: 1.3; display: block; text-align: center; }
 .he.verso { font-size: 1.9rem; line-height: 2; display: block; text-align: center; }
@@ -104,6 +106,12 @@ main { max-width: 680px; margin: 0 auto; padding: 16px; }
   padding: 18px;
   margin-bottom: 14px;
 }
+/* Selector de curso */
+.cursos { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: 14px; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--tarjeta); }
+.cursos button { font: inherit; font-weight: 600; min-height: 44px; border: 0; border-radius: 10px; background: none; color: var(--suave); cursor: pointer; }
+.cursos button .he { line-height: 1; margin-right: 4px; }
+.cursos button[aria-pressed="true"] { background: var(--acento-claro); color: var(--acento); }
+
 .hero { text-align: center; }
 .hero .he.grande { color: var(--acento); margin-bottom: 0; }
 .estadisticas { display: flex; justify-content: center; gap: 22px; margin: 12px 0 16px; }
@@ -184,7 +192,7 @@ details.modulo summary::-webkit-details-marker { display: none; }
   position: relative; border: 1px solid var(--borde); border-radius: 12px; padding: 10px;
   text-align: center; background: var(--fondo);
 }
-.letra > .he { display: block; font-size: 2.6rem; line-height: 1.4; color: var(--acento); }
+.letra > .he, .letra > .he.gr { display: block; font-size: 2.6rem; line-height: 1.4; color: var(--acento); }
 .letra b { display: block; }
 .letra small { display: block; color: var(--suave); line-height: 1.35; margin-top: 4px; }
 .audio {
@@ -218,6 +226,7 @@ th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color:
   border: 1.5px solid var(--borde); background: var(--tarjeta); color: var(--tinta);
 }
 .opcion .he { font-size: 1.6em; }
+.opcion .he.gr { font-size: 1.3em; line-height: 1.3; }
 .opcion.correcta { border-color: var(--bien); background: var(--bien-claro); }
 .opcion.incorrecta { border-color: var(--mal); background: var(--mal-claro); }
 .opcion:disabled { cursor: default; }
@@ -233,6 +242,7 @@ th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color:
   border: 1.5px solid var(--borde); background: var(--tarjeta); color: var(--tinta);
 }
 .ficha .he { font-size: 1.7em; line-height: 1.3; }
+.ficha .he.gr { font-size: 1.35em; }
 .ficha.elegida { border-color: var(--acento); background: var(--acento-claro); }
 .ficha.unida { border-color: var(--bien); background: var(--bien-claro); opacity: .6; cursor: default; }
 .ficha.error { border-color: var(--mal); background: var(--mal-claro); }
@@ -342,3 +352,9 @@ th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color:
 .notas { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; }
 .notas span { display: grid; text-align: center; padding: 5px 2px; border: 1px solid var(--borde); border-radius: 8px; font-size: .9rem; }
 .notas .baja { color: var(--mal); border-color: var(--mal); }
+
+/* Palabras griegas largas: más pequeñas para que quepan en las tarjetas y en el repaso */
+.letra > .he.gr.larga { font-size: 1.5rem; line-height: 1.9; }
+.he.gr.enorme.larga { font-size: clamp(2.8rem, 9vw, 5rem); line-height: 1.5; }
+
+.notas + h3 { margin-top: 1em; }

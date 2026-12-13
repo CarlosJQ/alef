@@ -1,0 +1,313 @@
+{
+ "id": "g08",
+ "titulo": "Lectura: Juan 1:1 y los nombres de Jesús",
+ "tarjetas": [
+  {
+   "id": "gr:arche",
+   "frente": "ἀρχή",
+   "atras": "principio, comienzo",
+   "tr": "archē",
+   "nota": "De ahí «arcaico» y «arqueología»."
+  },
+  {
+   "id": "gr:en-era",
+   "frente": "ἦν",
+   "atras": "era, estaba",
+   "tr": "ēn",
+   "nota": "Del verbo «ser». No lo confundas con ἐν, «en»."
+  },
+  {
+   "id": "gr:pros",
+   "frente": "πρός",
+   "atras": "hacia, con, junto a",
+   "tr": "pros",
+   "nota": "En Juan 1:1: «con Dios»."
+  },
+  {
+   "id": "gr:iesous",
+   "frente": "Ἰησοῦς",
+   "atras": "Jesús",
+   "tr": "Iēsous",
+   "nota": "Forma griega del hebreo Yēšûaʿ, «Yahveh salva»."
+  },
+  {
+   "id": "gr:kyrios",
+   "frente": "κύριος",
+   "atras": "Señor, dueño",
+   "tr": "kyrios",
+   "nota": "La Septuaginta lo usa en lugar del nombre de Dios, YHWH."
+  },
+  {
+   "id": "gr:pneuma-hagion",
+   "frente": "πνεῦμα ἅγιον",
+   "atras": "Espíritu Santo",
+   "tr": "pneuma hagion",
+   "nota": "πνεῦμα es neutro en griego."
+  },
+  {
+   "id": "gr:abba",
+   "frente": "αββα",
+   "atras": "¡Padre! (arameo)",
+   "tr": "abba",
+   "nota": "Palabra aramea conservada en Marcos 14:36."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Tu primer versículo",
+   "titulo": "Como en Génesis",
+   "html": "<p>Juan empieza su Evangelio con las mismas palabras con que empieza Génesis en la Septuaginta, la antigua traducción griega del Antiguo Testamento: <b>ἐν ἀρχῇ</b>, «en el principio».</p><p>Ya conoces todas las letras y casi todas las palabras. Lee en voz alta, despacio.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Antes de leer",
+   "ids": [
+    "gr:arche",
+    "gr:en-era",
+    "gr:pros"
+   ],
+   "etiqueta": "Tres palabras nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1",
+   "he": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+   "tr": "En archē ēn ho logos",
+   "es": "En el principio era el Verbo",
+   "palabras": [
+    [
+     "Ἐν",
+     "En",
+     "en"
+    ],
+    [
+     "ἀρχῇ",
+     "archē",
+     "[el] principio"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo, Palabra"
+    ]
+   ],
+   "titulo": "Primera frase",
+   "nota": "ἀρχῇ lleva iota suscrita: es la forma que pide la preposición ἐν. Y ἦν, «era», habla de alguien que ya existía cuando todo comenzó."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál significa «era»?",
+   "opciones": [
+    "ἦν",
+    "ἐν",
+    "ἕν"
+   ],
+   "correcta": 0,
+   "explica": "ἦν tiene eta y circunflejo: ēn, «era». ἐν es «en» y ἕν es «uno»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1",
+   "he": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+   "tr": "kai ho logos ēn pros ton theon",
+   "es": "y el Verbo era con Dios",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era, estaba"
+    ],
+    [
+     "πρὸς",
+     "pros",
+     "con, junto a"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "θεόν",
+     "theon",
+     "Dios"
+    ]
+   ],
+   "titulo": "Segunda frase",
+   "nota": "El griego dice «el Dios», con artículo. El español no lo necesita. θεός termina aquí en ν porque cumple otra función en la frase: es el tema del Módulo 2."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1",
+   "he": "καὶ θεὸς ἦν ὁ λόγος",
+   "tr": "kai theos ēn ho logos",
+   "es": "y el Verbo era Dios",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo"
+    ]
+   ],
+   "titulo": "Tercera frase",
+   "nota": "El orden es «y Dios era el Verbo». El artículo ὁ señala quién es el sujeto: <b>el Verbo</b>."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una pregunta frecuente",
+   "titulo": "¿Por qué θεός no lleva artículo?",
+   "html": "<p>El griego no tiene una palabra para «un». Por eso, que falte el artículo <b>no basta</b> para traducir «un dios».</p><p>Aquí θεός va delante del verbo y <b>dice qué es el Verbo</b>: es Dios en su misma naturaleza. A la vez, la frase anterior lo distingue de aquel con quien estaba. En pocas palabras, Juan afirma las dos cosas. Lo estudiarás con calma en la lección 16.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase, ¿quién es el sujeto?",
+   "mostrar": "θεὸς ἦν ὁ λόγος",
+   "opciones": [
+    "El Verbo",
+    "Dios",
+    "El principio"
+   ],
+   "correcta": 0,
+   "explica": "Lo señala el artículo: ὁ λόγος. El orden de las palabras en griego no indica el sujeto."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Nombres",
+   "titulo": "Jesús, Cristo y Señor",
+   "html": "<p><b>Ἰησοῦς</b> es la forma griega de un nombre hebreo, el mismo de Josué: «Yahveh salva». Por eso el ángel explica: «él salvará a su pueblo de sus pecados» (Mateo 1:21).</p><p><b>Χριστός</b> no es un apellido. Es un título: «ungido», igual que «Mesías» en hebreo.</p><p><b>κύριος</b>, «Señor», podía ser un trato de respeto. Pero la Septuaginta lo usa donde el hebreo dice YHWH, y los apóstoles aplican a Jesús textos que hablaban de Yahveh (compara Joel 2:32 con Romanos 10:13).</p><div class='puente'>Si un análisis habla de los <b>nomina sacra</b>, se refiere a esto: los copistas abreviaban con una raya encima los nombres sagrados, como Dios, Señor, Jesús y Cristo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa Χριστός?",
+   "mostrar": "Χριστός",
+   "opciones": [
+    "Ungido, Mesías",
+    "Salvador",
+    "Hijo"
+   ],
+   "correcta": 0,
+   "explica": "Viene del verbo «ungir». Es el equivalente griego de «Mesías»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 4:8",
+   "he": "ὁ θεὸς ἀγάπη ἐστίν",
+   "tr": "ho theos agapē estin",
+   "es": "Dios es amor",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios"
+    ],
+    [
+     "ἀγάπη",
+     "agapē",
+     "amor"
+    ],
+    [
+     "ἐστίν",
+     "estin",
+     "es"
+    ]
+   ],
+   "titulo": "Una más, tú primero",
+   "nota": "Otra vez el artículo señala el sujeto: Dios. No dice que «el amor es Dios»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:iesous",
+    "gr:kyrios",
+    "gr:pneuma-hagion",
+    "gr:abba"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su sentido.",
+   "pares": [
+    [
+     "ἀρχή",
+     "principio"
+    ],
+    [
+     "λόγος",
+     "palabra"
+    ],
+    [
+     "κύριος",
+     "Señor"
+    ],
+    [
+     "Ἰησοῦς",
+     "Jesús"
+    ],
+    [
+     "ἀγάπη",
+     "amor"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 6,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "¡Leíste Juan 1:1 completo en griego! Terminaste el Módulo 1: ya puedes leer en voz alta cualquier versículo del Nuevo Testamento."
+}

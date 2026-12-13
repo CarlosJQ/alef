@@ -1,0 +1,522 @@
+{
+ "id": "g48",
+ "titulo": "Verbos líquidos",
+ "tarjetas": [
+  {
+   "id": "gr:48-meno",
+   "frente": "μένω",
+   "atras": "permanecer, quedarse",
+   "tr": "menō",
+   "nota": "De los 118 usos en el Nuevo Testamento, 64 están en el Evangelio y la primera carta de Juan."
+  },
+  {
+   "id": "gr:48-krino",
+   "frente": "κρίνω",
+   "atras": "juzgar, decidir",
+   "tr": "krinō",
+   "nota": "De ahí «crisis» y «crítica»."
+  },
+  {
+   "id": "gr:48-airo",
+   "frente": "αἴρω",
+   "atras": "levantar, quitar",
+   "tr": "airō",
+   "nota": "«El que quita el pecado del mundo» (Juan 1:29)."
+  },
+  {
+   "id": "gr:48-apokteino",
+   "frente": "ἀποκτείνω",
+   "atras": "matar",
+   "tr": "apokteinō"
+  },
+  {
+   "id": "gr:48-speiro",
+   "frente": "σπείρω",
+   "atras": "sembrar",
+   "tr": "speirō",
+   "nota": "De la familia de σπέρμα, «semilla»."
+  },
+  {
+   "id": "gr:48-apangello",
+   "frente": "ἀπαγγέλλω",
+   "atras": "anunciar, informar",
+   "tr": "apangellō",
+   "nota": "De la familia de ἄγγελος, «mensajero»."
+  },
+  {
+   "id": "gr:48-krino-fut",
+   "frente": "κρινῶ",
+   "atras": "juzgaré",
+   "tr": "krinō",
+   "nota": "Futuro: circunflejo al final y sin σ."
+  },
+  {
+   "id": "gr:48-meno-fut",
+   "frente": "μενῶ",
+   "atras": "permaneceré",
+   "tr": "menō",
+   "nota": "Futuro de μένω (Filipenses 1:25)."
+  },
+  {
+   "id": "gr:48-emeinen",
+   "frente": "ἔμεινεν",
+   "atras": "permaneció, se quedó",
+   "tr": "emeinen",
+   "nota": "Aoristo de μένω: la ε se volvió ει."
+  },
+  {
+   "id": "gr:48-eren",
+   "frente": "ἦρεν",
+   "atras": "levantó, quitó",
+   "tr": "ēren",
+   "nota": "Aoristo de αἴρω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Cuando la σ no cabe",
+   "html": "<p>Hasta aquí la <b>σ</b> te avisaba del futuro y del aoristo. Pero hay verbos cuya raíz termina en <b>λ, μ, ν</b> o <b>ρ</b>, y junto a esas letras la σ <b>desaparece</b>.</p><p>La gramática llama <b>líquidas</b> a esas consonantes, porque su sonido fluye: puedes alargarlo, <i>llll, mmmm, nnnn, rrrr</i>. De ahí el nombre de <b>verbos líquidos</b>.</p><p>Al perder la σ dejan otras huellas. En esta lección aprenderás a verlas.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estos verbos es líquido?",
+   "opciones": [
+    "κρίνω",
+    "γράφω",
+    "πιστεύω"
+   ],
+   "correcta": 0,
+   "explica": "Su raíz termina en ν: κριν-. Las otras terminan en φ y en υ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis verbos líquidos",
+   "ids": [
+    "gr:48-meno",
+    "gr:48-krino",
+    "gr:48-airo",
+    "gr:48-apokteino",
+    "gr:48-speiro",
+    "gr:48-apangello"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "κρίνω: presente y futuro",
+   "columnas": [
+    "Persona",
+    "Presente",
+    "Futuro"
+   ],
+   "filas": [
+    [
+     "yo",
+     "κρίνω",
+     "κρινῶ"
+    ],
+    [
+     "tú",
+     "κρίνεις",
+     "κρινεῖς"
+    ],
+    [
+     "él, ella",
+     "κρίνει",
+     "κρινεῖ"
+    ],
+    [
+     "nosotros",
+     "κρίνομεν",
+     "κρινοῦμεν"
+    ],
+    [
+     "ustedes",
+     "κρίνετε",
+     "κρινεῖτε"
+    ],
+    [
+     "ellos, ellas",
+     "κρίνουσιν",
+     "κρινοῦσιν"
+    ]
+   ],
+   "etiqueta": "Futuro líquido",
+   "intro": "El futuro líquido se conjuga igual que el presente de ποιέω.",
+   "despues": "La razón: entre la raíz y la terminación había una ε. Al caer la σ, esa ε <b>se contrajo</b> con la vocal siguiente. Por eso el futuro lleva <b>circunflejo</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "κρινεῖ",
+   "opciones": [
+    "juzgará",
+    "juzga",
+    "juzgó"
+   ],
+   "correcta": 0,
+   "explica": "El circunflejo sobre la terminación señala el futuro. El presente es κρίνει."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 12:48",
+   "he": "ἐκεῖνος κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ",
+   "tr": "ekeinos krinei auton en tē eschatē hēmera",
+   "es": "Ella lo juzgará en el último día",
+   "palabras": [
+    [
+     "ἐκεῖνος",
+     "ekeinos",
+     "aquel, esa (la palabra)"
+    ],
+    [
+     "κρινεῖ",
+     "krinei",
+     "juzgará"
+    ],
+    [
+     "αὐτὸν",
+     "auton",
+     "a él, lo"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "el"
+    ],
+    [
+     "ἐσχάτῃ",
+     "eschatē",
+     "último"
+    ],
+    [
+     "ἡμέρᾳ",
+     "hēmera",
+     "día"
+    ]
+   ],
+   "titulo": "Un acento que mira adelante",
+   "nota": "En griego es masculino, «aquel», porque se refiere a ὁ λόγος, «la palabra» que Jesús habló. El futuro se ve en el acento y lo confirma la frase «en el último día»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Un acento que decide el tiempo",
+   "html": "<p>A veces presente y futuro solo se distinguen por el acento: <b>μένει</b>, «permanece»; <b>μενεῖ</b>, «permanecerá».</p><div class='puente'>Los manuscritos más antiguos casi no llevan acentos. Por eso en <b>Juan 14:17</b> los comentarios mencionan las dos posibilidades: el Espíritu «<b>permanece</b> con ustedes» o «<b>permanecerá</b> con ustedes». Las ediciones actuales imprimen el presente, μένει; la antigua traducción latina entendió el futuro. No es otra palabra: es la misma, leída de dos maneras.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué algunos leen «permanecerá» en Juan 14:17?",
+   "opciones": [
+    "Presente y futuro se diferencian ahí solo por el acento",
+    "La palabra falta en casi todos los manuscritos antiguos",
+    "El griego de esa época ya no tenía un tiempo futuro propio"
+   ],
+   "correcta": 0,
+   "explica": "Sin acentos, las dos formas se escriben igual. El contexto y la historia del texto ayudan a decidir."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El aoristo",
+   "titulo": "La vocal compensa",
+   "html": "<p>En el aoristo la σ también cae, pero la raíz lo <b>compensa</b>: alarga su vocal.</p><ul><li>μένω → <b>ἔμεινεν</b>, «permaneció» (ε → ει)</li><li>ἀπαγγέλλω → <b>ἀπήγγειλεν</b>, «anunció» (ε → ει)</li><li>αἴρω → <b>ἦρεν</b>, «levantó»</li><li>κρίνω → <b>ἔκρινα</b>, «juzgué» (la ι se alarga, pero se escribe igual)</li></ul><p>Las terminaciones son las del aoristo primero: -α, -ας, -εν, -αν.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Del léxico al texto",
+   "columnas": [
+    "Léxico",
+    "Futuro",
+    "Aoristo",
+    "Sentido del aoristo"
+   ],
+   "filas": [
+    [
+     "μένω",
+     "μενῶ",
+     "ἔμεινεν",
+     "permaneció"
+    ],
+    [
+     "κρίνω",
+     "κρινῶ",
+     "ἔκρινεν",
+     "juzgó"
+    ],
+    [
+     "αἴρω",
+     "ἀροῦσιν",
+     "ἦρεν",
+     "levantó, quitó"
+    ],
+    [
+     "ἀποκτείνω",
+     "ἀποκτενῶ",
+     "ἀπέκτεινεν",
+     "mató"
+    ],
+    [
+     "ἀπαγγέλλω",
+     "ἀπαγγελῶ",
+     "ἀπήγγειλεν",
+     "anunció"
+    ],
+    [
+     "ἀποστέλλω",
+     "ἀποστελῶ",
+     "ἀπέστειλεν",
+     "envió"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Fíjate en los verbos con doble λ: en el futuro y en el aoristo queda <b>una sola</b>. ἀροῦσιν es «levantarán»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es aoristo?",
+   "opciones": [
+    "ἔμεινεν",
+    "ἔμενεν",
+    "μενεῖτε"
+   ],
+   "correcta": 0,
+   "explica": "ἔμεινεν, con ει, es «permaneció». ἔμενεν conserva la ε del presente: es imperfecto, «permanecía». μενεῖτε es futuro."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas clave",
+   "ids": [
+    "gr:48-krino-fut",
+    "gr:48-meno-fut",
+    "gr:48-emeinen",
+    "gr:48-eren"
+   ],
+   "etiqueta": "Para reconocer"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "μενῶ",
+     "permaneceré"
+    ],
+    [
+     "ἔμεινεν",
+     "permaneció"
+    ],
+    [
+     "ἀπέστειλεν",
+     "envió"
+    ],
+    [
+     "κρινοῦμεν",
+     "juzgaremos"
+    ],
+    [
+     "ἦρεν",
+     "levantó"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 15:10",
+   "he": "ἐὰν τὰς ἐντολάς μου τηρήσητε, μενεῖτε ἐν τῇ ἀγάπῃ μου",
+   "tr": "ean tas entolas mou tērēsēte, meneite en tē agapē mou",
+   "es": "Si guardan mis mandamientos, permanecerán en mi amor",
+   "palabras": [
+    [
+     "ἐὰν",
+     "ean",
+     "si"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "los"
+    ],
+    [
+     "ἐντολάς",
+     "entolas",
+     "mandamientos"
+    ],
+    [
+     "μου",
+     "mou",
+     "de mí"
+    ],
+    [
+     "τηρήσητε",
+     "tērēsēte",
+     "guardan"
+    ],
+    [
+     "μενεῖτε",
+     "meneite",
+     "permanecerán"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "el"
+    ],
+    [
+     "ἀγάπῃ",
+     "agapē",
+     "amor"
+    ],
+    [
+     "μου",
+     "mou",
+     "de mí"
+    ]
+   ],
+   "titulo": "Contracto y líquido juntos",
+   "nota": "τηρήσητε viene de τηρέω: ε alargada en η y una σ bien visible. μενεῖτε no tiene σ, y el circunflejo revela el futuro. Presente sería μένετε."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Ves un verbo con aumento y final -εν, sin σ, con ει ante una ν. ¿Qué sospechas?",
+   "opciones": [
+    "Aoristo de un verbo líquido",
+    "Futuro de un verbo contracto",
+    "Presente de un verbo en -μι"
+   ],
+   "correcta": 0,
+   "explica": "Aumento, terminación de aoristo y vocal alargada: son las huellas del aoristo líquido, como en ἔμεινεν."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Si la raíz termina en λ, μ, ν o ρ, no busques la σ: busca el circunflejo del futuro y la vocal alargada del aoristo.",
+ "control": {
+  "paradigma": [
+   "κρινεῖς",
+   "κρινεῖτε",
+   "κρίνομεν",
+   "κρίνουσιν",
+   "μενεῖ",
+   "ἀποκτενῶ",
+   "κριν"
+  ],
+  "cotejo": [
+   [
+    "κρίνω",
+    "V-PAI-1S"
+   ],
+   [
+    "κρίνεις",
+    "V-PAI-2S"
+   ],
+   [
+    "κρίνει",
+    "V-PAI-3S"
+   ],
+   [
+    "κρίνετε",
+    "V-PAI-2P"
+   ],
+   [
+    "κρινῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "κρινεῖ",
+    "V-FAI-3S"
+   ],
+   [
+    "κρινοῦμεν",
+    "V-FAI-1P"
+   ],
+   [
+    "κρινοῦσιν",
+    "V-FAI-3P"
+   ],
+   [
+    "μένει",
+    "V-PAI-3S"
+   ],
+   [
+    "μένετε",
+    "V-PAM-2P"
+   ],
+   [
+    "μενῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "μενεῖτε",
+    "V-FAI-2P"
+   ],
+   [
+    "ἔμεινεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἔμενεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἦρεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀροῦσιν",
+    "V-FAI-3P"
+   ],
+   [
+    "ἔκρινα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἔκρινεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀποκτενῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "ἀπέκτεινεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀπαγγελῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "ἀπήγγειλεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀποστελῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "ἀπέστειλεν",
+    "V-AAI-3S"
+   ],
+   [
+    "τηρήσητε",
+    "V-AAS-2P"
+   ]
+  ]
+ }
+}

@@ -64,37 +64,37 @@
      "id": "g09",
      "n": 9,
      "titulo": "Los casos: nominativo y acusativo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g10",
      "n": 10,
      "titulo": "Género, número y artículo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g11",
      "n": 11,
      "titulo": "El genitivo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g12",
      "n": 12,
      "titulo": "El dativo y el vocativo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g13",
      "n": 13,
      "titulo": "La primera declinación",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g14",
      "n": 14,
      "titulo": "Preposiciones y sus casos · lectura de Juan 1:1–2",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -106,31 +106,31 @@
      "id": "g15",
      "n": 15,
      "titulo": "El adjetivo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g16",
      "n": 16,
      "titulo": "εἰμί y la oración con «ser»",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g17",
      "n": 17,
      "titulo": "Pronombres personales y αὐτός",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g18",
      "n": 18,
      "titulo": "Demostrativos, relativos e interrogativos",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g19",
      "n": 19,
      "titulo": "Negación y conjunciones · lectura de 1 Juan 4:8",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -142,31 +142,31 @@
      "id": "g20",
      "n": 20,
      "titulo": "Temas en consonante",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g21",
      "n": 21,
      "titulo": "Neutros en -μα y en -ος",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g22",
      "n": 22,
      "titulo": "Temas en vocal; πᾶς y εἷς",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g23",
      "n": 23,
      "titulo": "Usos del genitivo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g24",
      "n": 24,
      "titulo": "Usos del dativo · Romanos 6:6",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -178,43 +178,43 @@
      "id": "g25",
      "n": 25,
      "titulo": "Cómo está hecho un verbo griego",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g26",
      "n": 26,
      "titulo": "El presente activo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g27",
      "n": 27,
      "titulo": "Voz media y pasiva",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g28",
      "n": 28,
      "titulo": "El imperfecto y el aumento",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g29",
      "n": 29,
      "titulo": "El futuro",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g30",
      "n": 30,
      "titulo": "Aspecto, no solo tiempo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g31",
      "n": 31,
      "titulo": "Cómo se escribe un análisis",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -226,43 +226,43 @@
      "id": "g32",
      "n": 32,
      "titulo": "El aoristo primero",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g33",
      "n": 33,
      "titulo": "El aoristo segundo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g34",
      "n": 34,
      "titulo": "Aoristo y futuro pasivos; el pasivo divino",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g35",
      "n": 35,
      "titulo": "El perfecto",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g36",
      "n": 36,
      "titulo": "Perfecto medio y pasivo; pluscuamperfecto",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g37",
      "n": 37,
      "titulo": "Lo que el aoristo dice y lo que no dice",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g38",
      "n": 38,
      "titulo": "Lectura: Juan 3:16",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -274,49 +274,49 @@
      "id": "g39",
      "n": 39,
      "titulo": "El subjuntivo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g40",
      "n": 40,
      "titulo": "ἵνα y el propósito; οὐ μή",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g41",
      "n": 41,
      "titulo": "El imperativo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g42",
      "n": 42,
      "titulo": "El infinitivo",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g43",
      "n": 43,
      "titulo": "El participio presente",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g44",
      "n": 44,
      "titulo": "El participio aoristo y perfecto",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g45",
      "n": 45,
      "titulo": "Genitivo absoluto y perifrásticas",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g46",
      "n": 46,
      "titulo": "Lectura: Mateo 28:19–20",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -328,37 +328,37 @@
      "id": "g47",
      "n": 47,
      "titulo": "Verbos contractos",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g48",
      "n": 48,
      "titulo": "Verbos líquidos",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g49",
      "n": 49,
      "titulo": "Verbos en -μι",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g50",
      "n": 50,
      "titulo": "Verbos con varias raíces",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g51",
      "n": 51,
      "titulo": "Verbos compuestos",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g52",
      "n": 52,
      "titulo": "De una forma desconocida al léxico",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -370,37 +370,37 @@
      "id": "g53",
      "n": 53,
      "titulo": "Números Strong y léxicos",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g54",
      "n": 54,
      "titulo": "Etiquetas morfológicas",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g55",
      "n": 55,
      "titulo": "Ediciones del Nuevo Testamento",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g56",
      "n": 56,
      "titulo": "Crítica textual",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g57",
      "n": 57,
      "titulo": "Frecuencia, campo semántico y falacias",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g58",
      "n": 58,
      "titulo": "Sintaxis: condicionales, orden y quiasmo",
-     "disponible": false
+     "disponible": true
     }
    ]
   },
@@ -412,31 +412,31 @@
      "id": "g59",
      "n": 59,
      "titulo": "Juan 1:1–5",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g60",
      "n": 60,
      "titulo": "Mateo 6:9–13",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g61",
      "n": 61,
      "titulo": "Efesios 2:8–10",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g62",
      "n": 62,
      "titulo": "Romanos 6:3–6",
-     "disponible": false
+     "disponible": true
     },
     {
      "id": "g63",
      "n": 63,
      "titulo": "Examen final",
-     "disponible": false
+     "disponible": true
     }
    ]
   }

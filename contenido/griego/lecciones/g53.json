@@ -1,0 +1,395 @@
+{
+ "id": "g53",
+ "titulo": "Números Strong y léxicos",
+ "tarjetas": [
+  {
+   "id": "gr:53-dio",
+   "frente": "διό",
+   "atras": "por eso, por lo cual",
+   "tr": "dio",
+   "nota": "De διά + ὅ. Saca una conclusión de lo anterior."
+  },
+  {
+   "id": "gr:53-ouchi",
+   "frente": "οὐχί",
+   "atras": "no; ¿acaso no?",
+   "tr": "ouchi",
+   "nota": "Forma reforzada de οὐ. En preguntas espera un «sí»."
+  },
+  {
+   "id": "gr:53-choris",
+   "frente": "χωρίς",
+   "atras": "sin, aparte de",
+   "tr": "chōris",
+   "nota": "Va con genitivo: χωρὶς ἐμοῦ, «sin mí»."
+  },
+  {
+   "id": "gr:53-enopion",
+   "frente": "ἐνώπιον",
+   "atras": "delante de, en presencia de",
+   "tr": "enōpion",
+   "nota": "Va con genitivo. Muy usado por Lucas y en Apocalipsis."
+  },
+  {
+   "id": "gr:53-exo",
+   "frente": "ἔξω",
+   "atras": "fuera",
+   "tr": "exō",
+   "nota": "De la familia de ἐκ, «de, desde dentro»."
+  },
+  {
+   "id": "gr:53-emprosthen",
+   "frente": "ἔμπροσθεν",
+   "atras": "delante de",
+   "tr": "emprosthen",
+   "nota": "Va con genitivo (Mateo 10:32)."
+  },
+  {
+   "id": "gr:53-g-num",
+   "frente": "G4957",
+   "atras": "número Strong de συσταυρόω",
+   "tr": "",
+   "nota": "La G indica griego; la H, hebreo."
+  },
+  {
+   "id": "gr:53-bdag",
+   "frente": "BDAG",
+   "atras": "léxico académico de referencia",
+   "tr": "",
+   "nota": "Bauer, Danker, Arndt y Gingrich; 3ª edición inglesa, 2000."
+  },
+  {
+   "id": "gr:53-thayer",
+   "frente": "Thayer",
+   "atras": "léxico clásico del siglo XIX",
+   "tr": "",
+   "nota": "Útil y gratuito, pero anterior a muchos hallazgos de papiros."
+  },
+  {
+   "id": "gr:53-louw-nida",
+   "frente": "Louw-Nida",
+   "atras": "léxico ordenado por temas",
+   "tr": "",
+   "nota": "Agrupa las palabras por campos de significado."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un número para cada palabra",
+   "html": "<p>En 1890, James Strong publicó una concordancia completa de la Biblia inglesa. A cada palabra del original le dio un <b>número</b>, para que cualquiera pudiera encontrarla sin saber griego.</p><p>Los números del griego van del 1 al 5624, en orden alfabético. Hoy se escriben con una <b>G</b> delante: <b>G26</b> es ἀγάπη; <b>G4957</b>, συσταυρόω. Los del hebreo llevan <b>H</b>.</p><p>Es un sistema sencillo y lo usan casi todos los programas bíblicos. El número es una <b>dirección</b>: te lleva a la palabra. No te dice qué significa en tu versículo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué te dice el número G4957?",
+   "opciones": [
+    "Qué palabra del léxico hay en el original",
+    "Qué sentido tiene la palabra en ese versículo",
+    "Cuántas veces aparece la palabra"
+   ],
+   "correcta": 0,
+   "explica": "Es la dirección de una entrada: συσταυρόω. El sentido lo deciden el contexto y un buen léxico."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Límites",
+   "titulo": "Lo que el número no resuelve",
+   "html": "<p>Conviene conocer cuatro límites:</p><ul><li><b>No analiza.</b> ἀγαπᾷ y ἠγάπησεν llevan el mismo número, G25. El tiempo y la voz no se ven.</li><li><b>Sus definiciones son breves.</b> Son listas de traducciones posibles (<i>glosas</i>), no un menú para elegir la que más guste.</li><li><b>Es de 1890</b>, y sigue el texto griego de la versión inglesa antigua.</li><li><b>Separa a veces lo que es un solo verbo:</b> λέγω es G3004 y εἶπον, G2036.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el uso correcto de la lista de sentidos de un número Strong?",
+   "opciones": [
+    "Verla como posibilidades que el contexto debe filtrar",
+    "Elegir el sentido que mejor sirva a la enseñanza",
+    "Sumar todos los sentidos en cada versículo"
+   ],
+   "correcta": 0,
+   "explica": "Una palabra tiene varios sentidos posibles, pero normalmente uno solo en cada frase."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Un número, dos oficios: G3754",
+   "columnas": [
+    "Versículo",
+    "Qué hace ὅτι",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "Romanos 6:6",
+     "introduce lo que se sabe",
+     "sabiendo esto: que…"
+    ],
+    [
+     "1 Juan 4:19",
+     "da la causa",
+     "porque él nos amó primero"
+    ]
+   ],
+   "etiqueta": "Caso práctico",
+   "intro": "ὅτι tiene un solo número Strong, pero dos oficios muy distintos.",
+   "despues": "El texto etiquetado de STEPBible añade una letra para separarlos: <b>G3754G</b>, «que», y <b>G3754H</b>, «porque». Si ves letras después del número, son una ampliación moderna, no del propio Strong."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 15:5",
+   "he": "ὅτι χωρὶς ἐμοῦ οὐ δύνασθε ποιεῖν οὐδέν",
+   "tr": "hoti chōris emou ou dynasthe poiein ouden",
+   "es": "porque separados de mí no pueden hacer nada",
+   "palabras": [
+    [
+     "ὅτι",
+     "hoti",
+     "porque · G3754"
+    ],
+    [
+     "χωρὶς",
+     "chōris",
+     "sin, aparte de · G5565"
+    ],
+    [
+     "ἐμοῦ",
+     "emou",
+     "mí"
+    ],
+    [
+     "οὐ",
+     "ou",
+     "no · G3756"
+    ],
+    [
+     "δύνασθε",
+     "dynasthe",
+     "pueden · G1410"
+    ],
+    [
+     "ποιεῖν",
+     "poiein",
+     "hacer · G4160"
+    ],
+    [
+     "οὐδέν",
+     "ouden",
+     "nada · G3762"
+    ]
+   ],
+   "titulo": "Un versículo con sus números",
+   "nota": "Aquí ὅτι da la razón: el que permanece en Cristo lleva fruto <i>porque</i> sin él nada puede. Las dos negaciones, οὐ y οὐδέν, no se anulan: se refuerzan, igual que en español."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 15:5, ¿qué función cumple ὅτι?",
+   "mostrar": "ὅτι",
+   "opciones": [
+    "Da la razón de lo anterior",
+    "Introduce una cita",
+    "Hace una pregunta"
+   ],
+   "correcta": 0,
+   "explica": "Es «porque». El número es el mismo en ambos casos: lo decide la frase."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los léxicos que verás citados",
+   "columnas": [
+    "Léxico",
+    "Época",
+    "Para qué sirve"
+   ],
+   "filas": [
+    [
+     "Thayer",
+     "1886",
+     "clásico y gratuito; algo anticuado"
+    ],
+    [
+     "Abbott-Smith",
+     "1922",
+     "breve; señala el uso en la Septuaginta"
+    ],
+    [
+     "BDAG",
+     "2000",
+     "el más citado hoy en estudios serios"
+    ],
+    [
+     "Louw-Nida",
+     "1988",
+     "ordena por temas, no por alfabeto"
+    ]
+   ],
+   "etiqueta": "Las herramientas",
+   "despues": "Thayer trabajó antes de que se estudiaran a fondo miles de <b>papiros</b> de la vida diaria: cartas, recibos, contratos. Ellos mostraron que muchas palabras del Nuevo Testamento eran griego corriente. Por eso conviene cotejar a Thayer con un léxico más nuevo."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada léxico con su rasgo.",
+   "pares": [
+    [
+     "Thayer",
+     "clásico del siglo XIX"
+    ],
+    [
+     "BDAG",
+     "referencia académica actual"
+    ],
+    [
+     "Louw-Nida",
+     "ordenado por temas"
+    ],
+    [
+     "Abbott-Smith",
+     "breve, con datos de la Septuaginta"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Siglas y nombres",
+   "ids": [
+    "gr:53-g-num",
+    "gr:53-bdag",
+    "gr:53-thayer",
+    "gr:53-louw-nida"
+   ],
+   "etiqueta": "Para reconocer"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cómo se lee",
+   "titulo": "Una entrada por dentro",
+   "html": "<p>Tomemos καταργέω, el verbo de Romanos 6:6. Una entrada suele traer:</p><ul><li><b>El lema</b> y sus partes principales: futuro -ήσω, perfecto κατήργηκα.</li><li><b>Los sentidos</b>, numerados: 1, dejar inútil, ocupar sin provecho (Lucas 13:7); 2, anular, dejar sin efecto (Romanos 3:31); 3, en pasivo con ἀπό, quedar libre de (Romanos 7:2).</li><li><b>Las citas</b> de cada sentido, dentro y fuera de la Biblia.</li></ul><div class='puente'>Lo primero es buscar <b>tu versículo</b> en la lista de citas: así sabes en qué sentido lo clasifica el léxico. Pero recuerda que esa clasificación es la <b>opinión razonada</b> de un experto, no una prueba definitiva.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Abres un léxico para estudiar Romanos 6:6. ¿Qué buscas primero en la entrada?",
+   "opciones": [
+    "Bajo qué sentido aparece citado Romanos 6:6",
+    "El primer sentido, porque es siempre el correcto",
+    "El sentido con más citas, porque es el principal"
+   ],
+   "correcta": 0,
+   "explica": "El orden de los sentidos varía según el léxico. Lo útil es ver dónde ubica tu pasaje, y por qué."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras pequeñas y frecuentes",
+   "ids": [
+    "gr:53-dio",
+    "gr:53-ouchi",
+    "gr:53-choris",
+    "gr:53-enopion",
+    "gr:53-exo",
+    "gr:53-emprosthen"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Pablo escribe que el hombre es justificado por la fe χωρὶς ἔργων νόμου (Romanos 3:28). ¿Cómo se traduce?",
+   "mostrar": "χωρὶς ἔργων νόμου",
+   "opciones": [
+    "sin obras de la ley",
+    "por medio de obras de la ley",
+    "delante de las obras de la ley"
+   ],
+   "correcta": 0,
+   "explica": "χωρίς va con genitivo y significa «sin, aparte de»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 10:32",
+   "he": "ὁμολογήσω κἀγὼ ἐν αὐτῷ ἔμπροσθεν τοῦ πατρός μου",
+   "tr": "homologēsō kagō en autō emprosthen tou patros mou",
+   "es": "también yo lo reconoceré delante de mi Padre",
+   "palabras": [
+    [
+     "ὁμολογήσω",
+     "homologēsō",
+     "confesaré, reconoceré · G3670"
+    ],
+    [
+     "κἀγὼ",
+     "kagō",
+     "también yo"
+    ],
+    [
+     "ἐν αὐτῷ",
+     "en autō",
+     "a él"
+    ],
+    [
+     "ἔμπροσθεν",
+     "emprosthen",
+     "delante de · G1715"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "πατρός",
+     "patros",
+     "Padre · G3962"
+    ],
+    [
+     "μου",
+     "mou",
+     "de mí"
+    ]
+   ],
+   "titulo": "Una promesa con números",
+   "nota": "Busca G3670 en un léxico y hallarás dos líneas de sentido: «confesar» un pecado y «reconocer» abiertamente a alguien. La frase, dicha ante el Padre, pide la segunda."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "El número Strong te lleva a la puerta; el léxico la abre; el contexto te dice en qué habitación estás.",
+ "control": {
+  "paradigma": [
+   "συσταυρόω",
+   "ήσω"
+  ],
+  "cotejo": [
+   [
+    "ἀγαπᾷ",
+    "V-PAI-3S"
+   ],
+   [
+    "ἠγάπησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "δύνασθε",
+    "V-PNI-2P"
+   ],
+   [
+    "ποιεῖν",
+    "V-PAN"
+   ],
+   [
+    "κατήργηκα",
+    "V-RAI-1S"
+   ],
+   [
+    "χωρὶς",
+    "PREP"
+   ],
+   [
+    "ὁμολογήσω",
+    "V-FAI-1S"
+   ],
+   [
+    "ὅτι",
+    "CONJ"
+   ]
+  ]
+ }
+}

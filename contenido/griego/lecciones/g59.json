@@ -1,0 +1,686 @@
+{
+ "id": "g59",
+ "titulo": "Juan 1:1–5",
+ "tarjetas": [
+  {
+   "id": "gr:59-skotia",
+   "frente": "σκοτία",
+   "atras": "oscuridad, tinieblas",
+   "tr": "skotia",
+   "nota": "Femenino. En Juan, casi siempre imagen del mal y del rechazo de Dios."
+  },
+  {
+   "id": "gr:59-phaino",
+   "frente": "φαίνω",
+   "atras": "brillar, alumbrar; aparecer",
+   "tr": "phainō",
+   "nota": "De la misma familia viene «fenómeno»."
+  },
+  {
+   "id": "gr:59-katalambano",
+   "frente": "καταλαμβάνω",
+   "atras": "alcanzar, apoderarse de; comprender",
+   "tr": "katalambanō",
+   "nota": "De κατά + λαμβάνω. Unas quince veces en el NT."
+  },
+  {
+   "id": "gr:59-katelaben",
+   "frente": "κατέλαβεν",
+   "atras": "venció, alcanzó; o comprendió",
+   "tr": "katelaben",
+   "nota": "Aoristo segundo activo, 3ª singular, de καταλαμβάνω (Juan 1:5)."
+  },
+  {
+   "id": "gr:59-panta",
+   "frente": "πάντα",
+   "atras": "todas las cosas",
+   "tr": "panta",
+   "nota": "Aquí, nominativo plural neutro de πᾶς (Juan 1:3)."
+  },
+  {
+   "id": "gr:59-diautou",
+   "frente": "δι’ αὐτοῦ",
+   "atras": "por medio de él",
+   "tr": "di’ autou",
+   "nota": "διά con genitivo: el medio o intermediario."
+  },
+  {
+   "id": "gr:59-chorisautou",
+   "frente": "χωρὶς αὐτοῦ",
+   "atras": "sin él, aparte de él",
+   "tr": "chōris autou",
+   "nota": "χωρίς pide genitivo."
+  },
+  {
+   "id": "gr:59-oudehen",
+   "frente": "οὐδὲ ἕν",
+   "atras": "ni una sola cosa",
+   "tr": "oude hen",
+   "nota": "ἕν es el neutro de εἷς."
+  },
+  {
+   "id": "gr:35-gegonen",
+   "frente": "γέγονεν",
+   "atras": "ha llegado a existir",
+   "tr": "gegonen",
+   "nota": "Perfecto activo, 3ª singular, de γίνομαι."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura guiada",
+   "titulo": "Ahora lees tú",
+   "html": "<p>En la lección 8 deletreaste Juan 1:1. En la 14 ya pudiste leer dos versículos. Hoy recorrerás <b>el pasaje entero</b>.</p><p>El método será el mismo en todo el módulo:</p><ul><li><b>1.</b> Lee la frase griega en voz alta, dos o tres veces.</li><li><b>2.</b> Busca el verbo y su sujeto.</li><li><b>3.</b> Intenta traducir antes de mirar la traducción.</li><li><b>4.</b> Solo entonces, abre el desglose.</li></ul><p>No importa si te equivocas. Así se aprende a leer.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la lectura",
+   "ids": [
+    "gr:59-skotia",
+    "gr:59-phaino",
+    "gr:59-katalambano",
+    "gr:59-panta",
+    "gr:59-diautou",
+    "gr:59-chorisautou",
+    "gr:59-oudehen"
+   ],
+   "etiqueta": "Antes de empezar"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1",
+   "he": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος",
+   "tr": "En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos",
+   "es": "En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios",
+   "palabras": [
+    [
+     "Ἐν",
+     "En",
+     "en"
+    ],
+    [
+     "ἀρχῇ",
+     "archē",
+     "principio: dativo singular"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era, existía: imperfecto de εἰμί"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo, Palabra: nominativo, sujeto"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "estaba"
+    ],
+    [
+     "πρὸς",
+     "pros",
+     "con, hacia (con acusativo)"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el (no se traduce)"
+    ],
+    [
+     "θεόν",
+     "theon",
+     "Dios: acusativo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios: nominativo sin artículo, predicado"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo: sujeto, con artículo"
+    ]
+   ],
+   "etiqueta": "Versículo 1",
+   "titulo": "Tres afirmaciones"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En la última frase, ¿cómo sabes que ὁ λόγος es el sujeto?",
+   "mostrar": "θεὸς ἦν ὁ λόγος",
+   "opciones": [
+    "Porque lleva el artículo",
+    "Porque va al final",
+    "Porque está en acusativo"
+   ],
+   "correcta": 0,
+   "explica": "θεός y λόγος están en nominativo. El que lleva artículo es el sujeto; θεός es el predicado y va delante, en posición destacada."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que el griego deja ver",
+   "titulo": "Distinto y, sin embargo, Dios",
+   "html": "<p>Las dos últimas frases se equilibran:</p><ul><li>πρὸς τὸν θεόν: el Verbo estaba <b>con</b> Dios. Hay distinción de personas.</li><li>θεὸς ἦν ὁ λόγος: el Verbo <b>era</b> Dios. Hay una misma deidad.</li></ul><p>Como viste en la lección 16, la falta de artículo en θεός no obliga a traducir «un dios»: en esa posición, un predicado suele ir sin artículo. Muchos gramáticos ven aquí la <b>cualidad</b>: todo lo que Dios es, lo es el Verbo. El contexto lo confirma: él hizo todas las cosas.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:2",
+   "he": "οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν",
+   "tr": "houtos ēn en archē pros ton theon",
+   "es": "Este estaba en el principio con Dios",
+   "palabras": [
+    [
+     "οὗτος",
+     "houtos",
+     "este: nominativo, sujeto"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "estaba"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "ἀρχῇ",
+     "archē",
+     "principio: dativo"
+    ],
+    [
+     "πρὸς",
+     "pros",
+     "con"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el (no se traduce)"
+    ],
+    [
+     "θεόν",
+     "theon",
+     "Dios: acusativo"
+    ]
+   ],
+   "etiqueta": "Versículo 2",
+   "titulo": "El resumen",
+   "nota": "El demostrativo οὗτος recoge todo lo anterior: este mismo Verbo, y no otro."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es ἦν, que aparece cuatro veces en los versículos 1 y 2?",
+   "mostrar": "ἦν",
+   "opciones": [
+    "Imperfecto: existía, estaba",
+    "Aoristo: llegó a existir",
+    "Perfecto: ha existido"
+   ],
+   "correcta": 0,
+   "explica": "El imperfecto de εἰμί describe una situación en curso. Cuando comenzó el principio, el Verbo ya estaba."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:3",
+   "he": "πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἓν ὃ γέγονεν",
+   "tr": "panta di’ autou egeneto, kai chōris autou egeneto oude hen ho gegonen",
+   "es": "Todas las cosas llegaron a existir por medio de él, y sin él no llegó a existir ni una sola cosa de lo que ha llegado a existir",
+   "palabras": [
+    [
+     "πάντα",
+     "panta",
+     "todas las cosas: nominativo plural neutro"
+    ],
+    [
+     "δι’",
+     "di’",
+     "por medio de (διά con genitivo)"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "él: genitivo"
+    ],
+    [
+     "ἐγένετο",
+     "egeneto",
+     "llegó a existir: aoristo de γίνομαι"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "χωρὶς",
+     "chōris",
+     "sin, aparte de (con genitivo)"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "él"
+    ],
+    [
+     "ἐγένετο",
+     "egeneto",
+     "llegó a existir"
+    ],
+    [
+     "οὐδὲ",
+     "oude",
+     "ni"
+    ],
+    [
+     "ἓν",
+     "hen",
+     "una sola cosa: neutro"
+    ],
+    [
+     "ὃ",
+     "ho",
+     "que, lo que: relativo neutro"
+    ],
+    [
+     "γέγονεν",
+     "gegonen",
+     "ha llegado a existir: perfecto de γίνομαι"
+    ]
+   ],
+   "etiqueta": "Versículo 3",
+   "titulo": "Cambia el verbo"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "πάντα es plural, pero ἐγένετο es singular. ¿Por qué?",
+   "opciones": [
+    "El sujeto es un plural neutro",
+    "El sujeto es «él», el Verbo",
+    "πάντα es aquí acusativo singular"
+   ],
+   "correcta": 0,
+   "explica": "Los neutros plurales suelen llevar el verbo en singular, como viste en la lección 21."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos formas para fijar",
+   "ids": [
+    "gr:35-gegonen",
+    "gr:59-katelaben"
+   ],
+   "etiqueta": "Formas clave"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que el griego deja ver",
+   "titulo": "ἦν y ἐγένετο",
+   "html": "<p>Juan elige los verbos con cuidado:</p><ul><li>El Verbo <b>ἦν</b>, «era». No se dice que empezara.</li><li>Todas las cosas <b>ἐγένετο</b>, «llegaron a existir».</li></ul><p>El Creador y la creación quedan a uno y otro lado de dos verbos distintos. Y cuando en 1:14 el Verbo «se hizo» carne, el verbo será ἐγένετο: el que siempre era entró en lo que llegó a ser.</p><p>No es un truco gramatical: ἦν, por sí solo, no significa «eterno». Es el contraste, junto con «en el principio», lo que habla de su eternidad.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un punto que cambia de lugar",
+   "titulo": "¿Dónde termina el versículo 3?",
+   "html": "<p>Los manuscritos más antiguos casi no llevan puntuación. Por eso las últimas palabras, ὃ γέγονεν, se pueden unir a lo anterior o a lo siguiente:</p><ul><li><b>Con el versículo 3</b>: «…ni una sola cosa <b>de lo que ha sido hecho</b>. En él estaba la vida».</li><li><b>Con el versículo 4</b>: «…ni una sola cosa. <b>Lo que ha sido hecho</b> en él era vida».</li></ul><p>La primera es la de la mayoría de nuestras Biblias. La segunda tiene apoyo en varios autores cristianos antiguos, y así puntúa el texto NA28. Las palabras griegas son <b>las mismas</b>, y nada cambia en la enseñanza: ninguna criatura existe sin el Verbo, y la vida está en él.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué clase de diferencia hay entre esas dos lecturas?",
+   "opciones": [
+    "De puntuación: las palabras son las mismas",
+    "De vocabulario: cambia una palabra",
+    "De doctrina: una niega que el Verbo creara"
+   ],
+   "correcta": 0,
+   "explica": "El punto lo ponen los editores. Vale la pena comprobarlo cuando dos traducciones se dividen en un lugar así."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:4",
+   "he": "ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων",
+   "tr": "en autō zōē ēn, kai hē zōē ēn to phōs tōn anthrōpōn",
+   "es": "En él había vida, y la vida era la luz de los hombres",
+   "palabras": [
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "αὐτῷ",
+     "autō",
+     "él: dativo singular"
+    ],
+    [
+     "ζωὴ",
+     "zōē",
+     "vida: nominativo"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "estaba, había"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "la"
+    ],
+    [
+     "ζωὴ",
+     "zōē",
+     "vida: sujeto"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "τὸ",
+     "to",
+     "la (neutro en griego)"
+    ],
+    [
+     "φῶς",
+     "phōs",
+     "luz: nominativo neutro"
+    ],
+    [
+     "τῶν",
+     "tōn",
+     "de los"
+    ],
+    [
+     "ἀνθρώπων",
+     "anthrōpōn",
+     "hombres, seres humanos: genitivo plural"
+    ]
+   ],
+   "etiqueta": "Versículo 4",
+   "titulo": "Vida y luz",
+   "nota": "Observa la escalera: <b>ζωή</b> cierra un escalón y abre el siguiente; luego <b>φῶς</b> hará lo mismo en el versículo 5. Ya ocurrió en el versículo 1 con λόγος y θεός."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué genitivo es más natural en «la luz τῶν ἀνθρώπων»?",
+   "mostrar": "τῶν ἀνθρώπων",
+   "opciones": [
+    "Objetivo: la luz que alumbra a los hombres",
+    "Partitivo: una parte de los hombres",
+    "De aposición: la luz, es decir, los hombres"
+   ],
+   "correcta": 0,
+   "explica": "La luz ilumina a los seres humanos; ellos la reciben. El versículo 9 lo dirá: alumbra a todo hombre."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:5",
+   "he": "καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν",
+   "tr": "kai to phōs en tē skotia phainei, kai hē skotia auto ou katelaben",
+   "es": "Y la luz brilla en la oscuridad, y la oscuridad no la venció",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "τὸ",
+     "to",
+     "la"
+    ],
+    [
+     "φῶς",
+     "phōs",
+     "luz: nominativo neutro"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "la"
+    ],
+    [
+     "σκοτίᾳ",
+     "skotia",
+     "oscuridad: dativo"
+    ],
+    [
+     "φαίνει",
+     "phainei",
+     "brilla: presente activo de φαίνω"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "la"
+    ],
+    [
+     "σκοτία",
+     "skotia",
+     "oscuridad: nominativo, sujeto"
+    ],
+    [
+     "αὐτὸ",
+     "auto",
+     "la (a la luz): acusativo neutro"
+    ],
+    [
+     "οὐ",
+     "ou",
+     "no"
+    ],
+    [
+     "κατέλαβεν",
+     "katelaben",
+     "venció, alcanzó (o «comprendió»): aoristo"
+    ]
+   ],
+   "etiqueta": "Versículo 5",
+   "titulo": "La luz en la oscuridad"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Después de tantos verbos en pasado, ¿qué tiempo es φαίνει?",
+   "mostrar": "φαίνει",
+   "opciones": [
+    "Presente: «brilla»",
+    "Aoristo: «brilló»",
+    "Futuro: «brillará»"
+   ],
+   "correcta": 0,
+   "explica": "La luz sigue brillando. El presente destaca entre los imperfectos y aoristos que lo rodean."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra, dos puertas",
+   "titulo": "κατέλαβεν: ¿venció o comprendió?",
+   "html": "<p>καταλαμβάνω es «agarrar, alcanzar». De ahí salen dos sentidos:</p><ul><li><b>Vencer, apoderarse</b>: la oscuridad no pudo apagar la luz. Apoyo: en Juan 12:35 el mismo verbo, también con σκοτία, es «que la oscuridad no los <b>sorprenda</b>».</li><li><b>Comprender</b> («agarrar» con la mente): el mundo no entendió ni recibió la luz. Apoyo: los versículos 10 y 11, «el mundo no le conoció». Con este sentido, sin embargo, el verbo suele usarse en la voz media, como en Efesios 3:18.</li></ul><p>Muchas traducciones actuales prefieren la primera. Algunos intérpretes creen que Juan quiso dejar oír las dos, como nuestro «captar».</p><div class='puente'>Buen hábito: cuando una palabra admite dos sentidos, busca cómo la usa <b>el mismo autor</b> en otro lugar.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su análisis.",
+   "pares": [
+    [
+     "ἦν",
+     "imperfecto, 3ª singular"
+    ],
+    [
+     "ἐγένετο",
+     "aoristo, 3ª singular"
+    ],
+    [
+     "γέγονεν",
+     "perfecto, 3ª singular"
+    ],
+    [
+     "φαίνει",
+     "presente, 3ª singular"
+    ],
+    [
+     "σκοτίᾳ",
+     "dativo singular femenino"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El Verbo era; todo lo demás llegó a ser. Y la luz sigue brillando.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἀρχῇ",
+    "N-DSF"
+   ],
+   [
+    "ἦν",
+    "V-IAI-3S"
+   ],
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "θεόν",
+    "N-ASM"
+   ],
+   [
+    "θεός",
+    "N-NSM"
+   ],
+   [
+    "οὗτος",
+    "D-NSM"
+   ],
+   [
+    "πάντα",
+    "A-NPN"
+   ],
+   [
+    "αὐτοῦ",
+    "P-GSM"
+   ],
+   [
+    "ἐγένετο",
+    "V-2ADI-3S"
+   ],
+   [
+    "ἕν",
+    "A-NSN"
+   ],
+   [
+    "ὅ",
+    "R-NSN"
+   ],
+   [
+    "γέγονεν",
+    "V-2RAI-3S"
+   ],
+   [
+    "αὐτῷ",
+    "P-DSM"
+   ],
+   [
+    "ζωή",
+    "N-NSF"
+   ],
+   [
+    "φῶς",
+    "N-NSN"
+   ],
+   [
+    "ἀνθρώπων",
+    "N-GPM"
+   ],
+   [
+    "σκοτίᾳ",
+    "N-DSF"
+   ],
+   [
+    "σκοτία",
+    "N-NSF"
+   ],
+   [
+    "φαίνει",
+    "V-PAI-3S"
+   ],
+   [
+    "αὐτό",
+    "P-ASN"
+   ],
+   [
+    "κατέλαβεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "καταλάβῃ",
+    "V-2AAS-3S"
+   ],
+   [
+    "καταλαβέσθαι",
+    "V-2AMN"
+   ]
+  ]
+ }
+}

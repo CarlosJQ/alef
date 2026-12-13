@@ -1,0 +1,583 @@
+{
+ "id": "g13",
+ "titulo": "La primera declinación",
+ "tarjetas": [
+  {
+   "id": "gr:13-doxa",
+   "frente": "δόξα",
+   "atras": "gloria, esplendor",
+   "tr": "doxa",
+   "nota": "Genitivo: δόξης. De ahí «doxología»."
+  },
+  {
+   "id": "gr:13-hora",
+   "frente": "ὥρα",
+   "atras": "hora, momento",
+   "tr": "hōra",
+   "nota": "Genitivo: ὥρας. De ahí «hora»."
+  },
+  {
+   "id": "gr:13-oikia",
+   "frente": "οἰκία",
+   "atras": "casa, familia",
+   "tr": "oikia",
+   "nota": "Muy cercana en sentido a οἶκος."
+  },
+  {
+   "id": "gr:13-dikaiosyne",
+   "frente": "δικαιοσύνη",
+   "atras": "justicia, rectitud",
+   "tr": "dikaiosynē",
+   "nota": "Genitivo: δικαιοσύνης."
+  },
+  {
+   "id": "gr:13-thalassa",
+   "frente": "θάλασσα",
+   "atras": "mar, lago",
+   "tr": "thalassa",
+   "nota": "Genitivo: θαλάσσης. De ahí «talasoterapia»."
+  },
+  {
+   "id": "gr:13-kephale",
+   "frente": "κεφαλή",
+   "atras": "cabeza",
+   "tr": "kephalē",
+   "nota": "De ahí «cefalea»."
+  },
+  {
+   "id": "gr:13-entole",
+   "frente": "ἐντολή",
+   "atras": "mandamiento",
+   "tr": "entolē",
+   "nota": "Plural: ἐντολαί."
+  },
+  {
+   "id": "gr:13-chara",
+   "frente": "χαρά",
+   "atras": "alegría, gozo",
+   "tr": "chara",
+   "nota": "Genitivo: χαρᾶς."
+  },
+  {
+   "id": "gr:13-sophia",
+   "frente": "σοφία",
+   "atras": "sabiduría",
+   "tr": "sophia",
+   "nota": "De ahí «filosofía»."
+  },
+  {
+   "id": "gr:13-graphe",
+   "frente": "γραφή",
+   "atras": "escrito, Escritura",
+   "tr": "graphē",
+   "nota": "De ahí «gráfico». En el Nuevo Testamento se refiere a la Escritura."
+  },
+  {
+   "id": "gr:13-mathetes",
+   "frente": "μαθητής",
+   "atras": "discípulo",
+   "tr": "mathētēs",
+   "nota": "Masculino: ὁ μαθητής. Genitivo: μαθητοῦ."
+  },
+  {
+   "id": "gr:13-prophetes",
+   "frente": "προφήτης",
+   "atras": "profeta",
+   "tr": "prophētēs",
+   "nota": "Masculino: ὁ προφήτης. Genitivo: προφήτου."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Otra familia",
+   "titulo": "Palabras en -η y en -α",
+   "html": "<p>Los sustantivos como λόγος y ἔργον forman la <b>segunda declinación</b>. Hoy conocerás la <b>primera</b>: palabras cuya vocal característica es <b>η</b> o <b>α</b>.</p><p>Casi todas son <b>femeninas</b>: ἡ ἀρχή, «el principio»; ἡ ἁμαρτία, «el pecado». Unas pocas, en <b>-ης</b>, son masculinas: ὁ προφήτης, «el profeta».</p><p>Los casos significan lo mismo que ya sabes. Solo cambia el «vestido» de las terminaciones. Y el artículo sigue guiándote.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres modelos femeninos, singular",
+   "columnas": [
+    "Caso",
+    "Siempre η",
+    "Siempre α",
+    "Mezcla"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "ἀρχή",
+     "ἁμαρτία",
+     "δόξα"
+    ],
+    [
+     "Genitivo",
+     "ἀρχῆς",
+     "ἁμαρτίας",
+     "δόξης"
+    ],
+    [
+     "Dativo",
+     "ἀρχῇ",
+     "ἁμαρτίᾳ",
+     "δόξῃ"
+    ],
+    [
+     "Acusativo",
+     "ἀρχήν",
+     "ἁμαρτίαν",
+     "δόξαν"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "intro": "Busca lo que se repite: el genitivo termina en -ς, el dativo lleva iota suscrita y el acusativo termina en -ν.",
+   "despues": "¿Por qué hay tres? Después de <b>ε, ι, ρ</b> se mantiene la α: ἁμαρτία, ἡμέρα. Otras, como δόξα y θάλασσα, tienen α en nominativo y acusativo, pero η en genitivo y dativo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué caso está esta palabra?",
+   "mostrar": "δόξης",
+   "opciones": [
+    "Genitivo",
+    "Nominativo",
+    "Acusativo"
+   ],
+   "correcta": 0,
+   "explica": "En los femeninos, -ης marca el genitivo singular: «de gloria»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el dativo de ἀρχή, «principio»?",
+   "opciones": [
+    "ἀρχῇ",
+    "ἀρχῆς",
+    "ἀρχήν"
+   ],
+   "correcta": 0,
+   "explica": "Lleva iota suscrita. Es la forma de Juan 1:1: ἐν ἀρχῇ."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "En plural, un solo modelo",
+   "columnas": [
+    "Caso",
+    "Artículo",
+    "«pecados»",
+    "«principios»"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "αἱ",
+     "ἁμαρτίαι",
+     "ἀρχαί"
+    ],
+    [
+     "Genitivo",
+     "τῶν",
+     "ἁμαρτιῶν",
+     "ἀρχῶν"
+    ],
+    [
+     "Dativo",
+     "ταῖς",
+     "ἁμαρτίαις",
+     "ἀρχαῖς"
+    ],
+    [
+     "Acusativo",
+     "τάς",
+     "ἁμαρτίας",
+     "ἀρχάς"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "intro": "La buena noticia: en plural los tres modelos son iguales, y sus finales se parecen a los del artículo.",
+   "despues": "El genitivo plural de esta declinación lleva siempre el acento circunflejo al final: <b>-ῶν</b>."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Femeninos",
+   "ids": [
+    "gr:13-doxa",
+    "gr:13-hora",
+    "gr:13-oikia",
+    "gr:13-dikaiosyne",
+    "gr:13-thalassa",
+    "gr:13-kephale",
+    "gr:13-entole",
+    "gr:13-chara",
+    "gr:13-sophia",
+    "gr:13-graphe"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el nominativo plural de ἐντολή, «mandamiento»?",
+   "opciones": [
+    "ἐντολαί",
+    "ἐντολάς",
+    "ἐντολῆς"
+   ],
+   "correcta": 0,
+   "explica": "El nominativo plural termina en -αι, igual que el artículo αἱ. ἐντολάς es acusativo plural y ἐντολῆς, genitivo singular."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una forma con dos lecturas",
+   "titulo": "¿«Del pecado» o «los pecados»?",
+   "html": "<p>Mira la tabla: <b>ἁμαρτίας</b> aparece dos veces. Puede ser genitivo singular, «del pecado», o acusativo plural, «pecados» como objeto.</p><p>El artículo lo resuelve:</p><ul><li>τῆς ἁμαρτίας: <b>del</b> pecado (Romanos 6:23).</li><li>τὰς ἁμαρτίας: <b>los</b> pecados (Santiago 5:16, «confiésense los pecados unos a otros»).</li></ul><p>Cuando no hay artículo, decide el contexto.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:23",
+   "he": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος",
+   "tr": "ta gar opsōnia tēs hamartias thanatos",
+   "es": "Porque la paga del pecado es muerte",
+   "palabras": [
+    [
+     "τὰ",
+     "ta",
+     "los (neutro plural)"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ὀψώνια",
+     "opsōnia",
+     "salarios, paga"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "del (genitivo femenino)"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecado (genitivo)"
+    ],
+    [
+     "θάνατος",
+     "thanatos",
+     "muerte"
+    ]
+   ],
+   "titulo": "El artículo te guía",
+   "nota": "Falta el verbo «es»: el griego lo omite a menudo. ὀψώνια era la paga de los soldados. El versículo sigue: «pero el <b>regalo</b> de Dios es vida eterna en Cristo Jesús»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Santiago 5:16, ¿qué es esta expresión?",
+   "mostrar": "τὰς ἁμαρτίας",
+   "opciones": [
+    "Los pecados, como objeto",
+    "Del pecado",
+    "Los pecados, como sujeto"
+   ],
+   "correcta": 0,
+   "explica": "τάς es acusativo plural femenino. Con τῆς sería «del pecado»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los masculinos en -ης",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "προφήτης",
+     "προφῆται"
+    ],
+    [
+     "Genitivo",
+     "προφήτου",
+     "προφητῶν"
+    ],
+    [
+     "Dativo",
+     "προφήτῃ",
+     "προφήταις"
+    ],
+    [
+     "Acusativo",
+     "προφήτην",
+     "προφήτας"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "intro": "Parecen femeninos, pero llevan artículo masculino: ὁ προφήτης y, en genitivo, τοῦ προφήτου.",
+   "despues": "Dos diferencias en singular: el nominativo tiene <b>-ς</b> y el genitivo toma prestada la terminación <b>-ου</b> de la segunda declinación. El plural es el de siempre."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos masculinos",
+   "ids": [
+    "gr:13-mathetes",
+    "gr:13-prophetes"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué género tiene μαθητής, «discípulo», y cómo lo sabes?",
+   "opciones": [
+    "Masculino: lleva el artículo ὁ",
+    "Femenino: pertenece a la primera declinación",
+    "Neutro: termina en -ς"
+   ],
+   "correcta": 0,
+   "explica": "La declinación es un grupo de terminaciones; no decide el género. ὁ μαθητής es masculino."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 5:17",
+   "he": "καταλῦσαι τὸν νόμον ἢ τοὺς προφήτας",
+   "tr": "katalysai ton nomon ē tous prophētas",
+   "es": "abolir la Ley o los Profetas",
+   "palabras": [
+    [
+     "καταλῦσαι",
+     "katalysai",
+     "abolir, anular"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "la (masculino en griego)"
+    ],
+    [
+     "νόμον",
+     "nomon",
+     "ley (acusativo singular)"
+    ],
+    [
+     "ἢ",
+     "ē",
+     "o"
+    ],
+    [
+     "τοὺς",
+     "tous",
+     "los (acusativo plural masculino)"
+    ],
+    [
+     "προφήτας",
+     "prophētas",
+     "profetas (acusativo plural)"
+    ]
+   ],
+   "titulo": "Dos declinaciones juntas",
+   "nota": "Jesús dice que <b>no</b> vino para esto, sino para cumplir. νόμον es de la segunda declinación y προφήτας de la primera. Distintas terminaciones, el mismo caso."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para leer comentarios",
+   "titulo": "Caso, género y declinación no son lo mismo",
+   "html": "<p>Es fácil mezclar estos términos. Un resumen:</p><ul><li><b>Declinación</b>: la familia de terminaciones de una palabra.</li><li><b>Género</b>: masculino, femenino o neutro.</li><li><b>Caso</b>: la función en la frase.</li></ul><div class='puente'>En un léxico verás entradas como «<b>δόξα, -ης, ἡ</b>». Se leen así: nominativo δόξα; genitivo en -ης (δόξης); artículo ἡ, es decir, femenino. Con esos tres datos reconstruyes toda la palabra.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su análisis.",
+   "pares": [
+    [
+     "ἀρχῇ",
+     "dativo singular"
+    ],
+    [
+     "δόξαν",
+     "acusativo singular"
+    ],
+    [
+     "ἁμαρτίαι",
+     "nominativo plural"
+    ],
+    [
+     "προφήτου",
+     "genitivo singular"
+    ],
+    [
+     "μαθητῶν",
+     "genitivo plural"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Cambian las vocales, no la idea: -ς, iota y -ν siguen marcando «de», «a» y el objeto.",
+ "control": {
+  "paradigma": [
+   "ἀρχῶν"
+  ],
+  "cotejo": [
+   [
+    "ἀρχή",
+    "N-NSF"
+   ],
+   [
+    "ἀρχῆς",
+    "N-GSF"
+   ],
+   [
+    "ἀρχῇ",
+    "N-DSF"
+   ],
+   [
+    "ἀρχήν",
+    "N-ASF"
+   ],
+   [
+    "ἀρχαί",
+    "N-NPF"
+   ],
+   [
+    "ἀρχαῖς",
+    "N-DPF"
+   ],
+   [
+    "ἀρχάς",
+    "N-APF"
+   ],
+   [
+    "ἁμαρτία",
+    "N-NSF"
+   ],
+   [
+    "ἁμαρτίας",
+    "N-GSF"
+   ],
+   [
+    "ἁμαρτίας",
+    "N-APF"
+   ],
+   [
+    "ἁμαρτίᾳ",
+    "N-DSF"
+   ],
+   [
+    "ἁμαρτίαν",
+    "N-ASF"
+   ],
+   [
+    "ἁμαρτίαι",
+    "N-NPF"
+   ],
+   [
+    "ἁμαρτιῶν",
+    "N-GPF"
+   ],
+   [
+    "ἁμαρτίαις",
+    "N-DPF"
+   ],
+   [
+    "δόξα",
+    "N-NSF"
+   ],
+   [
+    "δόξης",
+    "N-GSF"
+   ],
+   [
+    "δόξῃ",
+    "N-DSF"
+   ],
+   [
+    "δόξαν",
+    "N-ASF"
+   ],
+   [
+    "θαλάσσης",
+    "N-GSF"
+   ],
+   [
+    "ὥρας",
+    "N-GSF"
+   ],
+   [
+    "δικαιοσύνης",
+    "N-GSF"
+   ],
+   [
+    "χαρᾶς",
+    "N-GSF"
+   ],
+   [
+    "ἐντολαί",
+    "N-NPF"
+   ],
+   [
+    "ἐντολάς",
+    "N-APF"
+   ],
+   [
+    "ἐντολῆς",
+    "N-GSF"
+   ],
+   [
+    "προφήτης",
+    "N-NSM"
+   ],
+   [
+    "προφήτου",
+    "N-GSM"
+   ],
+   [
+    "προφήτῃ",
+    "N-DSM"
+   ],
+   [
+    "προφήτην",
+    "N-ASM"
+   ],
+   [
+    "προφῆται",
+    "N-NPM"
+   ],
+   [
+    "προφητῶν",
+    "N-GPM"
+   ],
+   [
+    "προφήταις",
+    "N-DPM"
+   ],
+   [
+    "προφήτας",
+    "N-APM"
+   ],
+   [
+    "μαθητοῦ",
+    "N-GSM"
+   ],
+   [
+    "μαθητῶν",
+    "N-GPM"
+   ],
+   [
+    "μαθητής",
+    "N-NSM"
+   ],
+   [
+    "ὀψώνια",
+    "N-NPN"
+   ],
+   [
+    "νόμον",
+    "N-ASM"
+   ]
+  ]
+ }
+}

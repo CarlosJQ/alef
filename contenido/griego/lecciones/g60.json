@@ -1,0 +1,753 @@
+{
+ "id": "g60",
+ "titulo": "Mateo 6:9–13",
+ "tarjetas": [
+  {
+   "id": "gr:60-semeron",
+   "frente": "σήμερον",
+   "atras": "hoy",
+   "tr": "sēmeron",
+   "nota": "Adverbio: no cambia de forma."
+  },
+  {
+   "id": "gr:60-opheilema",
+   "frente": "ὀφείλημα",
+   "atras": "deuda",
+   "tr": "opheilēma",
+   "nota": "Neutro en -μα. En la oración, imagen del pecado."
+  },
+  {
+   "id": "gr:60-opheiletes",
+   "frente": "ὀφειλέτης",
+   "atras": "deudor",
+   "tr": "opheiletēs",
+   "nota": "Masculino de la primera declinación, como προφήτης."
+  },
+  {
+   "id": "gr:60-eisphero",
+   "frente": "εἰσφέρω",
+   "atras": "llevar adentro, hacer entrar",
+   "tr": "eispherō",
+   "nota": "De εἰς + φέρω. Aoristo con otra raíz: -ενεγκ-."
+  },
+  {
+   "id": "gr:60-peirasmos",
+   "frente": "πειρασμός",
+   "atras": "prueba, tentación",
+   "tr": "peirasmos",
+   "nota": "El contexto decide entre los dos sentidos."
+  },
+  {
+   "id": "gr:60-rhyomai",
+   "frente": "ῥύομαι",
+   "atras": "librar, rescatar",
+   "tr": "rhyomai",
+   "nota": "Siempre en forma media o pasiva."
+  },
+  {
+   "id": "gr:60-hagiastheto",
+   "frente": "ἁγιασθήτω",
+   "atras": "sea santificado",
+   "tr": "hagiasthētō",
+   "nota": "Aoristo pasivo, imperativo, 3ª singular, de ἁγιάζω."
+  },
+  {
+   "id": "gr:60-eltheto",
+   "frente": "ἐλθέτω",
+   "atras": "venga",
+   "tr": "elthetō",
+   "nota": "Aoristo segundo, imperativo, 3ª singular, de ἔρχομαι."
+  },
+  {
+   "id": "gr:41-genetheto",
+   "frente": "γενηθήτω",
+   "atras": "hágase, que se haga",
+   "tr": "genēthētō",
+   "nota": "Aoristo, imperativo, 3ª singular, de γίνομαι."
+  },
+  {
+   "id": "gr:41-dos",
+   "frente": "δός",
+   "atras": "da",
+   "tr": "dos",
+   "nota": "Aoristo segundo, imperativo, 2ª singular, de δίδωμι."
+  },
+  {
+   "id": "gr:60-aphes",
+   "frente": "ἄφες",
+   "atras": "perdona, deja ir",
+   "tr": "aphes",
+   "nota": "Aoristo segundo, imperativo, 2ª singular, de ἀφίημι."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura guiada",
+   "titulo": "La oración que ya sabes de memoria",
+   "html": "<p>Conoces estas palabras en español. Eso es una ventaja: podrás concentrarte en la <b>forma</b> griega.</p><p>La oración está construida sobre <b>imperativos</b>, es decir, sobre peticiones. Las tres primeras miran a Dios: <b>tu</b> nombre, <b>tu</b> reino, <b>tu</b> voluntad. Las demás miran a nuestra necesidad: <b>nuestro</b> pan, <b>nuestras</b> deudas, <b>líbranos</b>.</p><p>Lee cada frase despacio. No hay prisa por llegar al final.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:9",
+   "he": "Οὕτως οὖν προσεύχεσθε ὑμεῖς",
+   "tr": "Houtōs oun proseuchesthe hymeis",
+   "es": "Ustedes, pues, oren así",
+   "palabras": [
+    [
+     "Οὕτως",
+     "Houtōs",
+     "así, de esta manera"
+    ],
+    [
+     "οὖν",
+     "oun",
+     "pues"
+    ],
+    [
+     "προσεύχεσθε",
+     "proseuchesthe",
+     "oren: presente, imperativo, 2ª plural"
+    ],
+    [
+     "ὑμεῖς",
+     "hymeis",
+     "ustedes: nominativo, con énfasis"
+    ]
+   ],
+   "etiqueta": "Versículo 9a",
+   "titulo": "La invitación",
+   "nota": "ὑμεῖς no hacía falta, porque el verbo ya dice «ustedes». Está ahí por contraste con los que oran para ser vistos o con muchas palabras (6:5–8)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué προσεύχεσθε está en presente de imperativo?",
+   "mostrar": "προσεύχεσθε",
+   "opciones": [
+    "Presenta el orar como una práctica",
+    "Indica una sola oración",
+    "Indica que ya estaban orando así"
+   ],
+   "correcta": 0,
+   "explica": "El presente mira la acción en su desarrollo o repetición: «oren así» como costumbre. No dice por sí mismo que ya lo hicieran."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:9",
+   "he": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς",
+   "tr": "Pater hēmōn ho en tois ouranois",
+   "es": "Padre nuestro que estás en los cielos",
+   "palabras": [
+    [
+     "Πάτερ",
+     "Pater",
+     "Padre: vocativo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros: genitivo plural"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τοῖς",
+     "tois",
+     "los"
+    ],
+    [
+     "οὐρανοῖς",
+     "ouranois",
+     "cielos: dativo plural"
+    ]
+   ],
+   "etiqueta": "Versículo 9b",
+   "titulo": "A quién oramos"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres peticiones, tres imperativos",
+   "ids": [
+    "gr:60-hagiastheto",
+    "gr:60-eltheto",
+    "gr:41-genetheto"
+   ],
+   "etiqueta": "Formas clave",
+   "despues": "La terminación <b>-τω</b> marca el imperativo de 3ª persona, que no existe como tal en español. Lo traducimos con «que…» o con el subjuntivo: «venga». No es dar permiso, sino pedir."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:9-10",
+   "he": "ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου· γενηθήτω τὸ θέλημά σου",
+   "tr": "hagiasthētō to onoma sou; elthetō hē basileia sou; genēthētō to thelēma sou",
+   "es": "Santificado sea tu nombre; venga tu reino; hágase tu voluntad",
+   "palabras": [
+    [
+     "ἁγιασθήτω",
+     "hagiasthētō",
+     "sea santificado: aoristo pasivo"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "ὄνομά",
+     "onoma",
+     "nombre: nominativo, sujeto"
+    ],
+    [
+     "σου",
+     "sou",
+     "de ti, tu"
+    ],
+    [
+     "ἐλθέτω",
+     "elthetō",
+     "venga: aoristo segundo activo"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el (femenino en griego)"
+    ],
+    [
+     "βασιλεία",
+     "basileia",
+     "reino: nominativo, sujeto"
+    ],
+    [
+     "σου",
+     "sou",
+     "de ti"
+    ],
+    [
+     "γενηθήτω",
+     "genēthētō",
+     "que se haga: aoristo de γίνομαι"
+    ],
+    [
+     "τὸ",
+     "to",
+     "la (neutro en griego)"
+    ],
+    [
+     "θέλημά",
+     "thelēma",
+     "voluntad: nominativo, sujeto"
+    ],
+    [
+     "σου",
+     "sou",
+     "de ti"
+    ]
+   ],
+   "etiqueta": "Versículos 9c–10a",
+   "titulo": "Tu nombre, tu reino, tu voluntad",
+   "nota": "El verbo siempre va delante, y σου cierra cada frase. Léelas en voz alta: tienen ritmo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "ἁγιασθήτω es pasivo, pero no dice quién santifica el nombre. ¿Cómo se suele explicar?",
+   "mostrar": "ἁγιασθήτω",
+   "opciones": [
+    "Pasivo divino: se pide que Dios actúe",
+    "Voz media: el nombre se santifica a sí mismo",
+    "Activo: nosotros santificamos a Dios"
+   ],
+   "correcta": 0,
+   "explica": "Es ante todo una petición: que Dios haga honrar su nombre. Desde luego, quien ora así desea honrarlo también con su vida."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:10",
+   "he": "ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς",
+   "tr": "hōs en ouranō kai epi gēs",
+   "es": "como en el cielo, también en la tierra",
+   "palabras": [
+    [
+     "ὡς",
+     "hōs",
+     "como"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "οὐρανῷ",
+     "ouranō",
+     "cielo: dativo singular"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "también"
+    ],
+    [
+     "ἐπὶ",
+     "epi",
+     "sobre (con genitivo)"
+    ],
+    [
+     "γῆς",
+     "gēs",
+     "tierra: genitivo singular"
+    ]
+   ],
+   "etiqueta": "Versículo 10b",
+   "titulo": "La medida",
+   "nota": "καί aquí es «también». Algunos refieren esta frase a las tres peticiones, y no solo a la última."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la segunda parte",
+   "ids": [
+    "gr:60-semeron",
+    "gr:41-dos",
+    "gr:60-aphes",
+    "gr:60-opheilema",
+    "gr:60-opheiletes"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:11",
+   "he": "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον",
+   "tr": "ton arton hēmōn ton epiousion dos hēmin sēmeron",
+   "es": "Danos hoy nuestro pan de cada día",
+   "palabras": [
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "ἄρτον",
+     "arton",
+     "pan: acusativo, objeto directo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "ἐπιούσιον",
+     "epiousion",
+     "de cada día, necesario: adjetivo en acusativo"
+    ],
+    [
+     "δὸς",
+     "dos",
+     "da: aoristo, imperativo, 2ª singular"
+    ],
+    [
+     "ἡμῖν",
+     "hēmin",
+     "a nosotros: dativo"
+    ],
+    [
+     "σήμερον",
+     "sēmeron",
+     "hoy"
+    ]
+   ],
+   "etiqueta": "Versículo 11",
+   "titulo": "Nuestro pan",
+   "nota": "El pan abre la frase y «hoy» la cierra. Después de tres peticiones que empezaban con el verbo, cambia el orden."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué función tiene ἡμῖν en «δὸς ἡμῖν»?",
+   "mostrar": "δὸς ἡμῖν",
+   "opciones": [
+    "Destinatario: «a nosotros»",
+    "Poseedor: «de nosotros»",
+    "Objeto directo: lo que se da"
+   ],
+   "correcta": 0,
+   "explica": "Es dativo. El objeto directo es el pan, ἄρτον, en acusativo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra casi única",
+   "titulo": "ἐπιούσιος",
+   "html": "<p>Este adjetivo solo aparece aquí y en Lucas 11:3, la misma oración, y es rarísimo fuera del Nuevo Testamento. Los estudiosos proponen varios sentidos:</p><ul><li>«<b>de este día</b>»: el pan para hoy;</li><li>«<b>necesario</b> para subsistir»;</li><li>«<b>del día que viene</b>»: el pan para mañana, o para el día que comienza.</li></ul><p>No tenemos bastantes ejemplos para estar seguros. Todas coinciden en lo principal: pedimos a nuestro Padre lo que necesitamos, con medida y con confianza. La traducción tradicional, «de cada día», lo recoge bien.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:12",
+   "he": "καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν",
+   "tr": "kai aphes hēmin ta opheilēmata hēmōn, hōs kai hēmeis aphēkamen tois opheiletais hēmōn",
+   "es": "Y perdónanos nuestras deudas, como también nosotros hemos perdonado a nuestros deudores",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἄφες",
+     "aphes",
+     "perdona: aoristo, imperativo, 2ª singular"
+    ],
+    [
+     "ἡμῖν",
+     "hēmin",
+     "a nosotros: dativo"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las"
+    ],
+    [
+     "ὀφειλήματα",
+     "opheilēmata",
+     "deudas: acusativo plural neutro"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "ὡς",
+     "hōs",
+     "como"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "también"
+    ],
+    [
+     "ἡμεῖς",
+     "hēmeis",
+     "nosotros: nominativo, con énfasis"
+    ],
+    [
+     "ἀφήκαμεν",
+     "aphēkamen",
+     "hemos perdonado: aoristo, indicativo, 1ª plural"
+    ],
+    [
+     "τοῖς",
+     "tois",
+     "a los"
+    ],
+    [
+     "ὀφειλέταις",
+     "opheiletais",
+     "deudores: dativo plural"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ]
+   ],
+   "etiqueta": "Versículo 12",
+   "titulo": "Nuestras deudas",
+   "nota": "Muchos manuscritos posteriores leen aquí un presente, «perdonamos»; de ahí la forma que quizá sabes de memoria. En Lucas 11:4 la palabra es directamente «pecados»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "ἄφες y ἀφήκαμεν son formas del mismo verbo. ¿Cuál es?",
+   "opciones": [
+    "ἀφίημι",
+    "ἀποστέλλω",
+    "φέρω"
+   ],
+   "correcta": 0,
+   "explica": "ἀφίημι, «dejar ir, perdonar». ἄφες es imperativo; ἀφήκαμεν, aoristo de indicativo con κ, como ἔδωκα de δίδωμι."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para el final",
+   "ids": [
+    "gr:60-eisphero",
+    "gr:60-peirasmos",
+    "gr:60-rhyomai"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:13",
+   "he": "καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ",
+   "tr": "kai mē eisenenkēs hēmas eis peirasmon, alla rhysai hēmas apo tou ponērou",
+   "es": "Y no nos lleves a la tentación, sino líbranos del maligno",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "μὴ",
+     "mē",
+     "no"
+    ],
+    [
+     "εἰσενέγκῃς",
+     "eisenenkēs",
+     "lleves adentro: aoristo, subjuntivo, 2ª singular"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "a nosotros: acusativo"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "a, hacia dentro de"
+    ],
+    [
+     "πειρασμόν",
+     "peirasmon",
+     "prueba, tentación: acusativo"
+    ],
+    [
+     "ἀλλὰ",
+     "alla",
+     "sino"
+    ],
+    [
+     "ῥῦσαι",
+     "rhysai",
+     "libra: aoristo medio, imperativo, 2ª singular"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "a nosotros"
+    ],
+    [
+     "ἀπὸ",
+     "apo",
+     "de (con genitivo)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "πονηροῦ",
+     "ponērou",
+     "maligno, o mal: genitivo singular"
+    ]
+   ],
+   "etiqueta": "Versículo 13",
+   "titulo": "Líbranos",
+   "nota": "τοῦ πονηροῦ puede ser masculino («el maligno») o neutro («el mal»): en genitivo son iguales. Y la petición no insinúa que Dios tiente a nadie (Santiago 1:13); pide que nos guarde."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Para pedir «no nos lleves», el griego usa μή con…",
+   "mostrar": "μὴ εἰσενέγκῃς",
+   "opciones": [
+    "subjuntivo aoristo",
+    "imperativo aoristo",
+    "indicativo futuro"
+   ],
+   "correcta": 0,
+   "explica": "En la 2ª persona, la prohibición en aoristo se expresa con μή + subjuntivo. La viste en la lección 41."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que el aoristo dice",
+   "titulo": "¿Por qué casi todo en aoristo?",
+   "html": "<p>Todas las peticiones a Dios están en <b>aoristo</b>. Eso no significa «hazlo una sola vez». El aoristo presenta la acción <b>como un todo</b>, y es la forma habitual de pedir en las oraciones griegas.</p><p>Compara el pan en Lucas 11:3: allí el verbo es δίδου, <b>presente</b>, junto a «cada día». Mateo mira el don para hoy: δός… σήμερον. Lucas, el don que se repite. Es la misma confianza vista desde dos ángulos.</p><div class='puente'>Desconfía de frases como «el aoristo prueba que se trata de una experiencia única». El aspecto es una manera de mirar, no un cronómetro.</div>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Crítica textual",
+   "titulo": "«Porque tuyo es el reino…»",
+   "html": "<p>Quizá esperabas otro final: ὅτι σοῦ ἐστιν ἡ βασιλεία καὶ ἡ δύναμις καὶ ἡ δόξα, «porque tuyo es el reino, y el poder, y la gloria, por los siglos. Amén».</p><p>Estas palabras están en la mayoría de los manuscritos, que son posteriores, y en el Textus Receptus. Faltan en los <b>más antiguos</b> que conservamos de este pasaje, como el Sinaítico y el Vaticano, y en Lucas. Lo más probable es que la Iglesia, al orar el Padrenuestro en voz alta, lo cerrara con una alabanza, y que esta pasara después al texto. La <i>Didajé</i>, un escrito cristiano muy antiguo, ya trae una forma parecida.</p><p>No hay motivo de alarma. Lo que dicen es verdad y tiene eco en 1 Crónicas 29:11. Por eso muchas Biblias lo ponen entre corchetes o en nota, y muchas iglesias siguen orándolo con gozo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué NA28 no incluye esa alabanza en su texto?",
+   "opciones": [
+    "Falta en los manuscritos más antiguos",
+    "Contradice el resto de la Biblia",
+    "Contiene errores de gramática"
+   ],
+   "correcta": 0,
+   "explica": "Es un juicio sobre la historia del texto, no sobre la verdad de sus palabras."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su lema.",
+   "pares": [
+    [
+     "ἐλθέτω",
+     "ἔρχομαι"
+    ],
+    [
+     "γενηθήτω",
+     "γίνομαι"
+    ],
+    [
+     "δός",
+     "δίδωμι"
+    ],
+    [
+     "εἰσενέγκῃς",
+     "εἰσφέρω"
+    ],
+    [
+     "ῥῦσαι",
+     "ῥύομαι"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Cada petición tiene su verbo. Esta noche puedes orarlas despacio, sabiendo qué dice cada uno.",
+ "control": {
+  "paradigma": [
+   "τω",
+   "ενεγκ"
+  ],
+  "cotejo": [
+   [
+    "προσεύχεσθε",
+    "V-PNM-2P"
+   ],
+   [
+    "ὑμεῖς",
+    "P-2NP"
+   ],
+   [
+    "πάτερ",
+    "N-VSM"
+   ],
+   [
+    "οὐρανοῖς",
+    "N-DPM"
+   ],
+   [
+    "ἁγιασθήτω",
+    "V-APM-3S"
+   ],
+   [
+    "ἐλθέτω",
+    "V-2AAM-3S"
+   ],
+   [
+    "γενηθήτω",
+    "V-AOM-3S"
+   ],
+   [
+    "ὄνομα",
+    "N-NSN"
+   ],
+   [
+    "βασιλεία",
+    "N-NSF"
+   ],
+   [
+    "θέλημα",
+    "N-NSN"
+   ],
+   [
+    "οὐρανῷ",
+    "N-DSM"
+   ],
+   [
+    "γῆς",
+    "N-GSF"
+   ],
+   [
+    "ἄρτον",
+    "N-ASM"
+   ],
+   [
+    "ἐπιούσιον",
+    "A-ASM"
+   ],
+   [
+    "δός",
+    "V-2AAM-2S"
+   ],
+   [
+    "ἡμῖν",
+    "P-1DP"
+   ],
+   [
+    "ἄφες",
+    "V-2AAM-2S"
+   ],
+   [
+    "ὀφειλήματα",
+    "N-APN"
+   ],
+   [
+    "ἡμεῖς",
+    "P-1NP"
+   ],
+   [
+    "ἀφήκαμεν",
+    "V-AAI-1P"
+   ],
+   [
+    "ὀφειλέταις",
+    "N-DPM"
+   ],
+   [
+    "εἰσενέγκῃς",
+    "V-2AAS-2S"
+   ],
+   [
+    "πειρασμόν",
+    "N-ASM"
+   ],
+   [
+    "ῥῦσαι",
+    "V-ADM-2S"
+   ],
+   [
+    "πονηροῦ",
+    "A-GSN"
+   ],
+   [
+    "πονηροῦ",
+    "A-GSM"
+   ],
+   [
+    "δίδου",
+    "V-PAM-2S"
+   ],
+   [
+    "ἔδωκα",
+    "V-AAI-1S"
+   ]
+  ]
+ }
+}

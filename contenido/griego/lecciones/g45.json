@@ -1,0 +1,445 @@
+{
+ "id": "g45",
+ "titulo": "Genitivo absoluto y perifrásticas",
+ "tarjetas": [
+  {
+   "id": "gr:45-hote",
+   "frente": "ὅτε",
+   "atras": "cuando",
+   "tr": "hote",
+   "nota": "Con indicativo: un momento concreto. Compara ὅταν, «cada vez que»."
+  },
+  {
+   "id": "gr:45-engizo",
+   "frente": "ἐγγίζω",
+   "atras": "acercarse, estar cerca",
+   "tr": "engizō",
+   "nota": "«El reino de los cielos se ha acercado» (Mateo 4:17)."
+  },
+  {
+   "id": "gr:45-lalountos",
+   "frente": "αὐτοῦ λαλοῦντος",
+   "atras": "mientras él hablaba",
+   "tr": "autou lalountos",
+   "nota": "Genitivo absoluto de participio presente."
+  },
+  {
+   "id": "gr:45-opsias",
+   "frente": "ὀψίας γενομένης",
+   "atras": "al llegar la tarde",
+   "tr": "opsias genomenēs",
+   "nota": "Genitivo absoluto frecuente en Mateo y Marcos."
+  },
+  {
+   "id": "gr:45-onton",
+   "frente": "ὄντων",
+   "atras": "siendo (genitivo plural)",
+   "tr": "ontōn",
+   "nota": "Participio de εἰμί. Está en Romanos 5:8."
+  },
+  {
+   "id": "gr:45-endidaskon",
+   "frente": "ἦν διδάσκων",
+   "atras": "estaba enseñando",
+   "tr": "ēn didaskōn",
+   "nota": "Imperfecto de «ser» + participio presente."
+  },
+  {
+   "id": "gr:45-sesosmenoi",
+   "frente": "σεσῳσμένοι",
+   "atras": "que han sido salvados",
+   "tr": "sesōsmenoi",
+   "nota": "Perfecto pasivo de σῴζω, masculino plural."
+  },
+  {
+   "id": "gr:45-gegrammenon",
+   "frente": "γεγραμμένον",
+   "atras": "escrito, que está escrito",
+   "tr": "gegrammenon",
+   "nota": "Perfecto pasivo de γράφω, neutro."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Una frase suelta",
+   "titulo": "El genitivo absoluto",
+   "html": "<p>En esta lección verás dos combinaciones del participio que los comentarios nombran a menudo. La primera es el <b>genitivo absoluto</b>.</p><p>Normalmente el participio concuerda con alguien de la oración principal. Pero, si la circunstancia tiene <b>otro sujeto</b>, el griego suele poner ese sujeto y su participio en <b>genitivo</b>. <b>Absoluto</b> quiere decir «suelto»: forma una frase aparte. El español hace algo parecido: «<b>terminada la cena</b>, salieron».</p><p>Aquí el genitivo <b>no se traduce «de»</b>, sino «mientras», «cuando», «como» o «aunque», según el contexto.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 17:5",
+   "he": "Ἔτι αὐτοῦ λαλοῦντος ἰδοὺ νεφέλη φωτεινὴ ἐπεσκίασεν αὐτούς",
+   "tr": "Eti autou lalountos idou nephelē phōteinē epeskiasen autous",
+   "es": "Mientras él todavía hablaba, una nube luminosa los cubrió",
+   "palabras": [
+    [
+     "Ἔτι",
+     "Eti",
+     "todavía"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "él (genitivo)"
+    ],
+    [
+     "λαλοῦντος",
+     "lalountos",
+     "hablando (genitivo)"
+    ],
+    [
+     "ἰδοὺ",
+     "idou",
+     "¡miren!, de pronto"
+    ],
+    [
+     "νεφέλη",
+     "nephelē",
+     "nube"
+    ],
+    [
+     "φωτεινὴ",
+     "phōteinē",
+     "luminosa"
+    ],
+    [
+     "ἐπεσκίασεν",
+     "epeskiasen",
+     "cubrió con su sombra"
+    ],
+    [
+     "αὐτούς",
+     "autous",
+     "a ellos"
+    ]
+   ],
+   "titulo": "Pedro hablaba, la nube cubrió",
+   "nota": "Hay dos sujetos. Quien habla es Pedro: αὐτοῦ λαλοῦντος, en genitivo. Quien cubre es la nube, en nominativo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En αὐτοῦ λαλοῦντος, ¿cómo se traduce αὐτοῦ?",
+   "mostrar": "αὐτοῦ λαλοῦντος",
+   "opciones": [
+    "Como sujeto: «él hablaba»",
+    "Como posesión: «de él»",
+    "Como objeto: «lo hablaba»"
+   ],
+   "correcta": 0,
+   "explica": "En el genitivo absoluto, el pronombre en genitivo es el sujeto del participio."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 5:8",
+   "he": "ἔτι ἁμαρτωλῶν ὄντων ἡμῶν Χριστὸς ὑπὲρ ἡμῶν ἀπέθανεν",
+   "tr": "eti hamartōlōn ontōn hēmōn Christos hyper hēmōn apethanen",
+   "es": "siendo nosotros todavía pecadores, Cristo murió por nosotros",
+   "palabras": [
+    [
+     "ἔτι",
+     "eti",
+     "todavía"
+    ],
+    [
+     "ἁμαρτωλῶν",
+     "hamartōlōn",
+     "pecadores (genitivo)"
+    ],
+    [
+     "ὄντων",
+     "ontōn",
+     "siendo (genitivo)"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "nosotros (genitivo)"
+    ],
+    [
+     "Χριστὸς",
+     "Christos",
+     "Cristo"
+    ],
+    [
+     "ὑπὲρ",
+     "hyper",
+     "por, a favor de"
+    ],
+    [
+     "ἀπέθανεν",
+     "apethanen",
+     "murió"
+    ]
+   ],
+   "titulo": "Cuando todavía éramos pecadores",
+   "nota": "ἡμῶν aparece dos veces, en genitivo, con dos funciones. La primera es el sujeto de ὄντων: «siendo <b>nosotros</b>». La segunda depende de ὑπέρ: «por <b>nosotros</b>». Su amor no esperó a que cambiáramos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el genitivo absoluto en Romanos 5:8?",
+   "opciones": [
+    "ἁμαρτωλῶν ὄντων ἡμῶν",
+    "Χριστὸς ὑπὲρ ἡμῶν",
+    "ὑπὲρ ἡμῶν ἀπέθανεν"
+   ],
+   "correcta": 0,
+   "explica": "Tiene participio (ὄντων) y sujeto (ἡμῶν) en genitivo, distinto del sujeto principal, que es Cristo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Genitivos absolutos y algo más",
+   "ids": [
+    "gr:45-lalountos",
+    "gr:45-opsias",
+    "gr:45-onton",
+    "gr:45-hote",
+    "gr:45-engizo"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "Para decir «cuando», el griego también tiene <b>ὅτε</b> con indicativo: «<b>cuando</b> vino la plenitud del tiempo, Dios envió a su Hijo» (Gálatas 4:4)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce ὀψίας δὲ γενομένης (Mateo 8:16)?",
+   "mostrar": "ὀψίας γενομένης",
+   "opciones": [
+    "al llegar la tarde",
+    "de la tarde que llegó",
+    "la tarde no llegó"
+   ],
+   "correcta": 0,
+   "explica": "Es un genitivo absoluto: ὀψίας, «tarde», es el sujeto, y γενομένης, el participio."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "«Ser» + participio",
+   "titulo": "La perifrástica",
+   "html": "<p>La segunda combinación es la <b>perifrástica</b>. Su nombre viene de «perífrasis», rodeo: se dice con dos palabras lo que cabría en una. El verbo εἰμί pone la persona y el tiempo; el participio pone la acción y el aspecto.</p><p><b>ἦν διδάσκων</b>, «estaba enseñando» (Marcos 1:22), equivale más o menos al imperfecto ἐδίδασκεν. Con dos palabras, a veces se destaca el desarrollo de la acción; otras veces es solo una manera corriente de hablar.</p><p>No todo εἰμί con un participio cerca es perifrástica. Si el participio lleva artículo, normalmente no lo es.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Combinaciones frecuentes",
+   "columnas": [
+    "Fórmula",
+    "Ejemplo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "Imperfecto de εἰμί + part. presente",
+     "ἦν διδάσκων (Mr 1:22)",
+     "estaba enseñando"
+    ],
+    [
+     "Futuro de εἰμί + part. presente",
+     "ἔσεσθε μισούμενοι (Mt 10:22)",
+     "serán odiados"
+    ],
+    [
+     "Presente de εἰμί + part. perfecto",
+     "ἐστε σεσῳσμένοι (Ef 2:8)",
+     "están salvados, han sido salvados"
+    ],
+    [
+     "Imperfecto de εἰμί + part. perfecto",
+     "ἦν δὲ γεγραμμένον (Jn 19:19)",
+     "estaba escrito"
+    ]
+   ],
+   "etiqueta": "Para consultar"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Lucas 15:1 dice que los cobradores de impuestos y los pecadores Ἦσαν… ἐγγίζοντες a Jesús. ¿Qué significa?",
+   "mostrar": "ἐγγίζοντες",
+   "opciones": [
+    "Se estaban acercando",
+    "Se habían acercado",
+    "Se acercarán"
+   ],
+   "correcta": 0,
+   "explica": "Imperfecto de εἰμί más participio presente: una acción pasada vista en desarrollo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para reconocer perifrásticas",
+   "ids": [
+    "gr:45-endidaskon",
+    "gr:45-sesosmenoi",
+    "gr:45-gegrammenon"
+   ],
+   "etiqueta": "Formas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:8",
+   "he": "Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως",
+   "tr": "Tē gar chariti este sesōsmenoi dia pisteōs",
+   "es": "Porque por la gracia han sido salvados, por medio de la fe",
+   "palabras": [
+    [
+     "Τῇ",
+     "Tē",
+     "la"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "χάριτί",
+     "chariti",
+     "por gracia (dativo)"
+    ],
+    [
+     "ἐστε",
+     "este",
+     "están, son"
+    ],
+    [
+     "σεσῳσμένοι",
+     "sesōsmenoi",
+     "salvados"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por medio de"
+    ],
+    [
+     "πίστεως",
+     "pisteōs",
+     "fe"
+    ]
+   ],
+   "titulo": "Una salvación que permanece",
+   "nota": "Presente de εἰμί más participio <b>perfecto</b> pasivo. Pablo señala el <b>resultado</b>: fueron salvados y ahora están en esa condición. La voz pasiva indica que la salvación la reciben; no la producen."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué destaca el participio perfecto en ἐστε σεσῳσμένοι?",
+   "mostrar": "ἐστε σεσῳσμένοι",
+   "opciones": [
+    "El estado que resulta de haber sido salvados",
+    "Una salvación que está empezando",
+    "Una salvación solo futura"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto mira el resultado presente de una acción ya cumplida."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos versículos, una frase",
+   "titulo": "Efesios 2:5 y 2:8",
+   "html": "<p>Pablo ya había adelantado la misma frase en 2:5: <b>χάριτί ἐστε σεσῳσμένοι</b>, «por gracia han sido salvados». La lanza como una exclamación, en medio de la idea de que Dios nos dio vida cuando estábamos muertos.</p><p>En 2:8 la repite con dos añadidos: el <b>artículo</b>, <b>τῇ</b> χάριτι, que puede entenderse como «por <i>esa</i> gracia» de la que viene hablando; y <b>διὰ πίστεως</b>, «por medio de la fe».</p><div class='puente'>Los análisis llaman a ἐστε σεσῳσμένοι <b>perfecto perifrástico</b>. Algunas versiones traducen «son salvos», que destaca el estado presente, y otras «han sido salvados», que recuerda la acción. El perfecto incluye las dos cosas.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada expresión con su sentido.",
+   "pares": [
+    [
+     "αὐτοῦ λαλοῦντος",
+     "mientras él hablaba"
+    ],
+    [
+     "ἦν διδάσκων",
+     "estaba enseñando"
+    ],
+    [
+     "ὀψίας γενομένης",
+     "al llegar la tarde"
+    ],
+    [
+     "σεσῳσμένοι",
+     "que han sido salvados"
+    ],
+    [
+     "ὅτε",
+     "cuando"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 7,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Sujeto y participio en genitivo: una circunstancia aparte. «Ser» más participio: un solo verbo en dos palabras.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "λαλοῦντος",
+    "V-PAP-GSM"
+   ],
+   [
+    "ὄντων",
+    "V-PAP-GPM"
+   ],
+   [
+    "γενομένης",
+    "V-2ADP-GSF"
+   ],
+   [
+    "ὀψίας",
+    "A-GSF"
+   ],
+   [
+    "ἐπεσκίασεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀπέθανεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἦν",
+    "V-IAI-3S"
+   ],
+   [
+    "διδάσκων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἐδίδασκεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἔσεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "μισούμενοι",
+    "V-PPP-NPM"
+   ],
+   [
+    "ἐστε",
+    "V-PAI-2P"
+   ],
+   [
+    "σεσῳσμένοι",
+    "V-RPP-NPM"
+   ],
+   [
+    "γεγραμμένον",
+    "V-RPP-NSN"
+   ],
+   [
+    "Ἦσαν",
+    "V-IAI-3P"
+   ],
+   [
+    "ἐγγίζοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "χάριτί",
+    "N-DSF"
+   ]
+  ]
+ }
+}

@@ -80,7 +80,7 @@ const HEB = '[\u0591-\u05f4\ufb1d-\ufb4f]+(?:[ \u00a0\u05be]+[\u0591-\u05f4\ufb1
 const GRI = '[\u0370-\u03ff\u1f00-\u1fff][\u0300-\u036f\u0370-\u03ff\u1f00-\u1fff\u2019]*';
 const ORIGINAL = new RegExp(`${HEB}|${GRI}(?:[,.;·]?[ \u00a0]+${GRI})*`, 'g');
 const esOriginal = s => /[\u05d0-\u05ea\ufb1d-\ufb4f\u0370-\u03ff\u1f00-\u1fff]/.test(s);
-const atributos = (txt, extra = '') => /[\u0370-\u03ff\u1f00-\u1fff]/.test(txt) ? `class="he gr ${extra}${txt.length > 6 ? ' larga' : ''}" lang="grc"` : `class="he ${extra}" lang="he"`;
+const atributos = (txt, extra = '') => /[\u0370-\u03ff\u1f00-\u1fff]/.test(txt) ? `class="he gr ${extra}${txt.length > 6 ? ' larga' : ''}${Math.max(...txt.split(' ').map(x => x.length)) > 10 ? ' larguisima' : ''}" lang="grc"` : `class="he ${extra}${txt.replace(/[^\u05d0-\u05ea]/g, '').length > 6 ? ' larga' : ''}" lang="he"`;
 const original = (txt, extra) => `<span ${atributos(txt, extra)}>${esc(txt)}</span>`;
 
 /* Envuelve cada tramo de hebreo o griego en <span class="he"> (o "he gr") para darle fuente y dirección correctas.
@@ -216,6 +216,9 @@ async function vistaInicio() {
 
 const EJERCICIOS = new Set(['opcion', 'emparejar']);
 
+// Dos tarjetas con el mismo primer sentido («otro» / «otro, diferente») no compiten en una pregunta.
+const sentido = t => t.atras.split(/[,;(]/)[0].trim().toLowerCase();
+
 // Un paso "quiz" se convierte en varias preguntas generadas a partir de las tarjetas de la lección.
 function expandirPasos(L) {
   const salida = [];
@@ -230,7 +233,8 @@ function expandirPasos(L) {
     const elegidas = barajar(fuente).slice(0, p.n || 6);
     for (const t of elegidas) {
       const inverso = p.modo === 'inverso' || (p.modo !== 'directo' && Math.random() < .4);
-      const otras = barajar(fuente.filter(o => o.id !== t.id && o.atras !== t.atras && o.frente !== t.frente)).slice(0, 3);
+      const otras = barajar(fuente.filter(o => o.id !== t.id && sentido(o) !== sentido(t) && o.frente !== t.frente))
+        .filter((o, k, v) => v.findIndex(x => sentido(x) === sentido(o)) === k).slice(0, 3);
       const lado = c => inverso ? c.frente : c.atras;
       const ops = barajar([t, ...otras]);
       salida.push({

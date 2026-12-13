@@ -1,0 +1,592 @@
+{
+ "id": "g54",
+ "titulo": "Etiquetas morfológicas",
+ "tarjetas": [
+  {
+   "id": "gr:54-pos",
+   "frente": "πῶς",
+   "atras": "¿cómo?",
+   "tr": "pōs",
+   "nota": "Con acento circunflejo, pregunta."
+  },
+  {
+   "id": "gr:54-pou",
+   "frente": "ποῦ",
+   "atras": "¿dónde?",
+   "tr": "pou",
+   "nota": "«¿Dónde vives?» (Juan 1:38)."
+  },
+  {
+   "id": "gr:54-hopou",
+   "frente": "ὅπου",
+   "atras": "donde",
+   "tr": "hopou",
+   "nota": "Sin pregunta: señala el lugar."
+  },
+  {
+   "id": "gr:54-mallon",
+   "frente": "μᾶλλον",
+   "atras": "más, más bien",
+   "tr": "mallon",
+   "nota": "Compara o corrige: «más bien»."
+  },
+  {
+   "id": "gr:54-hosos",
+   "frente": "ὅσος",
+   "atras": "cuanto; plural: todos los que",
+   "tr": "hosos",
+   "nota": "Plural: ὅσοι, «todos los que»."
+  },
+  {
+   "id": "gr:54-e-n-gsf",
+   "frente": "N-GSF",
+   "atras": "sustantivo, genitivo singular femenino",
+   "tr": "",
+   "nota": "Como ἁμαρτίας."
+  },
+  {
+   "id": "gr:54-e-a-nsm",
+   "frente": "A-NSM",
+   "atras": "adjetivo, nominativo singular masculino",
+   "tr": "",
+   "nota": "Como δίκαιος."
+  },
+  {
+   "id": "gr:54-e-v-api",
+   "frente": "V-API-3S",
+   "atras": "verbo: aoristo pasivo de indicativo, 3ª singular",
+   "tr": "",
+   "nota": "Como ἠγέρθη."
+  },
+  {
+   "id": "gr:54-e-v-pap",
+   "frente": "V-PAP-NPM",
+   "atras": "verbo: presente activo, participio, nominativo plural masculino",
+   "tr": "",
+   "nota": "Como λέγοντες."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un análisis en miniatura",
+   "html": "<p>Una <b>etiqueta morfológica</b> es un código breve que resume la forma de una palabra. Donde tú escribirías «aor. pas. ind. 3ª sg.», el código dice <b>V-API-3S</b>.</p><p>Se lee de izquierda a derecha, con guiones que separan las partes:</p><ul><li>primero, la <b>clase de palabra</b>: V de verbo, N de sustantivo (<i>noun</i>);</li><li>después, los <b>detalles</b> propios de esa clase.</li></ul><p>Las letras vienen del inglés, pero son pocas. Este curso usa los códigos del texto de STEPBible, muy parecidos a los que preparó Maurice Robinson y que verás en muchos programas.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Primera parte: la clase",
+   "columnas": [
+    "Código",
+    "Clase",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "N",
+     "sustantivo",
+     "λόγος"
+    ],
+    [
+     "V",
+     "verbo",
+     "λέγει"
+    ],
+    [
+     "A",
+     "adjetivo",
+     "δίκαιος"
+    ],
+    [
+     "T",
+     "artículo",
+     "τοῦ"
+    ],
+    [
+     "P",
+     "pronombre personal",
+     "ἡμῶν"
+    ],
+    [
+     "D · R",
+     "demostrativo · relativo",
+     "οὗτος · ὅς"
+    ],
+    [
+     "PREP",
+     "preposición",
+     "ἐν"
+    ],
+    [
+     "CONJ",
+     "conjunción",
+     "καί"
+    ],
+    [
+     "ADV · PRT",
+     "adverbio · partícula",
+     "νῦν · μή"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué clase de palabra lleva una etiqueta que empieza por T-?",
+   "opciones": [
+    "El artículo",
+    "El verbo, por «tiempo»",
+    "El título"
+   ],
+   "correcta": 0,
+   "explica": "La T es del artículo («the»). El verbo siempre empieza por V."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Nombres y adjetivos: tres letras",
+   "columnas": [
+    "Posición",
+    "Letras",
+    "Significan"
+   ],
+   "filas": [
+    [
+     "1ª · caso",
+     "N G D A V",
+     "nominativo, genitivo, dativo, acusativo, vocativo"
+    ],
+    [
+     "2ª · número",
+     "S P",
+     "singular, plural"
+    ],
+    [
+     "3ª · género",
+     "M F N",
+     "masculino, femenino, neutro"
+    ]
+   ],
+   "etiqueta": "N-GSF, letra por letra",
+   "despues": "Cuidado con la <b>N</b>: al comienzo es «sustantivo»; en la primera posición, «nominativo»; en la tercera, «neutro». <b>La posición manda.</b> Algunas etiquetas añaden al final -P, nombre de persona, o -T, título."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa N-GSF?",
+   "mostrar": "N-GSF",
+   "opciones": [
+    "Sustantivo, genitivo singular femenino",
+    "Sustantivo, género sin definir, singular",
+    "Nominativo, genitivo y singular a la vez"
+   ],
+   "correcta": 0,
+   "explica": "N, clase; G, genitivo; S, singular; F, femenino. Es la etiqueta de ἁμαρτίας en Romanos 6:6."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la etiqueta de δίκαιος, «justo»?",
+   "mostrar": "δίκαιος",
+   "opciones": [
+    "A-NSM",
+    "N-NSM",
+    "A-ASM",
+    "V-NSM"
+   ],
+   "correcta": 0,
+   "explica": "Es adjetivo (A), nominativo (N), singular (S), masculino (M)."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Verbos: tiempo, voz y modo",
+   "columnas": [
+    "Posición",
+    "Letras",
+    "Significan"
+   ],
+   "filas": [
+    [
+     "1ª · tiempo",
+     "P I F A R L",
+     "presente, imperfecto, futuro, aoristo, perfecto, pluscuamperfecto"
+    ],
+    [
+     "2ª · voz",
+     "A M P",
+     "activa, media, pasiva"
+    ],
+    [
+     "3ª · modo",
+     "I S M N P O",
+     "indicativo, subjuntivo, imperativo, infinitivo, participio, optativo"
+    ],
+    [
+     "tras el guion",
+     "3S · NPM",
+     "persona y número · caso, número y género"
+    ]
+   ],
+   "etiqueta": "V-API-3S, letra por letra",
+   "despues": "El perfecto es <b>R</b>, porque la P ya está ocupada por el presente. Y el imperativo es <b>M</b> (piensa en «mandato»), porque la I es el indicativo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa V-RPI-3S?",
+   "mostrar": "V-RPI-3S",
+   "opciones": [
+    "Perfecto pasivo de indicativo, 3ª singular",
+    "Presente pasivo de indicativo, 3ª singular",
+    "Participio perfecto pasivo, singular"
+   ],
+   "correcta": 0,
+   "explica": "R es perfecto; P, pasivo; I, indicativo. Es la etiqueta de γέγραπται, «está escrito»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos detalles",
+   "titulo": "Números y voces especiales",
+   "html": "<p>Un <b>2</b> delante del tiempo indica la forma «segunda»: <b>V-2AAI-3S</b> es aoristo segundo, como ἦλθεν.</p><p>En la voz encontrarás además <b>D, N, O</b>: los verbos de forma media o pasiva que se traducen como activos, los llamados «deponentes». Así, ἔρχεται es V-P<b>N</b>I-3S. Y <b>E</b>, cuando la forma puede ser media o pasiva.</p><p>El infinitivo termina ahí, sin persona: ποιεῖν es <b>V-PAN</b>. El participio lleva caso, número y género, porque es en parte adjetivo.</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su etiqueta.",
+   "pares": [
+    [
+     "ἠγέρθη",
+     "V-API-3S"
+    ],
+    [
+     "λέγοντες",
+     "V-PAP-NPM"
+    ],
+    [
+     "ποιεῖν",
+     "V-PAN"
+    ],
+    [
+     "ἁμαρτίας",
+     "N-GSF"
+    ],
+    [
+     "ἦλθεν",
+     "V-2AAI-3S"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuatro etiquetas modelo",
+   "ids": [
+    "gr:54-e-n-gsf",
+    "gr:54-e-a-nsm",
+    "gr:54-e-v-api",
+    "gr:54-e-v-pap"
+   ],
+   "etiqueta": "Para reconocer"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 16:6",
+   "he": "ἠγέρθη, οὐκ ἔστιν ὧδε· ἴδε ὁ τόπος ὅπου ἔθηκαν αὐτόν",
+   "tr": "ēgerthē, ouk estin hōde; ide ho topos hopou ethēkan auton",
+   "es": "Ha resucitado, no está aquí. Miren el lugar donde lo pusieron",
+   "palabras": [
+    [
+     "ἠγέρθη",
+     "ēgerthē",
+     "fue levantado, ha resucitado · V-API-3S"
+    ],
+    [
+     "οὐκ",
+     "ouk",
+     "no · PRT-N"
+    ],
+    [
+     "ἔστιν",
+     "estin",
+     "está · V-PAI-3S"
+    ],
+    [
+     "ὧδε",
+     "hōde",
+     "aquí · ADV"
+    ],
+    [
+     "ἴδε",
+     "ide",
+     "mira · INJ"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el · T-NSM"
+    ],
+    [
+     "τόπος",
+     "topos",
+     "lugar · N-NSM"
+    ],
+    [
+     "ὅπου",
+     "hopou",
+     "donde · PREP"
+    ],
+    [
+     "ἔθηκαν",
+     "ethēkan",
+     "pusieron · V-AAI-3P"
+    ],
+    [
+     "αὐτόν",
+     "auton",
+     "a él, lo · P-ASM"
+    ]
+   ],
+   "titulo": "El anuncio del ángel, etiquetado",
+   "nota": "PRT-N es partícula negativa, e INJ, interjección. Este texto etiqueta ὅπου como PREP; otros lo llaman adverbio. Lee solo las etiquetas de los verbos y tendrás el mensaje: un aoristo pasivo (fue levantado), un presente (no está) y un aoristo (lo pusieron)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Marcos 16:6, ¿qué te dice la etiqueta V-API-3S de ἠγέρθη?",
+   "mostrar": "ἠγέρθη",
+   "opciones": [
+    "Que él recibió la acción: fue levantado",
+    "Que él realiza la acción en el presente",
+    "Que varias personas lo levantaron"
+   ],
+   "correcta": 0,
+   "explica": "La segunda letra, P, es pasiva. La etiqueta no dice quién lo levantó; otros textos lo dicen: Dios."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:54-pos",
+    "gr:54-pou",
+    "gr:54-hopou",
+    "gr:54-mallon",
+    "gr:54-hosos"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "También las etiquetas interpretan",
+   "html": "<p>Una etiqueta parece un dato de laboratorio, pero la puso <b>una persona</b>. Fíjate en estos casos del mismo texto etiquetado:</p><ul><li>ὤφθη, «apareció», es V-A<b>P</b>I-3S en 1 Corintios 15:5 y V-A<b>D</b>I-3S en 1 Timoteo 3:16.</li><li>ἀγαπῶμεν puede ser «amamos» o «amemos»: en cada versículo alguien tuvo que decidir.</li></ul><div class='puente'>Si dos herramientas no coinciden, pregunta si la forma admite ambos análisis y deja que el contexto hable. Otros programas usan códigos distintos para lo mismo: mira siempre su <b>tabla de abreviaturas</b>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Dos programas etiquetan distinto la forma ἀγαπῶμεν. ¿Qué conviene hacer?",
+   "opciones": [
+    "Ver si la forma admite los dos análisis y leer el contexto",
+    "Quedarse con el programa más reciente",
+    "Descartar el versículo por dudoso"
+   ],
+   "correcta": 0,
+   "explica": "La forma es igual en indicativo y en subjuntivo. La etiqueta recoge una decisión."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 8:14",
+   "he": "ὅσοι γὰρ πνεύματι θεοῦ ἄγονται, οὗτοι υἱοὶ θεοῦ εἰσιν",
+   "tr": "hosoi gar pneumati theou agontai, houtoi hyioi theou eisin",
+   "es": "Porque todos los que son guiados por el Espíritu de Dios, esos son hijos de Dios",
+   "palabras": [
+    [
+     "ὅσοι",
+     "hosoi",
+     "todos los que · K-NPM"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque · CONJ"
+    ],
+    [
+     "πνεύματι",
+     "pneumati",
+     "por el Espíritu · N-DSN"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "de Dios · N-GSM"
+    ],
+    [
+     "ἄγονται",
+     "agontai",
+     "son guiados · V-PPI-3P"
+    ],
+    [
+     "οὗτοι",
+     "houtoi",
+     "esos · D-NPM"
+    ],
+    [
+     "υἱοὶ",
+     "hyioi",
+     "hijos · N-NPM"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "de Dios · N-GSM"
+    ],
+    [
+     "εἰσιν",
+     "eisin",
+     "son · V-PAI-3P"
+    ]
+   ],
+   "titulo": "Ahora léelas tú",
+   "nota": "La K de ὅσοι es «correlativo»: une dos partes, «todos los que… esos». ἄγονται es presente pasivo: ser hijo de Dios va unido a <b>ser guiado</b> por su Espíritu."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Clase, tiempo, voz, modo y persona: cinco letras y un número que ya sabes leer, comprobar y, si hace falta, discutir.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "λέγει",
+    "V-PAI-3S"
+   ],
+   [
+    "δίκαιος",
+    "A-NSM"
+   ],
+   [
+    "τοῦ",
+    "T-GSM"
+   ],
+   [
+    "ἡμῶν",
+    "P-1GP"
+   ],
+   [
+    "οὗτος",
+    "D-NSM"
+   ],
+   [
+    "ὅς",
+    "R-NSM"
+   ],
+   [
+    "νῦν",
+    "ADV"
+   ],
+   [
+    "μή",
+    "PRT-N"
+   ],
+   [
+    "ἁμαρτίας",
+    "N-GSF"
+   ],
+   [
+    "γέγραπται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἦλθεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἔρχεται",
+    "V-PNI-3S"
+   ],
+   [
+    "ποιεῖν",
+    "V-PAN"
+   ],
+   [
+    "λέγοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "ἠγέρθη",
+    "V-API-3S"
+   ],
+   [
+    "ἔστιν",
+    "V-PAI-3S"
+   ],
+   [
+    "ὧδε",
+    "ADV"
+   ],
+   [
+    "ἴδε",
+    "INJ"
+   ],
+   [
+    "τόπος",
+    "N-NSM"
+   ],
+   [
+    "ὅπου",
+    "PREP"
+   ],
+   [
+    "ἔθηκαν",
+    "V-AAI-3P"
+   ],
+   [
+    "αὐτόν",
+    "P-ASM"
+   ],
+   [
+    "ὤφθη",
+    "V-API-3S"
+   ],
+   [
+    "ὤφθη",
+    "V-ADI-3S"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ὅσοι",
+    "K-NPM"
+   ],
+   [
+    "πνεύματι",
+    "N-DSN"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "ἄγονται",
+    "V-PPI-3P"
+   ],
+   [
+    "οὗτοι",
+    "D-NPM"
+   ],
+   [
+    "υἱοὶ",
+    "N-NPM"
+   ],
+   [
+    "εἰσιν",
+    "V-PAI-3P"
+   ]
+  ]
+ }
+}

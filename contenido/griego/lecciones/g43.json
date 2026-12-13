@@ -1,0 +1,426 @@
+{
+ "id": "g43",
+ "titulo": "El participio presente",
+ "tarjetas": [
+  {
+   "id": "gr:43-therapeuo",
+   "frente": "θεραπεύω",
+   "atras": "sanar, curar",
+   "tr": "therapeuō",
+   "nota": "De ahí «terapia»."
+  },
+  {
+   "id": "gr:43-dioko",
+   "frente": "διώκω",
+   "atras": "perseguir; procurar",
+   "tr": "diōkō",
+   "nota": "En sentido bueno: «procuren el amor» (1 Corintios 14:1)."
+  },
+  {
+   "id": "gr:38-ho-pisteuon",
+   "frente": "ὁ πιστεύων",
+   "atras": "el que cree",
+   "tr": "ho pisteuōn",
+   "nota": "Con artículo: una persona."
+  },
+  {
+   "id": "gr:43-on",
+   "frente": "ὤν",
+   "atras": "siendo, que es",
+   "tr": "ōn",
+   "nota": "Participio de εἰμί, masculino."
+  },
+  {
+   "id": "gr:43-ousa",
+   "frente": "οὖσα",
+   "atras": "siendo, que es (femenino)",
+   "tr": "ousa",
+   "nota": "Participio de εἰμί, femenino."
+  },
+  {
+   "id": "gr:43-legon",
+   "frente": "λέγων",
+   "atras": "diciendo",
+   "tr": "legōn",
+   "nota": "Muy frecuente antes de una cita."
+  },
+  {
+   "id": "gr:43-legontes",
+   "frente": "λέγοντες",
+   "atras": "diciendo (ellos)",
+   "tr": "legontes",
+   "nota": "Masculino plural: -οντες."
+  },
+  {
+   "id": "gr:43-echon",
+   "frente": "ἔχων",
+   "atras": "teniendo, que tiene",
+   "tr": "echōn",
+   "nota": "Va con su objeto en acusativo."
+  },
+  {
+   "id": "gr:43-erchomenos",
+   "frente": "ἐρχόμενος",
+   "atras": "viniendo, que viene",
+   "tr": "erchomenos",
+   "nota": "Forma media: -μενος."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Verbo y adjetivo a la vez",
+   "titulo": "¿Qué es un participio?",
+   "html": "<p>El <b>participio</b> es un <b>adjetivo hecho de un verbo</b>. Como verbo, tiene tiempo y voz, y puede llevar objeto. Como adjetivo, tiene género, número y caso, y concuerda con un sustantivo.</p><p>El griego lo usa muchísimo, más de seis mil veces en el Nuevo Testamento. Según la frase, lo traducimos de varias maneras: «<b>creyendo</b>», «<b>el que cree</b>», «<b>mientras</b> creía», «<b>que cree</b>».</p><p>Reconocerlo es una de las habilidades que más te ayudarán a leer.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Voz activa: ων, ουσα, ον",
+   "columnas": [
+    "Caso y número",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo singular",
+     "λύων",
+     "λύουσα",
+     "λῦον"
+    ],
+    [
+     "Genitivo singular",
+     "λύοντος",
+     "λυούσης",
+     "λύοντος"
+    ],
+    [
+     "Nominativo plural",
+     "λύοντες",
+     "λύουσαι",
+     "λύοντα"
+    ]
+   ],
+   "etiqueta": "Las formas",
+   "intro": "La marca del masculino y del neutro es <b>-οντ-</b>; la del femenino, <b>-ουσ-</b>.",
+   "despues": "No hace falta memorizar toda la tabla. Si ves <b>-ων</b>, <b>-οντ-</b> u <b>-ουσ-</b> tras la raíz de un presente, piensa en un participio. Ojo: -ουσιν puede ser también «ellos hacen»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es un participio?",
+   "opciones": [
+    "λέγοντες",
+    "λέγουσιν",
+    "λέγομεν"
+   ],
+   "correcta": 0,
+   "explica": "-οντες: masculino plural, «diciendo». λέγομεν es «decimos», y λέγουσιν suele ser «dicen»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Voz media y pasiva",
+   "titulo": "La marca -μεν-",
+   "html": "<p>En la voz media y la pasiva, el participio se reconoce enseguida: <b>-μενος, -μένη, -μενον</b>. Se declina como un adjetivo corriente.</p><p>ἐρχόμενος, «el que viene» o «viniendo», es de ἔρχομαι. Con artículo se volvió casi un título del Mesías: <b>ὁ ἐρχόμενος</b>, «el que había de venir» (Mateo 11:3).</p><p>Nuestro idioma guarda esa marca en algunas palabras: <i>fenó<b>meno</b></i> es «lo que aparece».</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Participios muy frecuentes",
+   "ids": [
+    "gr:43-legon",
+    "gr:43-legontes",
+    "gr:43-echon",
+    "gr:43-on",
+    "gr:43-ousa",
+    "gr:43-erchomenos"
+   ],
+   "etiqueta": "Formas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué señala la marca -μενος en ἐρχόμενος?",
+   "mostrar": "ἐρχόμενος",
+   "opciones": [
+    "Un participio medio o pasivo",
+    "Un participio activo",
+    "Un infinitivo"
+   ],
+   "correcta": 0,
+   "explica": "La marca -μεν- distingue al participio de voz media y pasiva. El activo tendría -ων, -οντος."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Primer trabajo",
+   "titulo": "Con artículo: «el que…»",
+   "html": "<p>Cuando el participio lleva <b>artículo</b>, suele nombrar o describir a alguien: <b>ὁ πιστεύων</b>, «el que cree», «el creyente».</p><p>También puede acompañar a un sustantivo, como un adjetivo: «el Cordero de Dios, <b>ὁ αἴρων</b> el pecado del mundo», es decir, «el que quita» (Juan 1:29).</p><p>Se niega con μή: ὁ μὴ πιστεύων, «el que no cree».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 6:47",
+   "he": "ὁ πιστεύων ἔχει ζωὴν αἰώνιον",
+   "tr": "ho pisteuōn echei zōēn aiōnion",
+   "es": "el que cree tiene vida eterna",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "πιστεύων",
+     "pisteuōn",
+     "cree"
+    ],
+    [
+     "ἔχει",
+     "echei",
+     "tiene"
+    ],
+    [
+     "ζωὴν",
+     "zōēn",
+     "vida"
+    ],
+    [
+     "αἰώνιον",
+     "aiōnion",
+     "eterna"
+    ]
+   ],
+   "titulo": "El que cree, tiene",
+   "nota": "El participio con artículo es el sujeto. Y ἔχει está en presente: no dice solo «tendrá», sino «<b>tiene</b>»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce mejor ὁ ἔχων?",
+   "mostrar": "ὁ ἔχων",
+   "opciones": [
+    "el que tiene",
+    "él tiene",
+    "mientras tiene"
+   ],
+   "correcta": 0,
+   "explica": "Artículo más participio: «el que tiene». «Él tiene» sería ἔχει."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Segundo trabajo",
+   "titulo": "Sin artículo: «mientras…», «…ndo»",
+   "html": "<p>Sin artículo, el participio suele <b>acompañar al verbo principal</b> y decir en qué circunstancia ocurre. Se llama <b>adverbial</b> o <b>circunstancial</b>. Muchas veces nuestro gerundio basta: «se presenta Juan <b>predicando</b>» (Mateo 3:1).</p><p>El participio concuerda con la persona de quien habla. Esa es la pista para saber <b>quién</b> predica, aunque esté lejos en la frase.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 4:23",
+   "he": "κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας καὶ θεραπεύων πᾶσαν νόσον",
+   "tr": "kēryssōn to euangelion tēs basileias kai therapeuōn pasan noson",
+   "es": "predicando el evangelio del reino y sanando toda enfermedad",
+   "palabras": [
+    [
+     "κηρύσσων",
+     "kēryssōn",
+     "predicando"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "εὐαγγέλιον",
+     "euangelion",
+     "evangelio"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "del"
+    ],
+    [
+     "βασιλείας",
+     "basileias",
+     "reino"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "θεραπεύων",
+     "therapeuōn",
+     "sanando"
+    ],
+    [
+     "πᾶσαν",
+     "pasan",
+     "toda"
+    ],
+    [
+     "νόσον",
+     "noson",
+     "enfermedad"
+    ]
+   ],
+   "titulo": "Dos gerundios",
+   "nota": "El verbo principal está antes: Jesús «recorría» toda Galilea. Los participios, en nominativo singular como él, cuentan qué hacía al recorrerla."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase, ¿por qué θεραπεύων se traduce «sanando» y no «el que sana»?",
+   "mostrar": "θεραπεύων",
+   "opciones": [
+    "Porque no lleva artículo y acompaña al verbo",
+    "Porque está en voz pasiva y no en activa",
+    "Porque está en plural y no en singular"
+   ],
+   "correcta": 0,
+   "explica": "Sin artículo y unido al verbo «recorría», describe la circunstancia de la acción."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "¿Cuándo?",
+   "titulo": "El tiempo es relativo",
+   "html": "<p>El participio no indica por sí mismo pasado, presente ni futuro. Su tiempo se mide <b>en relación con el verbo principal</b>. El participio presente mira la acción en desarrollo, y por eso <b>suele</b> ser <b>simultáneo</b>: «recorría… predicando».</p><p>Es una tendencia, no una ley. En Gálatas 1:23 decían de Pablo: <b>ὁ διώκων ἡμᾶς ποτε</b>, «el que <b>antes</b> nos <b>perseguía</b>, ahora anuncia la fe». El participio es presente, pero ποτε, «en otro tiempo», muestra que aquello quedó atrás.</p><div class='puente'>Un comentario puede decir que «el participio presente significa que sigue creyendo sin parar». Es cierto que Juan habla de una fe viva y no de un momento olvidado, pero eso lo enseña <b>todo su Evangelio</b>. La forma sola no lo demuestra: ὁ πιστεύων es también la manera normal de decir «el creyente».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Gálatas 1:23, ¿qué muestra que la persecución ya había pasado?",
+   "mostrar": "ὁ διώκων ἡμᾶς ποτε",
+   "opciones": [
+    "La palabra ποτε, «en otro tiempo»",
+    "El participio presente",
+    "El artículo ὁ"
+   ],
+   "correcta": 0,
+   "explica": "El participio presente no fija el tiempo. Lo aclara el contexto: ποτε, en contraste con «ahora»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:38-ho-pisteuon",
+    "gr:43-therapeuo",
+    "gr:43-dioko"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ὁ πιστεύων",
+     "el que cree"
+    ],
+    [
+     "ἔχων",
+     "que tiene"
+    ],
+    [
+     "λέγοντες",
+     "diciendo"
+    ],
+    [
+     "ἐρχόμενος",
+     "que viene"
+    ],
+    [
+     "ὤν",
+     "siendo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Con artículo, «el que…»; sin artículo, «…ndo» o «mientras…». Y el tiempo se mide desde el verbo principal.",
+ "control": {
+  "paradigma": [
+   "μένη",
+   "μεν",
+   "μενον",
+   "μενος",
+   "οντ",
+   "οντος",
+   "οντες",
+   "ουσ",
+   "ουσα",
+   "ουσιν",
+   "ων",
+   "ον",
+   "λύων",
+   "λύουσα",
+   "λῦον",
+   "λύοντος",
+   "λυούσης",
+   "λύουσαι",
+   "λύοντα"
+  ],
+  "cotejo": [
+   [
+    "λύοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "λέγοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "λέγουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "λέγομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "λέγων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἔχων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ὤν",
+    "V-PAP-NSM"
+   ],
+   [
+    "οὖσα",
+    "V-PAP-NSF"
+   ],
+   [
+    "ἐρχόμενος",
+    "V-PNP-NSM"
+   ],
+   [
+    "πιστεύων",
+    "V-PAP-NSM"
+   ],
+   [
+    "αἴρων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἔχει",
+    "V-PAI-3S"
+   ],
+   [
+    "κηρύσσων",
+    "V-PAP-NSM"
+   ],
+   [
+    "θεραπεύων",
+    "V-PAP-NSM"
+   ],
+   [
+    "διώκων",
+    "V-PAP-NSM"
+   ]
+  ]
+ }
+}

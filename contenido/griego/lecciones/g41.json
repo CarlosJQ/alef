@@ -1,0 +1,423 @@
+{
+ "id": "g41",
+ "titulo": "El imperativo",
+ "tarjetas": [
+  {
+   "id": "gr:41-hypakouo",
+   "frente": "ὑπακούω",
+   "atras": "obedecer",
+   "tr": "hypakouō",
+   "nota": "De ὑπό + ἀκούω, «oír»."
+  },
+  {
+   "id": "gr:41-aspazomai",
+   "frente": "ἀσπάζομαι",
+   "atras": "saludar",
+   "tr": "aspazomai",
+   "nota": "Frecuente al final de las cartas."
+  },
+  {
+   "id": "gr:41-thaumazo",
+   "frente": "θαυμάζω",
+   "atras": "maravillarse, asombrarse",
+   "tr": "thaumazō",
+   "nota": "Emparentado con «taumaturgo»."
+  },
+  {
+   "id": "gr:41-pantote",
+   "frente": "πάντοτε",
+   "atras": "siempre, en todo tiempo",
+   "tr": "pantote",
+   "nota": "«Alégrense en el Señor siempre» (Filipenses 4:4)."
+  },
+  {
+   "id": "gr:41-lysate",
+   "frente": "λύσατε",
+   "atras": "desaten, destruyan",
+   "tr": "lysate",
+   "nota": "Aoristo imperativo, 2ª plural. Sin aumento."
+  },
+  {
+   "id": "gr:41-akoueto",
+   "frente": "ἀκουέτω",
+   "atras": "que oiga",
+   "tr": "akouetō",
+   "nota": "Presente imperativo, 3ª singular."
+  },
+  {
+   "id": "gr:41-genetheto",
+   "frente": "γενηθήτω",
+   "atras": "hágase, que se haga",
+   "tr": "genēthētō",
+   "nota": "«Hágase tu voluntad» (Mateo 6:10)."
+  },
+  {
+   "id": "gr:41-esto",
+   "frente": "ἔστω",
+   "atras": "sea, que sea",
+   "tr": "estō",
+   "nota": "Imperativo de εἰμί, 3ª singular."
+  },
+  {
+   "id": "gr:41-phobou",
+   "frente": "μὴ φοβοῦ",
+   "atras": "no temas",
+   "tr": "mē phobou",
+   "nota": "Presente imperativo con μή."
+  },
+  {
+   "id": "gr:41-dos",
+   "frente": "δός",
+   "atras": "da",
+   "tr": "dos",
+   "nota": "Aoristo imperativo de «dar»: «danos hoy» (Mateo 6:11)."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "El modo del mandato",
+   "titulo": "Más que dar órdenes",
+   "html": "<p>El <b>imperativo</b> sirve para pedir que otro haga algo: «ven», «escuchen». Puede ser una orden, un consejo, un permiso o un ruego. El tono lo da <b>quién habla y a quién</b>.</p><p>El español tiene imperativo para «tú» y «ustedes». El griego tiene, además, <b>tercera persona</b>: un mandato sobre «él» o «ellos». Nosotros lo expresamos con «que»: «<b>que oiga</b>», «<b>que sean</b>».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Presente y aoristo",
+   "columnas": [
+    "Persona",
+    "Presente",
+    "Aoristo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "tú",
+     "λῦε",
+     "λῦσον",
+     "desata"
+    ],
+    [
+     "él, ella",
+     "λυέτω",
+     "λυσάτω",
+     "que desate"
+    ],
+    [
+     "ustedes",
+     "λύετε",
+     "λύσατε",
+     "desaten"
+    ],
+    [
+     "ellos",
+     "λυέτωσαν",
+     "λυσάτωσαν",
+     "que desaten"
+    ]
+   ],
+   "etiqueta": "Las formas",
+   "despues": "La señal de la tercera persona es <b>-τω</b>, y en plural <b>-τωσαν</b>. El aoristo conserva su <b>-σα-</b> (para «tú», <b>-σον</b>), pero <b>sin aumento</b>: ἐλύσατε sería «desataron»; λύσατε es «desaten»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es un mandato para «ustedes» en aoristo?",
+   "opciones": [
+    "λύσατε",
+    "λυέτω",
+    "λῦσον"
+   ],
+   "correcta": 0,
+   "explica": "-σατε: aoristo, segunda persona del plural, sin aumento. Es la palabra de Jesús en Juan 2:19 sobre «este templo»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«El que tiene oídos, ἀκουέτω» (Mateo 11:15). ¿Cómo se traduce?",
+   "mostrar": "ἀκουέτω",
+   "opciones": [
+    "que oiga",
+    "oigan ustedes",
+    "él oye"
+   ],
+   "correcta": 0,
+   "explica": "-τω es la tercera persona del imperativo: un mandato sobre «él», que en español pide «que»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para reconocer",
+   "ids": [
+    "gr:41-lysate",
+    "gr:41-akoueto",
+    "gr:41-genetheto",
+    "gr:41-esto",
+    "gr:41-dos",
+    "gr:41-phobou"
+   ],
+   "etiqueta": "Imperativos"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Aspecto, no reglas fijas",
+   "titulo": "¿Qué cambia entre presente y aoristo?",
+   "html": "<p>Los dos miran hacia adelante. Cambia el <b>aspecto</b>: el presente mira la acción en su desarrollo, y suele servir para la conducta general; el aoristo la mira como un todo, y suele servir para un encargo concreto.</p><p>Compara la misma petición:</p><ul><li>Mateo 6:11: <b>δός</b>, «danos hoy» (aoristo).</li><li>Lucas 11:3: <b>δίδου</b>, «danos cada día» (presente).</li></ul><p>«Suele» es importante: son tendencias. El aoristo no significa «una sola vez», ni el presente «sin parar».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Lucas 11:3 usa el presente δίδου con «cada día». ¿Qué aporta el presente?",
+   "mostrar": "δίδου",
+   "opciones": [
+    "Mira el dar en su desarrollo, día tras día",
+    "Hace más urgente la petición",
+    "Indica que Dios ya dejó de dar"
+   ],
+   "correcta": 0,
+   "explica": "El presente encaja bien con «cada día»: presenta la acción en su desarrollo. No mide la urgencia."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un mito frecuente",
+   "titulo": "Las prohibiciones",
+   "html": "<p>Para prohibir, el griego usa <b>μή</b> con imperativo <b>presente</b>, o μή con <b>subjuntivo aoristo</b>.</p><p>Quizá leas esta regla: «presente = deja de hacerlo; aoristo = no empieces». A veces el contexto lo confirma, pero <b>no es una regla fija</b>. Mira dos frases de Jesús en Juan:</p><ul><li>3:7: <b>μὴ θαυμάσῃς</b> (aoristo), a Nicodemo.</li><li>5:28: <b>μὴ θαυμάζετε</b> (presente), a quienes lo oían.</li></ul><p>En los dos casos la traducción natural es «no te asombres», «no se asombren». Si alguien ya estaba haciéndolo lo dice el contexto, no el tiempo del verbo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué se puede afirmar solo por la forma de μὴ θαυμάζετε?",
+   "mostrar": "μὴ θαυμάζετε",
+   "opciones": [
+    "Que es una prohibición en presente",
+    "Que ya estaban asombrados",
+    "Que nunca se habían asombrado"
+   ],
+   "correcta": 0,
+   "explica": "La forma da el modo, el tiempo y la persona. Si ya había empezado la acción, eso debe mostrarlo el contexto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Filipenses 4:4",
+   "he": "Χαίρετε ἐν κυρίῳ πάντοτε· πάλιν ἐρῶ, χαίρετε",
+   "tr": "Chairete en kyriō pantote; palin erō, chairete",
+   "es": "Alégrense en el Señor siempre; otra vez lo diré: ¡alégrense!",
+   "palabras": [
+    [
+     "Χαίρετε",
+     "Chairete",
+     "alégrense"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "κυρίῳ",
+     "kyriō",
+     "[el] Señor"
+    ],
+    [
+     "πάντοτε",
+     "pantote",
+     "siempre"
+    ],
+    [
+     "πάλιν",
+     "palin",
+     "otra vez"
+    ],
+    [
+     "ἐρῶ",
+     "erō",
+     "diré"
+    ]
+   ],
+   "titulo": "Un mandato a la alegría",
+   "nota": "Presente imperativo. Aquí «siempre» lo dice πάντοτε, no el verbo por sí solo. Y la alegría tiene un lugar: «en el Señor»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:41-hypakouo",
+    "gr:41-aspazomai",
+    "gr:41-thaumazo",
+    "gr:41-pantote"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "despues": "En las cartas: <b>ὑπακούετε</b>, «obedezcan» (Efesios 6:1), y <b>ἀσπάσασθε</b>, «saluden» (Romanos 16:16)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce ἀσπάσασθε ἀλλήλους (Romanos 16:16)?",
+   "mostrar": "ἀσπάσασθε ἀλλήλους",
+   "opciones": [
+    "Salúdense unos a otros",
+    "Se saludaron unos a otros",
+    "Que ellos los saluden"
+   ],
+   "correcta": 0,
+   "explica": "-σασθε es el imperativo aoristo medio de «ustedes». Para «se saludaron» haría falta un indicativo con aumento y en tercera persona."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Hablar con Dios",
+   "titulo": "Pedir en imperativo",
+   "html": "<p>Las oraciones del Nuevo Testamento usan el imperativo sin temor: «danos», «líbranos», «Señor, <b>auméntanos</b> la fe» (Lucas 17:5). Nadie le da órdenes a Dios. Es la forma normal de <b>pedir</b>, como un hijo dice: «papá, ayúdame».</p><p>El Padrenuestro empieza con tres peticiones en <b>tercera persona</b>: que el nombre sea santificado, que venga el reino, que se haga la voluntad del Padre.</p><div class='puente'>πιστεύετε puede ser «ustedes creen» o «crean»: en la segunda persona del plural del presente, indicativo e imperativo se escriben igual. Por eso las traducciones de <b>Juan 14:1</b> varían: «creen en Dios, crean también en mí» o «crean en Dios, crean también en mí».</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 6:9",
+   "he": "ἁγιασθήτω τὸ ὄνομά σου",
+   "tr": "hagiasthētō to onoma sou",
+   "es": "santificado sea tu nombre",
+   "palabras": [
+    [
+     "ἁγιασθήτω",
+     "hagiasthētō",
+     "sea santificado"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "ὄνομά",
+     "onoma",
+     "nombre"
+    ],
+    [
+     "σου",
+     "sou",
+     "de ti"
+    ]
+   ],
+   "titulo": "Que sea santificado",
+   "nota": "<b>-θη-</b> indica aoristo pasivo, y <b>-τω</b>, tercera persona del imperativo. No es una descripción («tu nombre es santificado»), sino una petición: «<b>que</b> tu nombre <b>sea</b> tratado como santo»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué clase de frase es ἁγιασθήτω τὸ ὄνομά σου?",
+   "opciones": [
+    "Una petición a Dios",
+    "Una descripción de Dios",
+    "Una orden a los discípulos"
+   ],
+   "correcta": 0,
+   "explica": "Es un imperativo de tercera persona dirigido al Padre: pedimos que su nombre sea santificado."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἀκουέτω",
+     "que oiga"
+    ],
+    [
+     "μὴ φοβοῦ",
+     "no temas"
+    ],
+    [
+     "λύσατε",
+     "desaten"
+    ],
+    [
+     "γενηθήτω",
+     "hágase"
+    ],
+    [
+     "δός",
+     "da"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El imperativo ordena, aconseja o ruega. Entre presente y aoristo cambia la mirada, no el reloj.",
+ "control": {
+  "paradigma": [
+   "σατε",
+   "τωσαν",
+   "σασθε",
+   "λῦε",
+   "λυέτω",
+   "λυέτωσαν",
+   "λυσάτω",
+   "λυσάτωσαν",
+   "ἐλύσατε"
+  ],
+  "cotejo": [
+   [
+    "λῦσον",
+    "V-AAM-2S"
+   ],
+   [
+    "λύσατε",
+    "V-AAM-2P"
+   ],
+   [
+    "ἀκουέτω",
+    "V-PAM-3S"
+   ],
+   [
+    "γενηθήτω",
+    "V-AOM-3S"
+   ],
+   [
+    "ἔστω",
+    "V-PAM-3S"
+   ],
+   [
+    "δός",
+    "V-2AAM-2S"
+   ],
+   [
+    "δίδου",
+    "V-PAM-2S"
+   ],
+   [
+    "φοβοῦ",
+    "V-PNM-2S"
+   ],
+   [
+    "θαυμάσῃς",
+    "V-AAS-2S"
+   ],
+   [
+    "θαυμάζετε",
+    "V-PAM-2P"
+   ],
+   [
+    "Χαίρετε",
+    "V-PAM-2P"
+   ],
+   [
+    "ἐρῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "ὑπακούετε",
+    "V-PAM-2P"
+   ],
+   [
+    "ἀσπάσασθε",
+    "V-ADM-2P"
+   ],
+   [
+    "πιστεύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "πιστεύετε",
+    "V-PAM-2P"
+   ],
+   [
+    "ἁγιασθήτω",
+    "V-APM-3S"
+   ]
+  ]
+ }
+}

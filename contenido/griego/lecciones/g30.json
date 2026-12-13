@@ -1,0 +1,477 @@
+{
+ "id": "g30",
+ "titulo": "Aspecto, no solo tiempo",
+ "tarjetas": [
+  {
+   "id": "gr:30-eballon",
+   "frente": "ἔβαλλον",
+   "atras": "echaban, iban echando",
+   "tr": "eballon",
+   "nota": "Imperfecto de βάλλω, con λλ: la acción en desarrollo."
+  },
+  {
+   "id": "gr:30-ebalen",
+   "frente": "ἔβαλεν",
+   "atras": "echó",
+   "tr": "ebalen",
+   "nota": "Aoristo de βάλλω, con una sola λ: la acción como un todo."
+  },
+  {
+   "id": "gr:30-bebletai",
+   "frente": "βέβληται",
+   "atras": "está echado, yace",
+   "tr": "beblētai",
+   "nota": "Perfecto de βάλλω: el resultado que permanece (Mateo 8:6)."
+  },
+  {
+   "id": "gr:30-episteuen",
+   "frente": "ἐπίστευεν",
+   "atras": "creía",
+   "tr": "episteuen",
+   "nota": "Imperfecto de πιστεύω: en desarrollo."
+  },
+  {
+   "id": "gr:30-episteusen",
+   "frente": "ἐπίστευσεν",
+   "atras": "creyó",
+   "tr": "episteusen",
+   "nota": "Aoristo de πιστεύω: como un todo."
+  },
+  {
+   "id": "gr:30-egrapsa",
+   "frente": "ἔγραψα",
+   "atras": "escribí",
+   "tr": "egrapsa",
+   "nota": "Aoristo de γράφω."
+  },
+  {
+   "id": "gr:30-gegrapha",
+   "frente": "γέγραφα",
+   "atras": "he escrito (y escrito queda)",
+   "tr": "gegrapha",
+   "nota": "Perfecto de γράφω: lo dijo Pilato en Juan 19:22."
+  },
+  {
+   "id": "gr:30-legei",
+   "frente": "λέγει",
+   "atras": "dice",
+   "tr": "legei",
+   "nota": "En los relatos, muchas veces equivale a «dijo»: presente histórico."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Cómo miras la acción",
+   "html": "<p>En español preguntamos primero <b>cuándo</b>: ayer, hoy, mañana. El verbo griego responde antes a otra pregunta: <b>¿cómo se mira la acción?</b> Eso es el <b>aspecto</b>.</p><p>Lo conoces sin saberlo. «Ayer <i>llovía</i>» y «ayer <i>llovió</i>» hablan del mismo día y de la misma lluvia. No cambia el momento: cambia la <b>mirada</b>. La primera te pone bajo la lluvia; la segunda la cuenta entera, desde fuera.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una imagen",
+   "titulo": "El desfile",
+   "html": "<p>Imagina un desfile y tres maneras de verlo:</p><ul><li><b>En desarrollo</b>: estás en la acera y los grupos pasan delante de ti. No ves el comienzo ni el final. Es el <b>presente</b> y el <b>imperfecto</b>.</li><li><b>Como un todo</b>: lo ves desde un helicóptero, completo de una vez. Es el <b>aoristo</b>.</li><li><b>Resultado que permanece</b>: el desfile pasó, y la calle sigue llena de papelitos. Es el <b>perfecto</b>.</li></ul><p>El desfile es el mismo. Cambia el lugar de la cámara, y quien lo elige es el que habla.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«La vecina ya barrió, y la acera sigue limpia». ¿A qué mirada se parece más?",
+   "opciones": [
+    "Resultado que permanece",
+    "Acción en desarrollo",
+    "Acción repetida"
+   ],
+   "correcta": 0,
+   "explica": "Importa el estado que queda después de la acción. Esa es la mirada típica del perfecto."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Aspecto y tiempo, juntos",
+   "columnas": [
+    "Forma",
+    "Mirada",
+    "Momento habitual",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Presente",
+     "en desarrollo",
+     "ahora, o general",
+     "βάλλει · echa"
+    ],
+    [
+     "Imperfecto",
+     "en desarrollo",
+     "pasado",
+     "ἔβαλλον · echaban"
+    ],
+    [
+     "Aoristo",
+     "como un todo",
+     "pasado",
+     "ἔβαλεν · echó"
+    ],
+    [
+     "Perfecto",
+     "resultado que permanece",
+     "ahora, por algo anterior",
+     "βέβληται · está echado"
+    ]
+   ],
+   "etiqueta": "Tabla clave",
+   "intro": "Esta tabla vale para el indicativo. Ahí el griego indica mirada y, normalmente, también momento.",
+   "despues": "El futuro es un caso aparte: mira hacia lo que vendrá, y los especialistas discuten qué aspecto tiene. El aoristo y el perfecto los estudiarás en el Módulo 6; por ahora basta con reconocer su mirada."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su mirada.",
+   "pares": [
+    [
+     "ἔβαλλον",
+     "pasado en desarrollo"
+    ],
+    [
+     "ἔβαλεν",
+     "un todo"
+    ],
+    [
+     "βέβληται",
+     "resultado que permanece"
+    ],
+    [
+     "βάλλει",
+     "presente en desarrollo"
+    ]
+   ],
+   "explica": "Es el mismo verbo, βάλλω, visto de cuatro maneras."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 12:41-42",
+   "he": "πολλοὶ πλούσιοι ἔβαλλον πολλά· καὶ ἐλθοῦσα μία χήρα πτωχὴ ἔβαλεν λεπτὰ δύο",
+   "tr": "polloi plousioi eballon polla; kai elthousa mia chēra ptōchē ebalen lepta dyo",
+   "es": "muchos ricos echaban mucho; y vino una viuda pobre y echó dos moneditas",
+   "palabras": [
+    [
+     "πολλοὶ",
+     "polloi",
+     "muchos"
+    ],
+    [
+     "πλούσιοι",
+     "plousioi",
+     "ricos"
+    ],
+    [
+     "ἔβαλλον",
+     "eballon",
+     "echaban: imperfecto"
+    ],
+    [
+     "πολλά",
+     "polla",
+     "mucho, muchas cosas"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἐλθοῦσα",
+     "elthousa",
+     "habiendo venido"
+    ],
+    [
+     "μία",
+     "mia",
+     "una"
+    ],
+    [
+     "χήρα",
+     "chēra",
+     "viuda"
+    ],
+    [
+     "πτωχὴ",
+     "ptōchē",
+     "pobre"
+    ],
+    [
+     "ἔβαλεν",
+     "ebalen",
+     "echó: aoristo"
+    ],
+    [
+     "λεπτὰ",
+     "lepta",
+     "moneditas de muy poco valor"
+    ],
+    [
+     "δύο",
+     "dyo",
+     "dos"
+    ]
+   ],
+   "titulo": "Dos miradas en un mismo relato",
+   "nota": "Los ricos pasan uno tras otro: <b>echaban</b>. El gesto de la viuda se cuenta entero, de una vez: <b>echó</b>. En griego solo cambian una λ y el final, pero cambia la mirada."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué Marcos usa ἔβαλλον para los ricos?",
+   "mostrar": "ἔβαλλον",
+   "opciones": [
+    "Porque presenta la escena en desarrollo, uno tras otro",
+    "Porque ellos echaban en el futuro",
+    "Porque la acción quedó como resultado"
+   ],
+   "correcta": 0,
+   "explica": "Es imperfecto: pasado en desarrollo. Como el sujeto son muchos, el contexto sugiere repetición."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado 1",
+   "titulo": "El presente no siempre es ahora",
+   "html": "<p>Los relatos usan a menudo el <b>presente histórico</b>: un verbo en presente que cuenta algo pasado. También lo hacemos en español: «Ayer voy por la calle y me <i>encuentro</i> con Ana».</p><p>Marcos y Juan lo usan mucho, sobre todo λέγει, «dice», donde nosotros diríamos «dijo». Por eso varias traducciones ponen el verbo en pasado.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 4:38",
+   "he": "ἐγείρουσιν αὐτὸν καὶ λέγουσιν αὐτῷ",
+   "tr": "egeirousin auton kai legousin autō",
+   "es": "lo despiertan y le dicen",
+   "palabras": [
+    [
+     "ἐγείρουσιν",
+     "egeirousin",
+     "despiertan: presente"
+    ],
+    [
+     "αὐτὸν",
+     "auton",
+     "a él"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "λέγουσιν",
+     "legousin",
+     "dicen: presente"
+    ],
+    [
+     "αὐτῷ",
+     "autō",
+     "a él"
+    ]
+   ],
+   "titulo": "La tormenta, en presente",
+   "nota": "Todo ocurrió en el pasado, pero Marcos lo narra con dos presentes. Muchos lectores sienten la escena más cercana. El hecho contado es el mismo que con «lo despertaron y le dijeron»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Una traducción pone «lo despertaron» donde el griego tiene un presente. ¿Es un error?",
+   "mostrar": "ἐγείρουσιν",
+   "opciones": [
+    "No: es un presente histórico, que narra un hecho pasado",
+    "Sí: el presente griego siempre ocurre ahora",
+    "Sí: el verbo debería ir en futuro"
+   ],
+   "correcta": 0,
+   "explica": "El presente histórico se puede traducir en pasado sin traicionar el sentido."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado 2",
+   "titulo": "El presente no siempre es «continuo»",
+   "html": "<p>A veces se enseña que todo presente griego significa «sigue haciendo una y otra vez». No es así. «En desarrollo» es una <b>mirada</b>, no una medida de cuánto dura la acción.</p><p>Cuando Pedro le dice a Eneas ἰᾶταί σε Ἰησοῦς Χριστός, «Jesucristo te sana» (Hechos 9:34), no quiere decir «te seguirá sanando sin parar». Eneas se levanta enseguida.</p><p>La continuidad puede estar, pero debe mostrarla el <b>contexto</b>: un adverbio, la situación, el sentido del verbo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué afirma, por sí solo, un presente griego?",
+   "opciones": [
+    "Que la acción se mira en desarrollo",
+    "Que la acción nunca termina",
+    "Que la acción se repite todos los días"
+   ],
+   "correcta": 0,
+   "explica": "El aspecto es la mirada. Cuánto dura o cuántas veces ocurre lo dice el contexto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 7:7",
+   "he": "αἰτεῖτε, καὶ δοθήσεται ὑμῖν· ζητεῖτε, καὶ εὑρήσετε",
+   "tr": "aiteite, kai dothēsetai hymin; zēteite, kai heurēsete",
+   "es": "Pidan, y se les dará; busquen, y hallarán",
+   "palabras": [
+    [
+     "αἰτεῖτε",
+     "aiteite",
+     "pidan: presente, en imperativo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "δοθήσεται",
+     "dothēsetai",
+     "será dado: futuro pasivo"
+    ],
+    [
+     "ὑμῖν",
+     "hymin",
+     "a ustedes"
+    ],
+    [
+     "ζητεῖτε",
+     "zēteite",
+     "busquen: presente, en imperativo"
+    ],
+    [
+     "εὑρήσετε",
+     "heurēsete",
+     "hallarán: futuro de εὑρίσκω"
+    ]
+   ],
+   "titulo": "Un caso práctico",
+   "nota": "αἰτεῖτε y ζητεῖτε son mandatos en presente. ¿Significan «<b>sigan</b> pidiendo»? Detente antes de responder y lee el paso siguiente."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con prudencia",
+   "titulo": "¿«Pidan» o «sigan pidiendo»?",
+   "html": "<p>El presente <b>permite</b> entender «sigan pidiendo», pero no lo exige: también es la forma normal para una instrucción general, «pidan».</p><p>¿De dónde viene entonces la idea de perseverar? Sobre todo del <b>contexto</b>: los tres verbos seguidos, pedir, buscar y llamar, y la enseñanza de Jesús en Lucas 11:5-10 y 18:1. Es una verdad bíblica firme, pero no descansa en el tiempo verbal.</p><p>El centro del pasaje es la bondad del Padre, que da cosas buenas a sus hijos (Mateo 7:11).</p><div class='puente'>Lo mismo con 1 Juan 3:9, ἁμαρτίαν οὐ ποιεῖ. Muchos traducen «no <b>practica</b> el pecado». Es posible, pero el presente solo no lo prueba. Lo apoya la carta entera: 1 Juan 1:8 niega que estemos sin pecado, y el capítulo 3 describe el rumbo de vida del que ha nacido de Dios.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la afirmación más prudente sobre Mateo 7:7?",
+   "opciones": [
+    "El presente permite la idea de perseverar, y el contexto la apoya",
+    "El presente demuestra por sí solo que hay que pedir sin parar",
+    "El presente indica que basta con pedir una sola vez"
+   ],
+   "correcta": 0,
+   "explica": "La forma abre la posibilidad; el contexto la confirma. Ni el presente manda repetir siempre, ni limita a una vez."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para leer comentarios",
+   "titulo": "Los nombres técnicos",
+   "html": "<p>Los comentarios usan nombres especiales para las tres miradas:</p><ul><li><b>imperfectivo</b>: en desarrollo (presente e imperfecto);</li><li><b>perfectivo</b>: como un todo (¡el <b>aoristo</b>, no el perfecto!);</li><li><b>estativo</b> o resultativo: el estado que queda (perfecto).</li></ul><div class='puente'>No confundas <b>perfectivo</b> con <b>perfecto</b>. «Aspecto perfectivo» se dice del aoristo. Los especialistas siguen discutiendo los detalles, en especial del perfecto y del futuro, pero coinciden en lo esencial: en el verbo griego el aspecto importa mucho.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El mismo verbo, distinta mirada",
+   "ids": [
+    "gr:30-eballon",
+    "gr:30-ebalen",
+    "gr:30-bebletai",
+    "gr:30-episteuen",
+    "gr:30-episteusen",
+    "gr:30-egrapsa",
+    "gr:30-gegrapha",
+    "gr:30-legei"
+   ],
+   "etiqueta": "Formas clave"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Un comentario dice: «el aoristo tiene aspecto perfectivo». ¿Qué quiere decir?",
+   "opciones": [
+    "Que presenta la acción como un todo",
+    "Que la acción fue perfecta, sin defectos",
+    "Que el verbo está en tiempo perfecto"
+   ],
+   "correcta": 0,
+   "explica": "«Perfectivo» nombra la mirada desde fuera, la acción completa. No es lo mismo que el tiempo perfecto."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la forma griega?"
+  }
+ ],
+ "cierre": "Antes de preguntar «¿cuándo?», pregunta «¿cómo la está mirando?». Y deja que el contexto diga el resto.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἔβαλλον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἔβαλεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "βάλλει",
+    "V-PAI-3S"
+   ],
+   [
+    "βέβληται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἐπίστευεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἐπίστευσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἔγραψα",
+    "V-2AAI-1S"
+   ],
+   [
+    "γέγραφα",
+    "V-2RAI-1S"
+   ],
+   [
+    "λέγει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐγείρουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "λέγουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἰᾶταί",
+    "V-PNI-3S"
+   ],
+   [
+    "αἰτεῖτε",
+    "V-PAM-2P"
+   ],
+   [
+    "ζητεῖτε",
+    "V-PAM-2P"
+   ],
+   [
+    "δοθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "εὑρήσετε",
+    "V-FAI-2P"
+   ],
+   [
+    "ποιεῖ",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐλθοῦσα",
+    "V-2AAP-NSF"
+   ]
+  ]
+ }
+}

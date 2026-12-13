@@ -1,0 +1,387 @@
+{
+ "id": "g57",
+ "titulo": "Frecuencia, campo semántico y falacias",
+ "tarjetas": [
+  {
+   "id": "gr:57-phileo",
+   "frente": "φιλέω",
+   "atras": "amar, querer; besar",
+   "tr": "phileō",
+   "nota": "25 veces. De ahí «filosofía», amor a la sabiduría."
+  },
+  {
+   "id": "gr:57-skandalon",
+   "frente": "σκάνδαλον",
+   "atras": "tropiezo, motivo de caída",
+   "tr": "skandalon",
+   "nota": "No es «escándalo» en el sentido de alboroto."
+  },
+  {
+   "id": "gr:57-parakletos",
+   "frente": "παράκλητος",
+   "atras": "ayudador, abogado, consolador",
+   "tr": "paraklētos",
+   "nota": "El Espíritu Santo en Juan 14–16; Jesús en 1 Juan 2:1."
+  },
+  {
+   "id": "gr:57-epiousios",
+   "frente": "ἐπιούσιος",
+   "atras": "de cada día, necesario (sentido discutido)",
+   "tr": "epiousios",
+   "nota": "Solo en el Padrenuestro: Mateo 6:11 y Lucas 11:3."
+  },
+  {
+   "id": "gr:57-theopneustos",
+   "frente": "θεόπνευστος",
+   "atras": "inspirado por Dios",
+   "tr": "theopneustos",
+   "nota": "Solo en 2 Timoteo 3:16. θεός + la raíz de πνεῦμα."
+  },
+  {
+   "id": "gr:57-lytron",
+   "frente": "λύτρον",
+   "atras": "rescate, precio pagado para liberar",
+   "tr": "lytron",
+   "nota": "Mateo 20:28 y Marcos 10:45."
+  },
+  {
+   "id": "gr:57-apolytrosis",
+   "frente": "ἀπολύτρωσις",
+   "atras": "redención, liberación",
+   "tr": "apolytrōsis",
+   "nota": "10 veces. De la familia de λύτρον."
+  },
+  {
+   "id": "gr:57-hilasterion",
+   "frente": "ἱλαστήριον",
+   "atras": "propiciación; propiciatorio",
+   "tr": "hilastērion",
+   "nota": "Romanos 3:25 y Hebreos 9:5."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Contar palabras",
+   "html": "<p>La <b>frecuencia</b> dice cuántas veces aparece una palabra y dónde. Ayuda a descubrir el tema de un libro y a saber si una palabra es corriente o rara.</p><p>Un ejemplo: <b>μένω</b>, «permanecer», sale 118 veces en el Nuevo Testamento, y <b>64</b> están en el Evangelio y la primera carta de Juan. Más de la mitad, en dos libros. Con solo contar ya sabemos que «permanecer» es una palabra muy querida por Juan.</p><p>Pero la cifra no dice qué significa. Eso hay que leerlo.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuatro palabras en Juan",
+   "columnas": [
+    "Palabra",
+    "Todo el NT",
+    "Evangelio de Juan",
+    "1 Juan"
+   ],
+   "filas": [
+    [
+     "πιστεύω · creer",
+     "241",
+     "98",
+     "9"
+    ],
+    [
+     "κόσμος · mundo",
+     "186",
+     "78",
+     "23"
+    ],
+    [
+     "ἀγαπάω · amar",
+     "143",
+     "37",
+     "28"
+    ],
+    [
+     "μένω · permanecer",
+     "118",
+     "40",
+     "24"
+    ]
+   ],
+   "etiqueta": "Recuento",
+   "despues": "Recuento con el texto etiquetado de STEPBible, según la edición crítica. Otra edición u otro programa pueden dar una o dos unidades más o menos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué demuestra por sí sola la frecuencia de una palabra?",
+   "opciones": [
+    "Que el autor vuelve a ella a menudo",
+    "Que tiene un solo significado",
+    "Que es la palabra más importante de la Biblia"
+   ],
+   "correcta": 0,
+   "explica": "La frecuencia orienta la atención. El significado sale de leer los contextos."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Palabras raras",
+   "titulo": "El hápax",
+   "html": "<p>Una palabra que aparece <b>una sola vez</b> se llama <b>hápax legómenon</b>, «dicha una vez», o simplemente <b>hápax</b>. θεόπνευστος, «inspirado por Dios», es un hápax del Nuevo Testamento.</p><p>Más rara todavía es <b>ἐπιούσιος</b>, del Padrenuestro. Solo está en Mateo y en Lucas, y casi no hay rastro seguro de ella fuera de allí. Se ha entendido como «de cada día», «necesario» o «de mañana». En todos los casos pedimos el pan con confianza, sin ansiedad.</p><p>Cuanto más rara es una palabra, más pesan el contexto y las traducciones antiguas.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Timoteo 3:16",
+   "he": "Πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος",
+   "tr": "Pasa graphē theopneustos kai ōphelimos",
+   "es": "Toda la Escritura es inspirada por Dios y útil",
+   "palabras": [
+    [
+     "Πᾶσα",
+     "Pasa",
+     "toda"
+    ],
+    [
+     "γραφὴ",
+     "graphē",
+     "Escritura"
+    ],
+    [
+     "θεόπνευστος",
+     "theopneustos",
+     "inspirada por Dios"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ὠφέλιμος",
+     "ōphelimos",
+     "útil, provechosa"
+    ]
+   ],
+   "titulo": "Un hápax muy conocido",
+   "nota": "θεόπνευστος une θεός con la raíz de «soplar»: la Escritura procede del aliento de Dios. Aquí las piezas sí ayudan, porque la palabra es rara y su formación es transparente."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas ayudas sirve menos para entender un hápax del Nuevo Testamento?",
+   "opciones": [
+    "Sus otras apariciones en el Nuevo Testamento",
+    "El contexto",
+    "Las traducciones antiguas"
+   ],
+   "correcta": 0,
+   "explica": "Por definición, no hay otras apariciones en el Nuevo Testamento."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Palabras vecinas",
+   "html": "<p>Un <b>campo semántico</b> es un grupo de palabras de sentido cercano. Compararlas muestra qué aporta cada una.</p><p>Para hablar de la salvación, el Nuevo Testamento usa palabras tomadas de mundos distintos:</p><ul><li><b>λύτρον</b> y <b>ἀπολύτρωσις</b>: pagar un rescate, liberar a un cautivo;</li><li><b>δικαιόω</b>: el tribunal, declarar justo;</li><li><b>ἱλαστήριον</b>: el templo, la sangre y el lugar de la expiación.</li></ul><p>No compiten entre sí: cada una ilumina un lado de la misma obra de Cristo.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Un campo: rescate y redención",
+   "ids": [
+    "gr:57-lytron",
+    "gr:57-apolytrosis",
+    "gr:57-hilasterion"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "En Hebreos 9:5 ἱλαστήριον es la cubierta del arca del pacto. En Romanos 3:25 unos traducen «propiciación» y otros «lugar de propiciación»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con la imagen que evoca.",
+   "pares": [
+    [
+     "λύτρον",
+     "el precio de un rescate"
+    ],
+    [
+     "δικαιόω",
+     "un tribunal"
+    ],
+    [
+     "ἱλαστήριον",
+     "el arca del pacto"
+    ],
+    [
+     "παράκλητος",
+     "alguien llamado en ayuda"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un griego con memoria",
+   "titulo": "La Septuaginta",
+   "html": "<p>Los primeros cristianos leían el Antiguo Testamento sobre todo en griego: la <b>Septuaginta</b> (LXX). Sus traductores usaron palabras griegas para ideas hebreas, y esas palabras llegaron cargadas al Nuevo Testamento.</p><ul><li><b>διαθήκη</b>: en el griego corriente, «testamento»; en la LXX, el <b>pacto</b> de Dios.</li><li><b>δόξα</b>: antes, «opinión, fama»; en la LXX, la <b>gloria</b> de Dios.</li></ul><div class='puente'>Por eso los léxicos y comentarios citan la <b>LXX</b>: muchas veces explica mejor una palabra de Pablo que un autor griego clásico.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué importa la Septuaginta para estudiar el vocabulario de Pablo?",
+   "opciones": [
+    "Muestra cómo esas palabras expresaban ideas bíblicas",
+    "Es la obra en la que Pablo enseñó griego a sus ayudantes",
+    "Es la traducción más antigua del Nuevo Testamento"
+   ],
+   "correcta": 0,
+   "explica": "Es la traducción griega del Antiguo Testamento, que Pablo conocía y citaba."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuatro errores frecuentes",
+   "columnas": [
+    "Falacia",
+    "El error",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Etimológica",
+     "el origen decide el sentido",
+     "ἐκκλησία = «llamados afuera»"
+    ],
+    [
+     "Anacronismo",
+     "leer un sentido posterior",
+     "δύναμις = «dinamita»"
+    ],
+    [
+     "Cargar todo",
+     "meter todos los sentidos a la vez",
+     "κόσμος = planeta, gente y maldad juntos"
+    ],
+    [
+     "Exagerar sinónimos",
+     "ver doctrina en cada cambio",
+     "ἀγαπάω frente a φιλέω"
+    ]
+   ],
+   "etiqueta": "Con cuidado",
+   "intro": "Una falacia es un razonamiento que convence, pero falla."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«El evangelio es dinamita de Dios, porque en griego dice δύναμις». ¿Qué falla?",
+   "mostrar": "δύναμις",
+   "opciones": [
+    "Explica una palabra antigua con un invento moderno",
+    "Supone que δύναμις aparece en Romanos 1:16, y no está",
+    "Confunde δύναμις con otra palabra, que significa «gracia»"
+   ],
+   "correcta": 0,
+   "explica": "La dinamita es del siglo XIX y tomó su nombre del griego, no al revés. Pablo habla de poder que salva, no de una explosión."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Etimología y uso",
+   "titulo": "La asamblea de Éfeso",
+   "html": "<p>Se oye que ἐκκλησία significa «los llamados afuera», porque por su origen une ἐκ, «de», y la raíz de καλέω, «llamar». Pero en <b>Hechos 19:32</b> la ἐκκλησία es una multitud alborotada en el teatro de Éfeso: una <b>asamblea</b>, nada más.</p><p>Que Dios llama a su pueblo es verdad, y otros textos lo enseñan. Esa palabra, por sí sola, no lo dice.</p><div class='puente'>Cargar en una palabra todo lo que significa en todos los pasajes se llama, en los manuales, <b>transferencia ilegítima de totalidad</b>. El remedio es sencillo: un sentido por frase, el que pide el contexto.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué determina el sentido de una palabra en un versículo?",
+   "opciones": [
+    "Su uso en ese contexto",
+    "Las piezas que la forman",
+    "La suma de todos sus sentidos posibles"
+   ],
+   "correcta": 0,
+   "explica": "El origen puede ayudar, sobre todo en palabras raras. El uso decide."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 21:17",
+   "he": "Σίμων Ἰωάννου, φιλεῖς με;",
+   "tr": "Simōn Iōannou, phileis me?",
+   "es": "Simón, hijo de Juan, ¿me quieres?",
+   "palabras": [
+    [
+     "Σίμων",
+     "Simōn",
+     "Simón"
+    ],
+    [
+     "Ἰωάννου",
+     "Iōannou",
+     "[hijo] de Juan"
+    ],
+    [
+     "φιλεῖς",
+     "phileis",
+     "¿amas, quieres?"
+    ],
+    [
+     "με",
+     "me",
+     "a mí"
+    ]
+   ],
+   "titulo": "ἀγαπάω y φιλέω",
+   "nota": "Jesús pregunta dos veces con ἀγαπᾷς y la tercera con φιλεῖς; Pedro contesta siempre φιλῶ. Algunos intérpretes ven una diferencia intencional. Muchos otros ven variación de estilo: en los mismos versículos cambian también «corderos» y «ovejas», «apacentar» y «pastorear»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El uso en Juan",
+   "titulo": "¿Amor divino y amor inferior?",
+   "html": "<p>Conviene mirar cómo usa Juan los dos verbos:</p><ul><li>El Padre ama al Hijo: con ἀγαπάω en Juan 3:35, con <b>φιλέω</b> en Juan 5:20.</li><li>El discípulo «a quien Jesús amaba»: ἀγαπάω en 13:23, <b>φιλέω</b> en 20:2.</li><li>Los hombres «<b>amaron</b> más las tinieblas que la luz»: <b>ἀγαπάω</b>, en 3:19.</li></ul><p>Así que φιλέω no es un amor de segunda, ni ἀγαπάω es siempre santo. En Juan 21 lo seguro es esto: Pedro negó tres veces, y tres veces Jesús le pregunta, lo restaura y le confía sus ovejas.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué muestra Juan 5:20, donde el Padre «ama» al Hijo con φιλέω?",
+   "mostrar": "φιλεῖ",
+   "opciones": [
+    "Que φιλέω también sirve para el amor más alto",
+    "Que el Padre quiere al Hijo solo como se quiere a un amigo",
+    "Que Juan confundió los dos verbos por descuido"
+   ],
+   "correcta": 0,
+   "explica": "El mismo amor se expresa con ἀγαπάω en Juan 3:35. La diferencia no está en el verbo solo, sino en el contexto."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:57-phileo",
+    "gr:57-skandalon",
+    "gr:57-parakletos",
+    "gr:57-epiousios",
+    "gr:57-theopneustos"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Cuenta, compara y lee en contexto. La palabra abre la puerta; la frase decide.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "θεόπνευστος",
+    "A-NSF"
+   ],
+   [
+    "ὠφέλιμος",
+    "A-NSF"
+   ],
+   [
+    "φιλεῖς",
+    "V-PAI-2S"
+   ],
+   [
+    "φιλῶ",
+    "V-PAI-1S"
+   ],
+   [
+    "ἀγαπᾷς",
+    "V-PAI-2S"
+   ],
+   [
+    "φιλεῖ",
+    "V-PAI-3S"
+   ]
+  ]
+ }
+}

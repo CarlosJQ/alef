@@ -1,0 +1,477 @@
+{
+ "id": "g14",
+ "titulo": "Preposiciones y sus casos · lectura de Juan 1:1–2",
+ "tarjetas": [
+  {
+   "id": "gr:14-dia",
+   "frente": "διά",
+   "atras": "por medio de (+ gen.); a causa de (+ ac.)",
+   "tr": "dia",
+   "nota": "Ante vocal: δι’."
+  },
+  {
+   "id": "gr:14-meta",
+   "frente": "μετά",
+   "atras": "con (+ gen.); después de (+ ac.)",
+   "tr": "meta",
+   "nota": "Ante vocal: μετ’ o μεθ’."
+  },
+  {
+   "id": "gr:14-kata",
+   "frente": "κατά",
+   "atras": "contra (+ gen.); según (+ ac.)",
+   "tr": "kata",
+   "nota": "Ante vocal: κατ’ o καθ’."
+  },
+  {
+   "id": "gr:14-hyper",
+   "frente": "ὑπέρ",
+   "atras": "por, en favor de (+ gen.); por encima de (+ ac.)",
+   "tr": "hyper",
+   "nota": "De ahí «hipertensión»."
+  },
+  {
+   "id": "gr:14-hypo",
+   "frente": "ὑπό",
+   "atras": "por, de parte de (+ gen.); bajo (+ ac.)",
+   "tr": "hypo",
+   "nota": "Con genitivo dice quién hizo la acción. Ante vocal: ὑπ’ o ὑφ’."
+  },
+  {
+   "id": "gr:14-peri",
+   "frente": "περί",
+   "atras": "acerca de (+ gen.); alrededor de (+ ac.)",
+   "tr": "peri",
+   "nota": "De ahí «perímetro»."
+  },
+  {
+   "id": "gr:14-para",
+   "frente": "παρά",
+   "atras": "de parte de (+ gen.); junto a (+ dat. y ac.)",
+   "tr": "para",
+   "nota": "De ahí «paralelo». Ante vocal: παρ’."
+  },
+  {
+   "id": "gr:14-epi",
+   "frente": "ἐπί",
+   "atras": "sobre, en (+ gen., dat. o ac.)",
+   "tr": "epi",
+   "nota": "De ahí «epidermis». Ante vocal: ἐπ’ o ἐφ’."
+  },
+  {
+   "id": "gr:14-exousia",
+   "frente": "ἐξουσία",
+   "atras": "autoridad, potestad",
+   "tr": "exousia",
+   "nota": "Femenino, como ἁμαρτία."
+  },
+  {
+   "id": "gr:14-epangelia",
+   "frente": "ἐπαγγελία",
+   "atras": "promesa",
+   "tr": "epangelia",
+   "nota": "Femenino. γγ suena ng."
+  },
+  {
+   "id": "gr:14-soteria",
+   "frente": "σωτηρία",
+   "atras": "salvación",
+   "tr": "sōtēria",
+   "nota": "De ahí «soteriología», la doctrina de la salvación."
+  },
+  {
+   "id": "gr:14-parabole",
+   "frente": "παραβολή",
+   "atras": "parábola, comparación",
+   "tr": "parabolē",
+   "nota": "De ahí «parábola» y también «palabra»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Preposición más caso",
+   "html": "<p>Una <b>preposición</b> es una palabra como «con», «por» o «según». En griego, cada una pide que la palabra siguiente vaya en un caso determinado.</p><p>Algunas aceptan un solo caso. Ya las conoces:</p><ul><li><b>ἐν</b>, «en», y <b>σύν</b>, «con»: dativo.</li><li><b>ἐκ</b> y <b>ἀπό</b>, «de, desde»: genitivo.</li><li><b>εἰς</b>, «a, hacia»: acusativo.</li><li><b>πρός</b>, «hacia, con»: casi siempre acusativo.</li></ul><p>Otras aceptan dos o tres casos, y <b>su sentido cambia con el caso</b>. Por eso hay que leer la pareja completa: preposición y terminación.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Con genitivo o con acusativo",
+   "columnas": [
+    "Preposición",
+    "Con genitivo",
+    "Con acusativo"
+   ],
+   "filas": [
+    [
+     "διά",
+     "por medio de",
+     "a causa de"
+    ],
+    [
+     "μετά",
+     "con",
+     "después de"
+    ],
+    [
+     "κατά",
+     "contra",
+     "según, conforme a"
+    ],
+    [
+     "ὑπέρ",
+     "por, en favor de",
+     "por encima de"
+    ],
+    [
+     "ὑπό",
+     "por (quien actúa)",
+     "bajo"
+    ],
+    [
+     "περί",
+     "acerca de",
+     "alrededor de"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Estas seis cambian de sentido según el caso. Son los significados más comunes, no los únicos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "μετὰ τρεῖς ἡμέρας lleva acusativo plural. ¿Qué significa?",
+   "mostrar": "μετὰ τρεῖς ἡμέρας",
+   "opciones": [
+    "Después de tres días",
+    "Con tres días",
+    "Antes de tres días"
+   ],
+   "correcta": 0,
+   "explica": "Con acusativo, μετά es «después de». Con genitivo sería «con». La frase está en Mateo 27:63."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis preposiciones de dos casos",
+   "ids": [
+    "gr:14-dia",
+    "gr:14-meta",
+    "gr:14-kata",
+    "gr:14-hyper",
+    "gr:14-hypo",
+    "gr:14-peri"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "despues": "Ante vocal muchas pierden la última letra: διά → δι’. Si la vocal lleva espíritu áspero, la consonante se suaviza: μετά → μεθ’, como en μεθ’ ἡμῶν ὁ θεός, «Dios con nosotros» (Mateo 1:23)."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Corintios 15:3",
+   "he": "Χριστὸς ἀπέθανεν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν κατὰ τὰς γραφὰς",
+   "tr": "Christos apethanen hyper tōn hamartiōn hēmōn kata tas graphas",
+   "es": "Cristo murió por nuestros pecados, conforme a las Escrituras",
+   "palabras": [
+    [
+     "Χριστὸς",
+     "Christos",
+     "Cristo"
+    ],
+    [
+     "ἀπέθανεν",
+     "apethanen",
+     "murió"
+    ],
+    [
+     "ὑπὲρ",
+     "hyper",
+     "por"
+    ],
+    [
+     "τῶν",
+     "tōn",
+     "los (genitivo)"
+    ],
+    [
+     "ἁμαρτιῶν",
+     "hamartiōn",
+     "pecados (genitivo)"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "κατὰ",
+     "kata",
+     "según, conforme a"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "las (acusativo)"
+    ],
+    [
+     "γραφὰς",
+     "graphas",
+     "Escrituras (acusativo)"
+    ]
+   ],
+   "titulo": "El evangelio en dos preposiciones",
+   "nota": "ὑπέρ con genitivo: «por». κατά con acusativo: «conforme a». La muerte de Cristo tuvo un propósito y cumplió lo que estaba escrito."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa κατά en κατὰ τὰς γραφάς?",
+   "mostrar": "κατὰ τὰς γραφάς",
+   "opciones": [
+    "Según, porque sigue un acusativo",
+    "Contra, porque sigue un genitivo",
+    "Según, porque sigue un genitivo"
+   ],
+   "correcta": 0,
+   "explica": "τὰς γραφάς es acusativo plural. Con genitivo, κατά suele ser «contra»: τίς καθ’ ἡμῶν, «¿quién contra nosotros?» (Romanos 8:31)."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Con tres casos",
+   "columnas": [
+    "Preposición",
+    "Genitivo",
+    "Dativo",
+    "Acusativo"
+   ],
+   "filas": [
+    [
+     "παρά",
+     "de parte de: παρὰ θεοῦ",
+     "junto a, con: παρὰ τῷ θεῷ",
+     "a lo largo de, junto a: παρὰ τὴν θάλασσαν"
+    ],
+    [
+     "ἐπί",
+     "sobre, en: ἐπὶ γῆς",
+     "de, a base de, sobre: ἐπ’ ἄρτῳ",
+     "sobre, hacia: ἐπὶ τὴν θάλασσαν"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Los ejemplos están en Juan 1:6, Lucas 1:30, Mateo 4:18, Mateo 6:10, Mateo 4:4 y Mateo 14:25.",
+   "despues": "En <b>παρά</b> las diferencias son claras. En <b>ἐπί</b> los tres casos se acercan mucho: «sobre» sirve casi siempre, y el contexto afina el sentido."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos más y vocabulario",
+   "ids": [
+    "gr:14-para",
+    "gr:14-epi",
+    "gr:14-exousia",
+    "gr:14-epangelia",
+    "gr:14-soteria",
+    "gr:14-parabole"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 1:6, Juan fue «enviado παρὰ θεοῦ». ¿Qué significa?",
+   "mostrar": "παρὰ θεοῦ",
+   "opciones": [
+    "De parte de Dios",
+    "Junto a Dios",
+    "En contra de Dios"
+   ],
+   "correcta": 0,
+   "explica": "θεοῦ es genitivo, y παρά con genitivo indica de parte de quién."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una advertencia",
+   "titulo": "No les pidas demasiado",
+   "html": "<p>Las preposiciones importan, pero es fácil exagerarlas. Tres consejos:</p><ul><li>No definas una preposición por un dibujo. ἐν no siempre significa «dentro de».</li><li>No supongas un cambio de sentido cada vez que cambia la preposición. A veces los autores solo varían el estilo.</li><li>No bases una doctrina en una preposición sola. Mira la frase y el resto de la Escritura.</li></ul><p>Por ejemplo, <b>ὑπέρ</b> con genitivo es «en favor de». En algunos pasajes incluye la idea «en lugar de», pero eso lo muestra el contexto, no la preposición aislada.</p><div class='puente'>Si un comentario dice «διά con genitivo, <b>de medio</b>» o «διά con acusativo, <b>de causa</b>», ya sabes qué comprobar: la terminación de la palabra que sigue.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada expresión con su sentido.",
+   "pares": [
+    [
+     "διὰ τοῦ κυρίου",
+     "por medio del Señor"
+    ],
+    [
+     "διὰ τὸν ἄνθρωπον",
+     "a causa del hombre"
+    ],
+    [
+     "ὑπὸ νόμον",
+     "bajo [la] ley"
+    ],
+    [
+     "ὑπὸ κυρίου",
+     "por [el] Señor"
+    ],
+    [
+     "περὶ τοῦ φωτός",
+     "acerca de la luz"
+    ]
+   ],
+   "explica": "Primero mira el caso: -ου es genitivo; -ον, acusativo. φωτός es genitivo de φῶς."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1-2",
+   "he": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.\nοὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν.",
+   "tr": "En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos.\nhoutos ēn en archē pros ton theon.",
+   "es": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios. Este era en el principio con Dios.",
+   "palabras": [
+    [
+     "Ἐν ἀρχῇ",
+     "En archē",
+     "en [el] principio (ἐν + dativo)"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "ὁ λόγος",
+     "ho logos",
+     "el Verbo (nominativo: sujeto)"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "πρὸς τὸν θεόν",
+     "pros ton theon",
+     "con Dios (πρός + acusativo)"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios (nominativo)"
+    ],
+    [
+     "οὗτος",
+     "houtos",
+     "este"
+    ]
+   ],
+   "titulo": "Lectura: todo lo que ya sabes",
+   "etiqueta": "Lectura",
+   "nota": "Todas las formas te son conocidas. Lee en voz alta y reconoce cada caso antes de mirar el desglose."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para entender la lectura",
+   "titulo": "Lo que muestran los casos",
+   "html": "<p><b>ὁ λόγος</b> va siempre en nominativo: el Verbo es el sujeto de cada afirmación.</p><p><b>ἐν ἀρχῇ</b>, con dativo, sitúa el momento: cuando todo comenzó, él ya era.</p><p><b>πρὸς τὸν θεόν</b>, con acusativo, expresa relación: el Verbo estaba <b>con</b> Dios. Algunos quieren leer en πρός la imagen «cara a cara». La preposición sola no dice tanto; lo que sí afirma la frase es que el Verbo se distingue de aquel con quien estaba.</p><p>El versículo 2 reúne las dos ideas y las repite: con Dios, y desde el principio.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué ἀρχῇ lleva iota suscrita en Juan 1:1?",
+   "mostrar": "ἐν ἀρχῇ",
+   "opciones": [
+    "Porque ἐν pide dativo",
+    "Porque es el sujeto",
+    "Porque πρός pide acusativo"
+   ],
+   "correcta": 0,
+   "explica": "ἐν va siempre con dativo, y la iota suscrita lo señala."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Lee siempre la pareja: la preposición y el caso que la sigue.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἡμέρας",
+    "N-APF"
+   ],
+   [
+    "τρεῖς",
+    "A-APF"
+   ],
+   [
+    "ἁμαρτιῶν",
+    "N-GPF"
+   ],
+   [
+    "γραφάς",
+    "N-APF"
+   ],
+   [
+    "ἡμῶν",
+    "P-1GP"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "θεῷ",
+    "N-DSM"
+   ],
+   [
+    "θάλασσαν",
+    "N-ASF"
+   ],
+   [
+    "γῆς",
+    "N-GSF"
+   ],
+   [
+    "ἄρτῳ",
+    "N-DSM"
+   ],
+   [
+    "κυρίου",
+    "N-GSM"
+   ],
+   [
+    "ἄνθρωπον",
+    "N-ASM"
+   ],
+   [
+    "νόμον",
+    "N-ASM"
+   ],
+   [
+    "φωτός",
+    "N-GSN"
+   ],
+   [
+    "ἀρχῇ",
+    "N-DSF"
+   ],
+   [
+    "θεόν",
+    "N-ASM"
+   ],
+   [
+    "θεός",
+    "N-NSM"
+   ],
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "οὗτος",
+    "D-NSM"
+   ],
+   [
+    "ἦν",
+    "V-IAI-3S"
+   ]
+  ]
+ }
+}

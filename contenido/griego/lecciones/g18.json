@@ -1,0 +1,722 @@
+{
+ "id": "g18",
+ "titulo": "Demostrativos, relativos e interrogativos",
+ "tarjetas": [
+  {
+   "id": "gr:18-houtos",
+   "frente": "οὗτος",
+   "atras": "este, ese",
+   "tr": "houtos",
+   "nota": "Femenino αὕτη, neutro τοῦτο."
+  },
+  {
+   "id": "gr:18-haute",
+   "frente": "αὕτη",
+   "atras": "esta, esa",
+   "tr": "hautē",
+   "nota": "Con espíritu áspero. No es αὐτή, «ella»."
+  },
+  {
+   "id": "gr:18-tauta",
+   "frente": "ταῦτα",
+   "atras": "estas cosas, eso",
+   "tr": "tauta",
+   "nota": "Neutro plural de οὗτος."
+  },
+  {
+   "id": "gr:18-ekeinos",
+   "frente": "ἐκεῖνος",
+   "atras": "aquel",
+   "tr": "ekeinos",
+   "nota": "Señala algo más lejano; a veces solo significa «él»."
+  },
+  {
+   "id": "gr:18-hos",
+   "frente": "ὅς",
+   "atras": "que, quien, el cual",
+   "tr": "hos",
+   "nota": "Relativo. Femenino ἥ, neutro ὅ."
+  },
+  {
+   "id": "gr:18-hostis",
+   "frente": "ὅστις",
+   "atras": "quien, cualquiera que",
+   "tr": "hostis",
+   "nota": "De ὅς + τις. A menudo equivale a ὅς."
+  },
+  {
+   "id": "gr:18-toioutos",
+   "frente": "τοιοῦτος",
+   "atras": "tal, de esta clase",
+   "tr": "toioutos",
+   "nota": "Habla de la clase o calidad de algo."
+  },
+  {
+   "id": "gr:18-allos",
+   "frente": "ἄλλος",
+   "atras": "otro",
+   "tr": "allos",
+   "nota": "De ahí «alegoría», decir otra cosa."
+  },
+  {
+   "id": "gr:18-heteros",
+   "frente": "ἕτερος",
+   "atras": "otro, diferente",
+   "tr": "heteros",
+   "nota": "De ahí «heterodoxo». Muchas veces equivale a ἄλλος."
+  },
+  {
+   "id": "gr:18-ti",
+   "frente": "τί",
+   "atras": "¿qué?, ¿por qué?",
+   "tr": "ti",
+   "nota": "Neutro de τίς."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Palabras que señalan y enlazan",
+   "html": "<p>Hoy verás tres grupos pequeños y muy frecuentes:</p><ul><li><b>Demostrativos</b>: señalan. «<b>Este</b> es mi Hijo».</li><li><b>Relativos</b>: enlazan una oración con una palabra anterior. «La palabra <b>que</b> Jesús le dijo».</li><li><b>Interrogativos</b>: preguntan. «¿<b>Quién</b> contra nosotros?».</li></ul><p>Los demostrativos y los relativos casi no traen terminaciones nuevas: son las del artículo y de αὐτός. De los interrogativos te bastará hoy con τίς, «¿quién?», y τί, «¿qué?». Lo nuevo es reconocer qué función cumple cada palabra.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "οὗτος, «este»",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo sg.",
+     "οὗτος",
+     "αὕτη",
+     "τοῦτο"
+    ],
+    [
+     "Genitivo sg.",
+     "τούτου",
+     "ταύτης",
+     "τούτου"
+    ],
+    [
+     "Dativo sg.",
+     "τούτῳ",
+     "ταύτῃ",
+     "τούτῳ"
+    ],
+    [
+     "Acusativo sg.",
+     "τοῦτον",
+     "ταύτην",
+     "τοῦτο"
+    ],
+    [
+     "Nominativo pl.",
+     "οὗτοι",
+     "αὗται",
+     "ταῦτα"
+    ],
+    [
+     "Genitivo pl.",
+     "τούτων",
+     "τούτων",
+     "τούτων"
+    ],
+    [
+     "Dativo pl.",
+     "τούτοις",
+     "ταύταις",
+     "τούτοις"
+    ],
+    [
+     "Acusativo pl.",
+     "τούτους",
+     "ταύτας",
+     "ταῦτα"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Empieza con espíritu áspero o con τ en los mismos lugares que el artículo.",
+   "despues": "<b>ἐκεῖνος</b>, «aquel», es más sencillo: se declina como αὐτός."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras significa «esta»?",
+   "opciones": [
+    "αὕτη",
+    "αὐτή",
+    "αὐτῇ"
+   ],
+   "correcta": 0,
+   "explica": "αὕτη lleva espíritu áspero y el acento en la primera sílaba. αὐτή es «ella» y αὐτῇ, «a ella»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 3:17",
+   "he": "οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός",
+   "tr": "houtos estin ho hyios mou ho agapētos",
+   "es": "Este es mi Hijo amado",
+   "palabras": [
+    [
+     "οὗτός",
+     "houtos",
+     "este"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "υἱός",
+     "hyios",
+     "Hijo"
+    ],
+    [
+     "μου",
+     "mou",
+     "de mí, mi"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ἀγαπητός",
+     "agapētos",
+     "amado"
+    ]
+   ],
+   "titulo": "La voz desde el cielo",
+   "nota": "οὗτος es el sujeto. El adjetivo repite el artículo, como aprendiste en la lección 15: «mi Hijo, el amado». El segundo acento de οὗτός se lo presta ἐστιν, que aquí no lleva el suyo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dónde se coloca",
+   "titulo": "«Esta piedra», en griego",
+   "html": "<p>Cuando el demostrativo acompaña a un sustantivo, el griego conserva el <b>artículo</b> y pone el demostrativo <b>fuera</b> de él, antes o después:</p><p>οἱ λίθοι οὗτοι: los · piedras · estas → «<b>estas</b> piedras» (Mateo 4:3).<br>τὴν ἡμέραν ἐκείνην: el · día · aquel → «<b>aquel</b> día» (Juan 1:39).</p><p>No se traduce «las piedras son estas»: con los demostrativos esa es la posición normal.</p><p>Cuando va solo, hace de pronombre: οὗτος, «este»; ταῦτα, «estas cosas».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce esta expresión?",
+   "mostrar": "οἱ λίθοι οὗτοι",
+   "opciones": [
+    "estas piedras",
+    "las piedras son estas",
+    "las piedras de estos"
+   ],
+   "correcta": 0,
+   "explica": "Artículo + sustantivo + demostrativo: «estas piedras». λίθος es masculino en griego."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El relativo: «que, quien»",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo sg.",
+     "ὅς",
+     "ἥ",
+     "ὅ"
+    ],
+    [
+     "Genitivo sg.",
+     "οὗ",
+     "ἧς",
+     "οὗ"
+    ],
+    [
+     "Dativo sg.",
+     "ᾧ",
+     "ᾗ",
+     "ᾧ"
+    ],
+    [
+     "Acusativo sg.",
+     "ὅν",
+     "ἥν",
+     "ὅ"
+    ],
+    [
+     "Nominativo pl.",
+     "οἵ",
+     "αἵ",
+     "ἅ"
+    ],
+    [
+     "Genitivo pl.",
+     "ὧν",
+     "ὧν",
+     "ὧν"
+    ],
+    [
+     "Dativo pl.",
+     "οἷς",
+     "αἷς",
+     "οἷς"
+    ],
+    [
+     "Acusativo pl.",
+     "οὕς",
+     "ἅς",
+     "ἅ"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Parece un artículo sin la τ. Todas sus formas llevan espíritu áspero y acento.",
+   "despues": "Cuidado con los parecidos: ὁ es «el», y ὅ, «lo que»; ἡ es «la», y ἥ, «la que»; οὐ, con espíritu suave, es «no», y οὗ, «de quien»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La regla del relativo",
+   "titulo": "Género y número de uno, caso del otro",
+   "html": "<p>La palabra a la que se refiere el relativo se llama <b>antecedente</b>. En «la palabra que dijo», el antecedente de «que» es «palabra».</p><ul><li>El relativo toma del antecedente el <b>género</b> y el <b>número</b>.</li><li>El <b>caso</b>, en cambio, depende de su función en <b>su propia oración</b>.</li></ul><p>Por eso el relativo y su antecedente pueden estar en casos distintos, y no es un error. Alguna vez el relativo copia también el caso del antecedente; los gramáticos lo llaman <b>atracción</b>.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De dónde toma su caso el relativo, por regla general?",
+   "opciones": [
+    "De su función en su propia oración",
+    "De su antecedente",
+    "Del artículo que lo acompaña"
+   ],
+   "correcta": 0,
+   "explica": "Del antecedente toma género y número. El caso lo decide su papel en la oración que introduce."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 4:50",
+   "he": "ἐπίστευσεν ὁ ἄνθρωπος τῷ λόγῳ ὃν εἶπεν αὐτῷ ὁ Ἰησοῦς",
+   "tr": "episteusen ho anthrōpos tō logō hon eipen autō ho Iēsous",
+   "es": "El hombre creyó la palabra que Jesús le dijo",
+   "palabras": [
+    [
+     "ἐπίστευσεν",
+     "episteusen",
+     "creyó"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "a la (dativo)"
+    ],
+    [
+     "λόγῳ",
+     "logō",
+     "palabra (dativo)"
+    ],
+    [
+     "ὃν",
+     "hon",
+     "que (acusativo masculino singular)"
+    ],
+    [
+     "εἶπεν",
+     "eipen",
+     "dijo"
+    ],
+    [
+     "αὐτῷ",
+     "autō",
+     "a él, le"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "(artículo; no se traduce)"
+    ],
+    [
+     "Ἰησοῦς",
+     "Iēsous",
+     "Jesús"
+    ]
+   ],
+   "titulo": "Dos casos, una misma palabra",
+   "nota": "λόγῳ va en <b>dativo</b> porque así lo pide aquí «creer». ὅν es masculino singular, como λόγος, pero va en <b>acusativo</b>: es el objeto de «dijo». El hombre creyó antes de ver sano a su hijo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En 1 Juan 2:7, «la palabra que oyeron», ¿por qué el relativo está en acusativo?",
+   "mostrar": "ὁ λόγος ὃν ἠκούσατε",
+   "opciones": [
+    "Porque es el objeto de «oyeron»",
+    "Porque λόγος está en acusativo",
+    "Porque es neutro"
+   ],
+   "correcta": 0,
+   "explica": "λόγος está en nominativo. ὅν toma de él género y número, pero es el objeto del verbo de su oración."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:18-houtos",
+    "gr:18-haute",
+    "gr:18-tauta",
+    "gr:18-ekeinos",
+    "gr:18-hos",
+    "gr:18-hostis",
+    "gr:18-toioutos",
+    "gr:18-allos",
+    "gr:18-heteros",
+    "gr:18-ti"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "despues": "ἕτερος a veces subraya la diferencia. Pablo habla de «<b>otro</b> evangelio (ἕτερον) que no es <b>otro</b> (ἄλλο)» (Gálatas 1:6-7). Pero muchas veces los dos significan simplemente «otro»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su sentido.",
+   "pares": [
+    [
+     "ὅς",
+     "que, quien"
+    ],
+    [
+     "οὗτος",
+     "este"
+    ],
+    [
+     "τίς",
+     "¿quién?"
+    ],
+    [
+     "τις",
+     "alguien"
+    ],
+    [
+     "ἐκεῖνος",
+     "aquel"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El acento decide",
+   "titulo": "τίς y τις",
+   "html": "<p>Ya conoces la pareja de la lección 6. Ahora míralas en acción:</p><p><b>τίς</b>, con acento agudo en la primera sílaba, pregunta: τίς καθ’ ἡμῶν, «¿<b>quién</b> contra nosotros?» (Romanos 8:31). Su neutro τί es «¿qué?» y también «¿por qué?».</p><p><b>τις</b>, sin acento propio, es indefinido: «alguien, alguno». El masculino y el femenino son iguales.</p><div class='puente'>En Juan 14:26, el masculino ἐκεῖνος, «él», se refiere al Espíritu Santo y concuerda con παράκλητος, «Consolador», que es masculino. Algunos lo citan como prueba gramatical de que el Espíritu es persona. La prueba más firme es lo que el texto <b>dice</b>: él enseña y recuerda las palabras de Jesús.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Corintios 5:17",
+   "he": "εἴ τις ἐν Χριστῷ, καινὴ κτίσις",
+   "tr": "ei tis en Christō, kainē ktisis",
+   "es": "Si alguno está en Cristo, nueva creación es",
+   "palabras": [
+    [
+     "εἴ",
+     "ei",
+     "si"
+    ],
+    [
+     "τις",
+     "tis",
+     "alguien, alguno"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "Χριστῷ",
+     "Christō",
+     "Cristo (dativo)"
+    ],
+    [
+     "καινὴ",
+     "kainē",
+     "nueva"
+    ],
+    [
+     "κτίσις",
+     "ktisis",
+     "creación"
+    ]
+   ],
+   "titulo": "«Si alguno»",
+   "nota": "τις no pregunta: es «alguno», cualquiera. No hay ningún verbo escrito; el español lo suple. Literalmente: «si alguno en Cristo, ¡nueva creación!»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El relativo mira en dos direcciones: género y número hacia atrás, caso hacia su propia oración.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "οὗτος",
+    "D-NSM"
+   ],
+   [
+    "αὕτη",
+    "D-NSF"
+   ],
+   [
+    "τοῦτο",
+    "D-NSN"
+   ],
+   [
+    "τούτου",
+    "D-GSM"
+   ],
+   [
+    "ταύτης",
+    "D-GSF"
+   ],
+   [
+    "τούτου",
+    "D-GSN"
+   ],
+   [
+    "τούτῳ",
+    "D-DSM"
+   ],
+   [
+    "ταύτῃ",
+    "D-DSF"
+   ],
+   [
+    "τούτῳ",
+    "D-DSN"
+   ],
+   [
+    "τοῦτον",
+    "D-ASM"
+   ],
+   [
+    "ταύτην",
+    "D-ASF"
+   ],
+   [
+    "τοῦτο",
+    "D-ASN"
+   ],
+   [
+    "οὗτοι",
+    "D-NPM"
+   ],
+   [
+    "αὗται",
+    "D-NPF"
+   ],
+   [
+    "ταῦτα",
+    "D-NPN"
+   ],
+   [
+    "τούτων",
+    "D-GPM"
+   ],
+   [
+    "τούτων",
+    "D-GPF"
+   ],
+   [
+    "τούτων",
+    "D-GPN"
+   ],
+   [
+    "τούτοις",
+    "D-DPM"
+   ],
+   [
+    "ταύταις",
+    "D-DPF"
+   ],
+   [
+    "τούτοις",
+    "D-DPN"
+   ],
+   [
+    "τούτους",
+    "D-APM"
+   ],
+   [
+    "ταύτας",
+    "D-APF"
+   ],
+   [
+    "ταῦτα",
+    "D-APN"
+   ],
+   [
+    "ἐκείνην",
+    "D-ASF"
+   ],
+   [
+    "ἐκεῖνος",
+    "D-NSM"
+   ],
+   [
+    "ὅς",
+    "R-NSM"
+   ],
+   [
+    "ἥ",
+    "R-NSF"
+   ],
+   [
+    "ὅ",
+    "R-NSN"
+   ],
+   [
+    "οὗ",
+    "R-GSM"
+   ],
+   [
+    "ἧς",
+    "R-GSF"
+   ],
+   [
+    "οὗ",
+    "R-GSN"
+   ],
+   [
+    "ᾧ",
+    "R-DSM"
+   ],
+   [
+    "ᾗ",
+    "R-DSF"
+   ],
+   [
+    "ᾧ",
+    "R-DSN"
+   ],
+   [
+    "ὅν",
+    "R-ASM"
+   ],
+   [
+    "ἥν",
+    "R-ASF"
+   ],
+   [
+    "ὅ",
+    "R-ASN"
+   ],
+   [
+    "οἵ",
+    "R-NPM"
+   ],
+   [
+    "αἵ",
+    "R-NPF"
+   ],
+   [
+    "ἅ",
+    "R-NPN"
+   ],
+   [
+    "ὧν",
+    "R-GPM"
+   ],
+   [
+    "ὧν",
+    "R-GPF"
+   ],
+   [
+    "ὧν",
+    "R-GPN"
+   ],
+   [
+    "οἷς",
+    "R-DPM"
+   ],
+   [
+    "αἷς",
+    "R-DPF"
+   ],
+   [
+    "οἷς",
+    "R-DPN"
+   ],
+   [
+    "οὕς",
+    "R-APM"
+   ],
+   [
+    "ἅς",
+    "R-APF"
+   ],
+   [
+    "ἅ",
+    "R-APN"
+   ],
+   [
+    "λόγῳ",
+    "N-DSM"
+   ],
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "αὐτή",
+    "P-NSF"
+   ],
+   [
+    "αὐτῇ",
+    "P-DSF"
+   ],
+   [
+    "τίς",
+    "I-NSM"
+   ],
+   [
+    "τί",
+    "I-NSN"
+   ],
+   [
+    "τις",
+    "X-NSM"
+   ],
+   [
+    "ἕτερον",
+    "A-ASN"
+   ],
+   [
+    "ἄλλο",
+    "A-NSN"
+   ],
+   [
+    "Χριστῷ",
+    "N-DSM"
+   ],
+   [
+    "παράκλητος",
+    "N-NSM"
+   ]
+  ]
+ }
+}

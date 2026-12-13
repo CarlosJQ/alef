@@ -1,0 +1,524 @@
+{
+ "id": "g34",
+ "titulo": "Aoristo y futuro pasivos; el pasivo divino",
+ "tarjetas": [
+  {
+   "id": "gr:34-elythe",
+   "frente": "ἐλύθη",
+   "atras": "fue desatado",
+   "tr": "elythē",
+   "nota": "De λύω. La marca del aoristo pasivo es -θη-."
+  },
+  {
+   "id": "gr:34-egerthe",
+   "frente": "ἠγέρθη",
+   "atras": "fue resucitado, se levantó",
+   "tr": "ēgerthē",
+   "nota": "De ἐγείρω. Según el contexto: «fue levantado» o «se levantó»."
+  },
+  {
+   "id": "gr:34-edothe",
+   "frente": "ἐδόθη",
+   "atras": "fue dado",
+   "tr": "edothē",
+   "nota": "De δίδωμι, «dar»."
+  },
+  {
+   "id": "gr:34-ebaptisthe",
+   "frente": "ἐβαπτίσθη",
+   "atras": "fue bautizado",
+   "tr": "ebaptisthē",
+   "nota": "De βαπτίζω."
+  },
+  {
+   "id": "gr:34-egraphe",
+   "frente": "ἐγράφη",
+   "atras": "fue escrito",
+   "tr": "egraphē",
+   "nota": "De γράφω. Aoristo pasivo sin θ."
+  },
+  {
+   "id": "gr:34-sothesetai",
+   "frente": "σωθήσεται",
+   "atras": "será salvo",
+   "tr": "sōthēsetai",
+   "nota": "De σῴζω. Futuro pasivo: -θη- y la σ del futuro."
+  },
+  {
+   "id": "gr:34-hagiazo",
+   "frente": "ἁγιάζω",
+   "atras": "santificar, apartar para Dios",
+   "tr": "hagiazō",
+   "nota": "De la familia de ἅγιος, «santo»."
+  },
+  {
+   "id": "gr:34-apostello",
+   "frente": "ἀποστέλλω",
+   "atras": "enviar (con un encargo)",
+   "tr": "apostellō",
+   "nota": "De la familia de ἀπόστολος. Aoristo: ἀπέστειλα."
+  },
+  {
+   "id": "gr:34-palin",
+   "frente": "πάλιν",
+   "atras": "otra vez, de nuevo",
+   "tr": "palin",
+   "nota": "De ahí «palíndromo»."
+  },
+  {
+   "id": "gr:34-hode",
+   "frente": "ὧδε",
+   "atras": "aquí, acá",
+   "tr": "hōde"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La voz pasiva",
+   "titulo": "La marca -θη-",
+   "html": "<p>En el presente, la voz media y la pasiva comparten las mismas formas. En el aoristo no: la pasiva tiene <b>su propia marca, -θη-</b>.</p><p>ἔλυσε, «desató» → ἐ-λύ-<b>θη</b>, «<b>fue desatado</b>»</p><p>Si ves aumento al principio y <b>-θη-</b> cerca del final, es casi seguro un aoristo pasivo. Es una de las marcas más fáciles de reconocer del verbo griego.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Aoristo pasivo",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἐλύθην",
+     "fui desatado"
+    ],
+    [
+     "tú",
+     "ἐλύθης",
+     "fuiste desatado"
+    ],
+    [
+     "él, ella",
+     "ἐλύθη",
+     "fue desatado"
+    ],
+    [
+     "nosotros",
+     "ἐλύθημεν",
+     "fuimos desatados"
+    ],
+    [
+     "ustedes",
+     "ἐλύθητε",
+     "fueron desatados"
+    ],
+    [
+     "ellos",
+     "ἐλύθησαν",
+     "fueron desatados"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Fíjate en que «él» termina en la marca misma: <b>-θη</b>, sin nada más."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma de βαπτίζω?",
+   "mostrar": "ἐβαπτίσθησαν",
+   "opciones": [
+    "Fueron bautizados",
+    "Bautizaron",
+    "Serán bautizados"
+   ],
+   "correcta": 0,
+   "explica": "Aumento, -θη- y -σαν, «ellos»: aoristo pasivo. «Bautizaron» sería una forma activa, con σα y sin θη."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos detalles",
+   "titulo": "Letras que cambian y pasivos sin θ",
+   "html": "<p><b>Delante de θ</b>, la última consonante del tema puede cambiar:</p><ul><li>π → φ: πέμπω → ἐπέμ<b>φ</b>θη, «fue enviado»</li><li>γ → χ: συνάγω → συνή<b>χ</b>θη, «fue reunido»</li><li>ζ → σ: βαπτίζω → ἐβαπτί<b>σ</b>θη, «fue bautizado»</li></ul><p>Y algunos verbos llevan solo <b>-η-</b>, sin θ: γράφω → ἐγράφ<b>η</b>, «fue escrito»; ἀποστέλλω → ἀπεστάλ<b>η</b>, «fue enviado». Los libros lo llaman «aoristo segundo pasivo». El sentido es el mismo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué verbo viene?",
+   "mostrar": "ἐγράφη",
+   "opciones": [
+    "γράφω: «fue escrito»",
+    "ἐγείρω: «fue levantado»",
+    "ἄγω: «fue llevado»"
+   ],
+   "correcta": 0,
+   "explica": "Aumento, tema γραφ- y -η: aoristo pasivo sin θ."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Futuro pasivo",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "λυθήσομαι",
+     "seré desatado"
+    ],
+    [
+     "tú",
+     "λυθήσῃ",
+     "serás desatado"
+    ],
+    [
+     "él, ella",
+     "λυθήσεται",
+     "será desatado"
+    ],
+    [
+     "nosotros",
+     "λυθησόμεθα",
+     "seremos desatados"
+    ],
+    [
+     "ustedes",
+     "λυθήσεσθε",
+     "serán desatados"
+    ],
+    [
+     "ellos",
+     "λυθήσονται",
+     "serán desatados"
+    ]
+   ],
+   "etiqueta": "La marca -θησ-",
+   "intro": "Suma la marca pasiva θη y la σ del futuro. No lleva aumento, porque no es pasado."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es futuro pasivo?",
+   "opciones": [
+    "σωθήσεται",
+    "ἐσώθη",
+    "σῴζει"
+   ],
+   "correcta": 0,
+   "explica": "σωθήσεται tiene -θησ- y no lleva aumento: «será salvo». ἐσώθη es aoristo pasivo, «fue salvo», y σῴζει es presente, «salva»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 7:7",
+   "he": "Αἰτεῖτε, καὶ δοθήσεται ὑμῖν",
+   "tr": "Aiteite, kai dothēsetai hymin",
+   "es": "pidan, y se les dará",
+   "palabras": [
+    [
+     "Αἰτεῖτε",
+     "Aiteite",
+     "pidan"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "δοθήσεται",
+     "dothēsetai",
+     "será dado: futuro pasivo, 3ª singular, de δίδωμι"
+    ],
+    [
+     "ὑμῖν",
+     "hymin",
+     "a ustedes"
+    ]
+   ],
+   "titulo": "¿Quién dará?",
+   "nota": "La frase no dice quién da. Pero cuatro versículos después se aclara: «su Padre que está en los cielos dará cosas buenas a los que le piden» (Mateo 7:11)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un término de los comentarios",
+   "titulo": "El pasivo divino",
+   "html": "<p>Cuando un pasivo no dice quién actúa y el contexto hace pensar en Dios, los estudiosos lo llaman <b>pasivo divino</b> o «pasivo teológico». Ejemplos claros son las bienaventuranzas: «ellos serán consolados» (Mateo 5:4). ¿Por quién? Por Dios.</p><p>Pero ten cuidado: <b>no es una forma especial del verbo</b>. Es una conclusión que sacamos del contexto. «También fue invitado Jesús» a la boda de Caná (Juan 2:2) es un pasivo sin agente, y quienes invitaron fueron los de la casa.</p><div class='puente'>Si un análisis dice «<b>pasivo divino</b>», pregunta: ¿qué hay en el contexto que señale a Dios? Un buen comentario lo mostrará.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se sabe que un pasivo es «divino»?",
+   "opciones": [
+    "Por el contexto, que señala a Dios como quien actúa",
+    "Por la marca -θη-, que se reserva para Dios",
+    "Por la falta de agente, que siempre apunta a Dios"
+   ],
+   "correcta": 0,
+   "explica": "La forma es la misma de cualquier pasivo, y un agente callado puede ser cualquiera. Lo decide el contexto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Corintios 6:11",
+   "he": "ἡγιάσθητε ἀλλ’ ἐδικαιώθητε ἐν τῷ ὀνόματι τοῦ κυρίου Ἰησοῦ Χριστοῦ",
+   "tr": "hēgiasthēte all’ edikaiōthēte en tō onomati tou kyriou Iēsou Christou",
+   "es": "fueron santificados, más aún, fueron justificados en el nombre del Señor Jesucristo",
+   "palabras": [
+    [
+     "ἡγιάσθητε",
+     "hēgiasthēte",
+     "fueron santificados: aoristo pasivo, 2ª plural, de ἁγιάζω"
+    ],
+    [
+     "ἀλλ’",
+     "all’",
+     "sino, más aún"
+    ],
+    [
+     "ἐδικαιώθητε",
+     "edikaiōthēte",
+     "fueron justificados: aoristo pasivo, 2ª plural, de δικαιόω"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "el"
+    ],
+    [
+     "ὀνόματι",
+     "onomati",
+     "nombre"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "κυρίου",
+     "kyriou",
+     "Señor"
+    ],
+    [
+     "Ἰησοῦ",
+     "Iēsou",
+     "Jesús"
+    ],
+    [
+     "Χριστοῦ",
+     "Christou",
+     "Cristo"
+    ]
+   ],
+   "titulo": "Lo que recibieron",
+   "nota": "Los corintios no se justificaron a sí mismos: lo recibieron. El versículo termina nombrando «el Espíritu de nuestro Dios», así que el contexto deja claro de quién viene la obra."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué persona y voz tiene ἡγιάσθητε?",
+   "mostrar": "ἡγιάσθητε",
+   "opciones": [
+    "Ustedes, pasiva",
+    "Ellos, pasiva",
+    "Ustedes, activa"
+   ],
+   "correcta": 0,
+   "explica": "-θη- marca la pasiva y -τε señala «ustedes»: «fueron santificados»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 16:6",
+   "he": "ἠγέρθη, οὐκ ἔστιν ὧδε",
+   "tr": "ēgerthē, ouk estin hōde",
+   "es": "ha resucitado, no está aquí",
+   "palabras": [
+    [
+     "ἠγέρθη",
+     "ēgerthē",
+     "fue resucitado, resucitó: aoristo pasivo, 3ª singular, de ἐγείρω"
+    ],
+    [
+     "οὐκ",
+     "ouk",
+     "no"
+    ],
+    [
+     "ἔστιν",
+     "estin",
+     "está"
+    ],
+    [
+     "ὧδε",
+     "hōde",
+     "aquí"
+    ]
+   ],
+   "titulo": "La noticia de la tumba vacía",
+   "nota": "ἠγέρθη puede significar «fue levantado» o simplemente «se levantó», como la suegra de Pedro en Mateo 8:15. Por eso las versiones varían. Que Dios resucitó a Jesús lo afirma sin duda Hechos 3:15, con un verbo activo: «a quien Dios resucitó de los muertos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para no confundirse",
+   "titulo": "Pasivos solo en la forma",
+   "html": "<p>Algunos verbos que conoces, como ἀποκρίνομαι, φοβέομαι y πορεύομαι, suelen usar en el aoristo esta forma con -θη-, aunque nosotros los traduzcamos como activos:</p><p>ἀπεκρίθη, «respondió»<br>ἐφοβήθησαν, «tuvieron miedo»<br>ἐπορεύθη, «se fue»</p><p>Es lo que viste en la lección 27 con los verbos llamados «deponentes». La forma sola no te avisa; el léxico te dirá cómo traducir cada uno.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce?",
+   "mostrar": "ἀπεκρίθη",
+   "opciones": [
+    "Respondió",
+    "Fue respondido",
+    "Responderá"
+   ],
+   "correcta": 0,
+   "explica": "ἀποκρίνομαι usa la forma pasiva en el aoristo con sentido activo: «respondió». Está más de ochenta veces en el Nuevo Testamento."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas y palabras",
+   "ids": [
+    "gr:34-elythe",
+    "gr:34-egerthe",
+    "gr:34-edothe",
+    "gr:34-ebaptisthe",
+    "gr:34-egraphe",
+    "gr:34-sothesetai",
+    "gr:34-hagiazo",
+    "gr:34-apostello",
+    "gr:34-palin",
+    "gr:34-hode"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "-θη- marca el pasivo: «fue hecho». Quién lo hizo, a veces, tiene que decirlo el contexto.",
+ "control": {
+  "paradigma": [
+   "ἔλυσε",
+   "ἐλύθην",
+   "ἐλύθης",
+   "ἐλύθημεν",
+   "ἐλύθητε",
+   "λυθήσομαι",
+   "λυθήσῃ",
+   "λυθησόμεθα",
+   "λυθήσεσθε",
+   "γραφ",
+   "θησ",
+   "σαν",
+   "φοβέομαι",
+   "ἀποκρίνομαι"
+  ],
+  "cotejo": [
+   [
+    "ἐλύθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐλύθησαν",
+    "V-API-3P"
+   ],
+   [
+    "λυθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "λυθήσονται",
+    "V-FPI-3P"
+   ],
+   [
+    "ἐβαπτίσθησαν",
+    "V-API-3P"
+   ],
+   [
+    "ἐβαπτίσθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐπέμφθη",
+    "V-API-3S"
+   ],
+   [
+    "συνήχθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐγράφη",
+    "V-2API-3S"
+   ],
+   [
+    "ἀπεστάλη",
+    "V-2API-3S"
+   ],
+   [
+    "ἀπέστειλα",
+    "V-AAI-1S"
+   ],
+   [
+    "σωθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "ἐσώθη",
+    "V-API-3S"
+   ],
+   [
+    "σῴζει",
+    "V-PAI-3S"
+   ],
+   [
+    "δοθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "ἐδόθη",
+    "V-API-3S"
+   ],
+   [
+    "παρακληθήσονται",
+    "V-FPI-3P"
+   ],
+   [
+    "ἐκλήθη",
+    "V-API-3S"
+   ],
+   [
+    "ἡγιάσθητε",
+    "V-API-2P"
+   ],
+   [
+    "ἐδικαιώθητε",
+    "V-API-2P"
+   ],
+   [
+    "ἠγέρθη",
+    "V-API-3S"
+   ],
+   [
+    "ἤγειρεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀπεκρίθη",
+    "V-ADI-3S"
+   ],
+   [
+    "ἐφοβήθησαν",
+    "V-AOI-3P"
+   ],
+   [
+    "ἐπορεύθη",
+    "V-AOI-3S"
+   ]
+  ]
+ }
+}

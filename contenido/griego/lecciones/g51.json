@@ -1,0 +1,392 @@
+{
+ "id": "g51",
+ "titulo": "Verbos compuestos",
+ "tarjetas": [
+  {
+   "id": "gr:51-exerchomai",
+   "frente": "ἐξέρχομαι",
+   "atras": "salir",
+   "tr": "exerchomai",
+   "nota": "ἐκ, «de, desde dentro», + ἔρχομαι."
+  },
+  {
+   "id": "gr:51-eiserchomai",
+   "frente": "εἰσέρχομαι",
+   "atras": "entrar",
+   "tr": "eiserchomai",
+   "nota": "εἰς, «hacia dentro», + ἔρχομαι."
+  },
+  {
+   "id": "gr:51-aperchomai",
+   "frente": "ἀπέρχομαι",
+   "atras": "irse, marcharse",
+   "tr": "aperchomai",
+   "nota": "ἀπό, «lejos de», + ἔρχομαι."
+  },
+  {
+   "id": "gr:51-anabaino",
+   "frente": "ἀναβαίνω",
+   "atras": "subir",
+   "tr": "anabainō",
+   "nota": "ἀνά, «arriba». A Jerusalén, en los montes, se «sube»."
+  },
+  {
+   "id": "gr:51-katabaino",
+   "frente": "καταβαίνω",
+   "atras": "bajar, descender",
+   "tr": "katabainō",
+   "nota": "κατά, aquí «abajo»."
+  },
+  {
+   "id": "gr:51-paralambano",
+   "frente": "παραλαμβάνω",
+   "atras": "recibir, tomar consigo",
+   "tr": "paralambanō",
+   "nota": "También recibir una enseñanza transmitida (1 Corintios 11:23)."
+  },
+  {
+   "id": "gr:51-epiginosko",
+   "frente": "ἐπιγινώσκω",
+   "atras": "reconocer, conocer bien",
+   "tr": "epiginōskō",
+   "nota": "El contexto dice si es más que γινώσκω."
+  },
+  {
+   "id": "gr:51-systauroo",
+   "frente": "συσταυρόω",
+   "atras": "crucificar juntamente con",
+   "tr": "systauroō",
+   "nota": "σύν, «con», + σταυρόω."
+  },
+  {
+   "id": "gr:51-katargeo",
+   "frente": "καταργέω",
+   "atras": "anular, dejar sin efecto",
+   "tr": "katargeō",
+   "nota": "En Romanos 6:6, lo que se hace con «el cuerpo del pecado»."
+  },
+  {
+   "id": "gr:51-parakaleo",
+   "frente": "παρακαλέω",
+   "atras": "animar, rogar, consolar",
+   "tr": "parakaleō",
+   "nota": "παρά, «al lado», + καλέω, «llamar»."
+  },
+  {
+   "id": "gr:51-peripateo",
+   "frente": "περιπατέω",
+   "atras": "andar, caminar; vivir",
+   "tr": "peripateō",
+   "nota": "A menudo, la manera de vivir. De ahí «peripatético»."
+  },
+  {
+   "id": "gr:51-proskyneo",
+   "frente": "προσκυνέω",
+   "atras": "adorar, postrarse ante",
+   "tr": "proskyneō"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Una preposición delante",
+   "html": "<p>El griego forma verbos nuevos poniendo una <b>preposición</b> delante, como hacemos en español: poner, <b>com</b>poner, <b>ex</b>poner, <b>pro</b>poner.</p><p>ἔρχομαι es «ir, venir». Con una preposición delante:</p><ul><li>ἐκ + ἔρχομαι = <b>ἐξέρχομαι</b>, «salir»</li><li>εἰς + ἔρχομαι = <b>εἰσέρχομαι</b>, «entrar»</li><li>ἀπό + ἔρχομαι = <b>ἀπέρχομαι</b>, «irse»</li></ul><p>Estos verbos se llaman <b>compuestos</b>. Muchísimos verbos del Nuevo Testamento lo son.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis compuestos fáciles de ver",
+   "ids": [
+    "gr:51-exerchomai",
+    "gr:51-eiserchomai",
+    "gr:51-aperchomai",
+    "gr:51-anabaino",
+    "gr:51-katabaino",
+    "gr:51-paralambano"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada verbo con su sentido.",
+   "pares": [
+    [
+     "εἰσέρχομαι",
+     "entrar"
+    ],
+    [
+     "ἐξέρχομαι",
+     "salir"
+    ],
+    [
+     "ἀναβαίνω",
+     "subir"
+    ],
+    [
+     "καταβαίνω",
+     "bajar"
+    ],
+    [
+     "ἀπέρχομαι",
+     "irse"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La trampa principal",
+   "titulo": "El aumento va en medio",
+   "html": "<p>El aumento pertenece al <b>verbo</b>, no a la preposición. Por eso en el pasado no aparece al comienzo, sino <b>entre las dos partes</b>:</p><p>ἐκβάλλω, «echar fuera» → <b>ἐξ-έ-βαλον</b>, «echaron fuera»</p><p>Si buscas un verbo que empiece por ἐξε-, quizá no lo encuentres. Quita la ἐ que está en medio y devuelve la preposición a su forma original: ἐκ-βάλλω.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Dónde se esconde el aumento",
+   "columnas": [
+    "Léxico",
+    "En el texto",
+    "Sentido",
+    "Qué cambió"
+   ],
+   "filas": [
+    [
+     "ἐκβάλλω",
+     "ἐξέβαλεν",
+     "echó fuera",
+     "ἐκ se vuelve ἐξ ante vocal"
+    ],
+    [
+     "παραδίδωμι",
+     "παρέδωκεν",
+     "entregó",
+     "παρά pierde la α"
+    ],
+    [
+     "καταβαίνω",
+     "κατέβη",
+     "bajó",
+     "κατά pierde la α"
+    ],
+    [
+     "προσκυνέω",
+     "προσεκύνησεν",
+     "adoró",
+     "πρός no cambia"
+    ],
+    [
+     "περιπατέω",
+     "περιεπάτησεν",
+     "anduvo",
+     "περί conserva la ι"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "El perfecto hace lo mismo: κατ-ήργηται, «ha sido anulado», de καταργέω."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué verbo del léxico viene esta forma?",
+   "mostrar": "παρέλαβον",
+   "opciones": [
+    "παραλαμβάνω",
+    "προσλαμβάνω",
+    "παρακαλέω"
+   ],
+   "correcta": 0,
+   "explica": "La ε es el aumento, y delante se perdió la α de παρά: παρ(α)-έ-λαβον."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 8:16",
+   "he": "ἐξέβαλεν τὰ πνεύματα λόγῳ",
+   "tr": "exebalen ta pneumata logō",
+   "es": "echó fuera a los espíritus con una palabra",
+   "palabras": [
+    [
+     "ἐξέβαλεν",
+     "exebalen",
+     "echó fuera"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "los"
+    ],
+    [
+     "πνεύματα",
+     "pneumata",
+     "espíritus"
+    ],
+    [
+     "λόγῳ",
+     "logō",
+     "con una palabra"
+    ]
+   ],
+   "titulo": "El aumento, en el centro",
+   "nota": "ἐξ-έ-βαλεν: preposición, aumento y aoristo segundo de βάλλω. Es aoristo activo, 3ª singular, de ἐκβάλλω."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El caso de σύν",
+   "titulo": "Una ν que cambia de disfraz",
+   "html": "<p>σύν, «con», termina en <b>ν</b>, y la ν se adapta a la letra que sigue. Esto se llama <b>asimilación</b>; nosotros también escribimos «i<b>m</b>posible» y «i<b>r</b>real», no «inposible» ni «inreal».</p><ul><li>ante π, β, φ, ψ o μ → <b>συμ</b>: συμπάσχομεν, «sufrimos con»</li><li>ante κ, γ, χ → <b>συγ</b>: συγχαίρει, «se alegra con»</li><li>ante λ → <b>συλ</b></li><li>ante σ + consonante o ζ → la ν cae: <b>συ</b>σταυρόω, <b>συ</b>ζάω</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué preposición se esconde en συμπάσχομεν, «sufrimos con»?",
+   "mostrar": "συμπάσχομεν",
+   "opciones": [
+    "σύν",
+    "ὑπό",
+    "πρός"
+   ],
+   "correcta": 0,
+   "explica": "La ν se volvió μ ante la π, como en «imposible»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "συνεσταυρώθη, pieza por pieza",
+   "html": "<p>En Romanos 6:6 el verbo del léxico es <b>συσταυρόω</b>, pero en el texto leemos <b>συν</b>εσταυρώθη. ¿De dónde salió la ν?</p><p>Al entrar el aumento <b>ἐ-</b>, la preposición ya no toca la σ, y la ν <b>reaparece</b>:</p><p><b>συν</b> (con) + <b>ε</b> (aumento) + <b>σταυρω</b> (crucificar, con ο alargada) + <b>θη</b> (pasivo)</p><div class='puente'>«συνεσταυρώθη: aor. pas. ind. 3ª sg. de συσταυρόω». Ahora puedes explicar cada abreviatura y cada letra: «fue crucificado juntamente con».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué συνεσταυρώθη tiene ν si el léxico escribe συσταυρόω?",
+   "mostrar": "συνεσταυρώθη",
+   "opciones": [
+    "Porque el aumento separa la ν de la σ",
+    "Porque la ν marca el plural",
+    "Porque son dos verbos distintos"
+   ],
+   "correcta": 0,
+   "explica": "La ν solo cae cuando toca la σ. Con la ε en medio, vuelve a su lugar."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Gálatas 2:19",
+   "he": "Χριστῷ συνεσταύρωμαι",
+   "tr": "Christō synestaurōmai",
+   "es": "Con Cristo he sido crucificado",
+   "palabras": [
+    [
+     "Χριστῷ",
+     "Christō",
+     "con Cristo"
+    ],
+    [
+     "συνεσταύρωμαι",
+     "synestaurōmai",
+     "he sido crucificado juntamente con"
+    ]
+   ],
+   "titulo": "El mismo verbo, en perfecto",
+   "nota": "Es perfecto pasivo, 1ª singular, de συσταυρόω: algo cumplido cuyo efecto permanece. En muchas Biblias en español esta frase abre el versículo 20. El dativo Χριστῷ depende de σύν, la preposición escondida en el verbo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con cuidado",
+   "titulo": "¿Suma sentido la preposición?",
+   "html": "<p>A veces <b>sí</b>, y se ve enseguida: «entrar», «salir», «crucificar <b>con</b>».</p><p>A veces forma un sentido <b>nuevo</b> que no se adivina sumando: παρακαλέω no es solo «llamar al lado», sino «animar, rogar, consolar».</p><p>Y a veces aporta <b>poco o nada</b>. ἐπιγινώσκω puede ser más intenso que γινώσκω, como en 1 Corintios 13:12, donde el contraste lo muestra; pero en otros lugares es simplemente «reconocer».</p><div class='puente'>Desconfía de la frase «la preposición intensifica el verbo» si nadie muestra el <b>contexto</b> que lo prueba. El sentido lo fija el uso, no la suma de las piezas.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo saber si la preposición añade fuerza al verbo en un versículo?",
+   "opciones": [
+    "Mirando el contexto y cómo se usa el verbo en otros textos",
+    "Sumando siempre el sentido de las dos piezas",
+    "Contando las letras que añade la preposición"
+   ],
+   "correcta": 0,
+   "explica": "Las piezas orientan; el uso decide."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis compuestos del vocabulario cristiano",
+   "ids": [
+    "gr:51-systauroo",
+    "gr:51-katargeo",
+    "gr:51-parakaleo",
+    "gr:51-peripateo",
+    "gr:51-proskyneo",
+    "gr:51-epiginosko"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Preposición delante, aumento en medio: separa las piezas y sabrás qué verbo buscar.",
+ "control": {
+  "paradigma": [
+   "ήργηται",
+   "κατ",
+   "λαβον",
+   "παρ",
+   "συσταυρόω",
+   "ἔλαβον",
+   "συμ",
+   "συγ",
+   "συλ",
+   "ἐξε",
+   "σταυρω",
+   "ἀνά",
+   "βαλον",
+   "βαλεν",
+   "συν"
+  ],
+  "cotejo": [
+   [
+    "ἐξέβαλον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἐξέβαλεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "παρέδωκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "κατέβη",
+    "V-2AAI-3S"
+   ],
+   [
+    "προσεκύνησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "περιεπάτησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "κατήργηται",
+    "V-RPI-3S"
+   ],
+   [
+    "παρέλαβον",
+    "V-2AAI-1S"
+   ],
+   [
+    "συμπάσχομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "συγχαίρει",
+    "V-PAI-3S"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "συνεσταύρωμαι",
+    "V-RPI-1S"
+   ]
+  ]
+ }
+}

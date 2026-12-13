@@ -1,0 +1,757 @@
+{
+ "id": "g22",
+ "titulo": "Temas en vocal; πᾶς y εἷς",
+ "tarjetas": [
+  {
+   "id": "gr:22-polis",
+   "frente": "πόλις",
+   "atras": "ciudad",
+   "tr": "polis",
+   "nota": "Genitivo: πόλεως (femenino). De ahí «metrópolis»."
+  },
+  {
+   "id": "gr:22-dynamis",
+   "frente": "δύναμις",
+   "atras": "poder, fuerza; milagro",
+   "tr": "dynamis",
+   "nota": "Genitivo: δυνάμεως (femenino). De ahí «dinámico»."
+  },
+  {
+   "id": "gr:22-anastasis",
+   "frente": "ἀνάστασις",
+   "atras": "resurrección",
+   "tr": "anastasis",
+   "nota": "Genitivo: ἀναστάσεως (femenino). De ahí el nombre «Anastasia»."
+  },
+  {
+   "id": "gr:22-basileus",
+   "frente": "βασιλεύς",
+   "atras": "rey",
+   "tr": "basileus",
+   "nota": "Genitivo: βασιλέως (masculino). De ahí «basílica»."
+  },
+  {
+   "id": "gr:22-archiereus",
+   "frente": "ἀρχιερεύς",
+   "atras": "sumo sacerdote",
+   "tr": "archiereus",
+   "nota": "El plural, ἀρχιερεῖς, se traduce «principales sacerdotes»."
+  },
+  {
+   "id": "gr:22-grammateus",
+   "frente": "γραμματεύς",
+   "atras": "escriba",
+   "tr": "grammateus",
+   "nota": "Experto en la ley de Moisés. De la familia de γράμμα, «letra»."
+  },
+  {
+   "id": "gr:22-pas",
+   "frente": "πᾶς",
+   "atras": "todo, cada",
+   "tr": "pas",
+   "nota": "Femenino πᾶσα, neutro πᾶν. De ahí «panorama»."
+  },
+  {
+   "id": "gr:22-heis",
+   "frente": "εἷς",
+   "atras": "uno",
+   "tr": "heis",
+   "nota": "Femenino μία, neutro ἕν. No lo confundas con la preposición εἰς."
+  },
+  {
+   "id": "gr:22-oudeis",
+   "frente": "οὐδείς",
+   "atras": "nadie, ninguno",
+   "tr": "oudeis",
+   "nota": "Femenino οὐδεμία, neutro οὐδέν («nada»)."
+  },
+  {
+   "id": "gr:22-dyo",
+   "frente": "δύο",
+   "atras": "dos",
+   "tr": "dyo",
+   "nota": "De ahí «dúo»."
+  },
+  {
+   "id": "gr:22-treis",
+   "frente": "τρεῖς",
+   "atras": "tres",
+   "tr": "treis",
+   "nota": "Neutro: τρία. De ahí «tríada»."
+  },
+  {
+   "id": "gr:22-dodeka",
+   "frente": "δώδεκα",
+   "atras": "doce",
+   "tr": "dōdeka",
+   "nota": "De ahí «dodecaedro». Los Doce son los apóstoles."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Últimas familias",
+   "titulo": "El genitivo en -εως",
+   "html": "<p>Quedan dos grupos de la tercera declinación cuyo tema termina en <b>vocal</b>:</p><ul><li>femeninos en <b>-ις</b>, como πίστις, «fe», y πόλις, «ciudad»;</li><li>masculinos en <b>-ευς</b>, como βασιλεύς, «rey».</li></ul><p>Los une su genitivo singular: <b>-εως</b>. Cuando veas πίστεως o βασιλέως, ya sabes: «de la fe», «del rey».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Dos modelos",
+   "columnas": [
+    "Caso",
+    "πόλις (femenino)",
+    "βασιλεύς (masculino)"
+   ],
+   "filas": [
+    [
+     "Nominativo singular",
+     "πόλις",
+     "βασιλεύς"
+    ],
+    [
+     "Genitivo singular",
+     "πόλεως",
+     "βασιλέως"
+    ],
+    [
+     "Dativo singular",
+     "πόλει",
+     "βασιλεῖ"
+    ],
+    [
+     "Acusativo singular",
+     "πόλιν",
+     "βασιλέα"
+    ],
+    [
+     "Nominativo plural",
+     "πόλεις",
+     "βασιλεῖς"
+    ],
+    [
+     "Genitivo plural",
+     "πόλεων",
+     "βασιλέων"
+    ],
+    [
+     "Dativo plural",
+     "πόλεσιν",
+     "βασιλεῦσιν"
+    ],
+    [
+     "Acusativo plural",
+     "πόλεις",
+     "βασιλεῖς"
+    ]
+   ],
+   "etiqueta": "-ις y -ευς",
+   "despues": "Como πόλις van πίστις, δύναμις y ἀνάστασις. Como βασιλεύς, ἀρχιερεύς y γραμματεύς. En plural, nominativo y acusativo son iguales en los dos modelos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "πίστεως",
+   "opciones": [
+    "de la fe",
+    "a la fe",
+    "las fes",
+    "la fe (como objeto)"
+   ],
+   "correcta": 0,
+   "explica": "-εως es genitivo singular. El dativo sería πίστει, y el acusativo, πίστιν."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario I",
+   "ids": [
+    "gr:22-polis",
+    "gr:22-dynamis",
+    "gr:22-anastasis",
+    "gr:22-basileus",
+    "gr:22-archiereus",
+    "gr:22-grammateus"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Apocalipsis 19:16",
+   "he": "βασιλεὺς βασιλέων καὶ κύριος κυρίων",
+   "tr": "basileus basileōn kai kyrios kyriōn",
+   "es": "Rey de reyes y Señor de señores",
+   "palabras": [
+    [
+     "βασιλεὺς",
+     "basileus",
+     "rey: nominativo singular"
+    ],
+    [
+     "βασιλέων",
+     "basileōn",
+     "de reyes: genitivo plural"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "κύριος",
+     "kyrios",
+     "Señor: nominativo singular"
+    ],
+    [
+     "κυρίων",
+     "kyriōn",
+     "de señores: genitivo plural"
+    ]
+   ],
+   "titulo": "El nombre escrito en su manto",
+   "nota": "Esta manera de decir «el mayor de todos» viene del hebreo, como «el Cantar de los Cantares»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "βασιλέων y κυρίων son de declinaciones distintas. ¿Qué tienen en común?",
+   "opciones": [
+    "Son genitivos plurales",
+    "Son acusativos singulares",
+    "Son nominativos plurales"
+   ],
+   "correcta": 0,
+   "explica": "El genitivo plural termina en -ων en todas las declinaciones."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "πᾶς, «todo»",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nom. sg.",
+     "πᾶς",
+     "πᾶσα",
+     "πᾶν"
+    ],
+    [
+     "Gen. sg.",
+     "παντός",
+     "πάσης",
+     "παντός"
+    ],
+    [
+     "Dat. sg.",
+     "παντί",
+     "πάσῃ",
+     "παντί"
+    ],
+    [
+     "Ac. sg.",
+     "πάντα",
+     "πᾶσαν",
+     "πᾶν"
+    ],
+    [
+     "Nom. pl.",
+     "πάντες",
+     "πᾶσαι",
+     "πάντα"
+    ],
+    [
+     "Gen. pl.",
+     "πάντων",
+     "πασῶν",
+     "πάντων"
+    ],
+    [
+     "Dat. pl.",
+     "πᾶσιν",
+     "πάσαις",
+     "πᾶσιν"
+    ],
+    [
+     "Ac. pl.",
+     "πάντας",
+     "πάσας",
+     "πάντα"
+    ]
+   ],
+   "etiqueta": "Más de 1200 veces en el NT",
+   "intro": "El masculino y el neutro siguen la tercera declinación (tema παντ-); el femenino sigue la primera.",
+   "despues": "<b>πάντα</b> merece atención: puede ser masculino singular (acusativo) o neutro plural, «todas las cosas». El contexto decide."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es πάσης?",
+   "mostrar": "πάσης",
+   "opciones": [
+    "Genitivo singular femenino",
+    "Nominativo singular masculino",
+    "Dativo plural neutro"
+   ],
+   "correcta": 0,
+   "explica": "El femenino de πᾶς se declina como las palabras de la primera: -ης es genitivo singular."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con artículo y sin él",
+   "titulo": "«Toda ciudad» y «toda la ciudad»",
+   "html": "<p>El artículo cambia el matiz de πᾶς en singular:</p><ul><li><b>Sin artículo</b>: cada uno, cualquiera. πᾶσα πόλις, «toda ciudad, cualquier ciudad» (Mateo 12:25).</li><li><b>Con artículo después</b>: el conjunto entero. πᾶσα ἡ πόλις, «toda la ciudad» (Mateo 8:34).</li><li><b>Entre artículo y sustantivo</b>: la totalidad. τὸν πάντα χρόνον, «todo el tiempo» (Hechos 20:18).</li></ul><p>Ante un participio con artículo, πᾶς ὁ equivale a «todo el que»: πᾶς ὁ πιστεύων, «todo el que cree» (Juan 3:16).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo traduces πᾶσα ἡ πόλις?",
+   "mostrar": "πᾶσα ἡ πόλις",
+   "opciones": [
+    "Toda la ciudad",
+    "Toda ciudad",
+    "Cada una de las ciudades"
+   ],
+   "correcta": 0,
+   "explica": "Con artículo, πᾶς mira el conjunto entero. «Toda ciudad» sería πᾶσα πόλις, sin artículo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Sin exagerar",
+   "titulo": "Una guía, no una ley de hierro",
+   "html": "<p>La regla funciona casi siempre, pero el griego del Nuevo Testamento no la sigue a ciegas. Con nombres propios, por ejemplo, el artículo puede faltar sin que cambie el sentido: πᾶς Ἰσραήλ es «todo Israel» (Romanos 11:26), no «cualquier Israel».</p><p>En 2 Timoteo 3:16, πᾶσα γραφή, sin artículo, se traduce «toda Escritura» o «toda la Escritura». La primera mira cada pasaje; la segunda, el conjunto. Las dos llegan al mismo lugar: ninguna parte de la Escritura queda fuera.</p><div class='puente'>Si un comentario construye toda una doctrina sobre la presencia o ausencia de un artículo junto a πᾶς, pide también el apoyo del contexto.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dice con más justicia lo que aporta el artículo junto a πᾶς?",
+   "opciones": [
+    "Orienta el sentido, y el contexto lo confirma",
+    "Nunca cambia nada",
+    "Decide siempre, sin excepciones"
+   ],
+   "correcta": 0,
+   "explica": "Es una guía fiable en la mayoría de los casos, pero hay excepciones, como los nombres propios."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "εἷς, «uno»",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "εἷς",
+     "μία",
+     "ἕν"
+    ],
+    [
+     "Genitivo",
+     "ἑνός",
+     "μιᾶς",
+     "ἑνός"
+    ],
+    [
+     "Dativo",
+     "ἑνί",
+     "μιᾷ",
+     "ἑνί"
+    ],
+    [
+     "Acusativo",
+     "ἕνα",
+     "μίαν",
+     "ἕν"
+    ]
+   ],
+   "etiqueta": "Un número con tres géneros",
+   "despues": "Añade οὐδέ, «ni», y tienes <b>οὐδείς</b>, literalmente «ni uno»; su femenino es οὐδεμία, y su neutro, οὐδέν. Se declina igual: οὐδενός, οὐδενί y οὐδένα."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario II",
+   "ids": [
+    "gr:22-pas",
+    "gr:22-heis",
+    "gr:22-oudeis",
+    "gr:22-dyo",
+    "gr:22-treis",
+    "gr:22-dodeka"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "δύο casi no cambia (dativo δυσίν), τρεῖς tiene neutro y casos (τρία, τριῶν y τρισίν), y δώδεκα es invariable."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 4:5",
+   "he": "εἷς κύριος, μία πίστις, ἓν βάπτισμα",
+   "tr": "heis kyrios, mia pistis, hen baptisma",
+   "es": "Un Señor, una fe, un bautismo",
+   "palabras": [
+    [
+     "εἷς",
+     "heis",
+     "uno: masculino"
+    ],
+    [
+     "κύριος",
+     "kyrios",
+     "Señor"
+    ],
+    [
+     "μία",
+     "mia",
+     "una: femenino"
+    ],
+    [
+     "πίστις",
+     "pistis",
+     "fe"
+    ],
+    [
+     "ἓν",
+     "hen",
+     "uno: neutro"
+    ],
+    [
+     "βάπτισμα",
+     "baptisma",
+     "bautismo (neutro)"
+    ]
+   ],
+   "titulo": "Los tres géneros en seis palabras",
+   "nota": "Sin un solo verbo, el versículo suena como una confesión de fe. En español se pierde la variedad de εἷς, μία y ἕν."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 10:30 Jesús dice «Yo y el Padre ἕν somos». ¿Qué forma de «uno» usa?",
+   "mostrar": "ἕν",
+   "opciones": [
+    "Neutro: «una sola cosa»",
+    "Masculino: «una sola persona»",
+    "Femenino: «una sola»"
+   ],
+   "correcta": 0,
+   "explica": "El neutro ἕν no los confunde en una sola persona. El verbo «somos» mantiene a dos, y ἕν afirma su unidad."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "οὐδέν",
+     "nada"
+    ],
+    [
+     "οὐδείς",
+     "nadie"
+    ],
+    [
+     "πάντες",
+     "todos"
+    ],
+    [
+     "πάντα",
+     "todas las cosas"
+    ],
+    [
+     "τρία",
+     "tres (neutro)"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Con πᾶς, mira el artículo; con εἷς, mira el género. Son palabras pequeñas que sostienen grandes verdades.",
+ "control": {
+  "paradigma": [
+   "εως",
+   "ευς",
+   "παντ"
+  ],
+  "cotejo": [
+   [
+    "πόλις",
+    "N-NSF"
+   ],
+   [
+    "πόλεως",
+    "N-GSF"
+   ],
+   [
+    "πόλει",
+    "N-DSF"
+   ],
+   [
+    "πόλιν",
+    "N-ASF"
+   ],
+   [
+    "πόλεις",
+    "N-NPF"
+   ],
+   [
+    "πόλεις",
+    "N-APF"
+   ],
+   [
+    "πόλεων",
+    "N-GPF"
+   ],
+   [
+    "πόλεσιν",
+    "N-DPF"
+   ],
+   [
+    "βασιλεύς",
+    "N-NSM"
+   ],
+   [
+    "βασιλέως",
+    "N-GSM"
+   ],
+   [
+    "βασιλεῖ",
+    "N-DSM"
+   ],
+   [
+    "βασιλέα",
+    "N-ASM"
+   ],
+   [
+    "βασιλεῖς",
+    "N-NPM"
+   ],
+   [
+    "βασιλεῖς",
+    "N-APM"
+   ],
+   [
+    "βασιλέων",
+    "N-GPM"
+   ],
+   [
+    "βασιλεῦσιν",
+    "N-DPM"
+   ],
+   [
+    "πίστεως",
+    "N-GSF"
+   ],
+   [
+    "πίστει",
+    "N-DSF"
+   ],
+   [
+    "πίστιν",
+    "N-ASF"
+   ],
+   [
+    "δυνάμεως",
+    "N-GSF"
+   ],
+   [
+    "ἀναστάσεως",
+    "N-GSF"
+   ],
+   [
+    "ἀρχιερεῖς",
+    "N-NPM"
+   ],
+   [
+    "κυρίων",
+    "N-GPM"
+   ],
+   [
+    "πᾶς",
+    "A-NSM"
+   ],
+   [
+    "πᾶσα",
+    "A-NSF"
+   ],
+   [
+    "πᾶν",
+    "A-NSN"
+   ],
+   [
+    "παντός",
+    "A-GSM"
+   ],
+   [
+    "παντός",
+    "A-GSN"
+   ],
+   [
+    "πάσης",
+    "A-GSF"
+   ],
+   [
+    "παντί",
+    "A-DSM"
+   ],
+   [
+    "παντί",
+    "A-DSN"
+   ],
+   [
+    "πάσῃ",
+    "A-DSF"
+   ],
+   [
+    "πάντα",
+    "A-ASM"
+   ],
+   [
+    "πᾶσαν",
+    "A-ASF"
+   ],
+   [
+    "πᾶν",
+    "A-ASN"
+   ],
+   [
+    "πάντες",
+    "A-NPM"
+   ],
+   [
+    "πᾶσαι",
+    "A-NPF"
+   ],
+   [
+    "πάντα",
+    "A-NPN"
+   ],
+   [
+    "πάντων",
+    "A-GPM"
+   ],
+   [
+    "πασῶν",
+    "A-GPF"
+   ],
+   [
+    "πάντων",
+    "A-GPN"
+   ],
+   [
+    "πᾶσιν",
+    "A-DPM"
+   ],
+   [
+    "πάσαις",
+    "A-DPF"
+   ],
+   [
+    "πᾶσιν",
+    "A-DPN"
+   ],
+   [
+    "πάντας",
+    "A-APM"
+   ],
+   [
+    "πάσας",
+    "A-APF"
+   ],
+   [
+    "πάντα",
+    "A-APN"
+   ],
+   [
+    "εἷς",
+    "A-NSM"
+   ],
+   [
+    "μία",
+    "A-NSF"
+   ],
+   [
+    "ἕν",
+    "A-NSN"
+   ],
+   [
+    "ἑνός",
+    "A-GSM"
+   ],
+   [
+    "ἑνός",
+    "A-GSN"
+   ],
+   [
+    "μιᾶς",
+    "A-GSF"
+   ],
+   [
+    "ἑνί",
+    "A-DSM"
+   ],
+   [
+    "ἑνί",
+    "A-DSN"
+   ],
+   [
+    "μιᾷ",
+    "A-DSF"
+   ],
+   [
+    "ἕνα",
+    "A-ASM"
+   ],
+   [
+    "μίαν",
+    "A-ASF"
+   ],
+   [
+    "ἕν",
+    "A-ASN"
+   ],
+   [
+    "οὐδείς",
+    "A-NSM"
+   ],
+   [
+    "οὐδεμία",
+    "A-NSF"
+   ],
+   [
+    "οὐδέν",
+    "A-NSN"
+   ],
+   [
+    "οὐδενός",
+    "A-GSM"
+   ],
+   [
+    "οὐδενί",
+    "A-DSM"
+   ],
+   [
+    "οὐδένα",
+    "A-ASM"
+   ],
+   [
+    "τρία",
+    "A-APN"
+   ],
+   [
+    "τριῶν",
+    "A-GPM"
+   ],
+   [
+    "τρισίν",
+    "A-DPM"
+   ],
+   [
+    "δυσίν",
+    "A-DPM"
+   ]
+  ]
+ }
+}

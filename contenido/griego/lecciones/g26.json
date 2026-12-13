@@ -1,0 +1,467 @@
+{
+ "id": "g26",
+ "titulo": "El presente activo",
+ "tarjetas": [
+  {
+   "id": "gr:26-ginosko",
+   "frente": "γινώσκω",
+   "atras": "conocer, saber",
+   "tr": "ginōskō",
+   "nota": "De la misma raíz vienen «diagnóstico» y «agnóstico»."
+  },
+  {
+   "id": "gr:26-thelo",
+   "frente": "θέλω",
+   "atras": "querer, desear",
+   "tr": "thelō",
+   "nota": "De ahí θέλημα, «voluntad»."
+  },
+  {
+   "id": "gr:26-heurisko",
+   "frente": "εὑρίσκω",
+   "atras": "encontrar, hallar",
+   "tr": "heuriskō",
+   "nota": "De ahí «¡eureka!», «lo he encontrado»."
+  },
+  {
+   "id": "gr:26-ballo",
+   "frente": "βάλλω",
+   "atras": "lanzar, echar, poner",
+   "tr": "ballō",
+   "nota": "Está detrás de «parábola» y «balística»."
+  },
+  {
+   "id": "gr:26-sozo",
+   "frente": "σῴζω",
+   "atras": "salvar, librar, sanar",
+   "tr": "sōzō",
+   "nota": "De la familia de σωτήρ, «salvador». Lleva iota suscrita."
+  },
+  {
+   "id": "gr:26-didasko",
+   "frente": "διδάσκω",
+   "atras": "enseñar",
+   "tr": "didaskō",
+   "nota": "De ahí «didáctica»."
+  },
+  {
+   "id": "gr:26-esthio",
+   "frente": "ἐσθίω",
+   "atras": "comer",
+   "tr": "esthiō",
+   "nota": "En otros tiempos usa una raíz muy distinta (φαγ-)."
+  },
+  {
+   "id": "gr:26-pino",
+   "frente": "πίνω",
+   "atras": "beber",
+   "tr": "pinō",
+   "nota": "Suele ir junto a ἐσθίω: «comer y beber»."
+  },
+  {
+   "id": "gr:26-chairo",
+   "frente": "χαίρω",
+   "atras": "alegrarse, gozarse",
+   "tr": "chairō",
+   "nota": "De la familia de χαρά, «gozo». También servía de saludo."
+  },
+  {
+   "id": "gr:26-egeiro",
+   "frente": "ἐγείρω",
+   "atras": "levantar, despertar, resucitar",
+   "tr": "egeirō",
+   "nota": "El contexto dice cuál: del sueño, del suelo o de la muerte."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Tres palabras",
+   "titulo": "Presente, activo, indicativo",
+   "html": "<p>Empezamos por la forma más sencilla. Su nombre completo tiene tres partes:</p><ul><li><b>Presente</b>: muestra la acción <b>en desarrollo</b>; con frecuencia, ahora. «Escribo», «estoy escribiendo».</li><li><b>Activo</b>: el sujeto <b>realiza</b> la acción. «Escribo una carta».</li><li><b>Indicativo</b>: el modo que <b>presenta la acción como un hecho</b>, o pregunta por ella. No es orden ni deseo.</li></ul><p>El presente se arma con tres piezas: <b>tema + vocal de unión + terminación</b>. No lleva aumento.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Presente activo de indicativo",
+   "columnas": [
+    "Persona",
+    "Final",
+    "πιστεύω",
+    "λύω"
+   ],
+   "filas": [
+    [
+     "yo",
+     "-ω",
+     "πιστεύω · creo",
+     "λύω · desato"
+    ],
+    [
+     "tú",
+     "-εις",
+     "πιστεύεις · crees",
+     "λύεις · desatas"
+    ],
+    [
+     "él, ella",
+     "-ει",
+     "πιστεύει · cree",
+     "λύει · desata"
+    ],
+    [
+     "nosotros",
+     "-ομεν",
+     "πιστεύομεν · creemos",
+     "λύομεν · desatamos"
+    ],
+    [
+     "ustedes",
+     "-ετε",
+     "πιστεύετε · creen",
+     "λύετε · desatan"
+    ],
+    [
+     "ellos, ellas",
+     "-ουσι(ν)",
+     "πιστεύουσι(ν) · creen",
+     "λύουσι(ν) · desatan"
+    ]
+   ],
+   "etiqueta": "Tabla clave",
+   "despues": "Aprende la columna de los finales: sirven para la mayoría de los verbos. Las seis formas de πιστεύω están en el Nuevo Testamento. En la columna «Final», la vocal de unión ya va incluida."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "πιστεύεις",
+   "opciones": [
+    "crees",
+    "cree",
+    "creemos"
+   ],
+   "correcta": 0,
+   "explica": "El final -εις es «tú». Con -ει sería «él cree»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas significa «decimos»?",
+   "opciones": [
+    "λέγομεν",
+    "λέγετε",
+    "λέγουσιν"
+   ],
+   "correcta": 0,
+   "explica": "-ομεν es «nosotros». λέγετε es «ustedes dicen» y λέγουσιν, «ellos dicen»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una letra que va y viene",
+   "titulo": "La ny móvil",
+   "html": "<p>El final de «ellos» puede escribirse <b>-ουσι</b> o <b>-ουσιν</b>. Esa ν se llama <b>ny móvil</b>: está o no está, sobre todo por sonido, y <b>no cambia el significado</b>.</p><p>En español hacemos algo parecido con <i>gran</i> y <i>grande</i>, aunque ahí la regla es otra. La gramática escolar dice que la ν aparece ante vocal, pero en el Nuevo Testamento es frecuente en cualquier posición. También es móvil la ν final de ἐστίν, «es».</p><p>Por eso las tablas la ponen entre paréntesis: <b>-ουσι(ν)</b>.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia de sentido hay entre -ουσι y -ουσιν?",
+   "opciones": [
+    "Ninguna: la ν es móvil",
+    "La primera es singular",
+    "La segunda es pasado"
+   ],
+   "correcta": 0,
+   "explica": "La ny móvil es una cuestión de sonido. Las dos significan «ellos…»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su traducción.",
+   "pares": [
+    [
+     "ἔχω",
+     "tengo"
+    ],
+    [
+     "ἔχεις",
+     "tienes"
+    ],
+    [
+     "ἔχει",
+     "tiene"
+    ],
+    [
+     "ἔχομεν",
+     "tenemos"
+    ],
+    [
+     "ἔχουσιν",
+     "tienen"
+    ]
+   ],
+   "explica": "Solo cambia el final: -ω, -εις, -ει, -ομεν, -ουσιν."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 10:14",
+   "he": "γινώσκω τὰ ἐμὰ καὶ γινώσκουσίν με τὰ ἐμά",
+   "tr": "ginōskō ta ema kai ginōskousin me ta ema",
+   "es": "conozco a las mías, y las mías me conocen",
+   "palabras": [
+    [
+     "γινώσκω",
+     "ginōskō",
+     "conozco: -ω, «yo»"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las"
+    ],
+    [
+     "ἐμὰ",
+     "ema",
+     "mías (mis ovejas)"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "γινώσκουσίν",
+     "ginōskousin",
+     "conocen: -ουσιν, «ellas»"
+    ],
+    [
+     "με",
+     "me",
+     "me"
+    ]
+   ],
+   "titulo": "El mismo verbo, dos personas",
+   "nota": "La terminación muestra quién conoce a quién: primero el Pastor, después las ovejas. γινώσκουσίν lleva dos acentos porque με, muy breve, se apoya en ella."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En γινώσκουσίν με, ¿quién es el que conoce?",
+   "mostrar": "γινώσκουσίν με",
+   "opciones": [
+    "Ellas, las ovejas",
+    "Yo, el Pastor",
+    "Ustedes"
+   ],
+   "correcta": 0,
+   "explica": "-ουσιν es tercera persona plural. με, «me», es el objeto: a quién conocen."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Verbos de cada día",
+   "ids": [
+    "gr:26-ginosko",
+    "gr:26-thelo",
+    "gr:26-heurisko",
+    "gr:26-ballo",
+    "gr:26-sozo",
+    "gr:26-didasko",
+    "gr:26-esthio",
+    "gr:26-pino",
+    "gr:26-chairo",
+    "gr:26-egeiro"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cómo se traduce",
+   "titulo": "«Hago» o «estoy haciendo»",
+   "html": "<p>El griego normalmente no usa una forma aparte para «estoy haciendo». Un mismo presente puede ser:</p><ul><li>algo <b>que está pasando</b>: τί λύετε, «¿por qué están desatando?» (Lucas 19:33);</li><li>algo <b>que suele pasar</b>: «comen y beben»;</li><li>algo <b>que siempre es así</b>: «Dios ama».</li></ul><p>La forma es la misma; el contexto orienta. Lo verás a fondo en la lección 30.</p><div class='puente'>En los análisis leerás <b>pres. act. ind.</b>: presente, activo, indicativo. Es esta lección en tres abreviaturas.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la mejor manera de decidir entre «enseña» y «está enseñando»?",
+   "mostrar": "διδάσκει",
+   "opciones": [
+    "Mirar el contexto de la frase",
+    "Ver si lleva ny móvil",
+    "Contar las letras del verbo"
+   ],
+   "correcta": 0,
+   "explica": "διδάσκει puede traducirse de las dos maneras. El griego usa una sola forma y el contexto orienta."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:36",
+   "he": "ὁ πιστεύων εἰς τὸν υἱὸν ἔχει ζωὴν αἰώνιον",
+   "tr": "ho pisteuōn eis ton hyion echei zōēn aiōnion",
+   "es": "El que cree en el Hijo tiene vida eterna",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "πιστεύων",
+     "pisteuōn",
+     "cree: participio (lección 43)"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en, hacia"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "υἱὸν",
+     "hyion",
+     "Hijo"
+    ],
+    [
+     "ἔχει",
+     "echei",
+     "tiene: -ει, tercera persona"
+    ],
+    [
+     "ζωὴν",
+     "zōēn",
+     "vida"
+    ],
+    [
+     "αἰώνιον",
+     "aiōnion",
+     "eterna"
+    ]
+   ],
+   "titulo": "Un presente para recordar",
+   "nota": "Juan no escribe aquí «tendrá», sino ἔχει, <b>«tiene»</b>. La vida eterna se disfrutará plenamente en el futuro, pero el que cree en el Hijo ya la posee."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una forma, dos lecturas",
+   "titulo": "Juan 14:1",
+   "html": "<p>La segunda persona plural del presente sirve para <b>afirmar</b> y también para <b>mandar</b>: πιστεύετε puede ser «ustedes creen» o «¡crean!». El griego no las distingue.</p><p>En Juan 14:1 Jesús dice: πιστεύετε εἰς τὸν θεὸν καὶ εἰς ἐμὲ πιστεύετε. ¿«Crean en Dios, crean también en mí»? ¿O «ustedes creen en Dios; crean también en mí»? Las dos traducciones son posibles.</p><div class='puente'>Cuando un comentario dice «puede ser indicativo o imperativo», habla de este caso. No es un error del texto: la forma coincide y hay que escuchar el contexto. Aquí, además, las dos lecturas invitan a lo mismo: confiar en Jesús como se confía en Dios.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué puede significar πιστεύετε fuera de contexto?",
+   "mostrar": "πιστεύετε",
+   "opciones": [
+    "«Ustedes creen» o «¡crean!»",
+    "«Ellos creen» o «ellos creyeron»",
+    "«Tú crees» o «él cree»"
+   ],
+   "correcta": 0,
+   "explica": "La terminación -ετε siempre es «ustedes», pero puede afirmar o mandar."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Seis finales abren miles de verbos: -ω, -εις, -ει, -ομεν, -ετε, -ουσι(ν).",
+ "control": {
+  "paradigma": [
+   "λύω",
+   "λύεις",
+   "λύομεν",
+   "λύουσι",
+   "λύουσιν",
+   "πιστεύουσι",
+   "εις",
+   "ομεν",
+   "ετε",
+   "ουσι",
+   "ουσιν",
+   "φαγ"
+  ],
+  "cotejo": [
+   [
+    "πιστεύω",
+    "V-PAI-1S"
+   ],
+   [
+    "πιστεύεις",
+    "V-PAI-2S"
+   ],
+   [
+    "πιστεύει",
+    "V-PAI-3S"
+   ],
+   [
+    "πιστεύομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "πιστεύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "πιστεύετε",
+    "V-PAM-2P"
+   ],
+   [
+    "πιστεύουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "λύει",
+    "V-PAI-3S"
+   ],
+   [
+    "λύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "λέγομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "λέγετε",
+    "V-PAI-2P"
+   ],
+   [
+    "λέγουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἔχω",
+    "V-PAI-1S"
+   ],
+   [
+    "ἔχεις",
+    "V-PAI-2S"
+   ],
+   [
+    "ἔχει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἔχομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἔχουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "γινώσκω",
+    "V-PAI-1S"
+   ],
+   [
+    "γινώσκουσίν",
+    "V-PAI-3P"
+   ],
+   [
+    "πιστεύων",
+    "V-PAP-NSM"
+   ],
+   [
+    "διδάσκει",
+    "V-PAI-3S"
+   ]
+  ]
+ }
+}

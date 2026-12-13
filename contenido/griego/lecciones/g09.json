@@ -1,0 +1,412 @@
+{
+ "id": "g09",
+ "titulo": "Los casos: nominativo y acusativo",
+ "tarjetas": [
+  {
+   "id": "gr:9-adelphos",
+   "frente": "ἀδελφός",
+   "atras": "hermano",
+   "tr": "adelphos",
+   "nota": "De ahí «Filadelfia», «amor de hermanos»."
+  },
+  {
+   "id": "gr:9-apostolos",
+   "frente": "ἀπόστολος",
+   "atras": "apóstol, enviado",
+   "tr": "apostolos",
+   "nota": "De ahí «apóstol»."
+  },
+  {
+   "id": "gr:9-ochlos",
+   "frente": "ὄχλος",
+   "atras": "multitud, gentío",
+   "tr": "ochlos",
+   "nota": "Muy frecuente en los Evangelios."
+  },
+  {
+   "id": "gr:9-laos",
+   "frente": "λαός",
+   "atras": "pueblo",
+   "tr": "laos",
+   "nota": "De ahí «laico»."
+  },
+  {
+   "id": "gr:9-topos",
+   "frente": "τόπος",
+   "atras": "lugar",
+   "tr": "topos",
+   "nota": "De ahí «topografía»."
+  },
+  {
+   "id": "gr:9-artos",
+   "frente": "ἄρτος",
+   "atras": "pan",
+   "tr": "artos",
+   "nota": "En plural, ἄρτοι, «panes»."
+  },
+  {
+   "id": "gr:9-karpos",
+   "frente": "καρπός",
+   "atras": "fruto",
+   "tr": "karpos",
+   "nota": "De ahí «pericarpio»."
+  },
+  {
+   "id": "gr:9-ophthalmos",
+   "frente": "ὀφθαλμός",
+   "atras": "ojo",
+   "tr": "ophthalmos",
+   "nota": "De ahí «oftalmólogo»."
+  },
+  {
+   "id": "gr:9-eis",
+   "frente": "εἰς",
+   "atras": "a, hacia, hacia dentro de",
+   "tr": "eis",
+   "nota": "Preposición; siempre con acusativo. No la confundas con εἷς, «uno»."
+  },
+  {
+   "id": "gr:9-logon",
+   "frente": "λόγον",
+   "atras": "palabra (como objeto)",
+   "tr": "logon",
+   "nota": "Acusativo singular de λόγος."
+  },
+  {
+   "id": "gr:9-logoi",
+   "frente": "λόγοι",
+   "atras": "palabras (como sujeto)",
+   "tr": "logoi",
+   "nota": "Nominativo plural de λόγος."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "¿Quién hace y quién recibe?",
+   "html": "<p>En «el padre ama al hijo» sabes quién ama por el <b>orden</b> de las palabras y por la «a». El griego lo indica de otra manera: con la <b>terminación</b> de cada palabra.</p><p>La función que señala la terminación se llama <b>caso</b>. Hoy verás dos:</p><ul><li><b>Nominativo</b>: el sujeto, quien hace la acción o de quien se habla.</li><li><b>Acusativo</b>: el objeto directo, a quién o qué alcanza la acción.</li></ul><p>El español conserva un resto de esto: decimos «<b>yo</b> veo», pero «<b>me</b> ven». La palabra cambia porque cambia su función.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "λόγος en dos casos",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo · sujeto",
+     "λόγος",
+     "λόγοι"
+    ],
+    [
+     "Acusativo · objeto",
+     "λόγον",
+     "λόγους"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "intro": "La primera parte, λογ-, no cambia y lleva el significado. Mira solo el final.",
+   "despues": "En singular, <b>-ος</b> es sujeto y <b>-ον</b> es objeto. En plural, <b>-οι</b> es sujeto y <b>-ους</b> es objeto. Muchísimos sustantivos siguen este modelo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué función señala esta terminación?",
+   "mostrar": "λόγον",
+   "opciones": [
+    "Objeto directo, singular",
+    "Sujeto, singular",
+    "Sujeto, plural"
+   ],
+   "correcta": 0,
+   "explica": "-ον es el acusativo singular de palabras como λόγος."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:35",
+   "he": "ὁ πατὴρ ἀγαπᾷ τὸν υἱὸν",
+   "tr": "ho patēr agapa ton hyion",
+   "es": "el Padre ama al Hijo",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el (nominativo)"
+    ],
+    [
+     "πατὴρ",
+     "patēr",
+     "Padre (nominativo: quien ama)"
+    ],
+    [
+     "ἀγαπᾷ",
+     "agapa",
+     "ama"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al (acusativo)"
+    ],
+    [
+     "υἱὸν",
+     "hyion",
+     "Hijo (acusativo: el amado)"
+    ]
+   ],
+   "titulo": "Un orden como el nuestro",
+   "nota": "El artículo también cambia: <b>ὁ</b> acompaña al sujeto y <b>τόν</b> al objeto. πατήρ pertenece a otro grupo de palabras y no termina en -ος, pero su artículo ya avisa que es el sujeto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Si el orden fuera τὸν υἱόν primero y ὁ πατήρ al final, ¿quién amaría a quién?",
+   "opciones": [
+    "El Padre al Hijo, igual que antes",
+    "El Hijo al Padre",
+    "No se podría saber"
+   ],
+   "correcta": 0,
+   "explica": "Las terminaciones no han cambiado, así que las funciones tampoco. El orden no decide el sujeto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:18",
+   "he": "θεὸν οὐδεὶς ἑώρακεν πώποτε",
+   "tr": "theon oudeis heōraken pōpote",
+   "es": "A Dios nadie lo ha visto jamás",
+   "palabras": [
+    [
+     "θεὸν",
+     "theon",
+     "a Dios (acusativo)"
+    ],
+    [
+     "οὐδεὶς",
+     "oudeis",
+     "nadie (nominativo)"
+    ],
+    [
+     "ἑώρακεν",
+     "heōraken",
+     "ha visto"
+    ],
+    [
+     "πώποτε",
+     "pōpote",
+     "jamás, nunca"
+    ]
+   ],
+   "titulo": "El objeto va primero",
+   "nota": "La frase empieza con «Dios», pero θεόν termina en <b>-ον</b>: es el objeto. El sujeto es οὐδείς, «nadie». Juan pone θεόν delante para destacarlo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase de Juan 1:18, ¿quién es el sujeto?",
+   "mostrar": "θεὸν οὐδεὶς ἑώρακεν πώποτε",
+   "opciones": [
+    "Nadie",
+    "Dios",
+    "No lo tiene"
+   ],
+   "correcta": 0,
+   "explica": "θεόν es acusativo, aunque vaya primero. Quien «no ha visto» es οὐδείς, «nadie»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:9-adelphos",
+    "gr:9-apostolos",
+    "gr:9-ochlos",
+    "gr:9-laos",
+    "gr:9-topos",
+    "gr:9-artos",
+    "gr:9-karpos",
+    "gr:9-ophthalmos"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "intro": "Todas se comportan como λόγος. El diccionario las da siempre en nominativo singular.",
+   "despues": "Cuando encuentres ὄχλους o καρπόν, cambia el final por <b>-ος</b> y tendrás la forma del diccionario: ὄχλος y καρπός."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo buscarías esta palabra en el diccionario?",
+   "mostrar": "ὀφθαλμούς",
+   "opciones": [
+    "ὀφθαλμός",
+    "ὀφθαλμόν",
+    "ὀφθαλμοί"
+   ],
+   "correcta": 0,
+   "explica": "Es el acusativo plural, «ojos». El diccionario usa el nominativo singular, en -ός."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 4:14",
+   "he": "ὁ σπείρων τὸν λόγον σπείρει",
+   "tr": "ho speirōn ton logon speirei",
+   "es": "El sembrador siembra la palabra",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "σπείρων",
+     "speirōn",
+     "que siembra, sembrador"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "la (acusativo)"
+    ],
+    [
+     "λόγον",
+     "logon",
+     "palabra (acusativo)"
+    ],
+    [
+     "σπείρει",
+     "speirei",
+     "siembra"
+    ]
+   ],
+   "titulo": "Jesús explica la parábola",
+   "nota": "El objeto va delante del verbo: «el sembrador <b>la palabra</b> siembra». λόγος es masculino en griego, por eso lleva τόν."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es esta?",
+   "mostrar": "ἄρτους",
+   "opciones": [
+    "Acusativo plural: «panes», como objeto",
+    "Nominativo singular: «pan», como sujeto",
+    "Nominativo plural: «panes», como sujeto"
+   ],
+   "correcta": 0,
+   "explica": "-ους es el acusativo plural. El sujeto plural sería ἄρτοι."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro uso",
+   "titulo": "El acusativo después de ciertas preposiciones",
+   "html": "<p>El acusativo no solo marca el objeto. Algunas <b>preposiciones</b> (palabras como «a», «con», «de») piden que la palabra siguiente vaya en ese caso.</p><p>Ya viste una: en Juan 1:1, πρὸς τὸν θεόν, «con Dios». Otra es <b>εἰς</b>, «a, hacia dentro de»: εἰς τὸν κόσμον, «al mundo» (Juan 3:17).</p><p>Por ahora basta con reconocerlas. Las estudiarás en la lección 14.</p><div class='puente'>Un comentario puede decir: «θεόν, en acusativo, va al comienzo <b>por énfasis</b>». Significa que el autor adelantó el objeto para destacarlo. El sentido básico de la frase no cambia; cambia lo que se pone en primer plano.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres formas clave",
+   "ids": [
+    "gr:9-eis",
+    "gr:9-logon",
+    "gr:9-logoi"
+   ],
+   "etiqueta": "Para repasar"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su función.",
+   "pares": [
+    [
+     "λόγος",
+     "sujeto, singular"
+    ],
+    [
+     "λόγον",
+     "objeto, singular"
+    ],
+    [
+     "λόγοι",
+     "sujeto, plural"
+    ],
+    [
+     "λόγους",
+     "objeto, plural"
+    ]
+   ],
+   "explica": "-ος y -οι son nominativos; -ον y -ους, acusativos."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "No preguntes qué palabra va primero: pregunta cómo termina.",
+ "control": {
+  "paradigma": [
+   "λογ",
+   "ους"
+  ],
+  "cotejo": [
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "λόγον",
+    "N-ASM"
+   ],
+   [
+    "λόγοι",
+    "N-NPM"
+   ],
+   [
+    "λόγους",
+    "N-APM"
+   ],
+   [
+    "πατήρ",
+    "N-NSM"
+   ],
+   [
+    "υἱόν",
+    "N-ASM"
+   ],
+   [
+    "θεόν",
+    "N-ASM"
+   ],
+   [
+    "οὐδείς",
+    "A-NSM"
+   ],
+   [
+    "ὀφθαλμούς",
+    "N-APM"
+   ],
+   [
+    "ὄχλους",
+    "N-APM"
+   ],
+   [
+    "καρπόν",
+    "N-ASM"
+   ],
+   [
+    "ὁ",
+    "T-NSM"
+   ],
+   [
+    "τόν",
+    "T-ASM"
+   ],
+   [
+    "κόσμον",
+    "N-ASM"
+   ],
+   [
+    "ἄρτους",
+    "N-APM"
+   ],
+   [
+    "ἄρτοι",
+    "N-NPM"
+   ]
+  ]
+ }
+}

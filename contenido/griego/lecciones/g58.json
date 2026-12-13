@@ -1,0 +1,561 @@
+{
+ "id": "g58",
+ "titulo": "Sintaxis: condicionales, orden y quiasmo",
+ "tarjetas": [
+  {
+   "id": "gr:58-ara",
+   "frente": "ἄρα",
+   "atras": "entonces, por tanto",
+   "tr": "ara",
+   "nota": "Saca la consecuencia: «entonces Cristo murió en vano» (Gálatas 2:21)."
+  },
+  {
+   "id": "gr:58-men",
+   "frente": "μέν",
+   "atras": "por un lado (a menudo no se traduce)",
+   "tr": "men",
+   "nota": "Anuncia un contraste que llega con δέ."
+  },
+  {
+   "id": "gr:58-cond-real",
+   "frente": "εἰ + indicativo",
+   "atras": "«si…»: lo supone para el argumento",
+   "tr": "ei + indicativo",
+   "nota": "No equivale a «ya que»."
+  },
+  {
+   "id": "gr:58-cond-irreal",
+   "frente": "εἰ + pasado… ἄν",
+   "atras": "«si fuera…, sería»: contrario a la realidad",
+   "tr": "ei + pasado… an",
+   "nota": "Como en Juan 5:46."
+  },
+  {
+   "id": "gr:58-cond-ean",
+   "frente": "ἐάν + subjuntivo",
+   "atras": "«si…»: posible o general",
+   "tr": "ean + subjuntivo",
+   "nota": "Como en 1 Juan 1:9."
+  },
+  {
+   "id": "gr:58-protasis",
+   "frente": "Prótasis",
+   "atras": "la parte del «si…»",
+   "tr": "",
+   "nota": "La condición."
+  },
+  {
+   "id": "gr:58-apodosis",
+   "frente": "Apódosis",
+   "atras": "la consecuencia del «si…»",
+   "tr": "",
+   "nota": "Lo que ocurre si la condición se cumple."
+  },
+  {
+   "id": "gr:58-quiasmo",
+   "frente": "Quiasmo",
+   "atras": "orden en espejo: A-B-B’-A’",
+   "tr": "",
+   "nota": "Del nombre de la letra χ, por su forma de cruz."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "De la palabra a la frase",
+   "html": "<p>Hasta aquí miraste palabras y formas. La <b>sintaxis</b> mira cómo se unen para decir algo. Terminamos el módulo con tres temas que los comentarios mencionan a cada paso: las <b>condicionales</b>, el <b>orden de las palabras</b> y el <b>quiasmo</b>.</p><p>Una frase condicional tiene dos partes:</p><ul><li>la <b>prótasis</b>, el «si…»: «si confesamos nuestros pecados»;</li><li>la <b>apódosis</b>, la consecuencia: «él es fiel y justo para perdonar».</li></ul><p>El griego tiene varias maneras de decir «si», y cada una presenta la condición de un modo distinto.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Si el Hijo los hace libres, serán verdaderamente libres» (Juan 8:36). ¿Cuál es la apódosis?",
+   "opciones": [
+    "«serán verdaderamente libres»",
+    "«si el Hijo los hace libres»",
+    "«verdaderamente»"
+   ],
+   "correcta": 0,
+   "explica": "La prótasis es el «si…»; la apódosis, lo que se sigue de ella."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres maneras de decir «si»",
+   "columnas": [
+    "Forma",
+    "Cómo presenta la condición",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "εἰ + indicativo",
+     "la da por supuesta para razonar",
+     "1 Corintios 15:13"
+    ],
+    [
+     "εἰ + pasado, y ἄν en la otra parte",
+     "como contraria a la realidad",
+     "Juan 5:46"
+    ],
+    [
+     "ἐάν + subjuntivo",
+     "como posible, futura o general",
+     "1 Juan 1:9"
+    ]
+   ],
+   "etiqueta": "Condicionales",
+   "despues": "Las gramáticas las llaman de <b>primera, segunda y tercera clase</b>. Hay una cuarta, con εἰ + optativo, muy rara en el Nuevo Testamento (1 Pedro 3:14)."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Corintios 15:13",
+   "he": "εἰ δὲ ἀνάστασις νεκρῶν οὐκ ἔστιν, οὐδὲ Χριστὸς ἐγήγερται",
+   "tr": "ei de anastasis nekrōn ouk estin, oude Christos egēgertai",
+   "es": "Pero si no hay resurrección de muertos, tampoco Cristo ha resucitado",
+   "palabras": [
+    [
+     "εἰ",
+     "ei",
+     "si"
+    ],
+    [
+     "δὲ",
+     "de",
+     "pero"
+    ],
+    [
+     "ἀνάστασις",
+     "anastasis",
+     "resurrección"
+    ],
+    [
+     "νεκρῶν",
+     "nekrōn",
+     "de muertos"
+    ],
+    [
+     "οὐκ",
+     "ouk",
+     "no"
+    ],
+    [
+     "ἔστιν",
+     "estin",
+     "hay"
+    ],
+    [
+     "οὐδὲ",
+     "oude",
+     "tampoco"
+    ],
+    [
+     "Χριστὸς",
+     "Christos",
+     "Cristo"
+    ],
+    [
+     "ἐγήγερται",
+     "egēgertai",
+     "ha sido resucitado"
+    ]
+   ],
+   "titulo": "Primera clase: «supongamos que sí»",
+   "nota": "εἰ + indicativo. Pablo <b>no cree</b> que sea así: acepta por un momento la idea de otros para mostrar adónde lleva. Unos versículos después afirma: «Pero ahora Cristo ha resucitado»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cree Pablo que «no hay resurrección de muertos»?",
+   "opciones": [
+    "No: toma la idea de otros para mostrar adónde lleva",
+    "Sí: el indicativo lo presenta como un hecho",
+    "Lo deja en duda hasta el final de la carta"
+   ],
+   "correcta": 0,
+   "explica": "El capítulo entero defiende la resurrección. La condicional es una manera de argumentar."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un error común",
+   "titulo": "No es «ya que»",
+   "html": "<p>A veces se enseña que εἰ + indicativo significa «<b>ya que</b>» o «puesto que». El versículo que acabas de leer lo desmiente: Pablo no dice «ya que no hay resurrección».</p><p>Esta forma solo <b>supone</b> la condición para razonar a partir de ella. Que sea cierta o no, lo dice el <b>contexto</b>:</p><ul><li>Colosenses 3:1: «si han resucitado con Cristo». Pablo lo tiene por cierto, pero lo sabemos por la carta.</li><li>Mateo 12:27: «si yo echo fuera demonios por Beelzebú». Jesús lo niega.</li></ul><div class='puente'>Si un comentario dice «condicional de primera clase, por tanto es un hecho», pide más pruebas. La gramática presenta; el contexto confirma.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica por sí sola la forma εἰ + indicativo?",
+   "opciones": [
+    "Que se supone la condición para razonar",
+    "Que la condición es un hecho seguro",
+    "Que la condición es falsa"
+   ],
+   "correcta": 0,
+   "explica": "En 1 Corintios 15:13 es falsa; en Colosenses 3:1, verdadera. La forma es la misma."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 5:46",
+   "he": "εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί",
+   "tr": "ei gar episteuete Mōysei, episteuete an emoi",
+   "es": "Porque si creyeran a Moisés, me creerían a mí",
+   "palabras": [
+    [
+     "εἰ",
+     "ei",
+     "si"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἐπιστεύετε",
+     "episteuete",
+     "creyeran"
+    ],
+    [
+     "Μωϋσεῖ",
+     "Mōysei",
+     "a Moisés"
+    ],
+    [
+     "ἐπιστεύετε",
+     "episteuete",
+     "creerían"
+    ],
+    [
+     "ἂν",
+     "an",
+     "(marca lo irreal)"
+    ],
+    [
+     "ἐμοί",
+     "emoi",
+     "a mí"
+    ]
+   ],
+   "titulo": "Segunda clase: lo que no es",
+   "nota": "Las dos partes tienen el mismo imperfecto, pero la partícula ἄν en la segunda avisa: no le creen a Moisés, y por eso tampoco a Jesús."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué da a entender Juan 5:46?",
+   "opciones": [
+    "Que en realidad no creían a Moisés",
+    "Que creían a Moisés, pero no a Jesús",
+    "Que no se sabe si creían a Moisés"
+   ],
+   "correcta": 0,
+   "explica": "εἰ con un tiempo pasado y ἄν en la apódosis presenta la condición como contraria a la realidad."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 1:9",
+   "he": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος",
+   "tr": "ean homologōmen tas hamartias hēmōn, pistos estin kai dikaios",
+   "es": "Si confesamos nuestros pecados, él es fiel y justo",
+   "palabras": [
+    [
+     "ἐὰν",
+     "ean",
+     "si"
+    ],
+    [
+     "ὁμολογῶμεν",
+     "homologōmen",
+     "confesamos"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "los"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecados"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "πιστός",
+     "pistos",
+     "fiel"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "δίκαιος",
+     "dikaios",
+     "justo"
+    ]
+   ],
+   "titulo": "Tercera clase: siempre que suceda",
+   "nota": "ἐάν + subjuntivo: no dice si lo haremos, pero abre la puerta de par en par. Cada vez que confesamos, él es fiel. La frase sigue: «para perdonarnos»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para hablar de condiciones",
+   "ids": [
+    "gr:58-cond-real",
+    "gr:58-cond-irreal",
+    "gr:58-cond-ean",
+    "gr:58-protasis",
+    "gr:58-apodosis",
+    "gr:58-ara"
+   ],
+   "etiqueta": "Para recordar"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su idea.",
+   "pares": [
+    [
+     "εἰ + indicativo",
+     "supongamos que es así"
+    ],
+    [
+     "εἰ + pasado… ἄν",
+     "no es así, pero si lo fuera…"
+    ],
+    [
+     "ἐάν + subjuntivo",
+     "puede ocurrir; cada vez que ocurra"
+    ],
+    [
+     "ἄρα",
+     "entonces, por tanto"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Orden de las palabras",
+   "titulo": "Lo que se adelanta, pesa",
+   "html": "<p>En griego las terminaciones dicen quién hace qué. Por eso el <b>orden</b> queda libre para otra tarea: destacar. Lo que se coloca antes de su lugar habitual suele llevar <b>énfasis</b> o marcar un contraste.</p><p>También destaca un pronombre que no hacía falta. Como el verbo ya dice la persona, escribir además ἐγώ o ὑμεῖς suele subrayar: «<b>yo</b>», «<b>ustedes</b>».</p><div class='puente'>«Enfático por posición» quiere decir esto. Pero ten prudencia: a veces el orden responde al ritmo o a la costumbre. El énfasis se <b>comprueba</b> en el contexto.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 15:16",
+   "he": "Οὐχ ὑμεῖς με ἐξελέξασθε, ἀλλ’ ἐγὼ ἐξελεξάμην ὑμᾶς",
+   "tr": "Ouch hymeis me exelexasthe, all’ egō exelexamēn hymas",
+   "es": "No me eligieron ustedes a mí, sino que yo los elegí a ustedes",
+   "palabras": [
+    [
+     "Οὐχ",
+     "Ouch",
+     "no"
+    ],
+    [
+     "ὑμεῖς",
+     "hymeis",
+     "ustedes"
+    ],
+    [
+     "με",
+     "me",
+     "a mí"
+    ],
+    [
+     "ἐξελέξασθε",
+     "exelexasthe",
+     "eligieron"
+    ],
+    [
+     "ἀλλ’",
+     "all’",
+     "sino que"
+    ],
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "ἐξελεξάμην",
+     "exelexamēn",
+     "elegí"
+    ],
+    [
+     "ὑμᾶς",
+     "hymas",
+     "a ustedes"
+    ]
+   ],
+   "titulo": "Dos pronombres que no hacían falta",
+   "nota": "Los verbos ya dicen «ustedes eligieron» y «yo elegí». ὑμεῖς y ἐγώ están para el contraste: la iniciativa fue de él."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 15:16, ¿qué aporta ἐγώ, si el verbo ya dice «elegí»?",
+   "mostrar": "ἐγὼ ἐξελεξάμην",
+   "opciones": [
+    "Contraste y énfasis: «yo»",
+    "Indica que el verbo es plural",
+    "Nada: es obligatorio en griego"
+   ],
+   "correcta": 0,
+   "explica": "El griego no necesita el pronombre. Aquí se opone a ὑμεῖς, «ustedes»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una figura",
+   "titulo": "El quiasmo",
+   "html": "<p>Un <b>quiasmo</b> presenta unos elementos y luego los repite en orden <b>inverso</b>, como en un espejo: A-B-B’-A’. El nombre viene de la letra griega <b>χ</b>, por las líneas que se cruzan.</p><p>Era un recurso común: ayudaba a memorizar y hacía resaltar el contraste. En español también lo tenemos: «hay que <b>comer</b> para <b>vivir</b>, no <b>vivir</b> para <b>comer</b>».</p><p>Los quiasmos de una frase se ven fácilmente. Los que abarcan capítulos enteros son más discutidos.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 2:27",
+   "he": "τὸ σάββατον διὰ τὸν ἄνθρωπον ἐγένετο, καὶ οὐχ ὁ ἄνθρωπος διὰ τὸ σάββατον",
+   "tr": "to sabbaton dia ton anthrōpon egeneto, kai ouch ho anthrōpos dia to sabbaton",
+   "es": "El sábado fue hecho por causa del hombre, y no el hombre por causa del sábado",
+   "palabras": [
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "σάββατον",
+     "sabbaton",
+     "sábado (A)"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por causa de"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "ἄνθρωπον",
+     "anthrōpon",
+     "hombre (B)"
+    ],
+    [
+     "ἐγένετο",
+     "egeneto",
+     "fue hecho, llegó a ser"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "οὐχ",
+     "ouch",
+     "no"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre (B’)"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por causa de"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "σάββατον",
+     "sabbaton",
+     "sábado (A’)"
+    ]
+   ],
+   "titulo": "Un quiasmo de Jesús",
+   "nota": "Sábado, hombre / hombre, sábado. El cruce pone frente a frente dos maneras de ver el mandamiento: el descanso es un regalo de Dios para el ser humano."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Alguien propone un quiasmo de doce partes en una carta entera. ¿Qué conviene comprobar?",
+   "opciones": [
+    "Que las palabras correspondientes estén en el texto",
+    "Que el número de partes tenga un valor simbólico",
+    "Que los títulos de las partes suenen parecido en español"
+   ],
+   "correcta": 0,
+   "explica": "Si las correspondencias dependen de los títulos que pone el intérprete, el quiasmo puede estar en sus ojos y no en el texto."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos palabras más",
+   "ids": [
+    "gr:58-men",
+    "gr:58-quiasmo"
+   ],
+   "etiqueta": "Para recordar",
+   "despues": "μέν… δέ ordena un contraste: «para los judíos tropiezo, para los gentiles locura» (1 Corintios 1:23)."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "La gramática muestra cómo se presenta una idea; el contexto confirma si es un hecho, una posibilidad o un contraste.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἔστιν",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐγήγερται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἐπιστεύετε",
+    "V-IAI-2P"
+   ],
+   [
+    "ὁμολογῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ἐξελέξασθε",
+    "V-AMI-2P"
+   ],
+   [
+    "ἐξελεξάμην",
+    "V-AMI-1S"
+   ],
+   [
+    "ἐγένετο",
+    "V-2ADI-3S"
+   ],
+   [
+    "ἄρα",
+    "CONJ"
+   ],
+   [
+    "μέν",
+    "PRT"
+   ]
+  ]
+ }
+}

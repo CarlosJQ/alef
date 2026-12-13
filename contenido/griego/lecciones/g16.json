@@ -1,0 +1,498 @@
+{
+ "id": "g16",
+ "titulo": "εἰμί y la oración con «ser»",
+ "tarjetas": [
+  {
+   "id": "gr:16-eimi",
+   "frente": "εἰμί",
+   "atras": "soy, estoy",
+   "tr": "eimi",
+   "nota": "Así aparece en el diccionario: el griego cita los verbos en primera persona."
+  },
+  {
+   "id": "gr:16-estin",
+   "frente": "ἐστίν",
+   "atras": "es, está",
+   "tr": "estin",
+   "nota": "La forma verbal más frecuente de «ser» en el Nuevo Testamento."
+  },
+  {
+   "id": "gr:16-esmen",
+   "frente": "ἐσμέν",
+   "atras": "somos, estamos",
+   "tr": "esmen",
+   "nota": "«Nosotros»."
+  },
+  {
+   "id": "gr:16-eisin",
+   "frente": "εἰσίν",
+   "atras": "son, están",
+   "tr": "eisin",
+   "nota": "«Ellos». No la confundas con ἐστίν."
+  },
+  {
+   "id": "gr:16-esan",
+   "frente": "ἦσαν",
+   "atras": "eran, estaban",
+   "tr": "ēsan",
+   "nota": "Plural de ἦν."
+  },
+  {
+   "id": "gr:16-makarios",
+   "frente": "μακάριος",
+   "atras": "dichoso, bienaventurado",
+   "tr": "makarios",
+   "nota": "Con esta palabra empiezan las bienaventuranzas (Mateo 5:3)."
+  },
+  {
+   "id": "gr:16-hamartolos",
+   "frente": "ἁμαρτωλός",
+   "atras": "pecador",
+   "tr": "hamartōlos",
+   "nota": "De la familia de ἁμαρτία."
+  },
+  {
+   "id": "gr:16-typhlos",
+   "frente": "τυφλός",
+   "atras": "ciego",
+   "tr": "typhlos",
+   "nota": "«Yo era ciego y ahora veo» (Juan 9:25)."
+  },
+  {
+   "id": "gr:16-homoios",
+   "frente": "ὅμοιος",
+   "atras": "semejante, parecido",
+   "tr": "homoios",
+   "nota": "De ahí «homeopatía». Pide dativo: semejante «a»."
+  },
+  {
+   "id": "gr:16-agapetos",
+   "frente": "ἀγαπητός",
+   "atras": "amado, querido",
+   "tr": "agapētos",
+   "nota": "De la familia de ἀγάπη."
+  },
+  {
+   "id": "gr:16-holos",
+   "frente": "ὅλος",
+   "atras": "todo, entero",
+   "tr": "holos",
+   "nota": "De ahí «holístico». Va fuera del artículo: ἐν ὅλῳ τῷ κόσμῳ, «en todo el mundo»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Un signo de igual, con cuidado",
+   "html": "<p>El verbo <b>εἰμί</b>, «ser, estar», no describe una acción: une al sujeto con algo que se dice de él.</p><p>Por eso <b>no lleva objeto directo</b>. Lo que sigue va también en <b>nominativo</b>, igual que el sujeto. Se llama <b>predicado nominal</b> o predicado nominativo:</p><p>«Ustedes son <b>la luz</b>». «Dios es <b>amor</b>».</p><p>En griego hay entonces dos nominativos en la misma oración, y hace falta saber cuál es el sujeto. Esa es la habilidad de hoy.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "εἰμί: presente e imperfecto",
+   "columnas": [
+    "Persona",
+    "Presente",
+    "Imperfecto (pasado)"
+   ],
+   "filas": [
+    [
+     "yo",
+     "εἰμί · soy",
+     "ἤμην · era"
+    ],
+    [
+     "tú",
+     "εἶ · eres",
+     "ἦς · eras"
+    ],
+    [
+     "él, ella",
+     "ἐστίν · es",
+     "ἦν · era"
+    ],
+    [
+     "nosotros",
+     "ἐσμέν · somos",
+     "ἦμεν · éramos"
+    ],
+    [
+     "ustedes",
+     "ἐστέ · son",
+     "ἦτε · eran"
+    ],
+    [
+     "ellos",
+     "εἰσίν · son",
+     "ἦσαν · eran"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "El imperfecto es un tiempo pasado que mira la situación desde dentro: «era, estaba». Lo estudiarás en la lección 28.",
+   "despues": "También se usan ἦσθα, «eras», y ἤμεθα, «éramos». Las formas del presente, salvo εἶ, pueden perder su acento: verás ἐστιν y también ἐστίν."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "ἐστέ",
+   "opciones": [
+    "ustedes son",
+    "es",
+    "nosotros somos"
+   ],
+   "correcta": 0,
+   "explica": "ἐστέ es la segunda persona del plural. «Es» sería ἐστίν."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 5:14",
+   "he": "Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου",
+   "tr": "Hymeis este to phōs tou kosmou",
+   "es": "Ustedes son la luz del mundo",
+   "palabras": [
+    [
+     "Ὑμεῖς",
+     "Hymeis",
+     "ustedes (nominativo: sujeto)"
+    ],
+    [
+     "ἐστε",
+     "este",
+     "son"
+    ],
+    [
+     "τὸ",
+     "to",
+     "la (neutro en griego)"
+    ],
+    [
+     "φῶς",
+     "phōs",
+     "luz (nominativo: predicado)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "κόσμου",
+     "kosmou",
+     "mundo (genitivo)"
+    ]
+   ],
+   "titulo": "Dos nominativos",
+   "nota": "Compara Juan 8:12: ἐγώ εἰμι τὸ φῶς τοῦ κόσμου, «<b>yo soy</b> la luz del mundo». La luz de los discípulos viene de la suya."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 5:14, ¿en qué caso está τὸ φῶς?",
+   "mostrar": "ἐστε τὸ φῶς",
+   "opciones": [
+    "Nominativo: es el predicado",
+    "Acusativo: es el objeto",
+    "Dativo: es el destinatario"
+   ],
+   "correcta": 0,
+   "explica": "En los neutros el nominativo y el acusativo son iguales, pero εἰμί no lleva objeto. Aquí es nominativo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 5:8",
+   "he": "ἦτε γάρ ποτε σκότος, νῦν δὲ φῶς ἐν κυρίῳ",
+   "tr": "ēte gar pote skotos, nyn de phōs en kyriō",
+   "es": "Porque antes eran oscuridad, pero ahora son luz en el Señor",
+   "palabras": [
+    [
+     "ἦτε",
+     "ēte",
+     "eran (ustedes)"
+    ],
+    [
+     "γάρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ποτε",
+     "pote",
+     "antes, en otro tiempo"
+    ],
+    [
+     "σκότος",
+     "skotos",
+     "oscuridad"
+    ],
+    [
+     "νῦν",
+     "nyn",
+     "ahora"
+    ],
+    [
+     "δὲ",
+     "de",
+     "pero"
+    ],
+    [
+     "φῶς",
+     "phōs",
+     "luz"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "κυρίῳ",
+     "kyriō",
+     "[el] Señor (dativo)"
+    ]
+   ],
+   "titulo": "El antes y el ahora",
+   "nota": "El segundo verbo no está escrito: «ahora [son] luz». No dice solo que estaban <i>en</i> oscuridad, sino que <b>eran</b> oscuridad. El cambio se produce «en el Señor»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma de εἰμί significa «ellos eran»?",
+   "opciones": [
+    "ἦσαν",
+    "εἰσίν",
+    "ἦτε"
+   ],
+   "correcta": 0,
+   "explica": "ἦσαν es imperfecto, tercera persona del plural. εἰσίν es «son» y ἦτε, «ustedes eran»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas y adjetivos",
+   "ids": [
+    "gr:16-eimi",
+    "gr:16-estin",
+    "gr:16-esmen",
+    "gr:16-eisin",
+    "gr:16-esan",
+    "gr:16-makarios",
+    "gr:16-hamartolos",
+    "gr:16-typhlos",
+    "gr:16-homoios",
+    "gr:16-agapetos",
+    "gr:16-holos"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos nominativos",
+   "titulo": "¿Cuál es el sujeto?",
+   "html": "<p>Con «ser», busca el sujeto así:</p><ul><li>Si hay un <b>pronombre</b> (yo, tú, este) o un <b>nombre propio</b>, suele ser el sujeto.</li><li>Si solo uno de los dos lleva <b>artículo</b>, ese es el sujeto: <b>ὁ θεὸς</b> φῶς ἐστιν, «<b>Dios</b> es luz» (1 Juan 1:5).</li><li>Si los dos llevan artículo, el contexto decide, y muchas veces la frase podría darse vuelta.</li></ul><p>El <b>orden</b> no basta: el predicado puede ir primero, como en πνεῦμα ὁ θεός, «Dios es espíritu» (Juan 4:24).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 4:24, ¿quién es el sujeto?",
+   "mostrar": "πνεῦμα ὁ θεός",
+   "opciones": [
+    "Dios",
+    "Espíritu",
+    "Ninguno: falta el verbo"
+   ],
+   "correcta": 0,
+   "explica": "ὁ θεός lleva artículo; πνεῦμα no. El verbo «es» se sobreentiende: «Dios es espíritu»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:1",
+   "he": "καὶ θεὸς ἦν ὁ λόγος",
+   "tr": "kai theos ēn ho logos",
+   "es": "y el Verbo era Dios",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios (nominativo, sin artículo: predicado)"
+    ],
+    [
+     "ἦν",
+     "ēn",
+     "era"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo (nominativo, con artículo: sujeto)"
+    ]
+   ],
+   "titulo": "Volvamos a Juan 1:1",
+   "nota": "Aplica la regla: el sujeto es ὁ λόγος y el predicado es θεός. Juan no pregunta quién es Dios; dice <b>qué es el Verbo</b>."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Primera pregunta",
+   "titulo": "¿Por qué no «un dios»?",
+   "html": "<p>El griego no tiene «un». Un sustantivo sin artículo puede ser indefinido («un profeta»), definido («el rey») o indicar <b>cualidad</b>, lo que algo es por naturaleza. La gramática abre esas posibilidades y el <b>contexto</b> elige.</p><p>Aquí el contexto es claro:</p><ul><li>En este mismo capítulo θεός aparece sin artículo y es el único Dios: παρὰ θεοῦ, «de parte de Dios» (1:6); θεὸν οὐδεὶς ἑώρακεν (1:18).</li><li>Todo fue hecho por medio del Verbo (1:3). Él no está entre las cosas creadas.</li><li>Juan escribe desde la fe de Israel en un solo Dios; no presenta un segundo dios menor.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué la falta de artículo no basta para traducir «un dios»?",
+   "opciones": [
+    "Porque puede indicar también algo definido o una cualidad",
+    "Porque el griego nunca usa sustantivos indefinidos",
+    "Porque el artículo se perdió al copiar el texto"
+   ],
+   "correcta": 0,
+   "explica": "La ausencia de artículo deja varias posibilidades. El contexto decide entre ellas."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Segunda pregunta",
+   "titulo": "Qué dice θεός en esta frase",
+   "html": "<p>Muchos especialistas entienden θεός como <b>cualitativo</b>: el Verbo posee la naturaleza misma de Dios. No es «algo divino»: es plenamente lo que Dios es. Otros lo toman como definido, sin confundir al Verbo con el Padre.</p><p>Se cita a menudo la <b>regla de Colwell</b> (1933): un predicado <b>definido</b> que va delante del verbo suele ir sin artículo. Así, σὺ βασιλεὺς εἶ τοῦ Ἰσραήλ es «tú eres <b>el</b> Rey de Israel» (Juan 1:49). Pero tiene un límite: <b>no funciona al revés</b>. No prueba que todo predicado sin artículo delante del verbo sea definido. Muestra que θεός <i>podría</i> serlo, no que lo sea.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué afirma la regla de Colwell, bien entendida?",
+   "opciones": [
+    "Que un predicado definido delante del verbo suele ir sin artículo",
+    "Que todo predicado sin artículo es definido",
+    "Que un sustantivo sin artículo se traduce con «un»"
+   ],
+   "correcta": 0,
+   "explica": "La regla parte de predicados que ya se sabe que son definidos. No sirve para demostrar que uno lo sea."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Tercera pregunta",
+   "titulo": "¿Dice entonces que el Verbo es el Padre?",
+   "html": "<p>No. La frase no dice que el Verbo sea <b>el Padre</b>. Juan acaba de escribir que el Verbo estaba <b>con</b> Dios, y quien está con otro se distingue de él. Si hubiera puesto artículo en los dos, ὁ θεός y ὁ λόγος podrían parecer la misma persona.</p><p>Así, en una línea, Juan afirma dos cosas: el Verbo estaba con Dios, y el Verbo era Dios. El griego no explica cómo se unen; la iglesia las confiesa juntas al hablar de la Trinidad.</p><div class='puente'>Al leer un comentario, distingue dos pasos: lo que la gramática <b>permite</b> y lo que el contexto <b>confirma</b>. Aquí ambos caminan con la fe cristiana histórica: el Verbo es plenamente Dios y, a la vez, distinto del Padre.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 1:1, ¿qué frase distingue al Verbo de aquel a quien Juan llama «Dios»?",
+   "opciones": [
+    "ὁ λόγος ἦν πρὸς τὸν θεόν",
+    "θεὸς ἦν ὁ λόγος",
+    "ἐν ἀρχῇ ἦν ὁ λόγος"
+   ],
+   "correcta": 0,
+   "explica": "«El Verbo era con Dios» expresa la relación entre ambos. La frase siguiente, «el Verbo era Dios», dice cuál es su naturaleza."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Con «ser», el artículo señala el sujeto. Y en Juan 1:1 el Verbo estaba con Dios y era Dios.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "εἰμί",
+    "V-PAI-1S"
+   ],
+   [
+    "εἶ",
+    "V-PAI-2S"
+   ],
+   [
+    "ἐστίν",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐσμέν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἐστέ",
+    "V-PAI-2P"
+   ],
+   [
+    "εἰσίν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἤμην",
+    "V-IMI-1S"
+   ],
+   [
+    "ἦς",
+    "V-IAI-2S"
+   ],
+   [
+    "ἦσθα",
+    "V-IMI-2S"
+   ],
+   [
+    "ἦν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἦμεν",
+    "V-IAI-1P"
+   ],
+   [
+    "ἤμεθα",
+    "V-IMI-1P"
+   ],
+   [
+    "ἦτε",
+    "V-IAI-2P"
+   ],
+   [
+    "ἦσαν",
+    "V-IAI-3P"
+   ],
+   [
+    "φῶς",
+    "N-NSN"
+   ],
+   [
+    "ὑμεῖς",
+    "P-2NP"
+   ],
+   [
+    "θεός",
+    "N-NSM"
+   ],
+   [
+    "λόγος",
+    "N-NSM"
+   ],
+   [
+    "πνεῦμα",
+    "N-NSN"
+   ],
+   [
+    "βασιλεύς",
+    "N-NSM"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "κυρίῳ",
+    "N-DSM"
+   ],
+   [
+    "κόσμου",
+    "N-GSM"
+   ],
+   [
+    "ὅλῳ",
+    "A-DSM"
+   ]
+  ]
+ }
+}

@@ -6,7 +6,7 @@ const ARCHIVOS = [
   './', 'index.html', 'css/app.css', 'js/config.js', 'js/cuentas.js', 'js/app.js', 'manifest.webmanifest',
   'img/icono.svg', 'img/icono-180.png', 'img/icono-192.png', 'img/icono-512.png',
   ...['hebreo', 'griego'].flatMap(c => ['curso', 'alfabeto', 'glosario'].map(a => `contenido/${c}/${a}.json`)),
-  ...lecciones('hebreo', 'l', 63), ...lecciones('griego', 'g', 8),
+  ...lecciones('hebreo', 'l', 63), ...lecciones('griego', 'g', 63),
 ];
 
 self.addEventListener('install', e => {

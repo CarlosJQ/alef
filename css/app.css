@@ -358,3 +358,13 @@ th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color:
 .he.gr.enorme.larga { font-size: clamp(2.8rem, 9vw, 5rem); line-height: 1.5; }
 
 .notas + h3 { margin-top: 1em; }
+
+.he.enorme.larga { font-size: clamp(3.4rem, 10vw, 7rem); }
+.letra > .he.gr.larguisima { font-size: 1.22rem; line-height: 2.3; }
+.he.gr.enorme.larguisima { font-size: clamp(2.2rem, 7vw, 5rem); }
+th .he.gr { text-transform: none; letter-spacing: 0; font-size: 1.25em; }
+@media (max-width: 480px) {
+  td .he.gr { font-size: 1.02em; }
+  .tabla-envoltura table { font-size: .9rem; }
+  .tabla-envoltura th, .tabla-envoltura td { padding: 8px 4px; }
+}

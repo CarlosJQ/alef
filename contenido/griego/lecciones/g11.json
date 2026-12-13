@@ -1,0 +1,418 @@
+{
+ "id": "g11",
+ "titulo": "El genitivo",
+ "tarjetas": [
+  {
+   "id": "gr:11-thronos",
+   "frente": "θρόνος",
+   "atras": "trono",
+   "tr": "thronos",
+   "nota": "De ahí «trono»."
+  },
+  {
+   "id": "gr:11-lithos",
+   "frente": "λίθος",
+   "atras": "piedra",
+   "tr": "lithos",
+   "nota": "De ahí «monolito» y «litografía»."
+  },
+  {
+   "id": "gr:11-didaskalos",
+   "frente": "διδάσκαλος",
+   "atras": "maestro",
+   "tr": "didaskalos",
+   "nota": "De ahí «didáctica»."
+  },
+  {
+   "id": "gr:11-oikos",
+   "frente": "οἶκος",
+   "atras": "casa, familia",
+   "tr": "oikos",
+   "nota": "De ahí «economía», la administración de la casa."
+  },
+  {
+   "id": "gr:11-thanatos",
+   "frente": "θάνατος",
+   "atras": "muerte",
+   "tr": "thanatos",
+   "nota": "De ahí «eutanasia»."
+  },
+  {
+   "id": "gr:11-basileia",
+   "frente": "βασιλεία",
+   "atras": "reino, reinado",
+   "tr": "basileia",
+   "nota": "Femenino. De la misma familia que «basílica»."
+  },
+  {
+   "id": "gr:11-ek",
+   "frente": "ἐκ",
+   "atras": "de, desde dentro de",
+   "tr": "ek",
+   "nota": "Siempre con genitivo. Ante vocal se escribe ἐξ."
+  },
+  {
+   "id": "gr:11-apo",
+   "frente": "ἀπό",
+   "atras": "de, desde",
+   "tr": "apo",
+   "nota": "Siempre con genitivo. Ante vocal pierde la ο: ἀπ’ o ἀφ’."
+  },
+  {
+   "id": "gr:11-theou",
+   "frente": "θεοῦ",
+   "atras": "de Dios",
+   "tr": "theou",
+   "nota": "Genitivo singular de θεός."
+  },
+  {
+   "id": "gr:11-tou",
+   "frente": "τοῦ",
+   "atras": "del, de lo",
+   "tr": "tou",
+   "nota": "Artículo: genitivo singular, masculino y neutro."
+  },
+  {
+   "id": "gr:11-ton-gen",
+   "frente": "τῶν",
+   "atras": "de los, de las",
+   "tr": "tōn",
+   "nota": "Artículo: genitivo plural, para los tres géneros. No es τόν."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "El caso de «de»",
+   "html": "<p>El <b>genitivo</b> une un sustantivo con otro. La mayoría de las veces lo traducimos con <b>«de»</b>: el reino <b>de Dios</b>, la puerta <b>de la casa</b>.</p><p>El español necesita una palabra aparte, «de». Al griego le basta con cambiar la <b>terminación</b>:</p><p>θεός, «Dios» → θε<b>οῦ</b>, «<b>de</b> Dios».</p><p>La palabra en genitivo aclara a la otra: ¿qué reino? El de Dios. ¿Qué hijo? El del hombre. Puede indicar a quién pertenece algo, de dónde viene o cómo es.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El genitivo se suma a la tabla",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo · sujeto",
+     "λόγος",
+     "λόγοι"
+    ],
+    [
+     "Genitivo · «de»",
+     "λόγου",
+     "λόγων"
+    ],
+    [
+     "Acusativo · objeto",
+     "λόγον",
+     "λόγους"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "despues": "Masculinos y neutros comparten el genitivo: τοῦ ἔργου, «de la obra»; τῶν ἔργων, «de las obras». Fíjate en que <b>-ων</b>, con omega, aparece en el genitivo plural de todos los sustantivos."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce esta forma?",
+   "mostrar": "λόγου",
+   "opciones": [
+    "de [la] palabra",
+    "palabras",
+    "a la palabra"
+   ],
+   "correcta": 0,
+   "explica": "-ου es el genitivo singular: «de»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 1:15",
+   "he": "ἤγγικεν ἡ βασιλεία τοῦ θεοῦ",
+   "tr": "ēngiken hē basileia tou theou",
+   "es": "el reino de Dios se ha acercado",
+   "palabras": [
+    [
+     "ἤγγικεν",
+     "ēngiken",
+     "se ha acercado"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el (femenino en griego)"
+    ],
+    [
+     "βασιλεία",
+     "basileia",
+     "reino"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del, de el"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios (genitivo)"
+    ]
+   ],
+   "titulo": "El anuncio de Jesús",
+   "nota": "El sujeto es βασιλεία, en nominativo, aunque va después del verbo. τοῦ θεοῦ dice <b>de quién</b> es ese reino."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué palabra dice de quién es el reino?",
+   "mostrar": "ἡ βασιλεία τοῦ θεοῦ",
+   "opciones": [
+    "θεοῦ",
+    "βασιλεία",
+    "ἡ"
+   ],
+   "correcta": 0,
+   "explica": "Está en genitivo, igual que su artículo τοῦ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:11-thronos",
+    "gr:11-lithos",
+    "gr:11-didaskalos",
+    "gr:11-oikos",
+    "gr:11-thanatos",
+    "gr:11-basileia"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El lugar no importa",
+   "titulo": "Después o en medio",
+   "html": "<p>El genitivo suele ir <b>después</b> de la palabra que aclara: ὁ υἱὸς τοῦ θεοῦ, «el Hijo de Dios» (Mateo 16:16).</p><p>A veces queda <b>en medio</b>, entre el artículo y el sustantivo. Romanos 10:3 dice τὴν τοῦ θεοῦ δικαιοσύνην: palabra por palabra, «la de Dios justicia». En español diríamos «la justicia de Dios».</p><p>No te dejes confundir por dos artículos seguidos. Cada uno acompaña a la palabra que concuerda con él: τήν con δικαιοσύνην, τοῦ con θεοῦ.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase de Romanos 10:3, ¿a qué palabra acompaña τήν?",
+   "mostrar": "τὴν τοῦ θεοῦ δικαιοσύνην",
+   "opciones": [
+    "δικαιοσύνην",
+    "θεοῦ",
+    "τοῦ"
+   ],
+   "correcta": 0,
+   "explica": "τήν es acusativo singular femenino, igual que δικαιοσύνην. τοῦ, en genitivo, acompaña a θεοῦ."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:29",
+   "he": "ὁ ἀμνὸς τοῦ θεοῦ ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου",
+   "tr": "ho amnos tou theou ho airōn tēn hamartian tou kosmou",
+   "es": "el Cordero de Dios, que quita el pecado del mundo",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ἀμνὸς",
+     "amnos",
+     "cordero (nominativo)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "de"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios (genitivo)"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "αἴρων",
+     "airōn",
+     "que quita"
+    ],
+    [
+     "τὴν",
+     "tēn",
+     "el (femenino en griego)"
+    ],
+    [
+     "ἁμαρτίαν",
+     "hamartian",
+     "pecado (acusativo)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "κόσμου",
+     "kosmou",
+     "mundo (genitivo)"
+    ]
+   ],
+   "titulo": "Tres casos en una frase",
+   "nota": "Nominativo: ἀμνός. Acusativo: ἁμαρτίαν. Genitivo, dos veces: τοῦ θεοῦ y τοῦ κόσμου. Juan el Bautista señala a Jesús con estas palabras."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase, ¿qué palabra dice de quién es el pecado?",
+   "mostrar": "τὴν ἁμαρτίαν τοῦ κόσμου",
+   "opciones": [
+    "κόσμου",
+    "ἁμαρτίαν",
+    "τὴν"
+   ],
+   "correcta": 0,
+   "explica": "κόσμου está en genitivo: «del mundo». ἁμαρτίαν es el objeto: lo que el Cordero quita."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Preposiciones",
+   "titulo": "ἐκ y ἀπό piden genitivo",
+   "html": "<p>Dos preposiciones muy comunes van siempre seguidas de genitivo, y las dos pueden traducirse «de» o «desde»:</p><ul><li><b>ἐκ</b> (ἐξ ante vocal): desde <i>dentro</i> de. ἐκ τοῦ θανάτου εἰς τὴν ζωήν, «de la muerte a la vida» (Juan 5:24).</li><li><b>ἀπό</b>: desde, lejos de. ἀπὸ τῶν ἁμαρτιῶν αὐτῶν, «de sus pecados» (Mateo 1:21).</li></ul><p>La diferencia entre «desde dentro» y «desde» ayuda a imaginarlas, pero en la época del Nuevo Testamento a menudo se usaban casi igual.</p><div class='puente'>Cuando un comentario escribe «genitivo de posesión» o «genitivo de origen», está precisando qué clase de «de» es. La forma griega es la misma; la clase se deduce del contexto. Verás esos usos en la lección 23.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas y preposiciones",
+   "ids": [
+    "gr:11-ek",
+    "gr:11-apo",
+    "gr:11-theou",
+    "gr:11-tou",
+    "gr:11-ton-gen"
+   ],
+   "etiqueta": "Para repasar"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estos artículos significa «de los»?",
+   "opciones": [
+    "τῶν",
+    "τόν",
+    "τούς"
+   ],
+   "correcta": 0,
+   "explica": "τῶν, con omega, es genitivo plural. τόν, con ómicron, es acusativo singular."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su traducción.",
+   "pares": [
+    [
+     "τοῦ θεοῦ",
+     "de Dios"
+    ],
+    [
+     "τοῦ κόσμου",
+     "del mundo"
+    ],
+    [
+     "τῶν ἀνθρώπων",
+     "de los hombres"
+    ],
+    [
+     "τοῦ υἱοῦ",
+     "del Hijo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Si ves -ου o -ων, prueba primero con «de».",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "λόγου",
+    "N-GSM"
+   ],
+   [
+    "λόγων",
+    "N-GPM"
+   ],
+   [
+    "ἔργου",
+    "N-GSN"
+   ],
+   [
+    "ἔργων",
+    "N-GPN"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "κόσμου",
+    "N-GSM"
+   ],
+   [
+    "βασιλεία",
+    "N-NSF"
+   ],
+   [
+    "δικαιοσύνην",
+    "N-ASF"
+   ],
+   [
+    "τήν",
+    "T-ASF"
+   ],
+   [
+    "ἀμνός",
+    "N-NSM"
+   ],
+   [
+    "ἁμαρτίαν",
+    "N-ASF"
+   ],
+   [
+    "ἁμαρτιῶν",
+    "N-GPF"
+   ],
+   [
+    "θανάτου",
+    "N-GSM"
+   ],
+   [
+    "ζωήν",
+    "N-ASF"
+   ],
+   [
+    "τῶν",
+    "T-GPM"
+   ],
+   [
+    "τοῦ",
+    "T-GSM"
+   ],
+   [
+    "ἀνθρώπων",
+    "N-GPM"
+   ],
+   [
+    "υἱοῦ",
+    "N-GSM"
+   ]
+  ]
+ }
+}

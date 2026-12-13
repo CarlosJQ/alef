@@ -1,0 +1,516 @@
+{
+ "id": "g31",
+ "titulo": "Cómo se escribe un análisis",
+ "tarjetas": [
+  {
+   "id": "gr:31-an-legousin",
+   "frente": "λέγουσιν",
+   "atras": "pres. act. ind. 3ª pl. de λέγω: «dicen»",
+   "tr": "legousin"
+  },
+  {
+   "id": "gr:31-an-echete",
+   "frente": "ἔχετε",
+   "atras": "pres. act. ind. 2ª pl. de ἔχω: «ustedes tienen»",
+   "tr": "echete",
+   "nota": "La misma forma puede ser imperativo."
+  },
+  {
+   "id": "gr:31-an-erchetai",
+   "frente": "ἔρχεται",
+   "atras": "pres. med. ind. 3ª sg. de ἔρχομαι: «viene»",
+   "tr": "erchetai",
+   "nota": "Otros escriben «dep.» o «med./pas.»."
+  },
+  {
+   "id": "gr:31-an-egeiretai",
+   "frente": "ἐγείρεται",
+   "atras": "pres. pas. ind. 3ª sg. de ἐγείρω: «es resucitado»",
+   "tr": "egeiretai",
+   "nota": "Está en 1 Corintios 15:42."
+  },
+  {
+   "id": "gr:31-an-eichon",
+   "frente": "εἶχον",
+   "atras": "impf. act. ind. 3ª pl. de ἔχω: «tenían»",
+   "tr": "eichon",
+   "nota": "También puede ser 1ª sg.: «yo tenía»."
+  },
+  {
+   "id": "gr:31-an-episteuon",
+   "frente": "ἐπίστευον",
+   "atras": "impf. act. ind. 3ª pl. de πιστεύω: «creían»",
+   "tr": "episteuon",
+   "nota": "Por la forma también podría ser 1ª sg."
+  },
+  {
+   "id": "gr:31-an-eporeuonto",
+   "frente": "ἐπορεύοντο",
+   "atras": "impf. med. ind. 3ª pl. de πορεύομαι: «iban»",
+   "tr": "eporeuonto",
+   "nota": "Está en Lucas 2:41."
+  },
+  {
+   "id": "gr:31-an-akousousin",
+   "frente": "ἀκούσουσιν",
+   "atras": "fut. act. ind. 3ª pl. de ἀκούω: «oirán»",
+   "tr": "akousousin",
+   "nota": "La σ marca el futuro."
+  },
+  {
+   "id": "gr:31-an-lempsesthe",
+   "frente": "λήμψεσθε",
+   "atras": "fut. med. ind. 2ª pl. de λαμβάνω: «ustedes recibirán»",
+   "tr": "lēmpsesthe",
+   "nota": "Está en Hechos 1:8."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Todo junto",
+   "titulo": "El orden de un análisis",
+   "html": "<p>Un <b>análisis morfológico</b> describe una forma en pocas palabras. Para el verbo, el orden suele ser este:</p><p style='text-align:center'><b>tiempo · voz · modo · persona y número · lema</b></p><p>Por ejemplo, λύει: «<b>pres. act. ind. 3ª sg. de λύω</b>». Se lee: <i>presente, activo, indicativo, tercera persona del singular, de λύω</i>. En español corriente: «desata».</p><p>Ya entiendes cada palabra de esa frase. Esta lección te enseña a leerla y a escribirla con soltura.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Lo que verás en los libros",
+   "columnas": [
+    "Abreviatura",
+    "Significa",
+    "Lo estudias en"
+   ],
+   "filas": [
+    [
+     "pres.",
+     "presente",
+     "lección 26"
+    ],
+    [
+     "impf., imperf.",
+     "imperfecto",
+     "lección 28"
+    ],
+    [
+     "fut.",
+     "futuro",
+     "lección 29"
+    ],
+    [
+     "aor.",
+     "aoristo",
+     "lecciones 32 y 33"
+    ],
+    [
+     "pf., perf.",
+     "perfecto",
+     "lección 35"
+    ],
+    [
+     "act. · med. · pas.",
+     "voz activa, media, pasiva",
+     "lección 27"
+    ],
+    [
+     "med./pas., dep.",
+     "medio o pasivo; deponente",
+     "lección 27"
+    ],
+    [
+     "ind.",
+     "indicativo",
+     "lección 26"
+    ],
+    [
+     "subj.",
+     "subjuntivo",
+     "lección 39"
+    ],
+    [
+     "impv., imper.",
+     "imperativo",
+     "lección 41"
+    ],
+    [
+     "inf.",
+     "infinitivo",
+     "lección 42"
+    ],
+    [
+     "ptc., part.",
+     "participio",
+     "lección 43"
+    ],
+    [
+     "sg. · pl.",
+     "singular, plural",
+     "lección 10"
+    ]
+   ],
+   "etiqueta": "Abreviaturas",
+   "despues": "Cuidado con <b>impf.</b> (imperfecto), <b>impv.</b> (imperativo) y <b>pf.</b> (perfecto): se parecen, pero son tres cosas distintas. Vuelve a esta tabla cuando la necesites."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se lee «impf. act. ind. 3ª pl.»?",
+   "opciones": [
+    "Imperfecto activo indicativo, tercera persona plural",
+    "Imperativo activo indicativo, tercera persona plural",
+    "Perfecto activo indicativo, tercera persona plural"
+   ],
+   "correcta": 0,
+   "explica": "impf. es imperfecto. El imperativo se abrevia impv. o imper., y el perfecto, pf. o perf."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada abreviatura con su significado.",
+   "pares": [
+    [
+     "impf.",
+     "imperfecto"
+    ],
+    [
+     "impv.",
+     "imperativo"
+    ],
+    [
+     "pf.",
+     "perfecto"
+    ],
+    [
+     "pas.",
+     "pasivo"
+    ],
+    [
+     "ptc.",
+     "participio"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Variantes",
+   "titulo": "No todos escriben igual",
+   "html": "<p>El contenido es el mismo, pero cambia la ropa:</p><ul><li>3ª sg., 3 sg., 3s: tercera persona singular.</li><li>«Indicativo presente activo»: las gramáticas en español a veces ponen el modo primero.</li><li>V-PAI-3S: un código. P = presente, A = activo, I = indicativo, 3S = tercera singular. Lo estudiarás en la lección 54.</li></ul><div class='puente'>Si el orden te resulta extraño, no te preocupes. Busca las cinco respuestas: <b>tiempo, voz, modo, persona con número y lema</b>. Cuando las tengas, entendiste el análisis.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué dato falta en «pres. act. ind. de ἔχω»?",
+   "opciones": [
+    "La persona y el número",
+    "La voz",
+    "El modo"
+   ],
+   "correcta": 0,
+   "explica": "Están el tiempo (pres.), la voz (act.), el modo (ind.) y el lema. No dice quién: por ejemplo, 3ª sg."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Método",
+   "titulo": "Cinco preguntas, siempre en orden",
+   "html": "<ul><li><b>1. ¿Qué dice el final?</b> Te da la persona, el número y la voz: -ομεν, -εται, -οντο.</li><li><b>2. ¿Hay aumento?</b> ἐ- o vocal alargada → pasado.</li><li><b>3. ¿Hay σ ante el final?</b> Sin aumento → probablemente futuro. Con aumento, lo verás en la lección 32.</li><li><b>4. ¿Qué queda?</b> Ese es el tema. Con él encuentras el lema en el léxico.</li><li><b>5. ¿Qué modo es?</b> Las formas de este módulo son indicativo. Los otros modos llegan en el Módulo 7.</li></ul>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Ejemplo resuelto",
+   "titulo": "ἤρχοντο, paso a paso",
+   "html": "<ul><li>Final <b>-οντο</b>: «ellos», medio o pasivo.</li><li>Comienza con <b>η</b>: es una ε alargada, el aumento. Pasado.</li><li>No hay <b>σ</b> ante el final: no es futuro.</li><li>Queda <b>ἐρχ-</b>: el lema es ἔρχομαι, «venir, ir».</li><li>Modo: indicativo.</li></ul><p>Pasado con el tema del presente: imperfecto. Resultado: <b>impf. med. ind. 3ª pl. de ἔρχομαι</b>, «venían».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Tu turno. ¿Cuál es el análisis de esta forma?",
+   "mostrar": "ἔλεγεν",
+   "opciones": [
+    "impf. act. ind. 3ª sg. de λέγω",
+    "pres. act. ind. 3ª sg. de λέγω",
+    "impf. act. ind. 1ª pl. de λέγω"
+   ],
+   "correcta": 0,
+   "explica": "Aumento ἐ- y final -ε(ν): «él decía». Sin aumento y con -ει sería presente, λέγει."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Y el de esta otra?",
+   "mostrar": "σώσει",
+   "opciones": [
+    "fut. act. ind. 3ª sg. de σῴζω",
+    "pres. act. ind. 3ª sg. de σῴζω",
+    "fut. act. ind. 2ª sg. de σῴζω"
+   ],
+   "correcta": 0,
+   "explica": "La σ ante el final marca el futuro y -ει es «él»: «salvará». «Salvarás» sería σώσεις."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Ahora al revés. ¿Cuál es «pres. act. ind. 1ª pl. de γινώσκω»?",
+   "opciones": [
+    "γινώσκομεν",
+    "γινώσκετε",
+    "γνώσεσθε"
+   ],
+   "correcta": 0,
+   "explica": "Primera plural es -ομεν: «conocemos». γινώσκετε es segunda plural y γνώσεσθε es futuro."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Y «pres. med. ind. 3ª pl. de ἔρχομαι»?",
+   "opciones": [
+    "ἔρχονται",
+    "ἤρχοντο",
+    "ἔρχεται"
+   ],
+   "correcta": 0,
+   "explica": "Presente: sin aumento. Tercera plural: -νται. ἤρχοντο es imperfecto y ἔρχεται, singular."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para analizar",
+   "ids": [
+    "gr:31-an-legousin",
+    "gr:31-an-echete",
+    "gr:31-an-erchetai",
+    "gr:31-an-egeiretai",
+    "gr:31-an-eichon",
+    "gr:31-an-episteuon",
+    "gr:31-an-eporeuonto",
+    "gr:31-an-akousousin",
+    "gr:31-an-lempsesthe"
+   ],
+   "etiqueta": "Ida y vuelta",
+   "intro": "Antes de dar la vuelta a la tarjeta, di el análisis en voz alta: tiempo, voz, modo, persona y lema."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 5:25",
+   "he": "ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ἀκούσουσιν τῆς φωνῆς τοῦ υἱοῦ τοῦ θεοῦ",
+   "tr": "erchetai hōra kai nyn estin hote hoi nekroi akousousin tēs phōnēs tou hyiou tou theou",
+   "es": "viene una hora, y es ahora, cuando los muertos oirán la voz del Hijo de Dios",
+   "palabras": [
+    [
+     "ἔρχεται",
+     "erchetai",
+     "viene: pres. med. ind. 3ª sg. de ἔρχομαι"
+    ],
+    [
+     "ὥρα",
+     "hōra",
+     "hora: sujeto, nominativo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "νῦν",
+     "nyn",
+     "ahora"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es: pres. act. ind. 3ª sg. de εἰμί"
+    ],
+    [
+     "ὅτε",
+     "hote",
+     "cuando"
+    ],
+    [
+     "οἱ",
+     "hoi",
+     "los"
+    ],
+    [
+     "νεκροὶ",
+     "nekroi",
+     "muertos"
+    ],
+    [
+     "ἀκούσουσιν",
+     "akousousin",
+     "oirán: fut. act. ind. 3ª pl. de ἀκούω"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "la"
+    ],
+    [
+     "φωνῆς",
+     "phōnēs",
+     "voz: genitivo, como pide a menudo ἀκούω"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el (dos veces, en genitivo)"
+    ],
+    [
+     "υἱοῦ",
+     "hyiou",
+     "Hijo, del Hijo"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios, de Dios"
+    ]
+   ],
+   "titulo": "Un versículo con sus verbos analizados",
+   "nota": "Dos presentes y un futuro en una sola frase: la hora <b>viene</b>, ya <b>es</b>, y los muertos <b>oirán</b>. Quien da vida con su voz es el Hijo de Dios."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En la frase que acabas de leer, ¿cuál es el único verbo en futuro?",
+   "opciones": [
+    "ἀκούσουσιν",
+    "ἔρχεται",
+    "ἐστιν"
+   ],
+   "correcta": 0,
+   "explica": "La σ ante -ουσιν lo señala. Los otros dos son presentes."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Descifra",
+   "titulo": "Un análisis breve",
+   "html": "<p>Lee esta nota sobre Romanos 1:17, como la que encontrarías en un comentario:</p><p>«<b>ἀποκαλύπτεται</b> (pres. pas. ind. 3ª sg. de ἀποκαλύπτω, “revelar”). Sujeto: δικαιοσύνη θεοῦ. La pasiva sugiere que es Dios quien revela; el presente muestra la revelación en curso, en la predicación del evangelio».</p><p>Ahora tradúcela: <i>pres.</i>, en desarrollo; <i>pas.</i>, el sujeto recibe la acción; <i>3ª sg.</i>, «ella», la justicia. Por tanto: «la justicia de Dios <b>es revelada</b>».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Según esa nota, ¿qué dato viene de la forma y no de la interpretación?",
+   "mostrar": "ἀποκαλύπτεται",
+   "opciones": [
+    "Que el verbo es presente pasivo",
+    "Que Dios es quien revela",
+    "Que ocurre en la predicación"
+   ],
+   "correcta": 0,
+   "explica": "La forma dice presente, pasivo, tercera singular. Quién revela y dónde lo hace se concluye del contexto."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "Del análisis al sentido",
+   "html": "<p>Un análisis <b>no es una interpretación</b>. Dice qué forma es; todavía hay que preguntar <b>qué hace ahí</b>: quién habla, a quién, por qué.</p><p>Es como conocer las notas de un himno: hace falta para tocarlo, pero la música está en el conjunto.</p><div class='puente'>Mira el análisis de συνεσταυρώθη en Romanos 6:6: «<b>aor. pas. ind. 3ª sg. de συσταυρόω</b>». Ya lees casi todo: pasivo, indicativo, tercera singular y el lema que debes buscar. Solo te falta el <b>aoristo</b>, y empieza en la próxima lección.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Cuál es su análisis?",
+   "preguntaInversa": "¿Qué forma corresponde a este análisis?"
+  }
+ ],
+ "cierre": "¡Terminaste el Módulo 5! Tiempo, voz, modo, persona y lema: con esas cinco respuestas lees el análisis de un verbo.",
+ "control": {
+  "paradigma": [
+   "λύω",
+   "ομεν",
+   "εται",
+   "οντο",
+   "ἐρχ",
+   "ουσιν",
+   "νται",
+   "συσταυρόω"
+  ],
+  "cotejo": [
+   [
+    "λύει",
+    "V-PAI-3S"
+   ],
+   [
+    "λέγουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἔχετε",
+    "V-PAI-2P"
+   ],
+   [
+    "ἔχετε",
+    "V-PAM-2P"
+   ],
+   [
+    "ἔρχεται",
+    "V-PNI-3S"
+   ],
+   [
+    "ἐγείρεται",
+    "V-PPI-3S"
+   ],
+   [
+    "εἶχον",
+    "V-IAI-3P"
+   ],
+   [
+    "εἶχον",
+    "V-IAI-1S"
+   ],
+   [
+    "ἐπίστευον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἐπορεύοντο",
+    "V-INI-3P"
+   ],
+   [
+    "ἀκούσουσιν",
+    "V-FAI-3P"
+   ],
+   [
+    "λήμψεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "ἤρχοντο",
+    "V-INI-3P"
+   ],
+   [
+    "ἔλεγεν",
+    "V-IAI-3S"
+   ],
+   [
+    "λέγει",
+    "V-PAI-3S"
+   ],
+   [
+    "σώσει",
+    "V-FAI-3S"
+   ],
+   [
+    "σώσεις",
+    "V-FAI-2S"
+   ],
+   [
+    "γινώσκομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "γινώσκετε",
+    "V-PAI-2P"
+   ],
+   [
+    "γνώσεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "ἔρχονται",
+    "V-PNI-3P"
+   ],
+   [
+    "ἐστιν",
+    "V-PAI-3S"
+   ],
+   [
+    "ἀποκαλύπτεται",
+    "V-PPI-3S"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ]
+  ]
+ }
+}

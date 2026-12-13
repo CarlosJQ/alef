@@ -1,0 +1,475 @@
+{
+ "id": "g36",
+ "titulo": "Perfecto medio y pasivo; pluscuamperfecto",
+ "tarjetas": [
+  {
+   "id": "gr:36-egegertai",
+   "frente": "ἐγήγερται",
+   "atras": "ha resucitado",
+   "tr": "egēgertai",
+   "nota": "De ἐγείρω. Nueve veces en el NT, casi todas en 1 Corintios 15."
+  },
+  {
+   "id": "gr:36-dedotai",
+   "frente": "δέδοται",
+   "atras": "ha sido dado",
+   "tr": "dedotai",
+   "nota": "De δίδωμι, «dar»."
+  },
+  {
+   "id": "gr:36-peplerotai",
+   "frente": "πεπλήρωται",
+   "atras": "se ha cumplido",
+   "tr": "peplērōtai",
+   "nota": "De πληρόω, «llenar, cumplir». Marcos 1:15."
+  },
+  {
+   "id": "gr:36-pepeismai",
+   "frente": "πέπεισμαι",
+   "atras": "estoy convencido",
+   "tr": "pepeismai",
+   "nota": "De πείθω, «persuadir». Romanos 8:38."
+  },
+  {
+   "id": "gr:36-apheontai",
+   "frente": "ἀφέωνται",
+   "atras": "han sido perdonados",
+   "tr": "apheōntai",
+   "nota": "De ἀφίημι, «perdonar, dejar». Lucas 5:20."
+  },
+  {
+   "id": "gr:36-synestauromai",
+   "frente": "συνεσταύρωμαι",
+   "atras": "estoy crucificado con [él]",
+   "tr": "synestaurōmai",
+   "nota": "Gálatas 2:19 en las ediciones griegas; 2:20 en muchas versiones."
+  },
+  {
+   "id": "gr:36-estauromenos",
+   "frente": "ἐσταυρωμένος",
+   "atras": "crucificado",
+   "tr": "estaurōmenos",
+   "nota": "Participio perfecto pasivo de σταυρόω."
+  },
+  {
+   "id": "gr:36-elelythei",
+   "frente": "ἐληλύθει",
+   "atras": "había venido, había llegado",
+   "tr": "elēlythei",
+   "nota": "Pluscuamperfecto de ἔρχομαι."
+  },
+  {
+   "id": "gr:36-edei",
+   "frente": "ᾔδει",
+   "atras": "sabía",
+   "tr": "ēdei",
+   "nota": "De οἶδα. Pluscuamperfecto en la forma, simple pasado en el sentido."
+  },
+  {
+   "id": "gr:36-eti",
+   "frente": "ἔτι",
+   "atras": "todavía, aún",
+   "tr": "eti"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La otra voz",
+   "titulo": "Reduplicación sin κα",
+   "html": "<p>El perfecto medio y pasivo se forma de manera muy directa: <b>reduplicación + tema + terminación</b>. No hay κα ni vocal de unión.</p><p>λε-λυ-<b>ται</b>, «está desatado, ha sido desatado»</p><p>Las terminaciones son las del presente medio: -μαι, -σαι, -ται… Ya las conoces. Lo que distingue al perfecto es la <b>reduplicación</b> del principio.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Perfecto medio y pasivo",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "Sentido pasivo"
+   ],
+   "filas": [
+    [
+     "yo",
+     "λέλυμαι",
+     "he sido desatado"
+    ],
+    [
+     "tú",
+     "λέλυσαι",
+     "has sido desatado"
+    ],
+    [
+     "él, ella",
+     "λέλυται",
+     "ha sido desatado"
+    ],
+    [
+     "nosotros",
+     "λελύμεθα",
+     "hemos sido desatados"
+    ],
+    [
+     "ustedes",
+     "λέλυσθε",
+     "han sido desatados"
+    ],
+    [
+     "ellos",
+     "λέλυνται",
+     "han sido desatados"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "La misma forma sirve para la media y la pasiva. El contexto decide. Muchas veces la mejor traducción es con «estar»: «está desatado»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es perfecto pasivo?",
+   "opciones": [
+    "δέδοται",
+    "ἐδόθη",
+    "δοθήσεται"
+   ],
+   "correcta": 0,
+   "explica": "δέδοται lleva reduplicación y -ται: «ha sido dado». ἐδόθη es aoristo pasivo y δοθήσεται, futuro pasivo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Sonidos que chocan",
+   "titulo": "Consonante con consonante",
+   "html": "<p>Como no hay vocal de unión, la última consonante del tema choca con la terminación y puede cambiar:</p><ul><li>γράφω: φ + ται → γέγρα<b>πται</b>, «está escrito»</li><li>πείθω: θ + μαι → πέπει<b>σμαι</b>, «estoy convencido»</li></ul><p>Y cuando el verbo empieza con grupos como <b>στ</b>, en lugar de repetir se pone solo ἐ-: σταυρόω → ἐσταύρωται, «ha sido crucificado». Ese ἐ- parece un aumento, pero es la reduplicación.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué verbo viene?",
+   "mostrar": "πέπεισμαι",
+   "opciones": [
+    "πείθω, persuadir",
+    "πέμπω, enviar",
+    "πίπτω, caer"
+   ],
+   "correcta": 0,
+   "explica": "πε- es la reduplicación. La θ de πείθω cambió a σ delante de μ. «Estoy convencido», dice Pablo en Romanos 8:38."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Corintios 15:4",
+   "he": "ἐτάφη καὶ ὅτι ἐγήγερται τῇ ἡμέρᾳ τῇ τρίτῃ",
+   "tr": "etaphē kai hoti egēgertai tē hēmera tē tritē",
+   "es": "fue sepultado, y que ha resucitado al tercer día",
+   "palabras": [
+    [
+     "ἐτάφη",
+     "etaphē",
+     "fue sepultado: aoristo pasivo, 3ª singular"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "que"
+    ],
+    [
+     "ἐγήγερται",
+     "egēgertai",
+     "ha resucitado: perfecto pasivo, 3ª singular, de ἐγείρω"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "el"
+    ],
+    [
+     "ἡμέρᾳ",
+     "hēmera",
+     "día"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "el"
+    ],
+    [
+     "τρίτῃ",
+     "tritē",
+     "tercero"
+    ]
+   ],
+   "titulo": "Un perfecto en medio de aoristos",
+   "nota": "Cristo «murió», «fue sepultado», «se apareció»: tres aoristos, tres hechos. Pero «ha resucitado» va en <b>perfecto</b>. Aquí el cambio sí llama la atención: resucitó un día preciso y <b>sigue vivo</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué sugiere el cambio de aoristo a perfecto en este pasaje?",
+   "mostrar": "ἐγήγερται",
+   "opciones": [
+    "Que Cristo resucitó y sigue resucitado",
+    "Que la resurrección fue más lenta que la sepultura",
+    "Que la resurrección todavía no había ocurrido"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto mira el resultado que permanece. Pablo lo repite en todo el capítulo: si Cristo ha resucitado, hay esperanza."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas frecuentes",
+   "ids": [
+    "gr:36-egegertai",
+    "gr:36-dedotai",
+    "gr:36-peplerotai",
+    "gr:36-pepeismai",
+    "gr:36-apheontai",
+    "gr:36-synestauromai"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "γέγραπται",
+     "está escrito"
+    ],
+    [
+     "πεπλήρωται",
+     "se ha cumplido"
+    ],
+    [
+     "δέδοται",
+     "ha sido dado"
+    ],
+    [
+     "ἀφέωνται",
+     "han sido perdonados"
+    ],
+    [
+     "πέπεισμαι",
+     "estoy convencido"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un adelanto",
+   "titulo": "ἐσταυρωμένος",
+   "html": "<p>El perfecto también tiene <b>participio</b>, una forma del verbo que funciona como adjetivo: «escrito», «cerrado», «crucificado». En la voz media y pasiva termina en <b>-μένος</b>. Lo estudiarás en la lección 44.</p><p>El más conocido es <b>ἐσταυρωμένος</b>, «crucificado». El ángel de la tumba vacía dice: «buscan a Jesús, el crucificado» (Mateo 28:5). Ya ha resucitado, y sigue siendo «el crucificado».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Corintios 2:2",
+   "he": "Ἰησοῦν Χριστὸν καὶ τοῦτον ἐσταυρωμένον",
+   "tr": "Iēsoun Christon kai touton estaurōmenon",
+   "es": "a Jesucristo, y a este, crucificado",
+   "palabras": [
+    [
+     "Ἰησοῦν",
+     "Iēsoun",
+     "a Jesús"
+    ],
+    [
+     "Χριστὸν",
+     "Christon",
+     "Cristo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "τοῦτον",
+     "touton",
+     "a este"
+    ],
+    [
+     "ἐσταυρωμένον",
+     "estaurōmenon",
+     "crucificado: participio perfecto pasivo, acusativo singular masculino"
+    ]
+   ],
+   "titulo": "El centro de la predicación de Pablo",
+   "nota": "Pablo decidió no saber otra cosa entre los corintios. El perfecto presenta a Cristo <b>como el que fue crucificado</b>, con todo lo que su cruz sigue significando. No quiere decir que siga en la cruz: el mismo Pablo proclama que resucitó."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué expresa el perfecto ἐσταυρωμένον?",
+   "mostrar": "ἐσταυρωμένον",
+   "opciones": [
+    "Un hecho pasado cuyo resultado sigue vigente",
+    "Que Cristo continúa clavado en la cruz",
+    "Que la crucifixión se repite cada día"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto habla de un resultado que permanece, no de una acción que continúa ni que se repite."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El más raro",
+   "titulo": "El pluscuamperfecto",
+   "html": "<p>El español dice «había llegado»: en un momento del pasado, el hecho ya estaba completo. El griego lo expresa con el <b>pluscuamperfecto</b>.</p><p>Se reconoce por la reduplicación y, en la voz activa, por <b>-ει-</b> en la terminación: ἐληλύθ<b>ει</b>, «había llegado». Puede llevar también aumento, pero en el Nuevo Testamento a menudo falta.</p><p>Es raro: no llega a cien apariciones entre unas 28 000 formas verbales. Cerca de un tercio son de οἶδα, y esas se traducen como simple pasado: ᾔδει, «sabía».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 7:25",
+   "he": "τεθεμελίωτο γὰρ ἐπὶ τὴν πέτραν",
+   "tr": "tethemeliōto gar epi tēn petran",
+   "es": "porque estaba cimentada sobre la roca",
+   "palabras": [
+    [
+     "τεθεμελίωτο",
+     "tethemeliōto",
+     "había sido cimentada: pluscuamperfecto pasivo, 3ª singular"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἐπὶ",
+     "epi",
+     "sobre"
+    ],
+    [
+     "τὴν",
+     "tēn",
+     "la"
+    ],
+    [
+     "πέτραν",
+     "petran",
+     "roca"
+    ]
+   ],
+   "titulo": "La casa que no cayó",
+   "nota": "Los golpes de la tormenta van en aoristo. El cimiento va en pluscuamperfecto: ya <b>estaba puesto</b> cuando llegó el temporal. La θ se reduplica como τ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 7:30 nadie pudo arrestar a Jesús «porque todavía no ἐληλύθει su hora». ¿Cómo se traduce?",
+   "mostrar": "ἐληλύθει",
+   "opciones": [
+    "Había llegado",
+    "Ha llegado",
+    "Llegará"
+   ],
+   "correcta": 0,
+   "explica": "Es pluscuamperfecto: en aquel momento del pasado, su hora aún no «había llegado»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para completar",
+   "ids": [
+    "gr:36-estauromenos",
+    "gr:36-elelythei",
+    "gr:36-edei",
+    "gr:36-eti"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "<div class='puente'>Al leer «<b>perf. pas. ind.</b>» piensa en «está hecho». Al leer «<b>plperf.</b>» o «ppf.», piensa en «ya estaba hecho entonces».</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Perfecto: está hecho. Pluscuamperfecto: ya estaba hecho entonces. Cristo ha resucitado, y vive.",
+ "control": {
+  "paradigma": [
+   "λέλυμαι",
+   "λέλυται",
+   "λελύμεθα",
+   "λέλυσθε",
+   "λέλυνται",
+   "μένος",
+   "μαι",
+   "σαι",
+   "ται"
+  ],
+  "cotejo": [
+   [
+    "λέλυσαι",
+    "V-RPI-2S"
+   ],
+   [
+    "δέδοται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἐδόθη",
+    "V-API-3S"
+   ],
+   [
+    "δοθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "γέγραπται",
+    "V-RPI-3S"
+   ],
+   [
+    "πέπεισμαι",
+    "V-RPI-1S"
+   ],
+   [
+    "ἐσταύρωται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἐτάφη",
+    "V-2API-3S"
+   ],
+   [
+    "ἐγήγερται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἀπέθανεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ὤφθη",
+    "V-API-3S"
+   ],
+   [
+    "πεπλήρωται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἀφέωνται",
+    "V-RPI-3P"
+   ],
+   [
+    "συνεσταύρωμαι",
+    "V-RPI-1S"
+   ],
+   [
+    "ἐσταυρωμένος",
+    "V-RPP-NSM"
+   ],
+   [
+    "ἐσταυρωμένον",
+    "V-RPP-ASM"
+   ],
+   [
+    "ἐληλύθει",
+    "V-2LAI-3S"
+   ],
+   [
+    "ᾔδει",
+    "V-2LAI-3S"
+   ],
+   [
+    "τεθεμελίωτο",
+    "V-LPI-3S"
+   ]
+  ]
+ }
+}

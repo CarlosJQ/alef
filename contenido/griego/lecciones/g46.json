@@ -1,0 +1,571 @@
+{
+ "id": "g46",
+ "titulo": "Lectura: Mateo 28:19–20",
+ "tarjetas": [
+  {
+   "id": "gr:46-matheteuo",
+   "frente": "μαθητεύω",
+   "atras": "hacer discípulos",
+   "tr": "mathēteuō",
+   "nota": "De μαθητής, «discípulo». Solo 4 veces en el Nuevo Testamento."
+  },
+  {
+   "id": "gr:46-idou",
+   "frente": "ἰδού",
+   "atras": "mira, he aquí",
+   "tr": "idou",
+   "nota": "Llama la atención sobre lo que sigue."
+  },
+  {
+   "id": "gr:46-heos",
+   "frente": "ἕως",
+   "atras": "hasta",
+   "tr": "heōs",
+   "nota": "Con genitivo, «hasta» un punto; con verbo, «hasta que»."
+  },
+  {
+   "id": "gr:46-synteleia",
+   "frente": "συντέλεια",
+   "atras": "fin, consumación",
+   "tr": "synteleia",
+   "nota": "Mateo habla del «fin de la era»."
+  },
+  {
+   "id": "gr:46-amen",
+   "frente": "ἀμήν",
+   "atras": "amén, en verdad",
+   "tr": "amēn",
+   "nota": "Del hebreo: «firme, cierto»."
+  },
+  {
+   "id": "gr:46-matheteusate",
+   "frente": "μαθητεύσατε",
+   "atras": "hagan discípulos",
+   "tr": "mathēteusate",
+   "nota": "Aoristo imperativo: el verbo principal."
+  },
+  {
+   "id": "gr:46-poreuthentes",
+   "frente": "πορευθέντες",
+   "atras": "yendo, habiendo ido",
+   "tr": "poreuthentes",
+   "nota": "Participio aoristo de πορεύομαι."
+  },
+  {
+   "id": "gr:46-baptizontes",
+   "frente": "βαπτίζοντες",
+   "atras": "bautizando",
+   "tr": "baptizontes",
+   "nota": "Participio presente de βαπτίζω."
+  },
+  {
+   "id": "gr:46-didaskontes",
+   "frente": "διδάσκοντες",
+   "atras": "enseñando",
+   "tr": "didaskontes",
+   "nota": "Participio presente de διδάσκω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Antes del mandato",
+   "titulo": "«Toda autoridad me fue dada»",
+   "html": "<p>Los once discípulos están en un monte de Galilea. Antes de enviarlos, Jesús dice: «<b>Toda</b> autoridad me fue dada en el cielo y en la tierra» (Mateo 28:18). Solo después viene el encargo, unido por <b>οὖν</b>, «por tanto».</p><p>La misión no nace de la capacidad de los discípulos, sino de la autoridad de Cristo.</p><p>Lee el texto con una pregunta: de los cuatro verbos del encargo (ir, hacer discípulos, bautizar, enseñar), ¿cuál es el <b>principal</b>?</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los cuatro verbos",
+   "ids": [
+    "gr:46-poreuthentes",
+    "gr:46-matheteusate",
+    "gr:46-baptizontes",
+    "gr:46-didaskontes"
+   ],
+   "etiqueta": "Antes de leer",
+   "intro": "Fíjate en las terminaciones: tres se parecen entre sí y una es distinta."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de los cuatro es un imperativo?",
+   "opciones": [
+    "μαθητεύσατε",
+    "πορευθέντες",
+    "βαπτίζοντες",
+    "διδάσκοντες"
+   ],
+   "correcta": 0,
+   "explica": "-σατε es la señal del imperativo aoristo, segunda persona del plural. Los otros tres terminan en -ντες: son participios."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 28:19",
+   "he": "πορευθέντες οὖν μαθητεύσατε πάντα τὰ ἔθνη",
+   "tr": "poreuthentes oun mathēteusate panta ta ethnē",
+   "es": "Vayan, pues, y hagan discípulos de todas las naciones",
+   "palabras": [
+    [
+     "πορευθέντες",
+     "poreuthentes",
+     "yendo, habiendo ido"
+    ],
+    [
+     "οὖν",
+     "oun",
+     "por tanto, pues"
+    ],
+    [
+     "μαθητεύσατε",
+     "mathēteusate",
+     "hagan discípulos"
+    ],
+    [
+     "πάντα",
+     "panta",
+     "todas"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las"
+    ],
+    [
+     "ἔθνη",
+     "ethnē",
+     "naciones"
+    ]
+   ],
+   "titulo": "El mandato",
+   "nota": "ἔθνη es el objeto directo de μαθητεύσατε. Significa «naciones» o «pueblos»; en plural se usa a menudo para los no judíos. Aquí dice <b>todas</b>."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El centro",
+   "titulo": "Un solo imperativo",
+   "html": "<p>La oración tiene un único verbo principal: <b>μαθητεύσατε</b>, «hagan discípulos». Los tres participios giran alrededor de él.</p><p>Esto ordena las ideas. La meta no es solamente ir, ni solo bautizar, ni solo enseñar. La meta es que haya <b>discípulos</b>: personas que aprenden de Jesús y lo siguen.</p><p>μαθητεύω sale de μαθητής, «discípulo», que los Evangelios usan para los que acompañaban a Jesús. Ahora ellos deben llevar a otros a esa misma relación con él.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué tienen en común πορευθέντες, βαπτίζοντες y διδάσκοντες?",
+   "opciones": [
+    "Son participios unidos al mandato",
+    "Son imperativos independientes",
+    "Son infinitivos de propósito"
+   ],
+   "correcta": 0,
+   "explica": "Los tres están en nominativo plural y acompañan al verbo principal, μαθητεύσατε."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una discusión conocida",
+   "titulo": "¿«Vayan» o «yendo»?",
+   "html": "<p>Como πορευθέντες es un participio, a veces se enseña: «Jesús no mandó ir; solo dijo: <i>mientras van por la vida</i>». Esa lectura <b>se queda corta</b>, por tres razones:</p><ul><li>Es <b>aoristo</b> y va <b>delante</b> de un imperativo aoristo. Para «mientras van» esperaríamos el presente, como en Mateo 10:7: πορευόμενοι.</li><li>Mateo usa la misma fórmula en otros lugares, y allí hay que ir de verdad: «<b>vayan y averigüen</b>» (2:8), «<b>vayan y anuncien</b> a Juan» (11:4).</li><li>No se llega a «todas las naciones» sin ir.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "La misma fórmula en Mateo",
+   "columnas": [
+    "Cita",
+    "Griego",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "2:8",
+     "πορευθέντες ἐξετάσατε",
+     "vayan y averigüen"
+    ],
+    [
+     "11:4",
+     "πορευθέντες ἀπαγγείλατε",
+     "vayan y anuncien"
+    ],
+    [
+     "28:7",
+     "πορευθεῖσαι εἴπατε",
+     "vayan y digan"
+    ],
+    [
+     "28:19",
+     "πορευθέντες οὖν μαθητεύσατε",
+     "vayan y hagan discípulos"
+    ]
+   ],
+   "etiqueta": "Comparar textos",
+   "despues": "Se llama participio de <b>circunstancia concomitante</b>, es decir, «que acompaña». Prepara la acción principal y <b>recibe de ella la fuerza de mandato</b>. Por eso «vayan» es buena traducción, aunque el centro gramatical siga siendo «hagan discípulos»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué es correcto traducir πορευθέντες como «vayan»?",
+   "mostrar": "πορευθέντες",
+   "opciones": [
+    "Porque recibe la fuerza del imperativo al que acompaña",
+    "Porque es un imperativo",
+    "Porque todo participio equivale a un mandato"
+   ],
+   "correcta": 0,
+   "explica": "Es un participio aoristo delante de un imperativo aoristo: la ida queda incluida en la orden. No ocurre con cualquier participio."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 28:19",
+   "he": "βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος",
+   "tr": "baptizontes autous eis to onoma tou patros kai tou hyiou kai tou hagiou pneumatos",
+   "es": "bautizándolos en el nombre del Padre y del Hijo y del Espíritu Santo",
+   "palabras": [
+    [
+     "βαπτίζοντες",
+     "baptizontes",
+     "bautizando"
+    ],
+    [
+     "αὐτοὺς",
+     "autous",
+     "a ellos"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en, hacia"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "ὄνομα",
+     "onoma",
+     "nombre"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "πατρὸς",
+     "patros",
+     "Padre"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "υἱοῦ",
+     "hyiou",
+     "Hijo"
+    ],
+    [
+     "ἁγίου",
+     "hagiou",
+     "Santo"
+    ],
+    [
+     "πνεύματος",
+     "pneumatos",
+     "Espíritu"
+    ]
+   ],
+   "titulo": "Un solo nombre",
+   "nota": "αὐτούς es masculino, aunque ἔθνη es neutro: Jesús piensa en las <b>personas</b> de esas naciones."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El nombre",
+   "titulo": "Singular, y tres veces «del»",
+   "html": "<p>El texto dice <b>τὸ ὄνομα</b>, «el nombre», en <b>singular</b>; no «los nombres». Y luego nombra a tres, cada uno con su artículo: <b>τοῦ</b> Padre, <b>τοῦ</b> Hijo, <b>τοῦ</b> Espíritu Santo.</p><p>La gramática sola no desarrolla toda la doctrina de la Trinidad, pero la frase encaja de manera natural con lo que la Escritura enseña: <b>un solo Dios</b> en <b>tres personas</b> distintas, puestas al mismo nivel.</p><p>εἰς τὸ ὄνομα puede expresar pertenencia: el bautizado queda identificado con ese Dios, bajo su nombre.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué destaca el singular τὸ ὄνομα seguido de tres genitivos con artículo?",
+   "mostrar": "τὸ ὄνομα",
+   "opciones": [
+    "Un nombre compartido por tres que se distinguen",
+    "Que solo el Padre tiene nombre",
+    "Que los tres son una misma persona"
+   ],
+   "correcta": 0,
+   "explica": "Un solo nombre, y tres mencionados por separado, cada uno con su artículo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 28:20",
+   "he": "διδάσκοντες αὐτοὺς τηρεῖν πάντα ὅσα ἐνετειλάμην ὑμῖν",
+   "tr": "didaskontes autous tērein panta hosa eneteilamēn hymin",
+   "es": "enseñándoles a guardar todo lo que les mandé a ustedes",
+   "palabras": [
+    [
+     "διδάσκοντες",
+     "didaskontes",
+     "enseñando"
+    ],
+    [
+     "αὐτοὺς",
+     "autous",
+     "a ellos"
+    ],
+    [
+     "τηρεῖν",
+     "tērein",
+     "a guardar (infinitivo)"
+    ],
+    [
+     "πάντα",
+     "panta",
+     "todo"
+    ],
+    [
+     "ὅσα",
+     "hosa",
+     "cuanto, lo que"
+    ],
+    [
+     "ἐνετειλάμην",
+     "eneteilamēn",
+     "mandé"
+    ],
+    [
+     "ὑμῖν",
+     "hymin",
+     "a ustedes"
+    ]
+   ],
+   "titulo": "Enseñar a vivir",
+   "nota": "El infinitivo <b>τηρεῖν</b> completa a «enseñando». No dice solo «enseñándoles todo», sino «enseñándoles <b>a guardar</b> todo»: el discípulo aprende para obedecer."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cómo se hacen discípulos",
+   "titulo": "Los dos participios presentes",
+   "html": "<p><b>βαπτίζοντες</b> y <b>διδάσκοντες</b> van <b>después</b> del verbo principal y están en <b>presente</b>. Describen lo que hacer discípulos lleva consigo. Muchos los leen como el <b>medio</b> («bautizando y enseñando»); otros, como acciones que lo acompañan.</p><p>Van juntos: el bautismo, que identifica públicamente con Dios, y una enseñanza que abarca «todo» lo que Jesús mandó.</p><div class='puente'>Al comparar comentarios sobre este pasaje, separa dos preguntas. ¿Cuál es el verbo <b>principal</b>? En eso hay acuerdo: μαθητεύσατε. ¿Qué <b>matiz</b> tiene cada participio? Ahí se interpreta, y el contexto manda.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Según Mateo 28:20, ¿qué se debe enseñar a los discípulos?",
+   "mostrar": "τηρεῖν πάντα",
+   "opciones": [
+    "A guardar todo lo que Jesús mandó",
+    "Solo a memorizar lo que Jesús mandó",
+    "A escoger entre lo que Jesús mandó"
+   ],
+   "correcta": 0,
+   "explica": "El infinitivo τηρεῖν, «guardar», completa a «enseñando», y πάντα es «todo»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para la promesa",
+   "ids": [
+    "gr:46-idou",
+    "gr:46-heos",
+    "gr:46-synteleia",
+    "gr:46-matheteuo",
+    "gr:46-amen"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "Muchos manuscritos, y las versiones basadas en ellos, terminan el Evangelio con <b>ἀμήν</b>. Las ediciones críticas actuales no lo incluyen en este versículo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 28:20",
+   "he": "καὶ ἰδοὺ ἐγὼ μεθ’ ὑμῶν εἰμι πάσας τὰς ἡμέρας ἕως τῆς συντελείας τοῦ αἰῶνος",
+   "tr": "kai idou egō meth’ hymōn eimi pasas tas hēmeras heōs tēs synteleias tou aiōnos",
+   "es": "y miren: yo estoy con ustedes todos los días, hasta el fin de la era",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἰδοὺ",
+     "idou",
+     "miren, he aquí"
+    ],
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "μεθ’",
+     "meth’",
+     "con"
+    ],
+    [
+     "ὑμῶν",
+     "hymōn",
+     "ustedes"
+    ],
+    [
+     "εἰμι",
+     "eimi",
+     "estoy, soy"
+    ],
+    [
+     "πάσας",
+     "pasas",
+     "todos"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "los"
+    ],
+    [
+     "ἡμέρας",
+     "hēmeras",
+     "días"
+    ],
+    [
+     "ἕως",
+     "heōs",
+     "hasta"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "el"
+    ],
+    [
+     "συντελείας",
+     "synteleias",
+     "fin, consumación"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "de la"
+    ],
+    [
+     "αἰῶνος",
+     "aiōnos",
+     "era, mundo"
+    ]
+   ],
+   "titulo": "La promesa",
+   "nota": "El verbo está en <b>presente</b>: no «estaré», sino «<b>estoy</b>». ἐγώ no era necesario, y por eso resalta: <b>yo</b>. Entre «yo» y «estoy» queda abrazado «con ustedes»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El principio y el final",
+   "titulo": "Dios con nosotros",
+   "html": "<p>Mateo abre su Evangelio con un nombre: <b>Emanuel</b>, que significa <b>μεθ’ ἡμῶν ὁ θεός</b>, «con nosotros Dios» (1:23). Y lo cierra con esta promesa: ἐγὼ <b>μεθ’ ὑμῶν</b> εἰμι.</p><p>El mandato queda así entre dos apoyos: la <b>autoridad</b> de Cristo, antes, y su <b>presencia</b>, después. «Todos los días» incluye los difíciles.</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada palabra con su función en el texto.",
+   "pares": [
+    [
+     "μαθητεύσατε",
+     "mandato principal"
+    ],
+    [
+     "πορευθέντες",
+     "acción que prepara el mandato"
+    ],
+    [
+     "τηρεῖν",
+     "infinitivo: qué se enseña a hacer"
+    ],
+    [
+     "τὸ ὄνομα",
+     "singular: un solo nombre"
+    ],
+    [
+     "εἰμι",
+     "presente de la promesa"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Un mandato, hacer discípulos; tres participios que lo rodean; y una promesa que lo sostiene. ¡Terminaste el Módulo 7!",
+ "control": {
+  "paradigma": [
+   "ντες",
+   "σατε"
+  ],
+  "cotejo": [
+   [
+    "πορευθέντες",
+    "V-AOP-NPM"
+   ],
+   [
+    "μαθητεύσατε",
+    "V-AAM-2P"
+   ],
+   [
+    "βαπτίζοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "διδάσκοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "πορευόμενοι",
+    "V-PNP-NPM"
+   ],
+   [
+    "ἐξετάσατε",
+    "V-AAM-2P"
+   ],
+   [
+    "ἀπαγγείλατε",
+    "V-AAM-2P"
+   ],
+   [
+    "πορευθεῖσαι",
+    "V-AOP-NPF"
+   ],
+   [
+    "εἴπατε",
+    "V-2AAM-2P"
+   ],
+   [
+    "ἔθνη",
+    "N-APN"
+   ],
+   [
+    "ὄνομα",
+    "N-ASN"
+   ],
+   [
+    "αὐτοὺς",
+    "P-APM"
+   ],
+   [
+    "τηρεῖν",
+    "V-PAN"
+   ],
+   [
+    "ἐνετειλάμην",
+    "V-ADI-1S"
+   ],
+   [
+    "εἰμι",
+    "V-PAI-1S"
+   ],
+   [
+    "πάσας",
+    "A-APF"
+   ],
+   [
+    "ἡμέρας",
+    "N-APF"
+   ],
+   [
+    "συντελείας",
+    "N-GSF"
+   ]
+  ]
+ }
+}

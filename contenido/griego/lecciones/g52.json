@@ -1,0 +1,552 @@
+{
+ "id": "g52",
+ "titulo": "De una forma desconocida al léxico",
+ "tarjetas": [
+  {
+   "id": "gr:52-martyreo",
+   "frente": "μαρτυρέω",
+   "atras": "dar testimonio, testificar",
+   "tr": "martyreō",
+   "nota": "De ahí «mártir», testigo."
+  },
+  {
+   "id": "gr:52-dikaioo",
+   "frente": "δικαιόω",
+   "atras": "declarar justo, justificar",
+   "tr": "dikaioō",
+   "nota": "De la familia de δίκαιος, «justo»."
+  },
+  {
+   "id": "gr:52-stauroo",
+   "frente": "σταυρόω",
+   "atras": "crucificar",
+   "tr": "stauroō",
+   "nota": "De σταυρός, «cruz»."
+  },
+  {
+   "id": "gr:52-phaneroo",
+   "frente": "φανερόω",
+   "atras": "manifestar, dar a conocer",
+   "tr": "phaneroō",
+   "nota": "De la familia de φαίνω, «brillar, aparecer»."
+  },
+  {
+   "id": "gr:52-paredothe",
+   "frente": "παρεδόθη",
+   "atras": "fue entregado",
+   "tr": "paredothē",
+   "nota": "Aoristo pasivo de παραδίδωμι (Romanos 4:25)."
+  },
+  {
+   "id": "gr:34-egerthe",
+   "frente": "ἠγέρθη",
+   "atras": "fue levantado, resucitó",
+   "tr": "ēgerthē",
+   "nota": "Aoristo pasivo de ἐγείρω."
+  },
+  {
+   "id": "gr:52-apestalken",
+   "frente": "ἀπέσταλκεν",
+   "atras": "ha enviado",
+   "tr": "apestalken",
+   "nota": "Perfecto de ἀποστέλλω (1 Juan 4:9)."
+  },
+  {
+   "id": "gr:52-ephanerothe",
+   "frente": "ἐφανερώθη",
+   "atras": "fue manifestado",
+   "tr": "ephanerōthē",
+   "nota": "Aoristo pasivo de φανερόω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Integración",
+   "titulo": "El detective y las huellas",
+   "html": "<p>Ya conoces todas las piezas del verbo. Falta el orden en que conviene mirarlas. Ante una forma desconocida, sigue <b>cinco pasos</b>:</p><ul><li><b>1. El final.</b> ¿Qué persona es? ¿O es participio, o infinitivo?</li><li><b>2. El comienzo.</b> ¿Hay preposición, aumento o reduplicación?</li><li><b>3. El centro.</b> ¿Ves σ, κ o θη?</li><li><b>4. La raíz.</b> ¿Qué queda al quitar lo demás?</li><li><b>5. El léxico.</b> Busca el verbo y prueba el sentido en la frase.</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Qué dice cada huella",
+   "columnas": [
+    "Ves",
+    "Sospecha"
+   ],
+   "filas": [
+    [
+     "ἐ- o vocal inicial alargada",
+     "aumento: pasado del indicativo"
+    ],
+    [
+     "consonante repetida con ε",
+     "perfecto"
+    ],
+    [
+     "consonante repetida con ι",
+     "presente de un verbo en -μι"
+    ],
+    [
+     "-σ- sin aumento, ante terminación personal",
+     "futuro, o aoristo de subjuntivo"
+    ],
+    [
+     "-θη- con aumento",
+     "aoristo pasivo"
+    ],
+    [
+     "-θησ-",
+     "futuro pasivo"
+    ],
+    [
+     "-κ- sin reduplicación",
+     "aoristo de un verbo en -μι: ἔδωκεν"
+    ]
+   ],
+   "etiqueta": "Paso 2 y paso 3"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Una forma tiene aumento al comienzo y -θη al final. ¿Qué es lo más probable?",
+   "opciones": [
+    "Aoristo pasivo",
+    "Futuro pasivo",
+    "Perfecto activo"
+   ],
+   "correcta": 0,
+   "explica": "El futuro no lleva aumento y tendría -θησ-. El perfecto activo tendría reduplicación y κ."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo reconstruir la raíz",
+   "columnas": [
+    "Si la forma tiene…",
+    "El léxico tendrá…",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "-ησ-, -ηθ-, -ηκ-",
+     "-άω o -έω",
+     "ἠγάπησεν → ἀγαπάω"
+    ],
+    [
+     "-ωσ-, -ωθ-, -ωκ-",
+     "-όω",
+     "ἐσταυρώθη → σταυρόω"
+    ],
+    [
+     "aoristo con ει y sin σ",
+     "raíz en λ, μ, ν o ρ",
+     "ἔμεινεν → μένω"
+    ],
+    [
+     "preposición + ε",
+     "un verbo compuesto",
+     "παρέδωκεν → παραδίδωμι"
+    ],
+    [
+     "nada que reconozcas",
+     "tal vez otra raíz",
+     "ἤνεγκεν → φέρω"
+    ]
+   ],
+   "etiqueta": "Paso 4"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En 1 Timoteo 3:16 leemos ἐδικαιώθη. ¿En qué terminará el verbo en el léxico?",
+   "mostrar": "ἐδικαιώθη",
+   "opciones": [
+    "-όω",
+    "-έω",
+    "-άω"
+   ],
+   "correcta": 0,
+   "explica": "La ω delante de -θη es una ο alargada. El verbo es δικαιόω."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuatro verbos más",
+   "ids": [
+    "gr:52-martyreo",
+    "gr:52-dikaioo",
+    "gr:52-stauroo",
+    "gr:52-phaneroo"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "Los cuatro son contractos: tres en -όω y uno en -έω."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un ejemplo completo",
+   "titulo": "ἐκβληθήσεται, paso a paso",
+   "html": "<p>Juan 12:31: «ahora el príncipe de este mundo ἐκβληθήσεται fuera».</p><ul><li><b>El final:</b> -ται, 3ª singular, media o pasiva.</li><li><b>El comienzo:</b> ἐκ, una preposición. No hay aumento.</li><li><b>El centro:</b> -θησ-, futuro pasivo.</li><li><b>La raíz:</b> βλη-, una variante de βαλ-, «echar».</li><li><b>El léxico:</b> ἐκβάλλω, «echar fuera».</li></ul><p>Resultado: «<b>será echado fuera</b>». En un análisis se escribe así: fut. pas. ind. 3ª sg. de ἐκβάλλω. Cinco pasos, y cada letra tuvo su explicación.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 1. ¿De qué verbo viene y qué significa?",
+   "mostrar": "ἐφανερώθη",
+   "opciones": [
+    "φανερόω: «fue manifestado»",
+    "φανερόω: «manifestará»",
+    "φαίνω: «brilla»"
+   ],
+   "correcta": 0,
+   "explica": "ἐ- es aumento; -ω- es la ο alargada; -θη, aoristo pasivo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 2. ¿De qué verbo viene?",
+   "mostrar": "παρεδόθη",
+   "opciones": [
+    "παραδίδωμι",
+    "παρακαλέω",
+    "παραλαμβάνω"
+   ],
+   "correcta": 0,
+   "explica": "παρ-ε-δό-θη: preposición, aumento, la raíz δο- y el pasivo. «Fue entregado»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 3. Juan el Bautista dice: «yo lo he visto y μεμαρτύρηκα». ¿Qué tiempo es?",
+   "mostrar": "μεμαρτύρηκα",
+   "opciones": [
+    "Perfecto: «he dado testimonio»",
+    "Aoristo: «di testimonio»",
+    "Futuro: «daré testimonio»"
+   ],
+   "correcta": 0,
+   "explica": "με- repite la consonante con ε, y la κ lo confirma. El verbo es μαρτυρέω, con la ε alargada en η."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 4. ¿Qué significa προσεκύνησαν?",
+   "mostrar": "προσεκύνησαν",
+   "opciones": [
+    "adoraron",
+    "adoran",
+    "adorarán"
+   ],
+   "correcta": 0,
+   "explica": "προσ-ε-κύνη-σαν: preposición, aumento, raíz alargada y final -σαν, 3ª plural. El verbo es προσκυνέω."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 5. Termina en -θέντες. ¿Qué clase de forma es?",
+   "mostrar": "δικαιωθέντες",
+   "opciones": [
+    "Participio aoristo pasivo",
+    "Indicativo aoristo pasivo",
+    "Infinitivo aoristo pasivo"
+   ],
+   "correcta": 0,
+   "explica": "-θέντες es final de participio: «habiendo sido justificados». Por eso no lleva aumento. El verbo es δικαιόω (Romanos 5:1)."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para recordar",
+   "ids": [
+    "gr:52-paredothe",
+    "gr:34-egerthe",
+    "gr:52-apestalken",
+    "gr:52-ephanerothe"
+   ],
+   "etiqueta": "Formas clave"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 4:25",
+   "he": "ὃς παρεδόθη διὰ τὰ παραπτώματα ἡμῶν καὶ ἠγέρθη διὰ τὴν δικαίωσιν ἡμῶν",
+   "tr": "hos paredothē dia ta paraptōmata hēmōn kai ēgerthē dia tēn dikaiōsin hēmōn",
+   "es": "el cual fue entregado por nuestras transgresiones y resucitado para nuestra justificación",
+   "palabras": [
+    [
+     "ὃς",
+     "hos",
+     "el cual"
+    ],
+    [
+     "παρεδόθη",
+     "paredothē",
+     "fue entregado · παραδίδωμι"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por, a causa de"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las"
+    ],
+    [
+     "παραπτώματα",
+     "paraptōmata",
+     "transgresiones"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἠγέρθη",
+     "ēgerthē",
+     "fue levantado, resucitado · ἐγείρω"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por, para"
+    ],
+    [
+     "τὴν",
+     "tēn",
+     "la"
+    ],
+    [
+     "δικαίωσιν",
+     "dikaiōsin",
+     "justificación"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ]
+   ],
+   "titulo": "Formas 2 y 6 en su versículo",
+   "nota": "ἠγέρθη es la forma 6: ε → η (aumento), raíz ἐγερ- y -θη. Ninguno de los dos pasivos dice quién actuó, pero el versículo anterior sí nombra al que levantó a Jesús de los muertos: Dios."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Forma 7. En 1 Juan 4:9, Dios ἀπέσταλκεν a su Hijo. ¿Qué la distingue del aoristo ἀπέστειλεν?",
+   "mostrar": "ἀπέσταλκεν",
+   "opciones": [
+    "La κ y la raíz σταλ-: es perfecto",
+    "La ε del comienzo: es futuro, «enviará»",
+    "La preposición: es otro verbo, «despedir»"
+   ],
+   "correcta": 0,
+   "explica": "Los dos vienen de ἀποστέλλω. Ante ciertos grupos como στ-, el perfecto no repite la consonante: pone solo una ε. La κ ayuda a reconocerlo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 4:9",
+   "he": "τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς εἰς τὸν κόσμον ἵνα ζήσωμεν δι’ αὐτοῦ",
+   "tr": "ton hyion autou ton monogenē apestalken ho theos eis ton kosmon hina zēsōmen di’ autou",
+   "es": "Dios ha enviado a su Hijo único al mundo para que vivamos por medio de él",
+   "palabras": [
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "υἱὸν",
+     "hyion",
+     "Hijo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él, su"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "μονογενῆ",
+     "monogenē",
+     "único, unigénito"
+    ],
+    [
+     "ἀπέσταλκεν",
+     "apestalken",
+     "ha enviado · ἀποστέλλω"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "(artículo)"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "a"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "κόσμον",
+     "kosmon",
+     "mundo"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "ζήσωμεν",
+     "zēsōmen",
+     "vivamos · ζάω"
+    ],
+    [
+     "δι’",
+     "di’",
+     "por medio de"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "él"
+    ]
+   ],
+   "titulo": "Lectura final del módulo",
+   "nota": "Aquí hay un líquido compuesto (ἀποστέλλω) y un contracto (ζάω). ζήσωμεν es la forma 8: -ησ- remite a una raíz en vocal, y ἵνα pide subjuntivo. El versículo comienza con ἐφανερώθη: en esto «fue manifestado» el amor de Dios."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con el verbo del léxico.",
+   "pares": [
+    [
+     "ζήσωμεν",
+     "ζάω"
+    ],
+    [
+     "ἠγέρθη",
+     "ἐγείρω"
+    ],
+    [
+     "ἤνεγκεν",
+     "φέρω"
+    ],
+    [
+     "ἐσταυρώθη",
+     "σταυρόω"
+    ],
+    [
+     "ἀφῆκεν",
+     "ἀφίημι"
+    ]
+   ],
+   "explica": "Alargamiento, raíz con θη, otra raíz, ο alargada y aoristo con κ."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Comprueba y usa las herramientas",
+   "html": "<p>No te desanimes si una forma se resiste. Para eso existen los <b>textos etiquetados</b> y los <b>léxicos analíticos</b>, que dan el análisis de cada forma. Aprenderás a leerlos en el próximo módulo.</p><div class='puente'>Entonces, ¿para qué aprender todo esto? Para poder <b>comprobar</b>. Si una herramienta dice «aoristo pasivo de δικαιόω», ahora ves el porqué en la palabra misma, y sabrás reconocer un error o una afirmación exagerada.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Final, comienzo, centro, raíz y léxico: cinco pasos, y la forma desconocida deja de serlo.",
+ "control": {
+  "paradigma": [
+   "παρ",
+   "προσ",
+   "σαν",
+   "ται",
+   "ἐγερ",
+   "κύνη",
+   "σταλ",
+   "βλη",
+   "βαλ",
+   "θέντες",
+   "θησ"
+  ],
+  "cotejo": [
+   [
+    "ἐκβληθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "ἐφανερώθη",
+    "V-API-3S"
+   ],
+   [
+    "παρεδόθη",
+    "V-API-3S"
+   ],
+   [
+    "μεμαρτύρηκα",
+    "V-RAI-1S"
+   ],
+   [
+    "προσεκύνησαν",
+    "V-AAI-3P"
+   ],
+   [
+    "δικαιωθέντες",
+    "V-APP-NPM"
+   ],
+   [
+    "ἠγέρθη",
+    "V-API-3S"
+   ],
+   [
+    "ἀπέσταλκεν",
+    "V-RAI-3S"
+   ],
+   [
+    "ἀπέστειλεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ζήσωμεν",
+    "V-AAS-1P"
+   ],
+   [
+    "ἐσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐδικαιώθη",
+    "V-API-3S"
+   ],
+   [
+    "ἔμεινεν",
+    "V-AAI-3S"
+   ],
+   [
+    "παρέδωκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἤνεγκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀφῆκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἠγάπησεν",
+    "V-AAI-3S"
+   ]
+  ]
+ }
+}

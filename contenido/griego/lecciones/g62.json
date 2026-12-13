@@ -1,0 +1,845 @@
+{
+ "id": "g62",
+ "titulo": "Romanos 6:3–6",
+ "tarjetas": [
+  {
+   "id": "gr:62-agnoeo",
+   "frente": "ἀγνοέω",
+   "atras": "ignorar, no saber",
+   "tr": "agnoeō",
+   "nota": "De ἀ-, «no», y la raíz de «conocer»."
+  },
+  {
+   "id": "gr:62-baptisma",
+   "frente": "βάπτισμα",
+   "atras": "bautismo",
+   "tr": "baptisma",
+   "nota": "Neutro en -μα: genitivo βαπτίσματος."
+  },
+  {
+   "id": "gr:62-synthapto",
+   "frente": "συνθάπτω",
+   "atras": "sepultar con",
+   "tr": "synthaptō",
+   "nota": "De σύν + θάπτω. Solo en Romanos 6:4 y Colosenses 2:12."
+  },
+  {
+   "id": "gr:62-hosper",
+   "frente": "ὥσπερ",
+   "atras": "así como, tal como",
+   "tr": "hōsper",
+   "nota": "Suele tener su respuesta en οὕτως, «así»."
+  },
+  {
+   "id": "gr:62-kainotes",
+   "frente": "καινότης",
+   "atras": "novedad, cualidad de nuevo",
+   "tr": "kainotēs",
+   "nota": "Femenino: dativo καινότητι. De καινός, «nuevo»."
+  },
+  {
+   "id": "gr:62-symphytos",
+   "frente": "σύμφυτος",
+   "atras": "unido, crecido junto con",
+   "tr": "symphytos",
+   "nota": "De σύν y la raíz de «crecer». Única vez en el NT."
+  },
+  {
+   "id": "gr:62-homoioma",
+   "frente": "ὁμοίωμα",
+   "atras": "semejanza",
+   "tr": "homoiōma",
+   "nota": "Neutro en -μα, de la familia de ὅμοιος."
+  },
+  {
+   "id": "gr:62-palaios",
+   "frente": "παλαιός",
+   "atras": "viejo, antiguo",
+   "tr": "palaios",
+   "nota": "De ahí «paleolítico» y «paleografía»."
+  },
+  {
+   "id": "gr:62-meketi",
+   "frente": "μηκέτι",
+   "atras": "ya no, no más",
+   "tr": "mēketi",
+   "nota": "Acompaña a los modos que piden μή."
+  },
+  {
+   "id": "gr:62-douleuo",
+   "frente": "δουλεύω",
+   "atras": "servir como esclavo",
+   "tr": "douleuō",
+   "nota": "De δοῦλος. Lleva en dativo al amo."
+  },
+  {
+   "id": "gr:62-synetaphemen",
+   "frente": "συνετάφημεν",
+   "atras": "fuimos sepultados con",
+   "tr": "synetaphēmen",
+   "nota": "Aoristo segundo pasivo, 1ª plural, de συνθάπτω."
+  },
+  {
+   "id": "gr:37-synestaurothe",
+   "frente": "συνεσταυρώθη",
+   "atras": "fue crucificado con",
+   "tr": "synestaurōthē",
+   "nota": "Aoristo pasivo, 3ª singular, de συσταυρόω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura guiada",
+   "titulo": "De vuelta a Romanos 6",
+   "html": "<p>En la lección 24 miraste los sustantivos de Romanos 6:6. Ahora tienes también los verbos, y puedes leer el argumento completo.</p><p>Pablo responde a una pregunta: si la gracia abunda, ¿seguiremos pecando? Su respuesta no es un simple «no deben». Es un hecho: <b>algo les ocurrió</b>, unidos a Cristo.</p><p>Fíjate en tres cosas: las palabras con <b>σύν</b> («con»), los <b>aoristos pasivos</b> (-θη-, -η-) y las cláusulas con <b>ἵνα</b>.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para los versículos 3 y 4",
+   "ids": [
+    "gr:62-agnoeo",
+    "gr:62-baptisma",
+    "gr:62-synthapto",
+    "gr:62-synetaphemen",
+    "gr:62-hosper",
+    "gr:62-kainotes"
+   ],
+   "etiqueta": "Antes de empezar"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:3",
+   "he": "ἢ ἀγνοεῖτε ὅτι ὅσοι ἐβαπτίσθημεν εἰς Χριστὸν Ἰησοῦν, εἰς τὸν θάνατον αὐτοῦ ἐβαπτίσθημεν;",
+   "tr": "ē agnoeite hoti hosoi ebaptisthēmen eis Christon Iēsoun, eis ton thanaton autou ebaptisthēmen?",
+   "es": "¿O ignoran que todos los que fuimos bautizados en Cristo Jesús fuimos bautizados en su muerte?",
+   "palabras": [
+    [
+     "ἢ",
+     "ē",
+     "o"
+    ],
+    [
+     "ἀγνοεῖτε",
+     "agnoeite",
+     "ignoran: presente activo, 2ª plural"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "que"
+    ],
+    [
+     "ὅσοι",
+     "hosoi",
+     "cuantos, todos los que: nominativo plural"
+    ],
+    [
+     "ἐβαπτίσθημεν",
+     "ebaptisthēmen",
+     "fuimos bautizados: aoristo pasivo, 1ª plural"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en, hacia dentro de (con acusativo)"
+    ],
+    [
+     "Χριστὸν",
+     "Christon",
+     "Cristo: acusativo"
+    ],
+    [
+     "Ἰησοῦν",
+     "Iēsoun",
+     "Jesús: acusativo"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "la (masculino en griego)"
+    ],
+    [
+     "θάνατον",
+     "thanaton",
+     "muerte: acusativo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "ἐβαπτίσθημεν",
+     "ebaptisthēmen",
+     "fuimos bautizados"
+    ]
+   ],
+   "etiqueta": "Versículo 3",
+   "titulo": "Lo que debían saber",
+   "nota": "El orden es un espejo: bautizados – en Cristo – en su muerte – bautizados. La unión con Cristo es unión con su muerte."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se analiza ἐβαπτίσθημεν?",
+   "mostrar": "ἐβαπτίσθημεν",
+   "opciones": [
+    "Aoristo pasivo, 1ª plural",
+    "Aoristo activo, 1ª plural",
+    "Imperfecto pasivo, 3ª plural"
+   ],
+   "correcta": 0,
+   "explica": "Aumento ἐ-, marca pasiva -θη- y terminación -μεν, «nosotros»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:4",
+   "he": "συνετάφημεν οὖν αὐτῷ διὰ τοῦ βαπτίσματος εἰς τὸν θάνατον",
+   "tr": "synetaphēmen oun autō dia tou baptismatos eis ton thanaton",
+   "es": "Fuimos, pues, sepultados con él por medio del bautismo en la muerte",
+   "palabras": [
+    [
+     "συνετάφημεν",
+     "synetaphēmen",
+     "fuimos sepultados con: aoristo segundo pasivo, 1ª plural"
+    ],
+    [
+     "οὖν",
+     "oun",
+     "pues, por tanto"
+    ],
+    [
+     "αὐτῷ",
+     "autō",
+     "él: dativo, pedido por συν-"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por medio de (con genitivo)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "βαπτίσματος",
+     "baptismatos",
+     "bautismo: genitivo singular neutro"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en, para"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "la (masculino en griego)"
+    ],
+    [
+     "θάνατον",
+     "thanaton",
+     "muerte: acusativo"
+    ]
+   ],
+   "etiqueta": "Versículo 4a",
+   "titulo": "Sepultados con él",
+   "nota": "Es un aoristo <b>segundo</b> pasivo: tiene la η, pero no la θ. El aumento va entre la preposición y el tema: συν-ε-τάφη-μεν."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué αὐτῷ está en dativo?",
+   "mostrar": "συνετάφημεν οὖν αὐτῷ",
+   "opciones": [
+    "Por el συν- del verbo: «con él»",
+    "Porque es el sujeto del verbo",
+    "Porque lo pide διά"
+   ],
+   "correcta": 0,
+   "explica": "σύν se construye con dativo, también cuando forma parte de un verbo. διά rige aquí a τοῦ βαπτίσματος, en genitivo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:4",
+   "he": "ἵνα ὥσπερ ἠγέρθη Χριστὸς ἐκ νεκρῶν διὰ τῆς δόξης τοῦ πατρός, οὕτως καὶ ἡμεῖς ἐν καινότητι ζωῆς περιπατήσωμεν",
+   "tr": "hina hōsper ēgerthē Christos ek nekrōn dia tēs doxēs tou patros, houtōs kai hēmeis en kainotēti zōēs peripatēsōmen",
+   "es": "para que, así como Cristo fue resucitado de entre los muertos por la gloria del Padre, así también nosotros andemos en una vida nueva",
+   "palabras": [
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "ὥσπερ",
+     "hōsper",
+     "así como"
+    ],
+    [
+     "ἠγέρθη",
+     "ēgerthē",
+     "fue resucitado: aoristo pasivo de ἐγείρω"
+    ],
+    [
+     "Χριστὸς",
+     "Christos",
+     "Cristo: nominativo, sujeto"
+    ],
+    [
+     "ἐκ",
+     "ek",
+     "de entre"
+    ],
+    [
+     "νεκρῶν",
+     "nekrōn",
+     "muertos: genitivo plural"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por medio de"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "la"
+    ],
+    [
+     "δόξης",
+     "doxēs",
+     "gloria: genitivo singular"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "πατρός",
+     "patros",
+     "Padre: genitivo singular"
+    ],
+    [
+     "οὕτως",
+     "houtōs",
+     "así"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "también"
+    ],
+    [
+     "ἡμεῖς",
+     "hēmeis",
+     "nosotros: nominativo, con énfasis"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "καινότητι",
+     "kainotēti",
+     "novedad: dativo singular"
+    ],
+    [
+     "ζωῆς",
+     "zōēs",
+     "de vida: genitivo singular"
+    ],
+    [
+     "περιπατήσωμεν",
+     "peripatēsōmen",
+     "andemos: aoristo, subjuntivo, 1ª plural"
+    ]
+   ],
+   "etiqueta": "Versículo 4b",
+   "titulo": "Para que andemos",
+   "nota": "Entre ἵνα y su verbo, περιπατήσωμεν, caben dieciséis palabras. Cuando veas ἵνα, ten paciencia: el subjuntivo llegará."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué verbo depende de ἵνα en esta frase?",
+   "opciones": [
+    "περιπατήσωμεν, subjuntivo",
+    "ἠγέρθη, indicativo",
+    "Ninguno: se sobrentiende"
+   ],
+   "correcta": 0,
+   "explica": "ἠγέρθη pertenece a la comparación con ὥσπερ. El propósito lo expresa el subjuntivo: «para que andemos»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para los versículos 5 y 6",
+   "ids": [
+    "gr:62-symphytos",
+    "gr:62-homoioma",
+    "gr:62-palaios",
+    "gr:37-synestaurothe",
+    "gr:62-meketi",
+    "gr:62-douleuo"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:5",
+   "he": "εἰ γὰρ σύμφυτοι γεγόναμεν τῷ ὁμοιώματι τοῦ θανάτου αὐτοῦ, ἀλλὰ καὶ τῆς ἀναστάσεως ἐσόμεθα",
+   "tr": "ei gar symphytoi gegonamen tō homoiōmati tou thanatou autou, alla kai tēs anastaseōs esometha",
+   "es": "Porque si hemos sido unidos a él en la semejanza de su muerte, también lo seremos en la de su resurrección",
+   "palabras": [
+    [
+     "εἰ",
+     "ei",
+     "si"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "σύμφυτοι",
+     "symphytoi",
+     "unidos, crecidos juntos: nominativo plural"
+    ],
+    [
+     "γεγόναμεν",
+     "gegonamen",
+     "hemos llegado a ser: perfecto, 1ª plural"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "la (neutro en griego)"
+    ],
+    [
+     "ὁμοιώματι",
+     "homoiōmati",
+     "semejanza: dativo singular neutro"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "de la"
+    ],
+    [
+     "θανάτου",
+     "thanatou",
+     "muerte: genitivo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "ἀλλὰ",
+     "alla",
+     "entonces, ciertamente"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "también"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "de la"
+    ],
+    [
+     "ἀναστάσεως",
+     "anastaseōs",
+     "resurrección: genitivo singular"
+    ],
+    [
+     "ἐσόμεθα",
+     "esometha",
+     "seremos: futuro de εἰμί"
+    ]
+   ],
+   "etiqueta": "Versículo 5",
+   "titulo": "Unidos en su muerte y en su resurrección",
+   "nota": "La segunda mitad está abreviada. Hay que repetir mentalmente las palabras de la primera: «seremos <b>[unidos en la semejanza]</b> de la resurrección»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "γεγόναμεν es perfecto. ¿Qué añade a «unidos»?",
+   "mostrar": "γεγόναμεν",
+   "opciones": [
+    "Que la unión permanece",
+    "Que la unión aún no ha ocurrido",
+    "Que la unión ya terminó"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto mira el resultado presente: hemos llegado a estar unidos, y lo estamos."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "τοῦτο γινώσκοντες ὅτι ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη",
+   "tr": "touto ginōskontes hoti ho palaios hēmōn anthrōpos synestaurōthē",
+   "es": "sabiendo esto: que nuestro viejo hombre fue crucificado con él",
+   "palabras": [
+    [
+     "τοῦτο",
+     "touto",
+     "esto: acusativo neutro"
+    ],
+    [
+     "γινώσκοντες",
+     "ginōskontes",
+     "sabiendo: participio presente activo, nominativo plural"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "que"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "παλαιὸς",
+     "palaios",
+     "viejo: nominativo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre: nominativo, sujeto"
+    ],
+    [
+     "συνεσταυρώθη",
+     "synestaurōthē",
+     "fue crucificado con: aoristo pasivo, 3ª singular"
+    ]
+   ],
+   "etiqueta": "Versículo 6a",
+   "titulo": "El viejo hombre",
+   "nota": "Aquí τοῦτο apunta hacia adelante: «esto» es lo que sigue a ὅτι. «El viejo hombre» es lo que éramos en Adán, antes de estar unidos a Cristo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica la voz de συνεσταυρώθη?",
+   "mostrar": "συνεσταυρώθη",
+   "opciones": [
+    "Que el viejo hombre recibió la acción",
+    "Que el viejo hombre se crucificó a sí mismo",
+    "Que el viejo hombre debe crucificarse cada día"
+   ],
+   "correcta": 0,
+   "explica": "Es pasiva e indicativa: se afirma un hecho recibido, no se da una orden."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "ἵνα καταργηθῇ τὸ σῶμα τῆς ἁμαρτίας, τοῦ μηκέτι δουλεύειν ἡμᾶς τῇ ἁμαρτίᾳ",
+   "tr": "hina katargēthē to sōma tēs hamartias, tou mēketi douleuein hēmas tē hamartia",
+   "es": "para que el cuerpo del pecado quede sin poder, a fin de que ya no seamos esclavos del pecado",
+   "palabras": [
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "καταργηθῇ",
+     "katargēthē",
+     "quede sin efecto: aoristo pasivo, subjuntivo, 3ª singular"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "σῶμα",
+     "sōma",
+     "cuerpo: nominativo, sujeto"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "del"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecado: genitivo"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "para (artículo con infinitivo)"
+    ],
+    [
+     "μηκέτι",
+     "mēketi",
+     "ya no"
+    ],
+    [
+     "δουλεύειν",
+     "douleuein",
+     "servir como esclavos: infinitivo presente"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "nosotros: acusativo, sujeto del infinitivo"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "al"
+    ],
+    [
+     "ἁμαρτίᾳ",
+     "hamartia",
+     "pecado: dativo, el amo"
+    ]
+   ],
+   "etiqueta": "Versículo 6b",
+   "titulo": "Para qué"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el sujeto de δουλεύειν, «servir»?",
+   "opciones": [
+    "ἡμᾶς, «nosotros»",
+    "τὸ σῶμα, «el cuerpo»",
+    "τῇ ἁμαρτίᾳ, «el pecado»"
+   ],
+   "correcta": 0,
+   "explica": "El infinitivo lleva su sujeto en acusativo. El dativo señala al amo a quien ya no servimos."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres palabras con σύν",
+   "columnas": [
+    "Palabra",
+    "Análisis",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "συνετάφημεν",
+     "aoristo pasivo, 1ª plural (6:4)",
+     "fuimos sepultados con él"
+    ],
+    [
+     "σύμφυτοι",
+     "adjetivo, nominativo plural (6:5)",
+     "unidos, crecidos juntos"
+    ],
+    [
+     "συνεσταυρώθη",
+     "aoristo pasivo, 3ª singular (6:6)",
+     "fue crucificado con él"
+    ]
+   ],
+   "etiqueta": "Lo que el griego deja ver",
+   "despues": "La ν de σύν se vuelve <b>μ</b> ante φ (σύμφυτος) y desaparece en συσταυρόω, pero reaparece ante el aumento: συν-ε-σταυρώθη. El prefijo repite la idea central: lo que le ocurrió a Cristo nos alcanza, porque estamos <b>con él</b>."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que el griego deja ver",
+   "titulo": "Hechos y propósitos",
+   "html": "<p>Mira cómo se reparte el pasaje:</p><ul><li>Los <b>hechos</b> van en indicativo, y casi todos son pasivos: fuimos bautizados, fuimos sepultados, fue crucificado. Dios actúa; nosotros recibimos.</li><li>Los <b>propósitos</b> van con ἵνα y subjuntivo: <b>para que</b> andemos en vida nueva, <b>para que</b> el cuerpo del pecado quede sin poder.</li></ul><p>El aoristo no demuestra por sí solo que algo ocurriera «de una vez para siempre». Eso lo dice Pablo con una palabra expresa, ἐφάπαξ, al hablar de la muerte de Cristo (6:10).</p><p>Y καταργηθῇ no es «destruido» en el sentido de desaparecer: es quedar <b>sin efecto</b>. El pecado sigue llamando, pero ya no es el amo.</p><div class='puente'>Primero el <b>indicativo</b> (lo que Dios hizo), después el <b>imperativo</b> (6:11–13, «considérense muertos», «preséntense a Dios»). Los comentarios hablan del «indicativo y el imperativo» para referirse a este orden, tan propio de Pablo.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su lema.",
+   "pares": [
+    [
+     "ἠγέρθη",
+     "ἐγείρω"
+    ],
+    [
+     "συνετάφημεν",
+     "συνθάπτω"
+    ],
+    [
+     "γεγόναμεν",
+     "γίνομαι"
+    ],
+    [
+     "ἐσόμεθα",
+     "εἰμί"
+    ],
+    [
+     "καταργηθῇ",
+     "καταργέω"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Con él crucificados, con él sepultados, con él en vida nueva: todo el pasaje cabe en un prefijo, σύν.",
+ "control": {
+  "paradigma": [
+   "μεν",
+   "συν",
+   "σταυρώθη",
+   "τάφη",
+   "συσταυρόω"
+  ],
+  "cotejo": [
+   [
+    "ἀγνοεῖτε",
+    "V-PAI-2P"
+   ],
+   [
+    "ὅσοι",
+    "K-NPM"
+   ],
+   [
+    "ἐβαπτίσθημεν",
+    "V-API-1P"
+   ],
+   [
+    "Χριστόν",
+    "N-ASM"
+   ],
+   [
+    "θάνατον",
+    "N-ASM"
+   ],
+   [
+    "συνετάφημεν",
+    "V-2API-1P"
+   ],
+   [
+    "αὐτῷ",
+    "P-DSM"
+   ],
+   [
+    "βαπτίσματος",
+    "N-GSN"
+   ],
+   [
+    "ἠγέρθη",
+    "V-API-3S"
+   ],
+   [
+    "νεκρῶν",
+    "A-GPM"
+   ],
+   [
+    "δόξης",
+    "N-GSF"
+   ],
+   [
+    "πατρός",
+    "N-GSM"
+   ],
+   [
+    "ἡμεῖς",
+    "P-1NP"
+   ],
+   [
+    "καινότητι",
+    "N-DSF"
+   ],
+   [
+    "ζωῆς",
+    "N-GSF"
+   ],
+   [
+    "περιπατήσωμεν",
+    "V-AAS-1P"
+   ],
+   [
+    "σύμφυτοι",
+    "A-NPM"
+   ],
+   [
+    "γεγόναμεν",
+    "V-2RAI-1P"
+   ],
+   [
+    "ὁμοιώματι",
+    "N-DSN"
+   ],
+   [
+    "θανάτου",
+    "N-GSM"
+   ],
+   [
+    "ἀναστάσεως",
+    "N-GSF"
+   ],
+   [
+    "ἐσόμεθα",
+    "V-FDI-1P"
+   ],
+   [
+    "τοῦτο",
+    "D-ASN"
+   ],
+   [
+    "γινώσκοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "παλαιός",
+    "A-NSM"
+   ],
+   [
+    "ἄνθρωπος",
+    "N-NSM"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "καταργηθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "σῶμα",
+    "N-NSN"
+   ],
+   [
+    "ἁμαρτίας",
+    "N-GSF"
+   ],
+   [
+    "δουλεύειν",
+    "V-PAN"
+   ],
+   [
+    "ἡμᾶς",
+    "P-1AP"
+   ],
+   [
+    "ἁμαρτίᾳ",
+    "N-DSF"
+   ]
+  ]
+ }
+}

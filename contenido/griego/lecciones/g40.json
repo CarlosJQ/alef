@@ -1,0 +1,422 @@
+{
+ "id": "g40",
+ "titulo": "ἵνα y el propósito; οὐ μή",
+ "tarjetas": [
+  {
+   "id": "gr:40-hina",
+   "frente": "ἵνα",
+   "atras": "para que, que",
+   "tr": "hina",
+   "nota": "Más de 600 veces en el Nuevo Testamento. Pide subjuntivo."
+  },
+  {
+   "id": "gr:40-hopos",
+   "frente": "ὅπως",
+   "atras": "para que, a fin de que",
+   "tr": "hopōs",
+   "nota": "Hermana menos frecuente de ἵνα."
+  },
+  {
+   "id": "gr:40-hoste",
+   "frente": "ὥστε",
+   "atras": "de modo que, así que",
+   "tr": "hōste",
+   "nota": "Mira al resultado. Está en Juan 3:16."
+  },
+  {
+   "id": "gr:40-hiname",
+   "frente": "ἵνα μή",
+   "atras": "para que no",
+   "tr": "hina mē",
+   "nota": "«Para que no pequen» (1 Juan 2:1)."
+  },
+  {
+   "id": "gr:40-oume",
+   "frente": "οὐ μή",
+   "atras": "de ningún modo, jamás",
+   "tr": "ou mē",
+   "nota": "Dos negaciones que se refuerzan."
+  },
+  {
+   "id": "gr:40-sothe",
+   "frente": "σωθῇ",
+   "atras": "sea salvo",
+   "tr": "sōthē",
+   "nota": "Aoristo pasivo subjuntivo de σῴζω."
+  },
+  {
+   "id": "gr:38-eche",
+   "frente": "ἔχῃ",
+   "atras": "tenga",
+   "tr": "echē",
+   "nota": "Presente subjuntivo de ἔχω. Está en Juan 3:16."
+  },
+  {
+   "id": "gr:40-idosin",
+   "frente": "ἴδωσιν",
+   "atras": "vean",
+   "tr": "idōsin",
+   "nota": "Aoristo subjuntivo: compara εἶδον, «vi»."
+  },
+  {
+   "id": "gr:40-plerothe",
+   "frente": "πληρωθῇ",
+   "atras": "se cumpla",
+   "tr": "plērōthē",
+   "nota": "Frecuente en Mateo, al citar a los profetas."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra clave",
+   "titulo": "ἵνα responde «¿para qué?»",
+   "html": "<p>La palabra que más a menudo acompaña al subjuntivo es <b>ἵνα</b>. Su uso más común es expresar <b>propósito</b>: dice para qué se hace algo.</p><p>En español pasa lo mismo: «te escribo <b>para que sepas</b>». Después de «para que» usamos subjuntivo, igual que el griego después de ἵνα.</p><p>Si el propósito es evitar algo, se añade μή: <b>ἵνα μή</b>, «para que no».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:17",
+   "he": "ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ",
+   "tr": "all’ hina sōthē ho kosmos di’ autou",
+   "es": "sino para que el mundo sea salvo por medio de él",
+   "palabras": [
+    [
+     "ἀλλ’",
+     "all’",
+     "sino"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "σωθῇ",
+     "sōthē",
+     "sea salvo"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "κόσμος",
+     "kosmos",
+     "mundo"
+    ],
+    [
+     "δι’",
+     "di’",
+     "por medio de"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "él"
+    ]
+   ],
+   "titulo": "Para qué vino el Hijo",
+   "nota": "La primera parte del versículo niega un propósito (para que condene al mundo) y esta afirma el verdadero. σωθῇ tiene las dos señales que conoces: <b>-θ-</b> del aoristo pasivo y <b>-ῇ</b> del subjuntivo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué expresa ἵνα en esta frase de Juan?",
+   "mostrar": "ἵνα σωθῇ",
+   "opciones": [
+    "El propósito del envío",
+    "La causa del envío",
+    "El momento del envío"
+   ],
+   "correcta": 0,
+   "explica": "Responde a «¿para qué envió Dios a su Hijo?»: para que el mundo sea salvo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Palabras que enlazan",
+   "ids": [
+    "gr:40-hina",
+    "gr:40-hiname",
+    "gr:40-hopos",
+    "gr:40-hoste"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "<b>ὅπως</b> también introduce propósito. Jesús dice: «brille su luz delante de los hombres, <b>para que vean</b> (ὅπως ἴδωσιν) sus buenas obras» (Mateo 5:16)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 5:16, ¿qué función cumple ὅπως?",
+   "mostrar": "ὅπως ἴδωσιν",
+   "opciones": [
+    "Introduce el propósito",
+    "Introduce una pregunta",
+    "Introduce la causa"
+   ],
+   "correcta": 0,
+   "explica": "La luz brilla con un fin: que la gente vea las buenas obras y glorifique al Padre."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres trabajos de ἵνα",
+   "columnas": [
+    "Uso",
+    "Pregunta que responde",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Propósito",
+     "¿Para qué?",
+     "Juan 3:17: para que el mundo sea salvo"
+    ],
+    [
+     "Resultado",
+     "¿Con qué consecuencia?",
+     "Juan 9:2: ¿quién pecó, de modo que naciera ciego?"
+    ],
+    [
+     "Contenido",
+     "¿Cuál? ¿En qué consiste?",
+     "Juan 15:12: este es mi mandamiento: que se amen"
+    ]
+   ],
+   "etiqueta": "No siempre es «para que»",
+   "despues": "El propósito es lo más frecuente. Los otros dos se reconocen porque «para que» no encaja: los padres de aquel ciego no pecaron <i>con el fin</i> de que naciera ciego."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 15:12",
+   "he": "αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμὴ ἵνα ἀγαπᾶτε ἀλλήλους",
+   "tr": "hautē estin hē entolē hē emē hina agapate allēlous",
+   "es": "este es mi mandamiento: que se amen unos a otros",
+   "palabras": [
+    [
+     "αὕτη",
+     "hautē",
+     "este (femenino en griego)"
+    ],
+    [
+     "ἐστὶν",
+     "estin",
+     "es"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el"
+    ],
+    [
+     "ἐντολὴ",
+     "entolē",
+     "mandamiento"
+    ],
+    [
+     "ἐμὴ",
+     "emē",
+     "mío"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "que"
+    ],
+    [
+     "ἀγαπᾶτε",
+     "agapate",
+     "amen"
+    ],
+    [
+     "ἀλλήλους",
+     "allēlous",
+     "unos a otros"
+    ]
+   ],
+   "titulo": "ἵνα de contenido",
+   "nota": "Aquí ἵνα no dice para qué sirve el mandamiento, sino <b>cuál es</b>. La traducción más natural es «que»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «este es mi mandamiento: ἵνα ἀγαπᾶτε ἀλλήλους», ἵνα introduce…",
+   "opciones": [
+    "El contenido del mandamiento",
+    "La razón del mandamiento",
+    "El tiempo del mandamiento"
+   ],
+   "correcta": 0,
+   "explica": "Explica en qué consiste el mandamiento: que se amen unos a otros."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado al interpretar",
+   "titulo": "Propósito y resultado se tocan",
+   "html": "<p>A veces los comentaristas dudan entre «para que» y «de modo que». La gramática no siempre lo resuelve: decide el contexto.</p><p>Cuando quien actúa es Dios, la diferencia se hace pequeña, porque <b>lo que él se propone, lo cumple</b>. Por eso Mateo puede escribir que algo sucedió <b>ἵνα πληρωθῇ</b>, «para que se cumpliera» lo dicho por el profeta (1:22).</p><p>Para un resultado claro, el griego tiene <b>ὥστε</b>: «de tal manera amó Dios al mundo, <b>que</b> dio a su Hijo» (Juan 3:16).</p><div class='puente'>Cuando un análisis hable de una <b>cláusula final</b> o <b>télica</b>, se refiere al propósito; <b>consecutiva</b>, al resultado; y <b>epexegética</b>, al contenido, porque «explica» la palabra anterior.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Subjuntivos frecuentes tras ἵνα",
+   "ids": [
+    "gr:40-sothe",
+    "gr:38-eche",
+    "gr:40-idosin",
+    "gr:40-plerothe"
+   ],
+   "etiqueta": "Formas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Mateo 1:22: «Todo esto ha sucedido ἵνα πληρωθῇ lo dicho». ¿Cuál es el sentido?",
+   "mostrar": "ἵνα πληρωθῇ",
+   "opciones": [
+    "para que se cumpliera",
+    "porque se cumplió",
+    "cuando se cumplió"
+   ],
+   "correcta": 0,
+   "explica": "ἵνα con subjuntivo mira hacia el fin: el plan de Dios anunciado por el profeta."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La negación más fuerte",
+   "titulo": "οὐ μή",
+   "html": "<p>En la lección 19 viste dos negaciones: οὐ, para los hechos, y μή, para lo demás. Cuando se juntan, <b>οὐ μή</b> con subjuntivo, casi siempre aoristo, forman <b>la negación más enfática</b> del griego sobre el futuro: «de ningún modo», «jamás».</p><p>No se anulan entre sí: se suman. No es una simple predicción; el que habla descarta la posibilidad.</p><p>Aparece más de ochenta veces, muchas de ellas en labios de Jesús.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 10:28",
+   "he": "καὶ οὐ μὴ ἀπόλωνται εἰς τὸν αἰῶνα",
+   "tr": "kai ou mē apolōntai eis ton aiōna",
+   "es": "y no perecerán jamás",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "οὐ μὴ",
+     "ou mē",
+     "de ningún modo"
+    ],
+    [
+     "ἀπόλωνται",
+     "apolōntai",
+     "perecerán (subjuntivo)"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "por, hasta"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "la"
+    ],
+    [
+     "αἰῶνα",
+     "aiōna",
+     "eternidad, era"
+    ]
+   ],
+   "titulo": "La promesa a las ovejas",
+   "nota": "El griego acumula seguridad: οὐ μή, «de ningún modo», y εἰς τὸν αἰῶνα, «por la eternidad». La promesa descansa en quien sostiene: «nadie las arrebatará de mi mano»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Al que viene a mí, οὐ μὴ ἐκβάλω ἔξω» (Juan 6:37). ¿Qué promete Jesús?",
+   "mostrar": "οὐ μὴ ἐκβάλω",
+   "opciones": [
+    "Que de ningún modo lo echará fuera",
+    "Que quizá no lo eche fuera",
+    "Que no lo echa fuera por ahora"
+   ],
+   "correcta": 0,
+   "explica": "οὐ μή con subjuntivo aoristo es la negación más enfática: descarta la posibilidad misma."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos palabras, un «jamás»",
+   "ids": [
+    "gr:40-oume"
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada expresión con su sentido.",
+   "pares": [
+    [
+     "ἵνα",
+     "para que"
+    ],
+    [
+     "ἵνα μή",
+     "para que no"
+    ],
+    [
+     "ὥστε",
+     "de modo que"
+    ],
+    [
+     "οὐ μή",
+     "de ningún modo"
+    ],
+    [
+     "σωθῇ",
+     "sea salvo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "ἵνα suele decir para qué; a veces, con qué resultado o en qué consiste. Y οὐ μή cierra la puerta a toda duda.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "σωθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "ἴδωσιν",
+    "V-2AAS-3P"
+   ],
+   [
+    "ἀγαπᾶτε",
+    "V-PAS-2P"
+   ],
+   [
+    "πληρωθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "ἔχῃ",
+    "V-PAS-3S"
+   ],
+   [
+    "ἀπόλωνται",
+    "V-2AMS-3P"
+   ],
+   [
+    "ἐκβάλω",
+    "V-2AAS-1S"
+   ],
+   [
+    "εἶδον",
+    "V-2AAI"
+   ],
+   [
+    "αὕτη",
+    "D-NSF"
+   ],
+   [
+    "αἰῶνα",
+    "N-ASM"
+   ]
+  ]
+ }
+}

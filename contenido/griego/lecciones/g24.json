@@ -1,0 +1,593 @@
+{
+ "id": "g24",
+ "titulo": "Usos del dativo · Romanos 6:6",
+ "tarjetas": [
+  {
+   "id": "gr:24-polys",
+   "frente": "πολύς",
+   "atras": "mucho",
+   "tr": "polys",
+   "nota": "Femenino πολλή, neutro πολύ. De ahí «polígono»."
+  },
+  {
+   "id": "gr:24-megas",
+   "frente": "μέγας",
+   "atras": "grande",
+   "tr": "megas",
+   "nota": "Femenino μεγάλη, neutro μέγα. De ahí «megáfono»."
+  },
+  {
+   "id": "gr:24-polloi",
+   "frente": "πολλοί",
+   "atras": "muchos",
+   "tr": "polloi",
+   "nota": "Nominativo plural masculino de πολύς."
+  },
+  {
+   "id": "gr:24-hymin",
+   "frente": "ὑμῖν",
+   "atras": "a ustedes, para ustedes",
+   "tr": "hymin",
+   "nota": "Dativo plural: el destinatario."
+  },
+  {
+   "id": "gr:24-logoi",
+   "frente": "λόγῳ",
+   "atras": "con una palabra",
+   "tr": "logō",
+   "nota": "Dativo de instrumento (Mateo 8:16)."
+  },
+  {
+   "id": "gr:24-teikardiai",
+   "frente": "τῇ καρδίᾳ",
+   "atras": "de corazón, en cuanto al corazón",
+   "tr": "tē kardia",
+   "nota": "Dativo de relación (Mateo 5:8)."
+  },
+  {
+   "id": "gr:24-toikyrioi",
+   "frente": "τῷ κυρίῳ",
+   "atras": "para el Señor",
+   "tr": "tō kyriō",
+   "nota": "Dativo de ventaja (Romanos 14:8)."
+  },
+  {
+   "id": "gr:24-teihamartiai",
+   "frente": "τῇ ἁμαρτίᾳ",
+   "atras": "al pecado, en cuanto al pecado",
+   "tr": "tē hamartia",
+   "nota": "Dativo: fíjate en la iota suscrita (Romanos 6)."
+  },
+  {
+   "id": "gr:24-somahamartias",
+   "frente": "τὸ σῶμα τῆς ἁμαρτίας",
+   "atras": "el cuerpo del pecado",
+   "tr": "to sōma tēs hamartias",
+   "nota": "Frase de Romanos 6:6: σῶμα en nominativo, ἁμαρτίας en genitivo."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Más que «a»",
+   "titulo": "Los trabajos del dativo",
+   "html": "<p>El dativo responde a menudo a «¿<b>a quién</b>?». Pero también puede responder a «¿<b>con qué</b>?», «¿<b>en qué</b>?», «¿<b>para quién</b>?» y «¿<b>en cuanto a qué</b>?».</p><p>Muchas veces una preposición, como ἐν, aclara el sentido. Cuando el dativo va <b>solo</b>, lo decide el contexto, igual que con el genitivo.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cinco usos frecuentes",
+   "columnas": [
+    "Uso",
+    "Pregunta",
+    "Ejemplo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "Destinatario",
+     "¿A quién?",
+     "δίδωμι ὑμῖν",
+     "les doy a ustedes (Juan 14:27)"
+    ],
+    [
+     "Instrumento",
+     "¿Con qué?",
+     "λόγῳ",
+     "con una palabra (Mateo 8:16)"
+    ],
+    [
+     "Esfera",
+     "¿En qué ámbito?",
+     "τῇ πίστει",
+     "en la fe (Hechos 16:5)"
+    ],
+    [
+     "Ventaja",
+     "¿Para quién?",
+     "τῷ κυρίῳ ζῶμεν",
+     "vivimos para el Señor (Romanos 14:8)"
+    ],
+    [
+     "Relación",
+     "¿En cuanto a qué?",
+     "τῇ καρδίᾳ",
+     "de corazón (Mateo 5:8)"
+    ]
+   ],
+   "etiqueta": "Mapa",
+   "despues": "Las fronteras no son rígidas: esfera y relación a veces se tocan. El de ventaja, cuando perjudica a alguien, se llama de <b>desventaja</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «εἰρήνην τὴν ἐμὴν δίδωμι ὑμῖν» (Juan 14:27), ¿qué es ὑμῖν?",
+   "mostrar": "δίδωμι ὑμῖν",
+   "opciones": [
+    "El destinatario: «a ustedes»",
+    "El instrumento: «con ustedes»",
+    "El objeto directo: lo que se da"
+   ],
+   "correcta": 0,
+   "explica": "Lo que se da es la paz, en acusativo. Quienes la reciben, ὑμῖν, van en dativo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 8:16",
+   "he": "ἐξέβαλεν τὰ πνεύματα λόγῳ",
+   "tr": "exebalen ta pneumata logō",
+   "es": "Expulsó a los espíritus con una palabra",
+   "palabras": [
+    [
+     "ἐξέβαλεν",
+     "exebalen",
+     "expulsó, echó fuera"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "los"
+    ],
+    [
+     "πνεύματα",
+     "pneumata",
+     "espíritus: acusativo plural neutro"
+    ],
+    [
+     "λόγῳ",
+     "logō",
+     "con una palabra: dativo singular"
+    ]
+   ],
+   "titulo": "El instrumento",
+   "nota": "Cuatro palabras griegas bastan para contarlo. No hizo falta un ritual: una palabra de Jesús fue suficiente."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El dativo en acción",
+   "ids": [
+    "gr:24-hymin",
+    "gr:24-logoi",
+    "gr:24-teikardiai",
+    "gr:24-toikyrioi",
+    "gr:24-teihamartiai"
+   ],
+   "etiqueta": "Formas clave",
+   "intro": "Son formas en dativo tomadas de versículos reales."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada dativo con su uso.",
+   "pares": [
+    [
+     "λόγῳ (Mateo 8:16)",
+     "instrumento"
+    ],
+    [
+     "ὑμῖν (Juan 14:27)",
+     "destinatario"
+    ],
+    [
+     "τῷ κυρίῳ (Romanos 14:8)",
+     "ventaja"
+    ],
+    [
+     "τῇ καρδίᾳ (Mateo 5:8)",
+     "relación"
+    ]
+   ],
+   "explica": "«Los limpios de corazón» son limpios en cuanto al corazón."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Dos adjetivos irregulares",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "πολύς",
+     "πολλή",
+     "πολύ"
+    ],
+    [
+     "Acusativo",
+     "πολύν",
+     "πολλήν",
+     "πολύ"
+    ],
+    [
+     "Nominativo",
+     "μέγας",
+     "μεγάλη",
+     "μέγα"
+    ],
+    [
+     "Acusativo",
+     "μέγαν",
+     "μεγάλην",
+     "μέγα"
+    ]
+   ],
+   "etiqueta": "Un descanso de los casos",
+   "intro": "Solo son irregulares el masculino y el neutro de estas formas. En todas las demás, el tema es πολλ- o μεγαλ- y las terminaciones son las de siempre: πολλοῦ, πολλοί o μεγάλου."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:24-polys",
+    "gr:24-megas",
+    "gr:24-polloi"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es la forma de diccionario de esta palabra?",
+   "mostrar": "μεγάλην",
+   "opciones": [
+    "μέγας",
+    "μεγάλος",
+    "μεγαλύς"
+   ],
+   "correcta": 0,
+   "explica": "En las demás formas aparece el tema largo, μεγαλ-, pero el léxico la registra como μέγας."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Hacia Romanos 6",
+   "titulo": "Morir «al pecado»",
+   "html": "<p>En Romanos 6:2 Pablo pregunta: «Los que morimos τῇ ἁμαρτίᾳ, ¿cómo viviremos aún en él?».</p><p>No es un instrumento («con el pecado») ni una causa («por culpa del pecado»). Es un dativo de <b>relación</b>: morimos <b>en cuanto al</b> pecado; se rompió el vínculo que nos ataba a él. En el versículo 10 usa el mismo dativo al hablar de la muerte de Cristo y, al lado, pone el contrario: vive τῷ θεῷ, «para Dios».</p><p>Pablo trata al pecado como a un amo. Con esa imagen en mente, vamos al versículo 6.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La frase del versículo",
+   "ids": [
+    "gr:24-somahamartias"
+   ],
+   "etiqueta": "Frase clave"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "τοῦτο γινώσκοντες ὅτι ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη, ἵνα καταργηθῇ τὸ σῶμα τῆς ἁμαρτίας τοῦ μηκέτι δουλεύειν ἡμᾶς τῇ ἁμαρτίᾳ",
+   "tr": "touto ginōskontes hoti ho palaios hēmōn anthrōpos synestaurōthē, hina katargēthē to sōma tēs hamartias tou mēketi douleuein hēmas tē hamartia",
+   "es": "Sabiendo esto: que nuestro viejo hombre fue crucificado con él, para que el cuerpo del pecado quede sin poder, a fin de que ya no seamos esclavos del pecado",
+   "palabras": [
+    [
+     "τοῦτο",
+     "touto",
+     "esto"
+    ],
+    [
+     "γινώσκοντες",
+     "ginōskontes",
+     "sabiendo"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "que"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "παλαιὸς",
+     "palaios",
+     "viejo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros: genitivo plural"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre: nominativo, sujeto"
+    ],
+    [
+     "συνεσταυρώθη",
+     "synestaurōthē",
+     "fue crucificado con [él]"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "καταργηθῇ",
+     "katargēthē",
+     "sea dejado sin efecto, sin poder"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "σῶμα",
+     "sōma",
+     "cuerpo: nominativo, sujeto de καταργηθῇ"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "del"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecado: genitivo singular"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "(con el infinitivo: «para»)"
+    ],
+    [
+     "μηκέτι",
+     "mēketi",
+     "ya no"
+    ],
+    [
+     "δουλεύειν",
+     "douleuein",
+     "servir como esclavos"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "nosotros: acusativo"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "al"
+    ],
+    [
+     "ἁμαρτίᾳ",
+     "hamartia",
+     "pecado: dativo singular"
+    ]
+   ],
+   "titulo": "Un versículo con todos los casos",
+   "nota": "Todavía no conoces los verbos; los estudiarás en los módulos siguientes. Fíjate hoy en los sustantivos y en sus casos. El acusativo ἡμᾶς se traduce como sujeto de «servir»: lo verás en la lección 42."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En este versículo aparecen ἁμαρτίας y ἁμαρτίᾳ. ¿Cuáles son sus casos, en ese orden?",
+   "opciones": [
+    "Genitivo y dativo",
+    "Acusativo y nominativo",
+    "Dativo y genitivo"
+   ],
+   "correcta": 0,
+   "explica": "τῆς ἁμαρτίας, «del pecado»; τῇ ἁμαρτίᾳ, «al pecado». La iota suscrita delata al dativo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "¿Qué es «el cuerpo del pecado»?",
+   "html": "<p>El genitivo τῆς ἁμαρτίας admite varias explicaciones:</p><ul><li><b>Cualidad o posesión</b>: nuestro cuerpo en cuanto dominado por el pecado, que lo usa como instrumento. Apoyo: 6:12–13 habla del «cuerpo mortal» y de sus miembros. Es una lectura muy extendida.</li><li><b>Aposición</b>: el pecado mismo, imaginado como un cuerpo, una masa entera que pierde su poder.</li><li><b>Sentido colectivo</b>: la humanidad unida a Adán, de la que habla el capítulo 5.</li></ul><p>Ninguna enseña que el cuerpo humano sea malo en sí. El mismo Pablo pide ofrecer a Dios los miembros (6:13) y espera que Dios dé vida a nuestros cuerpos mortales (8:11).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Un comentario dice: «τῆς ἁμαρτίας es aquí genitivo de cualidad». ¿Qué está afirmando?",
+   "mostrar": "τὸ σῶμα τῆς ἁμαρτίας",
+   "opciones": [
+    "Que es el cuerpo caracterizado por el pecado",
+    "Que el cuerpo es una parte del pecado",
+    "Que el cuerpo peca contra alguien"
+   ],
+   "correcta": 0,
+   "explica": "Genitivo de cualidad: describe cómo es el cuerpo, no de qué forma parte ni contra quién actúa."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "τῇ ἁμαρτίᾳ: ¿esclavos de quién?",
+   "html": "<p>El verbo δουλεύειν, «servir como esclavo», lleva en dativo a la persona a la que se sirve: es el dativo del <b>destinatario</b> del servicio. Igual que en «nadie puede servir <b>a</b> dos señores».</p><p>Por eso τῇ ἁμαρτίᾳ no significa «por medio del pecado» ni «en el pecado». El pecado ocupa el lugar del <b>amo</b>. La buena noticia del versículo es que ese amo ha perdido a su esclavo: el viejo hombre murió con Cristo.</p><div class='puente'>La transliteración <i>tē hamartia</i> no muestra la iota suscrita. Cuando un análisis diga «dativo», búscala en el griego: <b>τῇ ἁμαρτίᾳ</b>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué papel tiene τῇ ἁμαρτίᾳ con el verbo «servir»?",
+   "mostrar": "τῇ ἁμαρτίᾳ",
+   "opciones": [
+    "Nombra al amo al que se servía",
+    "Indica el instrumento con que se servía",
+    "Señala el lugar donde se servía"
+   ],
+   "correcta": 0,
+   "explica": "δουλεύω pide en dativo a quien recibe el servicio. Pablo habla del pecado como de un amo."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Ya puedes mirar los sustantivos de Romanos 6:6 y decir qué hace cada uno. El módulo siguiente te abrirá los verbos.",
+ "control": {
+  "paradigma": [
+   "πολλ",
+   "μεγαλ",
+   "μεγάλος",
+   "μεγαλύς"
+  ],
+  "cotejo": [
+   [
+    "πολύς",
+    "A-NSM"
+   ],
+   [
+    "πολλή",
+    "A-NSF"
+   ],
+   [
+    "πολύ",
+    "A-NSN"
+   ],
+   [
+    "πολύ",
+    "A-ASN"
+   ],
+   [
+    "πολύν",
+    "A-ASM"
+   ],
+   [
+    "πολλήν",
+    "A-ASF"
+   ],
+   [
+    "πολλοί",
+    "A-NPM"
+   ],
+   [
+    "πολλοῦ",
+    "A-GSM"
+   ],
+   [
+    "μέγας",
+    "A-NSM"
+   ],
+   [
+    "μεγάλη",
+    "A-NSF"
+   ],
+   [
+    "μέγα",
+    "A-NSN"
+   ],
+   [
+    "μέγα",
+    "A-ASN"
+   ],
+   [
+    "μέγαν",
+    "A-ASM"
+   ],
+   [
+    "μεγάλην",
+    "A-ASF"
+   ],
+   [
+    "μεγάλου",
+    "A-GSM"
+   ],
+   [
+    "ὑμῖν",
+    "P-2DP"
+   ],
+   [
+    "λόγῳ",
+    "N-DSM"
+   ],
+   [
+    "πίστει",
+    "N-DSF"
+   ],
+   [
+    "κυρίῳ",
+    "N-DSM"
+   ],
+   [
+    "καρδίᾳ",
+    "N-DSF"
+   ],
+   [
+    "θεῷ",
+    "N-DSM"
+   ],
+   [
+    "πνεύματα",
+    "N-APN"
+   ],
+   [
+    "ἐξέβαλεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "εἰρήνην",
+    "N-ASF"
+   ],
+   [
+    "τοῦτο",
+    "D-ASN"
+   ],
+   [
+    "παλαιός",
+    "A-NSM"
+   ],
+   [
+    "ἄνθρωπος",
+    "N-NSM"
+   ],
+   [
+    "σῶμα",
+    "N-NSN"
+   ],
+   [
+    "ἁμαρτίας",
+    "N-GSF"
+   ],
+   [
+    "ἁμαρτίᾳ",
+    "N-DSF"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "καταργηθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "δουλεύειν",
+    "V-PAN"
+   ],
+   [
+    "γινώσκοντες",
+    "V-PAP-NPM"
+   ],
+   [
+    "ἡμᾶς",
+    "P-1AP"
+   ],
+   [
+    "ἡμῶν",
+    "P-1GP"
+   ]
+  ]
+ }
+}

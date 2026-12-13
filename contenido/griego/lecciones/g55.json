@@ -1,0 +1,367 @@
+{
+ "id": "g55",
+ "titulo": "Ediciones del Nuevo Testamento",
+ "tarjetas": [
+  {
+   "id": "gr:55-na28",
+   "frente": "NA28",
+   "atras": "Nestle-Aland, 28ª edición (2012)",
+   "tr": "",
+   "nota": "Edición crítica con un aparato de variantes muy amplio."
+  },
+  {
+   "id": "gr:55-ubs5",
+   "frente": "UBS5",
+   "atras": "edición para traductores de las Sociedades Bíblicas (2014)",
+   "tr": "",
+   "nota": "Mismo texto que NA28; explica menos variantes, con más detalle."
+  },
+  {
+   "id": "gr:55-sblgnt",
+   "frente": "SBLGNT",
+   "atras": "edición crítica de distribución gratuita (2010)",
+   "tr": "",
+   "nota": "Preparada por Michael Holmes."
+  },
+  {
+   "id": "gr:55-tr",
+   "frente": "Textus Receptus",
+   "atras": "el texto griego impreso de los siglos XVI y XVII",
+   "tr": "",
+   "nota": "En latín, «texto recibido». Se abrevia TR."
+  },
+  {
+   "id": "gr:55-byz",
+   "frente": "Texto bizantino",
+   "atras": "la forma del texto que traen la mayoría de los manuscritos",
+   "tr": "",
+   "nota": "También «texto mayoritario». Se abrevia Byz."
+  },
+  {
+   "id": "gr:55-diatheke",
+   "frente": "διαθήκη",
+   "atras": "pacto, testamento",
+   "tr": "diathēkē",
+   "nota": "En la Septuaginta traduce la palabra hebrea para «pacto»."
+  },
+  {
+   "id": "gr:55-koinos",
+   "frente": "κοινός",
+   "atras": "común; impuro",
+   "tr": "koinos",
+   "nota": "De ahí «koiné», la lengua común."
+  },
+  {
+   "id": "gr:55-anathema",
+   "frente": "ἀνάθεμα",
+   "atras": "maldito, bajo maldición",
+   "tr": "anathema",
+   "nota": "Gálatas 1:8. De ahí «anatema»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "¿Qué griego estoy leyendo?",
+   "html": "<p>No conservamos las hojas que escribieron Pablo o Lucas, sino <b>copias</b>: más de cinco mil manuscritos griegos, completos o en fragmentos. Casi no hay dos exactamente iguales.</p><p>Por eso, para imprimir un Nuevo Testamento griego, alguien tiene que <b>comparar</b> las copias y preparar una <b>edición</b>. Cuando un comentario dice «el texto griego dice…», está usando una de ellas.</p><p>Las ediciones coinciden en la gran mayoría del texto. En esta lección conocerás las principales y sabrás por qué a veces difieren.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las ediciones críticas más citadas",
+   "columnas": [
+    "Sigla",
+    "Qué es",
+    "Para quién"
+   ],
+   "filas": [
+    [
+     "NA28",
+     "Nestle-Aland, 28ª edición",
+     "estudio académico"
+    ],
+    [
+     "UBS5",
+     "Sociedades Bíblicas Unidas, 5ª edición",
+     "traductores"
+    ],
+    [
+     "SBLGNT",
+     "edición de Michael Holmes",
+     "uso libre y digital"
+    ]
+   ],
+   "etiqueta": "Hoy",
+   "despues": "Se llaman <b>críticas</b> porque examinan y comparan los testigos en cada lugar. NA28 y UBS5 imprimen <b>el mismo texto</b>; cambian las notas. Al pie llevan el <b>aparato crítico</b>: una lista abreviada de las variantes y de los manuscritos que las apoyan. En 2025 apareció una sexta edición, UBS6, con cambios en el texto de algunos libros, como Marcos, Hechos y Apocalipsis."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué se diferencian NA28 y UBS5?",
+   "opciones": [
+    "En las notas y el público al que se dirigen",
+    "En el texto griego que imprimen",
+    "En el idioma del texto"
+   ],
+   "correcta": 0,
+   "explica": "El texto es el mismo. NA28 recoge más variantes; UBS5 trata menos, con más detalle, para traductores."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un poco de historia",
+   "titulo": "Del taller de Erasmo al «texto recibido»",
+   "html": "<p>En <b>1516</b>, en Basilea, <b>Erasmo</b> publicó el primer Nuevo Testamento griego impreso que salió a la venta. Dispuso de pocos manuscritos, medievales, y trabajó con prisa; después lo corrigió en varias ediciones. La Políglota Complutense, de Alcalá, ya estaba impresa desde 1514, pero circuló más tarde.</p><p>Sobre esa base trabajaron <b>Estéfano</b> (Robert Estienne), que en 1551 añadió la división en versículos que todavía usamos, y Teodoro de Beza. En 1633, los impresores <b>Elzevir</b> lo presentaron como el texto «recibido por todos». De esa frase latina viene el nombre <b>Textus Receptus</b>.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De dónde viene el nombre «Textus Receptus»?",
+   "opciones": [
+    "Del prólogo de una edición impresa en 1633",
+    "De un decreto de un concilio antiguo",
+    "Del título que le puso Erasmo en 1516"
+   ],
+   "correcta": 0,
+   "explica": "Fue una frase de los impresores Elzevir: «el texto… recibido por todos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "No son lo mismo",
+   "titulo": "Recibido y mayoritario",
+   "html": "<p>El <b>texto bizantino</b> es la forma del texto que traen la mayoría de los manuscritos, sobre todo los copiados desde el siglo IX en el mundo de habla griega. Por eso también se llama <b>mayoritario</b>.</p><p>El Textus Receptus pertenece a esa familia, pero <b>no es idéntico</b>: se apoyó en unos pocos manuscritos y contiene lecturas que la mayoría no tiene. Un ejemplo conocido es la mención del Padre, el Verbo y el Espíritu en <b>1 Juan 5:7</b>: falta en casi todos los manuscritos griegos, y Erasmo solo la incluyó desde su tercera edición. La Trinidad se enseña con claridad en otros muchos textos.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Siglas de las ediciones",
+   "ids": [
+    "gr:55-na28",
+    "gr:55-ubs5",
+    "gr:55-sblgnt",
+    "gr:55-tr",
+    "gr:55-byz"
+   ],
+   "etiqueta": "Para reconocer"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es el texto bizantino?",
+   "opciones": [
+    "El que aparece en la mayoría de los manuscritos",
+    "El que imprimió Erasmo en 1516",
+    "El que publican hoy las Sociedades Bíblicas"
+   ],
+   "correcta": 0,
+   "explica": "«Mayoritario» y «bizantino» describen esa amplia familia. El Textus Receptus es pariente suyo, no su copia exacta."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "¿Qué texto hay detrás de mi Biblia?",
+   "columnas": [
+    "Versión",
+    "Texto que sigue, a grandes rasgos"
+   ],
+   "filas": [
+    [
+     "Reina (1569), Valera (1602)",
+     "Textus Receptus"
+    ],
+    [
+     "Reina-Valera 1909 y 1960",
+     "principalmente Textus Receptus"
+    ],
+    [
+     "La Biblia de las Américas",
+     "edición crítica"
+    ],
+    [
+     "Nueva Versión Internacional",
+     "edición crítica"
+    ],
+    [
+     "Dios Habla Hoy, Nueva Traducción Viviente",
+     "edición crítica"
+    ]
+   ],
+   "etiqueta": "En español",
+   "despues": "Son descripciones generales: cada versión explica sus criterios en la introducción. Muchas ponen en nota la lectura que no siguieron."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 8:1",
+   "he": "Οὐδὲν ἄρα νῦν κατάκριμα τοῖς ἐν Χριστῷ Ἰησοῦ",
+   "tr": "Ouden ara nyn katakrima tois en Christō Iēsou",
+   "es": "Por lo tanto, ahora no hay ninguna condenación para los que están en Cristo Jesús",
+   "palabras": [
+    [
+     "Οὐδὲν",
+     "Ouden",
+     "ninguna"
+    ],
+    [
+     "ἄρα",
+     "ara",
+     "por tanto"
+    ],
+    [
+     "νῦν",
+     "nyn",
+     "ahora"
+    ],
+    [
+     "κατάκριμα",
+     "katakrima",
+     "condenación"
+    ],
+    [
+     "τοῖς",
+     "tois",
+     "para los [que están]"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "Χριστῷ",
+     "Christō",
+     "Cristo"
+    ],
+    [
+     "Ἰησοῦ",
+     "Iēsou",
+     "Jesús"
+    ]
+   ],
+   "titulo": "Un versículo, dos extensiones",
+   "nota": "Así lo imprimen las ediciones críticas. El Textus Receptus y el texto bizantino siguen: «los que no andan conforme a la carne, sino conforme al Espíritu». Nadie duda de que Pablo escribió esas palabras: están en el versículo 4 en todas las ediciones. La pregunta es si también estaban en el 1 o si un copista las adelantó."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Tu Biblia termina Romanos 8:1 en «Cristo Jesús» y la de tu amigo sigue con una frase más. ¿Cuál es la explicación más sencilla?",
+   "opciones": [
+    "Siguen ediciones griegas distintas",
+    "Una de las dos quiso borrar una doctrina incómoda",
+    "Una tradujo del hebreo y la otra, del griego"
+   ],
+   "correcta": 0,
+   "explica": "La frase aparece en las dos Biblias en el versículo 4. No se perdió ninguna enseñanza."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con equilibrio",
+   "titulo": "Hermanos que piensan distinto",
+   "html": "<p>La mayoría de los especialistas, también entre los evangélicos, prefiere las ediciones <b>críticas</b>, porque dan mucho peso a los manuscritos más antiguos. Otros creyentes y estudiosos serios prefieren el texto <b>bizantino</b>, por su amplio uso en la iglesia, o el <b>Textus Receptus</b>, que sirvió a la Reforma.</p><div class='puente'>Si un análisis dice «<b>el TR añade</b>» o «<b>NA28 omite</b>», describe una diferencia, no acusa a nadie. Un buen comentario dice qué edición usa. Con cualquiera de ellas se predica el mismo evangelio.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:55-diatheke",
+    "gr:55-koinos",
+    "gr:55-anathema"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "despues": "El título del Nuevo Testamento en griego es ἡ καινὴ διαθήκη, «el nuevo pacto». Viene de las palabras de Jesús en la cena."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa διαθήκη en la expresión «la nueva διαθήκη»?",
+   "mostrar": "διαθήκη",
+   "opciones": [
+    "pacto",
+    "ley",
+    "carta"
+   ],
+   "correcta": 0,
+   "explica": "La Septuaginta usó esta palabra para el pacto de Dios con su pueblo. De su traducción latina viene nuestro «Testamento»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lucas 22:20",
+   "he": "τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐν τῷ αἵματί μου",
+   "tr": "touto to potērion hē kainē diathēkē en tō haimati mou",
+   "es": "Esta copa es el nuevo pacto en mi sangre",
+   "palabras": [
+    [
+     "τοῦτο",
+     "touto",
+     "esta"
+    ],
+    [
+     "τὸ",
+     "to",
+     "la"
+    ],
+    [
+     "ποτήριον",
+     "potērion",
+     "copa"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el"
+    ],
+    [
+     "καινὴ",
+     "kainē",
+     "nuevo"
+    ],
+    [
+     "διαθήκη",
+     "diathēkē",
+     "pacto"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en, por medio de"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "la"
+    ],
+    [
+     "αἵματί",
+     "haimati",
+     "sangre"
+    ],
+    [
+     "μου",
+     "mou",
+     "de mí"
+    ]
+   ],
+   "titulo": "El nombre de todo el libro",
+   "nota": "No hay verbo escrito: el español añade «es». Antes que un libro, el «Nuevo Testamento» es el pacto que Jesús selló con su sangre."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Detrás de cada traducción hay una edición griega. Saber cuál es explica casi todas las diferencias.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "κατάκριμα",
+    "N-NSN"
+   ],
+   [
+    "ἄρα",
+    "CONJ"
+   ],
+   [
+    "διαθήκη",
+    "N-NSF"
+   ],
+   [
+    "καινὴ",
+    "A-NSF"
+   ]
+  ]
+ }
+}

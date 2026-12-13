@@ -1,0 +1,465 @@
+{
+ "id": "g10",
+ "titulo": "Género, número y artículo",
+ "tarjetas": [
+  {
+   "id": "gr:10-ergon",
+   "frente": "ἔργον",
+   "atras": "obra, trabajo",
+   "tr": "ergon",
+   "nota": "Neutro: τὸ ἔργον. De ahí «ergonomía» y «energía»."
+  },
+  {
+   "id": "gr:10-teknon",
+   "frente": "τέκνον",
+   "atras": "hijo, hija; niño",
+   "tr": "teknon",
+   "nota": "Neutro. Destaca la relación con los padres."
+  },
+  {
+   "id": "gr:10-semeion",
+   "frente": "σημεῖον",
+   "atras": "señal, signo",
+   "tr": "sēmeion",
+   "nota": "Neutro. De ahí «semiótica». Juan llama así a los milagros de Jesús."
+  },
+  {
+   "id": "gr:10-hieron",
+   "frente": "ἱερόν",
+   "atras": "templo",
+   "tr": "hieron",
+   "nota": "Neutro. Suele abarcar todo el recinto, con sus patios."
+  },
+  {
+   "id": "gr:10-paidion",
+   "frente": "παιδίον",
+   "atras": "niño pequeño",
+   "tr": "paidion",
+   "nota": "Neutro. Emparentado con «pediatra»."
+  },
+  {
+   "id": "gr:10-daimonion",
+   "frente": "δαιμόνιον",
+   "atras": "demonio",
+   "tr": "daimonion",
+   "nota": "Neutro. De ahí «demonio»."
+  },
+  {
+   "id": "gr:10-biblion",
+   "frente": "βιβλίον",
+   "atras": "libro, rollo",
+   "tr": "biblion",
+   "nota": "Neutro. De ahí «Biblia» y «biblioteca»."
+  },
+  {
+   "id": "gr:10-prosopon",
+   "frente": "πρόσωπον",
+   "atras": "rostro, cara",
+   "tr": "prosōpon",
+   "nota": "Neutro. De ahí «prosopopeya»."
+  },
+  {
+   "id": "gr:10-ge",
+   "frente": "γῆ",
+   "atras": "tierra",
+   "tr": "gē",
+   "nota": "Femenino: ἡ γῆ. De ahí «geografía»."
+  },
+  {
+   "id": "gr:10-phone",
+   "frente": "φωνή",
+   "atras": "voz, sonido",
+   "tr": "phōnē",
+   "nota": "Femenino: ἡ φωνή. De ahí «teléfono»."
+  },
+  {
+   "id": "gr:10-to",
+   "frente": "τό",
+   "atras": "el, lo (neutro singular)",
+   "tr": "to",
+   "nota": "Nominativo y acusativo tienen la misma forma."
+  },
+  {
+   "id": "gr:10-ta",
+   "frente": "τά",
+   "atras": "los, las (neutro plural)",
+   "tr": "ta",
+   "nota": "Nominativo y acusativo tienen la misma forma."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Tres datos",
+   "titulo": "Género, número y caso",
+   "html": "<p>De cada sustantivo griego conviene saber tres cosas:</p><ul><li><b>Caso</b>: su función en la frase.</li><li><b>Número</b>: singular o plural.</li><li><b>Género</b>: masculino, femenino o <b>neutro</b>.</li></ul><p>El español perdió casi todo el neutro; queda en «<b>lo</b> bueno». En griego es muy común.</p><p>El género es una propiedad de la <b>palabra</b>, no de la cosa. En español «la mesa» no es una mujer. En griego «camino» es femenino (ἡ ὁδός) y «niño» es neutro (τὸ παιδίον).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "παιδίον, «niño», es neutro en griego. ¿Qué indica eso?",
+   "opciones": [
+    "Cómo se comporta la palabra en la frase",
+    "Que se habla de una cosa",
+    "Que no se sabe si es niño o niña"
+   ],
+   "correcta": 0,
+   "explica": "El género gramatical clasifica palabras. No describe a la persona."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El artículo completo",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo sg.",
+     "ὁ",
+     "ἡ",
+     "τό"
+    ],
+    [
+     "Genitivo sg.",
+     "τοῦ",
+     "τῆς",
+     "τοῦ"
+    ],
+    [
+     "Dativo sg.",
+     "τῷ",
+     "τῇ",
+     "τῷ"
+    ],
+    [
+     "Acusativo sg.",
+     "τόν",
+     "τήν",
+     "τό"
+    ],
+    [
+     "Nominativo pl.",
+     "οἱ",
+     "αἱ",
+     "τά"
+    ],
+    [
+     "Genitivo pl.",
+     "τῶν",
+     "τῶν",
+     "τῶν"
+    ],
+    [
+     "Dativo pl.",
+     "τοῖς",
+     "ταῖς",
+     "τοῖς"
+    ],
+    [
+     "Acusativo pl.",
+     "τούς",
+     "τάς",
+     "τά"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Es la palabra más frecuente del Nuevo Testamento: casi veinte mil veces. El genitivo («de») y el dativo («a, en, con») van como adelanto; son el tema de las lecciones 11 y 12.",
+   "despues": "Todas empiezan con <b>τ</b>, salvo cuatro que llevan espíritu áspero: ὁ, ἡ, οἱ y αἱ. No hace falta memorizar todo hoy: vuelve a esta tabla cuando la necesites."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué artículo acompaña a un objeto directo masculino singular?",
+   "opciones": [
+    "τόν",
+    "ὁ",
+    "τούς"
+   ],
+   "correcta": 0,
+   "explica": "τόν es acusativo singular masculino, como en τὸν υἱόν, «al Hijo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Tu mejor pista",
+   "titulo": "Por qué importa tanto el artículo",
+   "html": "<p>Los sustantivos griegos tienen varios grupos de terminaciones, pero el <b>artículo es siempre el mismo</b>. Si lo reconoces, casi siempre sabes el caso, el número y el género de la palabra que acompaña, aunque nunca la hayas visto. Unas pocas formas, como τό o τοῦ, valen para más de un caso o género.</p><p>El griego no tiene una palabra equivalente a «un». Y usa su artículo en lugares donde el español no lo pone, como delante de nombres propios: ὁ Ἰησοῦς es simplemente «Jesús».</p><div class='puente'>Si lees que un sustantivo es <b>articular</b>, quiere decir que lleva artículo. <b>Anartro</b> o «inarticulado» es el que no lo lleva. Que falte el artículo no significa por sí solo «un»: lo decide el contexto.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada artículo con su descripción.",
+   "pares": [
+    [
+     "ὁ",
+     "nominativo singular masculino"
+    ],
+    [
+     "τήν",
+     "acusativo singular femenino"
+    ],
+    [
+     "οἱ",
+     "nominativo plural masculino"
+    ],
+    [
+     "τούς",
+     "acusativo plural masculino"
+    ],
+    [
+     "αἱ",
+     "nominativo plural femenino"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El neutro: ἔργον, «obra»",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo · sujeto",
+     "τὸ ἔργον",
+     "τὰ ἔργα"
+    ],
+    [
+     "Acusativo · objeto",
+     "τὸ ἔργον",
+     "τὰ ἔργα"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "intro": "En todo neutro, el nominativo y el acusativo son iguales. Solo el contexto dice si es sujeto u objeto.",
+   "despues": "El plural neutro termina en <b>-α</b>. ¡No lo confundas con un femenino singular! El artículo τά te saca de dudas."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Neutros en -ον",
+   "ids": [
+    "gr:10-ergon",
+    "gr:10-teknon",
+    "gr:10-semeion",
+    "gr:10-hieron",
+    "gr:10-paidion",
+    "gr:10-daimonion",
+    "gr:10-biblion",
+    "gr:10-prosopon"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es esta?",
+   "mostrar": "τὰ σημεῖα",
+   "opciones": [
+    "Neutro plural: «señales»",
+    "Femenino singular: «señal»",
+    "Masculino plural: «señales»"
+   ],
+   "correcta": 0,
+   "explica": "El artículo τά es neutro plural. La palabra es σημεῖον."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una costumbre del griego",
+   "titulo": "Sujeto plural, verbo singular",
+   "html": "<p>Cuando el sujeto es un <b>neutro plural</b>, el griego suele poner el verbo en <b>singular</b>, como si viera el conjunto como una sola cosa. Algo parecido pasa en español con «la gente <b>viene</b>»: son muchos, pero el verbo va en singular.</p><p>Al traducir, usamos el plural. Es una costumbre, no una ley: en Juan 10:27, «mis ovejas oyen mi voz», el sujeto es neutro plural y el verbo también va en plural.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lucas 10:17",
+   "he": "τὰ δαιμόνια ὑποτάσσεται ἡμῖν",
+   "tr": "ta daimonia hypotassetai hēmin",
+   "es": "los demonios se nos someten",
+   "palabras": [
+    [
+     "τὰ",
+     "ta",
+     "los (neutro plural)"
+    ],
+    [
+     "δαιμόνια",
+     "daimonia",
+     "demonios"
+    ],
+    [
+     "ὑποτάσσεται",
+     "hypotassetai",
+     "se somete (singular)"
+    ],
+    [
+     "ἡμῖν",
+     "hēmin",
+     "a nosotros"
+    ]
+   ],
+   "titulo": "Los setenta y dos regresan",
+   "nota": "El verbo está en singular, pero traducimos «se someten». (Unos manuscritos dicen setenta y dos enviados; otros, setenta.) Jesús les responde que se alegren más bien de que sus nombres están escritos en los cielos (v. 20)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué el verbo griego está en singular en Lucas 10:17?",
+   "opciones": [
+    "Porque el sujeto es neutro plural",
+    "Porque habla de un solo demonio",
+    "Porque el objeto está en singular"
+   ],
+   "correcta": 0,
+   "explica": "τὰ δαιμόνια es plural; el griego suele usar verbo singular con sujetos neutros plurales."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos femeninos y dos artículos",
+   "ids": [
+    "gr:10-ge",
+    "gr:10-phone",
+    "gr:10-to",
+    "gr:10-ta"
+   ],
+   "etiqueta": "Para repasar"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El artículo es tu mejor guía: te dice el género, el número y el caso.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ὁ",
+    "T-NSM"
+   ],
+   [
+    "ἡ",
+    "T-NSF"
+   ],
+   [
+    "τό",
+    "T-NSN"
+   ],
+   [
+    "τοῦ",
+    "T-GSM"
+   ],
+   [
+    "τοῦ",
+    "T-GSN"
+   ],
+   [
+    "τῆς",
+    "T-GSF"
+   ],
+   [
+    "τῷ",
+    "T-DSM"
+   ],
+   [
+    "τῷ",
+    "T-DSN"
+   ],
+   [
+    "τῇ",
+    "T-DSF"
+   ],
+   [
+    "τόν",
+    "T-ASM"
+   ],
+   [
+    "τήν",
+    "T-ASF"
+   ],
+   [
+    "τό",
+    "T-ASN"
+   ],
+   [
+    "οἱ",
+    "T-NPM"
+   ],
+   [
+    "αἱ",
+    "T-NPF"
+   ],
+   [
+    "τά",
+    "T-NPN"
+   ],
+   [
+    "τῶν",
+    "T-GPM"
+   ],
+   [
+    "τῶν",
+    "T-GPF"
+   ],
+   [
+    "τῶν",
+    "T-GPN"
+   ],
+   [
+    "τοῖς",
+    "T-DPM"
+   ],
+   [
+    "τοῖς",
+    "T-DPN"
+   ],
+   [
+    "ταῖς",
+    "T-DPF"
+   ],
+   [
+    "τούς",
+    "T-APM"
+   ],
+   [
+    "τάς",
+    "T-APF"
+   ],
+   [
+    "τά",
+    "T-APN"
+   ],
+   [
+    "ἔργον",
+    "N-NSN"
+   ],
+   [
+    "ἔργον",
+    "N-ASN"
+   ],
+   [
+    "ἔργα",
+    "N-NPN"
+   ],
+   [
+    "ἔργα",
+    "N-APN"
+   ],
+   [
+    "σημεῖα",
+    "N-NPN"
+   ],
+   [
+    "δαιμόνια",
+    "N-NPN"
+   ],
+   [
+    "ὑποτάσσεται",
+    "V-PPI-3S"
+   ],
+   [
+    "ἀκούουσιν",
+    "V-PAI-3P"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,589 @@
+{
+ "id": "g47",
+ "titulo": "Verbos contractos",
+ "tarjetas": [
+  {
+   "id": "gr:47-agapao",
+   "frente": "ἀγαπάω",
+   "atras": "amar",
+   "tr": "agapaō",
+   "nota": "De la familia de ἀγάπη. Sale 143 veces en el Nuevo Testamento."
+  },
+  {
+   "id": "gr:47-poieo",
+   "frente": "ποιέω",
+   "atras": "hacer",
+   "tr": "poieō",
+   "nota": "De ahí «poeta», el que hace o compone."
+  },
+  {
+   "id": "gr:47-pleroo",
+   "frente": "πληρόω",
+   "atras": "llenar, cumplir",
+   "tr": "plēroō",
+   "nota": "Se usa mucho para el cumplimiento de las Escrituras."
+  },
+  {
+   "id": "gr:47-laleo",
+   "frente": "λαλέω",
+   "atras": "hablar",
+   "tr": "laleō",
+   "nota": "Pone la atención en el acto de hablar."
+  },
+  {
+   "id": "gr:47-kaleo",
+   "frente": "καλέω",
+   "atras": "llamar",
+   "tr": "kaleō",
+   "nota": "Conserva la ε: ἐκάλεσεν, «llamó»."
+  },
+  {
+   "id": "gr:47-zeteo",
+   "frente": "ζητέω",
+   "atras": "buscar",
+   "tr": "zēteō"
+  },
+  {
+   "id": "gr:47-tereo",
+   "frente": "τηρέω",
+   "atras": "guardar, obedecer",
+   "tr": "tēreō",
+   "nota": "«Si me aman, guardarán mis mandamientos» (Juan 14:15)."
+  },
+  {
+   "id": "gr:47-aiteo",
+   "frente": "αἰτέω",
+   "atras": "pedir",
+   "tr": "aiteō"
+  },
+  {
+   "id": "gr:47-akoloutheo",
+   "frente": "ἀκολουθέω",
+   "atras": "seguir",
+   "tr": "akoloutheō",
+   "nota": "De ahí «acólito», el que acompaña."
+  },
+  {
+   "id": "gr:47-gennao",
+   "frente": "γεννάω",
+   "atras": "engendrar, dar a luz",
+   "tr": "gennaō",
+   "nota": "En pasivo, «nacer»."
+  },
+  {
+   "id": "gr:47-zao",
+   "frente": "ζάω",
+   "atras": "vivir",
+   "tr": "zaō",
+   "nota": "De la familia de ζωή. Contrae en η: ζῇ, «vive»."
+  },
+  {
+   "id": "gr:47-teleo",
+   "frente": "τελέω",
+   "atras": "terminar, completar",
+   "tr": "teleō",
+   "nota": "De ahí τετέλεσται, «está cumplido»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Vocales que se abrazan",
+   "html": "<p>Algunos verbos tienen una raíz que termina en vocal: <b>α</b>, <b>ε</b> u <b>ο</b>. En el presente, y en el imperfecto que se forma con él, esa vocal choca con la vocal de la terminación, y las dos <b>se funden en una sola</b>.</p><p>En español hacemos algo parecido: «de el» se vuelve «<b>del</b>», y «a el» se vuelve «<b>al</b>». La lengua busca lo más cómodo.</p><p>A estos verbos se los llama <b>contractos</b>, es decir, «contraídos».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres familias",
+   "columnas": [
+    "Raíz en",
+    "Ejemplo del léxico",
+    "En el texto",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "α",
+     "ἀγαπάω",
+     "ἀγαπῶ",
+     "amo"
+    ],
+    [
+     "ε",
+     "ποιέω",
+     "ποιῶ",
+     "hago"
+    ],
+    [
+     "ο",
+     "ζηλόω",
+     "ζηλῶ",
+     "anhelo con celo"
+    ]
+   ],
+   "etiqueta": "Léxico y texto",
+   "despues": "El <b>léxico</b> muestra el verbo <b>sin fundir</b>, para que veas la vocal de la raíz. En el texto casi siempre lo verás <b>fundido</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En un texto encuentras ποιῶ. ¿Cómo lo buscarás en el léxico?",
+   "mostrar": "ποιῶ",
+   "opciones": [
+    "ποιέω",
+    "ποιῶ",
+    "ποιήσω"
+   ],
+   "correcta": 0,
+   "explica": "El léxico da la forma sin contraer, con la ε de la raíz a la vista."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las contracciones que más verás",
+   "columnas": [
+    "Se juntan",
+    "Resulta",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "α + ε",
+     "α",
+     "ἀγαπᾶτε"
+    ],
+    [
+     "α + ο, ω, ου",
+     "ω",
+     "ἀγαπῶμεν"
+    ],
+    [
+     "α + ει",
+     "ᾳ",
+     "ἀγαπᾷ"
+    ],
+    [
+     "ε + ε",
+     "ει",
+     "ποιεῖτε"
+    ],
+    [
+     "ε + ο",
+     "ου",
+     "ποιοῦμεν"
+    ],
+    [
+     "ε + vocal larga o diptongo",
+     "la ε desaparece",
+     "ποιοῦσιν"
+    ],
+    [
+     "ο + ε, ο, ου",
+     "ου",
+     "σταυροῦσιν"
+    ],
+    [
+     "ο + ει",
+     "οι",
+     "δικαιοῖ"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "No la memorices: úsala para reconocer.",
+   "despues": "Una pista visual: el acento <b>circunflejo</b> (῀) sobre la terminación suele avisar que allí hubo una contracción."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué pista del presente avisa que dos vocales se fundieron?",
+   "opciones": [
+    "El circunflejo sobre la terminación",
+    "El espíritu áspero al comienzo",
+    "La iota al final de la palabra"
+   ],
+   "correcta": 0,
+   "explica": "En ποιοῦμεν, ἀγαπῶμεν o ποιεῖτε el circunflejo cae justo donde estuvo el choque."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El presente de los tres",
+   "columnas": [
+    "Persona",
+    "ἀγαπάω",
+    "ποιέω",
+    "πληρόω"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἀγαπῶ",
+     "ποιῶ",
+     "πληρῶ"
+    ],
+    [
+     "tú",
+     "ἀγαπᾷς",
+     "ποιεῖς",
+     "πληροῖς"
+    ],
+    [
+     "él, ella",
+     "ἀγαπᾷ",
+     "ποιεῖ",
+     "πληροῖ"
+    ],
+    [
+     "nosotros",
+     "ἀγαπῶμεν",
+     "ποιοῦμεν",
+     "πληροῦμεν"
+    ],
+    [
+     "ustedes",
+     "ἀγαπᾶτε",
+     "ποιεῖτε",
+     "πληροῦτε"
+    ],
+    [
+     "ellos, ellas",
+     "ἀγαπῶσιν",
+     "ποιοῦσιν",
+     "πληροῦσιν"
+    ]
+   ],
+   "etiqueta": "Paradigma",
+   "despues": "Las terminaciones son las del presente que ya conoces, disfrazadas: -μεν, -τε y -σιν siguen a la vista. Los infinitivos son ἀγαπᾶν, ποιεῖν y πληροῦν."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ποιοῦμεν",
+     "hacemos"
+    ],
+    [
+     "ποιεῖς",
+     "haces"
+    ],
+    [
+     "ἀγαπᾷ",
+     "ama"
+    ],
+    [
+     "ἀγαπῶμεν",
+     "amamos"
+    ],
+    [
+     "ποιοῦσιν",
+     "hacen"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Verbos contractos muy frecuentes",
+   "ids": [
+    "gr:47-agapao",
+    "gr:47-poieo",
+    "gr:47-pleroo",
+    "gr:47-laleo",
+    "gr:47-kaleo",
+    "gr:47-zeteo"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:35",
+   "he": "ὁ πατὴρ ἀγαπᾷ τὸν υἱόν",
+   "tr": "ho patēr agapa ton hyion",
+   "es": "El Padre ama al Hijo",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "πατὴρ",
+     "patēr",
+     "Padre"
+    ],
+    [
+     "ἀγαπᾷ",
+     "agapa",
+     "ama"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "υἱόν",
+     "hyion",
+     "Hijo"
+    ]
+   ],
+   "titulo": "Una contracción a la vista",
+   "nota": "ἀγαπᾷ = ἀγαπά + ει. La iota no se perdió: quedó suscrita debajo de la alfa. Es presente, activo, indicativo, 3ª singular."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En ἀγαπᾷ, ¿dónde quedó la ι de la terminación -ει?",
+   "mostrar": "ἀγαπᾷ",
+   "opciones": [
+    "Debajo de la α, como iota suscrita",
+    "Se perdió por completo",
+    "Delante de la π"
+   ],
+   "correcta": 0,
+   "explica": "α + ει da ᾳ. La iota suscrita es el rastro de la terminación."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Fuera del presente",
+   "titulo": "La vocal se alarga",
+   "html": "<p>En el futuro, el aoristo y el perfecto, lo que sigue a la raíz suele empezar con consonante (σ, κ, θ). Ya no hay choque de vocales y, por tanto, <b>no hay contracción</b>. En cambio, la vocal de la raíz <b>se alarga</b>:</p><ul><li>α → η: ἀγαπάω, <b>ἠγάπησα</b>, «amé»</li><li>ε → η: ποιέω, <b>ἐποίησα</b>, «hice»</li><li>ο → ω: πληρόω, <b>ἐπλήρωσεν</b>, «llenó»</li></ul><p>Unos pocos conservan la vocal breve: de καλέω, <b>ἐκάλεσεν</b>; y de τελέω, <b>ἐτέλεσεν</b>.</p><div class='puente'>Si ves -ησ-, -ηκ-, -ηθ- o -ωσ-, -ωκ-, -ωθ- en medio de un verbo, sospecha: el léxico probablemente lo tiene en <b>-άω</b>, <b>-έω</b> u <b>-όω</b>. Así se explica que un comentario remita de <i>ēgapēsen</i> a <i>agapaō</i>.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué verbo del léxico viene esta forma?",
+   "mostrar": "ἐπλήρωσεν",
+   "opciones": [
+    "πληρόω",
+    "παρακαλέω",
+    "πλανάω"
+   ],
+   "correcta": 0,
+   "explica": "La ω de -ωσ- es la ο alargada de una raíz en -όω. Una raíz en -έω o -άω daría η."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué tiempo es ποιήσει?",
+   "mostrar": "ποιήσει",
+   "opciones": [
+    "Futuro: «hará»",
+    "Presente: «hace»",
+    "Aoristo: «hizo»"
+   ],
+   "correcta": 0,
+   "explica": "La σ marca el futuro y la ε se alargó en η. El presente es ποιεῖ, y el aoristo llevaría aumento: ἐποίησεν."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis más",
+   "ids": [
+    "gr:47-tereo",
+    "gr:47-aiteo",
+    "gr:47-akoloutheo",
+    "gr:47-gennao",
+    "gr:47-zao",
+    "gr:47-teleo"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "ζάω es algo caprichoso: donde esperas α aparece η. Por eso «vive» es ζῇ, y «vivir», ζῆν."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 4:19",
+   "he": "ἡμεῖς ἀγαπῶμεν ὅτι αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς",
+   "tr": "hēmeis agapōmen hoti autos prōtos ēgapēsen hēmas",
+   "es": "Nosotros amamos, porque él nos amó primero",
+   "palabras": [
+    [
+     "ἡμεῖς",
+     "hēmeis",
+     "nosotros"
+    ],
+    [
+     "ἀγαπῶμεν",
+     "agapōmen",
+     "amamos"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "porque"
+    ],
+    [
+     "αὐτὸς",
+     "autos",
+     "él"
+    ],
+    [
+     "πρῶτος",
+     "prōtos",
+     "primero"
+    ],
+    [
+     "ἠγάπησεν",
+     "ēgapēsen",
+     "amó"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "a nosotros"
+    ]
+   ],
+   "titulo": "El mismo verbo, dos tiempos",
+   "nota": "Presente con contracción y aoristo con la vocal alargada. Fuera de contexto, ἀγαπῶμεν también puede ser subjuntivo, «amemos»: la contracción hizo iguales las dos formas. Aquí la mayoría entiende «amamos». El orden es el del evangelio: primero ama él."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En 1 Juan 4:19, ¿qué forma es ἠγάπησεν?",
+   "mostrar": "ἠγάπησεν",
+   "opciones": [
+    "Aoristo activo, 3ª singular",
+    "Presente activo, 3ª singular",
+    "Aoristo activo, 1ª plural"
+   ],
+   "correcta": 0,
+   "explica": "Tiene aumento (α → η), la vocal alargada, la σ del aoristo y la terminación -εν: «amó»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "En el presente las vocales se funden; fuera del presente la vocal se alarga. Con esas dos claves llegas al léxico.",
+ "control": {
+  "paradigma": [
+   "πληρῶ",
+   "πληροῖ",
+   "πληροῦμεν",
+   "πληροῦτε",
+   "πληροῦσιν",
+   "ἀγαπά",
+   "μεν",
+   "σιν"
+  ],
+  "cotejo": [
+   [
+    "ἀγαπῶ",
+    "V-PAI-1S"
+   ],
+   [
+    "ποιῶ",
+    "V-PAI-1S"
+   ],
+   [
+    "ζηλῶ",
+    "V-PAI-1S"
+   ],
+   [
+    "ἀγαπᾷς",
+    "V-PAI-2S"
+   ],
+   [
+    "ἀγαπᾷ",
+    "V-PAI-3S"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ἀγαπᾶτε",
+    "V-PAI-2P"
+   ],
+   [
+    "ἀγαπῶσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ποιεῖς",
+    "V-PAI-2S"
+   ],
+   [
+    "ποιεῖ",
+    "V-PAI-3S"
+   ],
+   [
+    "ποιοῦμεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ποιεῖτε",
+    "V-PAI-2P"
+   ],
+   [
+    "ποιοῦσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "πληροῖς",
+    "V-PAS-2S"
+   ],
+   [
+    "σταυροῦσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "δικαιοῖ",
+    "V-PAI-3S"
+   ],
+   [
+    "ἀγαπᾶν",
+    "V-PAN"
+   ],
+   [
+    "ποιεῖν",
+    "V-PAN"
+   ],
+   [
+    "πληροῦν",
+    "V-PAN"
+   ],
+   [
+    "ἠγάπησα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἠγάπησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐποίησα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἐποίησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐπλήρωσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐκάλεσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐτέλεσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ποιήσει",
+    "V-FAI-3S"
+   ],
+   [
+    "ζῇ",
+    "V-PAI-3S"
+   ],
+   [
+    "ζῆν",
+    "V-PAN"
+   ],
+   [
+    "τετέλεσται",
+    "V-RPI-3S"
+   ]
+  ]
+ }
+}

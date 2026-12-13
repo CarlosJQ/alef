@@ -1,0 +1,484 @@
+{
+ "id": "g12",
+ "titulo": "El dativo y el vocativo",
+ "tarjetas": [
+  {
+   "id": "gr:12-chronos",
+   "frente": "χρόνος",
+   "atras": "tiempo",
+   "tr": "chronos",
+   "nota": "De ahí «cronología». Suele referirse a la duración."
+  },
+  {
+   "id": "gr:12-kairos",
+   "frente": "καιρός",
+   "atras": "momento oportuno, tiempo señalado",
+   "tr": "kairos",
+   "nota": "A veces equivale simplemente a χρόνος."
+  },
+  {
+   "id": "gr:12-naos",
+   "frente": "ναός",
+   "atras": "templo, santuario",
+   "tr": "naos",
+   "nota": "Suele ser el edificio sagrado; ἱερόν, todo el recinto."
+  },
+  {
+   "id": "gr:12-phobos",
+   "frente": "φόβος",
+   "atras": "temor, miedo",
+   "tr": "phobos",
+   "nota": "De ahí «fobia». También el temor reverente a Dios."
+  },
+  {
+   "id": "gr:12-hemera",
+   "frente": "ἡμέρα",
+   "atras": "día",
+   "tr": "hēmera",
+   "nota": "Femenino: ἡ ἡμέρα. De ahí «efímero», que dura un día."
+  },
+  {
+   "id": "gr:12-syn",
+   "frente": "σύν",
+   "atras": "con, junto con",
+   "tr": "syn",
+   "nota": "Siempre con dativo. De ahí «sinfonía» y «síntesis»."
+  },
+  {
+   "id": "gr:12-to-dat",
+   "frente": "τῷ",
+   "atras": "al, para el, en el, con el",
+   "tr": "tō",
+   "nota": "Artículo: dativo singular, masculino y neutro. Con iota suscrita."
+  },
+  {
+   "id": "gr:12-tois",
+   "frente": "τοῖς",
+   "atras": "a los, para los, en los, con los",
+   "tr": "tois",
+   "nota": "Artículo: dativo plural, masculino y neutro."
+  },
+  {
+   "id": "gr:12-kyrio",
+   "frente": "κυρίῳ",
+   "atras": "al Señor, en el Señor",
+   "tr": "kyriō",
+   "nota": "Dativo singular de κύριος."
+  },
+  {
+   "id": "gr:12-kyrie",
+   "frente": "κύριε",
+   "atras": "¡Señor!",
+   "tr": "kyrie",
+   "nota": "Vocativo singular de κύριος."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Un caso con tres ideas",
+   "html": "<p>El <b>dativo</b> es el cuarto caso. Reúne tres ideas que el español reparte entre varias preposiciones:</p><ul><li><b>A, para</b>: a quién se da algo o a quién beneficia. «Le di un libro <b>a mi hermano</b>».</li><li><b>En</b>: el lugar o el momento. «<b>En el</b> tercer día».</li><li><b>Con, por medio de</b>: el instrumento. «Lo escribió <b>con</b> un lápiz».</li></ul><p>El contexto muestra cuál de ellas conviene. El nombre viene del verbo latino «dar», porque la primera idea es la más común.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Escribí una carta a mi madre con esta pluma». ¿Qué partes irían en dativo en griego?",
+   "opciones": [
+    "«A mi madre» y «con esta pluma»",
+    "Solo «una carta»",
+    "«Una carta» y «a mi madre»"
+   ],
+   "correcta": 0,
+   "explica": "«A mi madre» es el destinatario y «con esta pluma» el instrumento. «Una carta» es el objeto directo: acusativo."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "λόγος y ἔργον, completos",
+   "columnas": [
+    "Caso",
+    "Masc. sg.",
+    "Masc. pl.",
+    "Neutro sg.",
+    "Neutro pl."
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "λόγος",
+     "λόγοι",
+     "ἔργον",
+     "ἔργα"
+    ],
+    [
+     "Genitivo",
+     "λόγου",
+     "λόγων",
+     "ἔργου",
+     "ἔργων"
+    ],
+    [
+     "Dativo",
+     "λόγῳ",
+     "λόγοις",
+     "ἔργῳ",
+     "ἔργοις"
+    ],
+    [
+     "Acusativo",
+     "λόγον",
+     "λόγους",
+     "ἔργον",
+     "ἔργα"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Este grupo de palabras se llama segunda declinación. Una declinación es una familia de terminaciones.",
+   "despues": "La señal del dativo es la <b>iota</b>: debajo de la vocal en singular (<b>-ῳ</b>), a su lado en plural (<b>-οις</b>)."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una letra pequeña con mucho peso",
+   "titulo": "La iota suscrita",
+   "html": "<p>Recuerda la iota diminuta de la lección 4. Aquí muestra su importancia. Compara:</p><p>ἁμαρτία, «pecado» (sujeto)<br>ἁμαρτί<b>ᾳ</b>, «<b>al</b> pecado» (dativo)</p><p>Romanos 6:6 termina con esa segunda forma: δουλεύειν ἡμᾶς τῇ ἁμαρτίᾳ, «que nosotros sirvamos <b>al pecado</b>». Es decir, el pecado aparece como el amo a quien se sirve.</p><p>El artículo ayuda de nuevo: τῷ, τῇ y τοῖς, ταῖς son siempre dativos.</p><div class='puente'>Si una transliteración no marca la iota suscrita, <i>hamartia</i> puede ser nominativo o dativo. Cuando un análisis hable del caso, confírmalo en la palabra griega.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es dativo?",
+   "opciones": [
+    "ἁμαρτίᾳ",
+    "ἁμαρτία",
+    "ἁμαρτίαν"
+   ],
+   "correcta": 0,
+   "explica": "La iota suscrita la señala. ἁμαρτία es nominativo y ἁμαρτίαν, acusativo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 22:21",
+   "he": "ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ",
+   "tr": "apodote oun ta Kaisaros Kaisari kai ta tou theou tō theō",
+   "es": "Den, pues, a César lo de César, y a Dios lo de Dios",
+   "palabras": [
+    [
+     "ἀπόδοτε",
+     "apodote",
+     "den, devuelvan"
+    ],
+    [
+     "οὖν",
+     "oun",
+     "pues"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las cosas"
+    ],
+    [
+     "Καίσαρος",
+     "Kaisaros",
+     "de César (genitivo)"
+    ],
+    [
+     "Καίσαρι",
+     "Kaisari",
+     "a César (dativo)"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "τὰ",
+     "ta",
+     "las cosas"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios (genitivo)"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "al"
+    ],
+    [
+     "θεῷ",
+     "theō",
+     "Dios (dativo)"
+    ]
+   ],
+   "titulo": "A, para",
+   "nota": "Genitivo y dativo, uno junto al otro: τὰ τοῦ θεοῦ, «lo <b>de</b> Dios», τῷ θεῷ, «<b>a</b> Dios». Solo las terminaciones lo distinguen."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las tres ideas en el texto",
+   "columnas": [
+    "Idea",
+    "Griego",
+    "Traducción"
+   ],
+   "filas": [
+    [
+     "A, para",
+     "τῷ δὲ θεῷ χάρις",
+     "pero gracias a Dios (1 Corintios 15:57)"
+    ],
+    [
+     "En (tiempo)",
+     "τῇ τρίτῃ ἡμέρᾳ",
+     "al tercer día, en el tercer día (Mateo 16:21)"
+    ],
+    [
+     "Con, por medio de",
+     "ἐξέβαλεν τὰ πνεύματα λόγῳ",
+     "expulsó a los espíritus con una palabra (Mateo 8:16)"
+    ]
+   ],
+   "etiqueta": "Ejemplos",
+   "despues": "Muy a menudo el dativo lleva delante una preposición que aclara la idea: <b>ἐν</b>, «en», y <b>σύν</b>, «con», van siempre con dativo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 8:16 Jesús expulsa a los espíritus λόγῳ. ¿Qué idea expresa ese dativo?",
+   "mostrar": "λόγῳ",
+   "opciones": [
+    "El medio: con una palabra",
+    "El destinatario: a una palabra",
+    "El momento: durante una palabra"
+   ],
+   "correcta": 0,
+   "explica": "λόγῳ indica el instrumento. A Jesús le bastó una palabra."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:12-chronos",
+    "gr:12-kairos",
+    "gr:12-naos",
+    "gr:12-phobos",
+    "gr:12-hemera",
+    "gr:12-syn"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para llamar a alguien",
+   "titulo": "El vocativo",
+   "html": "<p>El <b>vocativo</b> sirve para dirigirse a alguien: «<b>Señor</b>, sálvanos». En el singular de palabras como κύριος termina en <b>-ε</b>: κύριε, «¡Señor!». En plural es igual al nominativo: ἀδελφοί, «¡hermanos!».</p><p>También se usa con frecuencia el <b>nominativo</b> en lugar del vocativo. Así habla Tomás a Jesús resucitado: ὁ κύριός μου καὶ ὁ θεός μου, «¡Señor mío y Dios mío!» (Juan 20:28). La forma es nominativa, pero el texto dice que Tomás «le respondió» a él.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas se usa para llamar al Señor?",
+   "opciones": [
+    "κύριε",
+    "κυρίῳ",
+    "κύριον"
+   ],
+   "correcta": 0,
+   "explica": "La -ε es la marca del vocativo singular. κυρίῳ es dativo y κύριον, acusativo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lucas 18:13",
+   "he": "ὁ θεός, ἱλάσθητί μοι τῷ ἁμαρτωλῷ",
+   "tr": "ho theos, hilasthēti moi tō hamartōlō",
+   "es": "Dios, ten misericordia de mí, el pecador",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "(artículo; no se traduce)"
+    ],
+    [
+     "θεός",
+     "theos",
+     "Dios (al llamarlo)"
+    ],
+    [
+     "ἱλάσθητί",
+     "hilasthēti",
+     "ten misericordia, sé propicio"
+    ],
+    [
+     "μοι",
+     "moi",
+     "a mí (dativo)"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "al (dativo)"
+    ],
+    [
+     "ἁμαρτωλῷ",
+     "hamartōlō",
+     "pecador (dativo)"
+    ]
+   ],
+   "titulo": "La oración del recaudador de impuestos",
+   "nota": "«Dios» tiene forma de nominativo, pero es una llamada. μοι τῷ ἁμαρτωλῷ va en dativo: es la persona que pide recibir misericordia. Jesús dice que este hombre volvió a su casa justificado."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas clave",
+   "ids": [
+    "gr:12-to-dat",
+    "gr:12-tois",
+    "gr:12-kyrio",
+    "gr:12-kyrie"
+   ],
+   "etiqueta": "Para repasar"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma de «Señor» con su función.",
+   "pares": [
+    [
+     "κύριος",
+     "sujeto"
+    ],
+    [
+     "κυρίου",
+     "«de»"
+    ],
+    [
+     "κυρίῳ",
+     "«a, para, en, con»"
+    ],
+    [
+     "κύριον",
+     "objeto directo"
+    ],
+    [
+     "κύριε",
+     "llamada"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Iota al final, debajo o al lado: piensa en «a, para, en, con».",
+ "control": {
+  "paradigma": [
+   "οις"
+  ],
+  "cotejo": [
+   [
+    "λόγῳ",
+    "N-DSM"
+   ],
+   [
+    "λόγοις",
+    "N-DPM"
+   ],
+   [
+    "ἔργῳ",
+    "N-DSN"
+   ],
+   [
+    "ἔργοις",
+    "N-DPN"
+   ],
+   [
+    "λόγου",
+    "N-GSM"
+   ],
+   [
+    "λόγων",
+    "N-GPM"
+   ],
+   [
+    "ἔργου",
+    "N-GSN"
+   ],
+   [
+    "ἔργων",
+    "N-GPN"
+   ],
+   [
+    "ἁμαρτία",
+    "N-NSF"
+   ],
+   [
+    "ἁμαρτίᾳ",
+    "N-DSF"
+   ],
+   [
+    "ἁμαρτίαν",
+    "N-ASF"
+   ],
+   [
+    "Καίσαρος",
+    "N-GSM"
+   ],
+   [
+    "Καίσαρι",
+    "N-DSM"
+   ],
+   [
+    "θεῷ",
+    "N-DSM"
+   ],
+   [
+    "ἡμέρᾳ",
+    "N-DSF"
+   ],
+   [
+    "κυρίου",
+    "N-GSM"
+   ],
+   [
+    "κυρίῳ",
+    "N-DSM"
+   ],
+   [
+    "κύριον",
+    "N-ASM"
+   ],
+   [
+    "κύριε",
+    "N-VSM"
+   ],
+   [
+    "ἀδελφοί",
+    "N-VPM"
+   ],
+   [
+    "θεός",
+    "N-VSM"
+   ],
+   [
+    "μοι",
+    "P-1DS"
+   ],
+   [
+    "ἁμαρτωλῷ",
+    "A-DSM"
+   ],
+   [
+    "τοῖς",
+    "T-DPM"
+   ],
+   [
+    "ταῖς",
+    "T-DPF"
+   ]
+  ]
+ }
+}

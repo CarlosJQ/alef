@@ -1,0 +1,608 @@
+{
+ "id": "g29",
+ "titulo": "El futuro",
+ "tarjetas": [
+  {
+   "id": "gr:29-esomai",
+   "frente": "ἔσομαι",
+   "atras": "seré",
+   "tr": "esomai",
+   "nota": "Futuro de εἰμί, «ser, estar»."
+  },
+  {
+   "id": "gr:29-estai",
+   "frente": "ἔσται",
+   "atras": "será, estará, habrá",
+   "tr": "estai",
+   "nota": "La forma más frecuente de este futuro. No lleva vocal de unión."
+  },
+  {
+   "id": "gr:29-esesthe",
+   "frente": "ἔσεσθε",
+   "atras": "ustedes serán",
+   "tr": "esesthe",
+   "nota": "«Ustedes serán santos» (1 Pedro 1:16)."
+  },
+  {
+   "id": "gr:29-sosei",
+   "frente": "σώσει",
+   "atras": "salvará",
+   "tr": "sōsei",
+   "nota": "De σῴζω: la ζ cae ante la σ."
+  },
+  {
+   "id": "gr:29-akousei",
+   "frente": "ἀκούσει",
+   "atras": "oirá",
+   "tr": "akousei",
+   "nota": "De ἀκούω: tema + σ + -ει."
+  },
+  {
+   "id": "gr:29-hexei",
+   "frente": "ἕξει",
+   "atras": "tendrá",
+   "tr": "hexei",
+   "nota": "De ἔχω. ¡Espíritu áspero! No lo confundas con ἔξω, «fuera»."
+  },
+  {
+   "id": "gr:29-didaxei",
+   "frente": "διδάξει",
+   "atras": "enseñará",
+   "tr": "didaxei",
+   "nota": "De διδάσκω."
+  },
+  {
+   "id": "gr:29-gnosesthe",
+   "frente": "γνώσεσθε",
+   "atras": "ustedes conocerán",
+   "tr": "gnōsesthe",
+   "nota": "De γινώσκω; futuro de forma media."
+  },
+  {
+   "id": "gr:29-lempsetai",
+   "frente": "λήμψεται",
+   "atras": "recibirá, tomará",
+   "tr": "lēmpsetai",
+   "nota": "De λαμβάνω; futuro de forma media."
+  },
+  {
+   "id": "gr:29-eleusetai",
+   "frente": "ἐλεύσεται",
+   "atras": "vendrá",
+   "tr": "eleusetai",
+   "nota": "De ἔρχομαι; cambia de raíz."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Una sola letra",
+   "titulo": "La σ del futuro",
+   "html": "<p>El <b>futuro</b> anuncia lo que ocurrirá. Su marca es una sola letra: <b>σ</b>, entre el tema y la vocal de unión.</p><p>πιστεύ-ο-μεν, «creemos»<br>πιστεύ-<b>σ</b>-ο-μεν, «creer<b>emos</b>»</p><p>Los finales son <b>los mismos del presente</b>. No hay aumento: el aumento señala el pasado. Por eso, cuando veas una σ delante de un final conocido, pregúntate primero si la palabra lleva aumento. Si no lo lleva, lo más probable es que sea futuro.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El futuro de λύω",
+   "columnas": [
+    "Persona",
+    "Activo",
+    "Medio"
+   ],
+   "filas": [
+    [
+     "yo",
+     "λύσω · desataré",
+     "λύσομαι · me desataré"
+    ],
+    [
+     "tú",
+     "λύσεις · desatarás",
+     "λύσῃ · te desatarás"
+    ],
+    [
+     "él, ella",
+     "λύσει · desatará",
+     "λύσεται · se desatará"
+    ],
+    [
+     "nosotros",
+     "λύσομεν · desataremos",
+     "λυσόμεθα · nos desataremos"
+    ],
+    [
+     "ustedes",
+     "λύσετε · desatarán",
+     "λύσεσθε · se desatarán"
+    ],
+    [
+     "ellos, ellas",
+     "λύσουσι(ν) · desatarán",
+     "λύσονται · se desatarán"
+    ]
+   ],
+   "etiqueta": "Tabla clave",
+   "despues": "Aquí la media y la pasiva <b>no</b> se escriben igual. El futuro pasivo tiene su propia marca, -θησ-: lo verás en la lección 34."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es futuro?",
+   "opciones": [
+    "ἀκούσουσιν",
+    "ἀκούουσιν",
+    "ἤκουον"
+   ],
+   "correcta": 0,
+   "explica": "La σ entre el tema ἀκου- y el final -ουσιν marca el futuro: «oirán». ἀκούουσιν es «oyen» y ἤκουον, «oían»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuando la σ choca con una consonante",
+   "columnas": [
+    "Encuentro",
+    "Resultado",
+    "Presente",
+    "Futuro"
+   ],
+   "filas": [
+    [
+     "π, β, φ + σ",
+     "ψ",
+     "γράφω · escribo",
+     "γράψω · escribiré"
+    ],
+    [
+     "π, β, φ + σ",
+     "ψ",
+     "βλέπετε · ven ustedes",
+     "βλέψετε · verán ustedes"
+    ],
+    [
+     "κ, γ, χ + σ",
+     "ξ",
+     "ἄγει · lleva",
+     "ἄξει · llevará"
+    ],
+    [
+     "κ, γ, χ + σ",
+     "ξ",
+     "ἔχει · tiene",
+     "ἕξει · tendrá"
+    ],
+    [
+     "τ, δ, θ, ζ + σ",
+     "σ",
+     "σῴζει · salva",
+     "σώσει · salvará"
+    ]
+   ],
+   "etiqueta": "Combinaciones",
+   "intro": "Dos consonantes juntas se funden. Ya conoces las letras dobles: ψ es ps y ξ es ks.",
+   "despues": "διδάσκω, «enseño», sigue la segunda regla: διδάξει, «enseñará»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Encuentras esta forma. ¿De qué verbo viene?",
+   "mostrar": "ἕξει",
+   "opciones": [
+    "ἔχω, «tener»",
+    "ἔξω, «fuera»",
+    "ἄγω, «llevar»"
+   ],
+   "correcta": 0,
+   "explica": "χ + σ = ξ, y el espíritu áspero la distingue: ἕξει, «tendrá». ἔξω, con espíritu suave, es un adverbio. ἄγω daría ἄξει."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada presente con su futuro.",
+   "pares": [
+    [
+     "γράφω",
+     "γράψω"
+    ],
+    [
+     "σῴζει",
+     "σώσει"
+    ],
+    [
+     "ἄγει",
+     "ἄξει"
+    ],
+    [
+     "ἔχει",
+     "ἕξει"
+    ],
+    [
+     "ἀκούει",
+     "ἀκούσει"
+    ]
+   ],
+   "explica": "φ + σ = ψ; ζ cae ante σ; γ y χ + σ = ξ; tras vocal, la σ queda sola."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 1:21",
+   "he": "αὐτὸς γὰρ σώσει τὸν λαὸν αὐτοῦ ἀπὸ τῶν ἁμαρτιῶν αὐτῶν",
+   "tr": "autos gar sōsei ton laon autou apo tōn hamartiōn autōn",
+   "es": "porque él salvará a su pueblo de sus pecados",
+   "palabras": [
+    [
+     "αὐτὸς",
+     "autos",
+     "él (con énfasis)"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "σώσει",
+     "sōsei",
+     "salvará: futuro de σῴζω"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "λαὸν",
+     "laon",
+     "pueblo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "ἀπὸ",
+     "apo",
+     "de, desde"
+    ],
+    [
+     "τῶν",
+     "tōn",
+     "los"
+    ],
+    [
+     "ἁμαρτιῶν",
+     "hamartiōn",
+     "pecados"
+    ],
+    [
+     "αὐτῶν",
+     "autōn",
+     "de ellos"
+    ]
+   ],
+   "titulo": "Una promesa en futuro",
+   "nota": "El final -ει ya dice «él». El pronombre αὐτὸς añade énfasis: <b>él</b>, y no otro. El nombre Jesús, «Yahveh salva», se explica con este verbo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El futuro de «ser»",
+   "titulo": "ἔσομαι",
+   "html": "<p>El verbo εἰμί, «ser, estar», forma su futuro con finales <b>medios</b>: ἔσομαι, «seré». El significado es activo.</p><p>Muchos verbos hacen lo mismo. Son activos en el presente y medios en el futuro, sin cambiar de sentido al traducir:</p><ul><li>γινώσκω, «conozco» → γνώσομαι, «conoceré»</li><li>λαμβάνω, «recibo» → λήμψομαι, «recibiré»</li></ul><p>Y ἔρχομαι, «vengo», cambia de raíz: ἐλεύσομαι, «vendré». Esas sorpresas las resolverá el léxico (lección 50).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa γνώσεσθε?",
+   "mostrar": "γνώσεσθε",
+   "opciones": [
+    "ustedes conocerán",
+    "ustedes conocen",
+    "ellos conocerán"
+   ],
+   "correcta": 0,
+   "explica": "La σ marca futuro y -εσθε es «ustedes». Es la promesa de Juan 8:32: «conocerán la verdad»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Futuro de εἰμί",
+   "columnas": [
+    "Persona",
+    "Forma",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἔσομαι",
+     "seré"
+    ],
+    [
+     "tú",
+     "ἔσῃ",
+     "serás"
+    ],
+    [
+     "él, ella",
+     "ἔσται",
+     "será"
+    ],
+    [
+     "nosotros",
+     "ἐσόμεθα",
+     "seremos"
+    ],
+    [
+     "ustedes",
+     "ἔσεσθε",
+     "serán"
+    ],
+    [
+     "ellos, ellas",
+     "ἔσονται",
+     "serán"
+    ]
+   ],
+   "etiqueta": "Muy frecuente",
+   "intro": "Las seis formas están en el Nuevo Testamento. También pueden traducirse «estaré», «estarás»…"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Tesalonicenses 4:17",
+   "he": "πάντοτε σὺν κυρίῳ ἐσόμεθα",
+   "tr": "pantote syn kyriō esometha",
+   "es": "estaremos siempre con el Señor",
+   "palabras": [
+    [
+     "πάντοτε",
+     "pantote",
+     "siempre"
+    ],
+    [
+     "σὺν",
+     "syn",
+     "con"
+    ],
+    [
+     "κυρίῳ",
+     "kyriō",
+     "[el] Señor"
+    ],
+    [
+     "ἐσόμεθα",
+     "esometha",
+     "estaremos: -μεθα, «nosotros»"
+    ]
+   ],
+   "titulo": "Cuatro palabras de consuelo",
+   "nota": "Pablo termina así su enseñanza sobre la venida del Señor, y añade: «consuélense unos a otros con estas palabras»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué persona es ἐσόμεθα?",
+   "mostrar": "ἐσόμεθα",
+   "opciones": [
+    "nosotros",
+    "ustedes",
+    "yo"
+   ],
+   "correcta": 0,
+   "explica": "-μεθα es «nosotros»: «seremos» o «estaremos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro uso",
+   "titulo": "El futuro que manda",
+   "html": "<p>En español decimos «<i>No matarás</i>»: un futuro que en realidad <b>ordena</b>. El griego bíblico también lo hace, sobre todo cuando cita la ley de Moisés: οὐ φονεύσεις, «no matarás» (Mateo 5:21).</p><p>No predice que nadie matará. Declara la voluntad de Dios. Lo mismo ocurre en ἀγαπήσεις, «amarás» (Mateo 22:37).</p><div class='puente'>Los comentarios lo llaman <b>futuro imperativo</b> o «futuro de mandato», y suelen notar que refleja la manera hebrea de dar leyes. El contexto, no la forma, dice si un futuro promete o manda.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Pedro 1:16",
+   "he": "ἅγιοι ἔσεσθε, ὅτι ἐγὼ ἅγιος",
+   "tr": "hagioi esesthe, hoti egō hagios",
+   "es": "Ustedes serán santos, porque yo soy santo",
+   "palabras": [
+    [
+     "ἅγιοι",
+     "hagioi",
+     "santos"
+    ],
+    [
+     "ἔσεσθε",
+     "esesthe",
+     "serán ustedes; aquí, «sean»"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "porque"
+    ],
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "ἅγιος",
+     "hagios",
+     "santo"
+    ]
+   ],
+   "titulo": "«Serán» que significa «sean»",
+   "nota": "Pedro cita el libro de Levítico. El futuro ἔσεσθε expresa un llamado: «<b>sean</b> santos». El motivo es el carácter mismo de Dios."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «οὐ φονεύσεις», ¿qué hace el futuro?",
+   "mostrar": "οὐ φονεύσεις",
+   "opciones": [
+    "Prohíbe matar",
+    "Predice que nadie matará",
+    "Cuenta que alguien no mató"
+   ],
+   "correcta": 0,
+   "explica": "Es un futuro con fuerza de mandato, como en los Diez Mandamientos en español: «No matarás»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Futuros frecuentes",
+   "ids": [
+    "gr:29-esomai",
+    "gr:29-estai",
+    "gr:29-esesthe",
+    "gr:29-sosei",
+    "gr:29-akousei",
+    "gr:29-hexei",
+    "gr:29-didaxei",
+    "gr:29-gnosesthe",
+    "gr:29-lempsetai",
+    "gr:29-eleusetai"
+   ],
+   "etiqueta": "Formas clave",
+   "despues": "Algunos verbos forman el futuro sin σ visible (lección 48). Cuando dudes, el léxico te lo dirá."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la forma griega?"
+  }
+ ],
+ "cierre": "Busca la σ, sola o escondida en ψ y ξ, delante de un final de presente: ahí tienes un futuro.",
+ "control": {
+  "paradigma": [
+   "λύω",
+   "λύσω",
+   "λύσεις",
+   "λύσει",
+   "λύσομεν",
+   "λύσετε",
+   "λύσουσι",
+   "λύσουσιν",
+   "λύσομαι",
+   "λύσῃ",
+   "λύσεται",
+   "λυσόμεθα",
+   "λύσεσθε",
+   "λύσονται",
+   "πιστεύ",
+   "μεν",
+   "θησ",
+   "ακου",
+   "ἀκου",
+   "ουσιν",
+   "εσθε",
+   "μεθα",
+   "σῴζει",
+   "λήμψομαι"
+  ],
+  "cotejo": [
+   [
+    "πιστεύομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "πιστεύσομεν",
+    "V-FAI-1P"
+   ],
+   [
+    "ἀκούσουσιν",
+    "V-FAI-3P"
+   ],
+   [
+    "ἀκούουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἤκουον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἀκούσει",
+    "V-FAI-3S"
+   ],
+   [
+    "ἀκούει",
+    "V-PAI-3S"
+   ],
+   [
+    "γράψω",
+    "V-FAI-1S"
+   ],
+   [
+    "βλέπετε",
+    "V-PAI-2P"
+   ],
+   [
+    "βλέψετε",
+    "V-FAI-2P"
+   ],
+   [
+    "ἄξει",
+    "V-FAI-3S"
+   ],
+   [
+    "ἔχει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἕξει",
+    "V-FAI-3S"
+   ],
+   [
+    "σώσει",
+    "V-FAI-3S"
+   ],
+   [
+    "διδάξει",
+    "V-FAI-3S"
+   ],
+   [
+    "γνώσομαι",
+    "V-FDI-1S"
+   ],
+   [
+    "γνώσεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "λήμψεται",
+    "V-FDI-3S"
+   ],
+   [
+    "ἐλεύσομαι",
+    "V-FDI-1S"
+   ],
+   [
+    "ἐλεύσεται",
+    "V-FDI-3S"
+   ],
+   [
+    "ἔσομαι",
+    "V-FDI-1S"
+   ],
+   [
+    "ἔσῃ",
+    "V-FDI-2S"
+   ],
+   [
+    "ἔσται",
+    "V-FDI-3S"
+   ],
+   [
+    "ἐσόμεθα",
+    "V-FDI-1P"
+   ],
+   [
+    "ἔσεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "ἔσονται",
+    "V-FDI-3P"
+   ],
+   [
+    "φονεύσεις",
+    "V-FAI-2S"
+   ],
+   [
+    "ἀγαπήσεις",
+    "V-FAI-2S"
+   ]
+  ]
+ }
+}

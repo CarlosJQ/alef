@@ -1,0 +1,653 @@
+{
+ "id": "g21",
+ "titulo": "Neutros en -μα y en -ος",
+ "tarjetas": [
+  {
+   "id": "gr:21-onoma",
+   "frente": "ὄνομα",
+   "atras": "nombre",
+   "tr": "onoma",
+   "nota": "Genitivo: ὀνόματος. De ahí «onomatopeya»."
+  },
+  {
+   "id": "gr:21-haima",
+   "frente": "αἷμα",
+   "atras": "sangre",
+   "tr": "haima",
+   "nota": "Genitivo: αἵματος. De ahí «hematoma» y «anemia»."
+  },
+  {
+   "id": "gr:21-thelema",
+   "frente": "θέλημα",
+   "atras": "voluntad",
+   "tr": "thelēma",
+   "nota": "Genitivo: θελήματος."
+  },
+  {
+   "id": "gr:21-stoma",
+   "frente": "στόμα",
+   "atras": "boca",
+   "tr": "stoma",
+   "nota": "Genitivo: στόματος. De ahí «estomatología»."
+  },
+  {
+   "id": "gr:21-rhema",
+   "frente": "ῥῆμα",
+   "atras": "dicho, palabra",
+   "tr": "rhēma",
+   "nota": "Genitivo: ῥήματος. Muchas veces equivale a λόγος."
+  },
+  {
+   "id": "gr:21-sperma",
+   "frente": "σπέρμα",
+   "atras": "semilla, descendencia",
+   "tr": "sperma",
+   "nota": "Genitivo: σπέρματος. De ahí «esperma»."
+  },
+  {
+   "id": "gr:21-hydor",
+   "frente": "ὕδωρ",
+   "atras": "agua",
+   "tr": "hydōr",
+   "nota": "Genitivo: ὕδατος (neutro). De ahí «hidratar»."
+  },
+  {
+   "id": "gr:21-pyr",
+   "frente": "πῦρ",
+   "atras": "fuego",
+   "tr": "pyr",
+   "nota": "Genitivo: πυρός (neutro). De ahí «pirotecnia»."
+  },
+  {
+   "id": "gr:21-ethnos",
+   "frente": "ἔθνος",
+   "atras": "nación, pueblo",
+   "tr": "ethnos",
+   "nota": "Plural ἔθνη: «naciones» o «gentiles». De ahí «étnico»."
+  },
+  {
+   "id": "gr:21-etos",
+   "frente": "ἔτος",
+   "atras": "año",
+   "tr": "etos",
+   "nota": "Genitivo plural: ἐτῶν (neutro)."
+  },
+  {
+   "id": "gr:21-meros",
+   "frente": "μέρος",
+   "atras": "parte",
+   "tr": "meros",
+   "nota": "Genitivo: μέρους (neutro). De ahí «polímero»."
+  },
+  {
+   "id": "gr:21-oros",
+   "frente": "ὄρος",
+   "atras": "monte",
+   "tr": "oros",
+   "nota": "Genitivo: ὄρους (neutro). De ahí «orografía»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Los neutros",
+   "titulo": "Una familia muy regular",
+   "html": "<p>La tercera declinación tiene también <b>neutros</b>. Ya conoces dos: πνεῦμα, «espíritu», y σῶμα, «cuerpo».</p><p>Los que acaban en <b>-μα</b> esconden una τ: πνεῦμα, πνεύ<b>ματ</b>ος. Como siempre, el genitivo la descubre.</p><p>Y cumplen la ley de todos los neutros griegos, de cualquier declinación:</p><ul><li>el nominativo y el acusativo son <b>iguales</b>;</li><li>en plural, esas dos formas suelen acabar en <b>-α</b> (o en -η, como verás enseguida).</li></ul>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "πνεῦμα, «espíritu»",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural",
+    "Terminación"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "πνεῦμα",
+     "πνεύματα",
+     "-μα · -ματα"
+    ],
+    [
+     "Genitivo",
+     "πνεύματος",
+     "πνευμάτων",
+     "-ματος · -ματων"
+    ],
+    [
+     "Dativo",
+     "πνεύματι",
+     "πνεύμασιν",
+     "-ματι · -μασι(ν)"
+    ],
+    [
+     "Acusativo",
+     "πνεῦμα",
+     "πνεύματα",
+     "-μα · -ματα"
+    ]
+   ],
+   "etiqueta": "Neutros en -μα",
+   "despues": "Así se declinan σῶμα y ὄνομα, y también αἷμα, θέλημα y las demás palabras en -μα. Aprendes una y reconoces todas."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué caso está esta palabra?",
+   "mostrar": "ὀνόματι",
+   "opciones": [
+    "Dativo singular",
+    "Genitivo singular",
+    "Nominativo plural"
+   ],
+   "correcta": 0,
+   "explica": "-ματι es dativo singular: «con el nombre, en el nombre»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario I",
+   "ids": [
+    "gr:21-onoma",
+    "gr:21-haima",
+    "gr:21-thelema",
+    "gr:21-stoma",
+    "gr:21-rhema",
+    "gr:21-sperma",
+    "gr:21-hydor",
+    "gr:21-pyr"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "ὕδωρ y πῦρ no terminan en -μα, pero también son neutros. Fíjate en el genitivo ὕδατος: lleva la misma τ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "θελήματος",
+   "opciones": [
+    "de la voluntad",
+    "las voluntades",
+    "con la voluntad"
+   ],
+   "correcta": 0,
+   "explica": "-ματος es genitivo singular. El plural sería θελήματα."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una costumbre curiosa",
+   "titulo": "Plural neutro, verbo en singular",
+   "html": "<p>Recuerda la lección 10: cuando el sujeto es un <b>neutro plural</b>, el verbo suele ir en <b>singular</b>. Es como si el conjunto se viera como una sola cosa.</p><p>No es un error del autor ni esconde un misterio: es una costumbre de la lengua. En español traducimos en plural, sin más.</p><p>Lo verás en el versículo siguiente: τὰ ῥήματα es «las palabras», pero el verbo es ἐστιν, «es».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 6:63",
+   "he": "τὰ ῥήματα ἃ ἐγὼ λελάληκα ὑμῖν πνεῦμά ἐστιν καὶ ζωή ἐστιν",
+   "tr": "ta rhēmata ha egō lelalēka hymin pneuma estin kai zōē estin",
+   "es": "Las palabras que yo les he hablado son espíritu y son vida",
+   "palabras": [
+    [
+     "τὰ",
+     "ta",
+     "las (neutro plural)"
+    ],
+    [
+     "ῥήματα",
+     "rhēmata",
+     "palabras: nominativo plural neutro"
+    ],
+    [
+     "ἃ",
+     "ha",
+     "que, las cuales"
+    ],
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "λελάληκα",
+     "lelalēka",
+     "he hablado"
+    ],
+    [
+     "ὑμῖν",
+     "hymin",
+     "a ustedes"
+    ],
+    [
+     "πνεῦμά",
+     "pneuma",
+     "espíritu"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es (traducimos «son»)"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ζωή",
+     "zōē",
+     "vida"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es (traducimos «son»)"
+    ]
+   ],
+   "titulo": "Las palabras de Jesús"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué el verbo ἐστιν está en singular si «palabras» es plural?",
+   "opciones": [
+    "El sujeto es neutro plural",
+    "El sujeto verdadero es «vida»",
+    "Es una falta de concordancia del copista"
+   ],
+   "correcta": 0,
+   "explica": "El neutro plural suele llevar el verbo en singular."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "ἔθνος, «nación»",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "ἔθνος",
+     "ἔθνη"
+    ],
+    [
+     "Genitivo",
+     "ἔθνους",
+     "ἐθνῶν"
+    ],
+    [
+     "Dativo",
+     "ἔθνει",
+     "ἔθνεσιν"
+    ],
+    [
+     "Acusativo",
+     "ἔθνος",
+     "ἔθνη"
+    ]
+   ],
+   "etiqueta": "Neutros en -ος",
+   "intro": "Otro grupo de neutros termina en -ος y hace el genitivo en -ους.",
+   "despues": "Su tema acababa en sigma. Esa sigma cayó entre vocales, y las vocales se fundieron: por eso salen -ους y -η."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuidado",
+   "titulo": "No todo lo que acaba en -ος es como λόγος",
+   "html": "<p>ἔθνος parece de la segunda declinación, pero no lo es. ¿Cómo distinguirlos? Por el <b>artículo</b> y el <b>genitivo</b>:</p><ul><li><b>ὁ</b> λόγος, gen. λόγ<b>ου</b>: masculino, segunda declinación.</li><li><b>τὸ</b> ἔθνος, gen. ἔθν<b>ους</b>: neutro, tercera.</li></ul><p>Hay otra trampa: <b>ἔθνη</b> parece un singular femenino como ἀρχή, pero es un <b>plural neutro</b>: «naciones». El artículo lo aclara: <b>τὰ</b> ἔθνη.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario II",
+   "ids": [
+    "gr:21-ethnos",
+    "gr:21-etos",
+    "gr:21-meros",
+    "gr:21-oros"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es esta forma?",
+   "mostrar": "ὄρη",
+   "opciones": [
+    "Nominativo o acusativo plural neutro",
+    "Nominativo singular femenino",
+    "Dativo singular femenino"
+   ],
+   "correcta": 0,
+   "explica": "Es el plural de ὄρος: «montes». La terminación engaña, pero el artículo será τά."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas palabras está en genitivo singular?",
+   "opciones": [
+    "μέρους",
+    "λόγους",
+    "ἔτος"
+   ],
+   "correcta": 0,
+   "explica": "μέρους viene del neutro μέρος. λόγους, en cambio, es el acusativo plural de λόγος: la misma terminación, otra declinación."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 12:21",
+   "he": "τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν",
+   "tr": "tō onomati autou ethnē elpiousin",
+   "es": "En su nombre esperarán las naciones",
+   "palabras": [
+    [
+     "τῷ",
+     "tō",
+     "el, al (dativo neutro)"
+    ],
+    [
+     "ὀνόματι",
+     "onomati",
+     "nombre: dativo singular"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "ἔθνη",
+     "ethnē",
+     "naciones: nominativo plural"
+    ],
+    [
+     "ἐλπιοῦσιν",
+     "elpiousin",
+     "esperarán"
+    ]
+   ],
+   "titulo": "Dos neutros en una promesa",
+   "nota": "Aquí el verbo sí está en plural. La regla del singular no es rígida, sobre todo cuando el neutro habla de personas."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su descripción.",
+   "pares": [
+    [
+     "αἵματος",
+     "de la sangre"
+    ],
+    [
+     "ὕδατι",
+     "con agua, al agua"
+    ],
+    [
+     "ἐτῶν",
+     "de años"
+    ],
+    [
+     "ὀνόματα",
+     "nombres"
+    ],
+    [
+     "πυρός",
+     "del fuego"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Naciones», «gentiles» y el Espíritu",
+   "html": "<p>El plural τὰ ἔθνη puede ser «las <b>naciones</b>» o «los <b>gentiles</b>», es decir, los pueblos no judíos. La palabra es la misma; decide el contexto.</p><p>πνεῦμα es neutro, pero eso <b>no</b> significa que el Espíritu Santo sea una cosa. El género gramatical pertenece a la palabra: παιδίον, «niño pequeño», también es neutro. Que el Espíritu es una persona se ve en lo que la Escritura dice de él: enseña, habla, puede ser entristecido.</p><div class='puente'>Cuando un comentario se apoye en el género de una palabra, distingue entre el género <b>gramatical</b> y la realidad que la palabra nombra.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 1:7",
+   "he": "τὸ αἷμα Ἰησοῦ τοῦ υἱοῦ αὐτοῦ καθαρίζει ἡμᾶς ἀπὸ πάσης ἁμαρτίας",
+   "tr": "to haima Iēsou tou hyiou autou katharizei hēmas apo pasēs hamartias",
+   "es": "La sangre de Jesús, su Hijo, nos limpia de todo pecado",
+   "palabras": [
+    [
+     "τὸ",
+     "to",
+     "la (neutro)"
+    ],
+    [
+     "αἷμα",
+     "haima",
+     "sangre: nominativo singular"
+    ],
+    [
+     "Ἰησοῦ",
+     "Iēsou",
+     "de Jesús"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "υἱοῦ",
+     "hyiou",
+     "Hijo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "καθαρίζει",
+     "katharizei",
+     "limpia"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "a nosotros"
+    ],
+    [
+     "ἀπὸ",
+     "apo",
+     "de"
+    ],
+    [
+     "πάσης",
+     "pasēs",
+     "todo"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecado"
+    ]
+   ],
+   "titulo": "El sujeto es un neutro"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En este versículo, αἷμα podría ser nominativo o acusativo. ¿Cómo sabes que es el sujeto?",
+   "opciones": [
+    "Porque ἡμᾶς ya es el objeto",
+    "Porque va en primer lugar",
+    "Porque lleva artículo"
+   ],
+   "correcta": 0,
+   "explica": "Nominativo y acusativo neutros son iguales. Decide el resto de la oración: ἡμᾶς, «a nosotros», es acusativo. El orden, por sí solo, no basta."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "-μα, -ματος y -ος, -ους: dos parejas que te abren decenas de palabras.",
+ "control": {
+  "paradigma": [
+   "ματ",
+   "ματος",
+   "ματα",
+   "ματων",
+   "ματι",
+   "μασι",
+   "εὐ",
+   "ους"
+  ],
+  "cotejo": [
+   [
+    "πνεῦμα",
+    "N-NSN"
+   ],
+   [
+    "πνεῦμα",
+    "N-ASN"
+   ],
+   [
+    "πνεύματος",
+    "N-GSN"
+   ],
+   [
+    "πνεύματι",
+    "N-DSN"
+   ],
+   [
+    "πνεύματα",
+    "N-NPN"
+   ],
+   [
+    "πνεύματα",
+    "N-APN"
+   ],
+   [
+    "πνευμάτων",
+    "N-GPN"
+   ],
+   [
+    "πνεύμασιν",
+    "N-DPN"
+   ],
+   [
+    "ὀνόματι",
+    "N-DSN"
+   ],
+   [
+    "ὀνόματος",
+    "N-GSN"
+   ],
+   [
+    "ὀνόματα",
+    "N-NPN"
+   ],
+   [
+    "θελήματος",
+    "N-GSN"
+   ],
+   [
+    "θελήματα",
+    "N-APN"
+   ],
+   [
+    "αἷμα",
+    "N-NSN"
+   ],
+   [
+    "αἵματος",
+    "N-GSN"
+   ],
+   [
+    "στόματος",
+    "N-GSN"
+   ],
+   [
+    "ῥήματος",
+    "N-GSN"
+   ],
+   [
+    "ῥήματα",
+    "N-NPN"
+   ],
+   [
+    "σπέρματος",
+    "N-GSN"
+   ],
+   [
+    "ὕδατος",
+    "N-GSN"
+   ],
+   [
+    "ὕδατι",
+    "N-DSN"
+   ],
+   [
+    "πυρός",
+    "N-GSN"
+   ],
+   [
+    "ἔθνος",
+    "N-NSN"
+   ],
+   [
+    "ἔθνος",
+    "N-ASN"
+   ],
+   [
+    "ἔθνους",
+    "N-GSN"
+   ],
+   [
+    "ἔθνει",
+    "N-DSN"
+   ],
+   [
+    "ἔθνη",
+    "N-NPN"
+   ],
+   [
+    "ἔθνη",
+    "N-APN"
+   ],
+   [
+    "ἐθνῶν",
+    "N-GPN"
+   ],
+   [
+    "ἔθνεσιν",
+    "N-DPN"
+   ],
+   [
+    "ὄρη",
+    "N-APN"
+   ],
+   [
+    "ὄρη",
+    "N-NPN"
+   ],
+   [
+    "ὄρους",
+    "N-GSN"
+   ],
+   [
+    "μέρους",
+    "N-GSN"
+   ],
+   [
+    "ἐτῶν",
+    "N-GPN"
+   ],
+   [
+    "λόγους",
+    "N-APM"
+   ],
+   [
+    "ἐλπιοῦσιν",
+    "V-FAI-3P"
+   ],
+   [
+    "λελάληκα",
+    "V-RAI-1S"
+   ],
+   [
+    "πάσης",
+    "A-GSF"
+   ]
+  ]
+ }
+}

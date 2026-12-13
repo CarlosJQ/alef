@@ -1,0 +1,626 @@
+{
+ "id": "g61",
+ "titulo": "Efesios 2:8–10",
+ "tarjetas": [
+  {
+   "id": "gr:61-doron",
+   "frente": "δῶρον",
+   "atras": "regalo, don, ofrenda",
+   "tr": "dōron",
+   "nota": "Neutro. De ahí nombres como «Teodoro», regalo de Dios."
+  },
+  {
+   "id": "gr:61-kauchaomai",
+   "frente": "καυχάομαι",
+   "atras": "gloriarse, jactarse",
+   "tr": "kauchaomai",
+   "nota": "Casi siempre en las cartas de Pablo."
+  },
+  {
+   "id": "gr:61-poiema",
+   "frente": "ποίημα",
+   "atras": "obra, hechura",
+   "tr": "poiēma",
+   "nota": "Neutro en -μα, de ποιέω, «hacer». Solo en Romanos 1:20 y Efesios 2:10."
+  },
+  {
+   "id": "gr:61-ktizo",
+   "frente": "κτίζω",
+   "atras": "crear",
+   "tr": "ktizō",
+   "nota": "En el NT, quien crea es Dios."
+  },
+  {
+   "id": "gr:61-proetoimazo",
+   "frente": "προετοιμάζω",
+   "atras": "preparar de antemano",
+   "tr": "proetoimazō",
+   "nota": "De πρό, «antes», y ἑτοιμάζω, «preparar»."
+  },
+  {
+   "id": "gr:45-sesosmenoi",
+   "frente": "σεσῳσμένοι",
+   "atras": "salvados, ya rescatados",
+   "tr": "sesōsmenoi",
+   "nota": "Participio perfecto pasivo, nominativo plural masculino, de σῴζω."
+  },
+  {
+   "id": "gr:61-touto",
+   "frente": "τοῦτο",
+   "atras": "esto",
+   "tr": "touto",
+   "nota": "Demostrativo neutro singular."
+  },
+  {
+   "id": "gr:61-ktisthentes",
+   "frente": "κτισθέντες",
+   "atras": "creados, habiendo sido creados",
+   "tr": "ktisthentes",
+   "nota": "Participio aoristo pasivo, nominativo plural masculino, de κτίζω."
+  },
+  {
+   "id": "gr:61-peripatesomen",
+   "frente": "περιπατήσωμεν",
+   "atras": "que andemos",
+   "tr": "peripatēsōmen",
+   "nota": "Aoristo, subjuntivo, 1ª plural, de περιπατέω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Lectura guiada",
+   "titulo": "La gracia, frase por frase",
+   "html": "<p>Pocos pasajes resumen el evangelio con tanta claridad. Pablo acaba de decir que estábamos muertos en delitos y pecados (2:1) y que Dios nos dio vida juntamente con Cristo (2:5). Ahora explica <b>cómo</b> y <b>para qué</b>.</p><p>Mientras lees, sigue el camino de una palabra: ἔργον, «obra». Aparecerá dos veces, con dos preposiciones muy distintas.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la lectura",
+   "ids": [
+    "gr:61-doron",
+    "gr:61-kauchaomai",
+    "gr:61-poiema",
+    "gr:61-ktizo",
+    "gr:61-proetoimazo"
+   ],
+   "etiqueta": "Antes de empezar"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:8",
+   "he": "Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως",
+   "tr": "Tē gar chariti este sesōsmenoi dia pisteōs",
+   "es": "Porque por la gracia han sido salvados mediante la fe",
+   "palabras": [
+    [
+     "Τῇ",
+     "Tē",
+     "la: dativo singular femenino"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "χάριτί",
+     "chariti",
+     "por la gracia: dativo singular"
+    ],
+    [
+     "ἐστε",
+     "este",
+     "son, están: presente de εἰμί, 2ª plural"
+    ],
+    [
+     "σεσῳσμένοι",
+     "sesōsmenoi",
+     "salvados: participio perfecto pasivo"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "mediante (con genitivo)"
+    ],
+    [
+     "πίστεως",
+     "pisteōs",
+     "fe: genitivo singular"
+    ]
+   ],
+   "etiqueta": "Versículo 8a",
+   "titulo": "Por gracia, mediante la fe"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué construcción es ἐστε σεσῳσμένοι?",
+   "mostrar": "ἐστε σεσῳσμένοι",
+   "opciones": [
+    "Perifrástica: «ser» + participio perfecto",
+    "Genitivo absoluto, separado del resto",
+    "Dos oraciones distintas, sin relación"
+   ],
+   "correcta": 0,
+   "explica": "Es un perfecto perifrástico, como los de la lección 45: el verbo εἰμί y el participio forman una sola idea verbal."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Lo que el griego deja ver",
+   "titulo": "Salvados y todavía salvados",
+   "html": "<p>El perfecto mira una acción completa cuyo <b>resultado permanece</b>. σεσῳσμένοι lleva las marcas que ya conoces: reduplicación (<b>σε</b>-) y participio en -μένοι. Con el presente ἐστε, el acento cae en la situación actual: «ustedes <b>están</b> salvados».</p><p>La voz es <b>pasiva</b>: no nos salvamos, fuimos salvados. Los versículos 4 y 5 ya habían dicho quién actuó: Dios.</p><p>Observa también la preposición. La gracia está en dativo: es la causa o el medio por el que Dios salva. La fe va con διά y genitivo: es el <b>medio</b> por el que recibimos. Pablo no dice que seamos salvados «a causa de» nuestra fe, como si fuera un mérito.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas clave",
+   "ids": [
+    "gr:45-sesosmenoi",
+    "gr:61-touto",
+    "gr:61-ktisthentes",
+    "gr:61-peripatesomen"
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:8",
+   "he": "καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον",
+   "tr": "kai touto ouk ex hymōn, theou to dōron",
+   "es": "y esto no procede de ustedes: es el regalo de Dios",
+   "palabras": [
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "τοῦτο",
+     "touto",
+     "esto: nominativo singular neutro"
+    ],
+    [
+     "οὐκ",
+     "ouk",
+     "no"
+    ],
+    [
+     "ἐξ",
+     "ex",
+     "de, a partir de (con genitivo)"
+    ],
+    [
+     "ὑμῶν",
+     "hymōn",
+     "ustedes: genitivo plural"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "de Dios: genitivo, en posición destacada"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "δῶρον",
+     "dōron",
+     "regalo: nominativo neutro"
+    ]
+   ],
+   "etiqueta": "Versículo 8b",
+   "titulo": "El regalo",
+   "nota": "No hay verbo «ser»; se sobrentiende. θεοῦ va delante y choca con ὑμῶν: no <b>de ustedes</b>, sino <b>de Dios</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué género es τοῦτο, y de cuál son χάρις y πίστις?",
+   "mostrar": "τοῦτο",
+   "opciones": [
+    "Neutro; las dos son femeninas",
+    "Femenino, como las dos",
+    "Neutro, como las dos"
+   ],
+   "correcta": 0,
+   "explica": "Un demostrativo suele concordar con la palabra a la que se refiere. Si señalara solo a πίστις, esperaríamos el femenino αὕτη."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una pregunta famosa",
+   "titulo": "¿A qué se refiere «esto»?",
+   "html": "<p>¿Qué es lo que «no procede de ustedes»: la fe, la gracia, la salvación?</p><ul><li><b>Toda la idea anterior</b>: ser salvados por gracia mediante la fe. Es lo que más favorece el <b>neutro</b>, que en griego suele recoger una frase entera. Filipenses 1:28 hace lo mismo: «y <b>esto</b> de parte de Dios». Así lo entiende la mayoría.</li><li><b>La fe</b> en particular: algunos lo han defendido, pero el cambio de género lo hace menos probable.</li></ul><p>La diferencia es menor de lo que parece. Si el conjunto es regalo de Dios, la fe no queda fuera como aportación nuestra. Ninguna parte deja lugar para el orgullo.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:9",
+   "he": "οὐκ ἐξ ἔργων, ἵνα μή τις καυχήσηται",
+   "tr": "ouk ex ergōn, hina mē tis kauchēsētai",
+   "es": "no por obras, para que nadie se gloríe",
+   "palabras": [
+    [
+     "οὐκ",
+     "ouk",
+     "no"
+    ],
+    [
+     "ἐξ",
+     "ex",
+     "de, por (con genitivo)"
+    ],
+    [
+     "ἔργων",
+     "ergōn",
+     "obras: genitivo plural neutro"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "μή",
+     "mē",
+     "no"
+    ],
+    [
+     "τις",
+     "tis",
+     "alguien (con μή: «nadie»)"
+    ],
+    [
+     "καυχήσηται",
+     "kauchēsētai",
+     "se gloríe: aoristo, subjuntivo, 3ª singular"
+    ]
+   ],
+   "etiqueta": "Versículo 9",
+   "titulo": "No por obras"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué καυχήσηται está en subjuntivo?",
+   "mostrar": "ἵνα μή τις καυχήσηται",
+   "opciones": [
+    "Porque depende de ἵνα",
+    "Porque es una pregunta",
+    "Porque expresa una orden"
+   ],
+   "correcta": 0,
+   "explica": "ἵνα μή + subjuntivo: propósito negativo, «para que no…». La η larga de la terminación es la pista."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:10",
+   "he": "αὐτοῦ γάρ ἐσμεν ποίημα, κτισθέντες ἐν Χριστῷ Ἰησοῦ ἐπὶ ἔργοις ἀγαθοῖς",
+   "tr": "autou gar esmen poiēma, ktisthentes en Christō Iēsou epi ergois agathois",
+   "es": "Porque somos obra suya, creados en Cristo Jesús para buenas obras",
+   "palabras": [
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él: genitivo, en primer lugar"
+    ],
+    [
+     "γάρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἐσμεν",
+     "esmen",
+     "somos"
+    ],
+    [
+     "ποίημα",
+     "poiēma",
+     "obra, hechura: nominativo neutro"
+    ],
+    [
+     "κτισθέντες",
+     "ktisthentes",
+     "creados: participio aoristo pasivo"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "Χριστῷ",
+     "Christō",
+     "Cristo: dativo"
+    ],
+    [
+     "Ἰησοῦ",
+     "Iēsou",
+     "Jesús: dativo"
+    ],
+    [
+     "ἐπὶ",
+     "epi",
+     "para, con vistas a (con dativo)"
+    ],
+    [
+     "ἔργοις",
+     "ergois",
+     "obras: dativo plural neutro"
+    ],
+    [
+     "ἀγαθοῖς",
+     "agathois",
+     "buenas: dativo plural neutro"
+    ]
+   ],
+   "etiqueta": "Versículo 10a",
+   "titulo": "Obra suya",
+   "nota": "αὐτοῦ abre la oración: es a <b>él</b> a quien pertenece la obra. ποίημα es «lo hecho». De ahí viene «poema», pero eso no prueba que Pablo pensara en una poesía."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "κτισθέντες lleva -θε-. ¿Qué indica?",
+   "mostrar": "κτισθέντες",
+   "opciones": [
+    "Aoristo pasivo: fueron creados",
+    "Futuro activo: crearán",
+    "Presente medio: se crean"
+   ],
+   "correcta": 0,
+   "explica": "-θε- es la marca del aoristo pasivo en el participio, y -ντες el nominativo plural masculino. El que crea es Dios."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Efesios 2:10",
+   "he": "οἷς προητοίμασεν ὁ θεός, ἵνα ἐν αὐτοῖς περιπατήσωμεν",
+   "tr": "hois proētoimasen ho theos, hina en autois peripatēsōmen",
+   "es": "que Dios preparó de antemano, para que anduviéramos en ellas",
+   "palabras": [
+    [
+     "οἷς",
+     "hois",
+     "las cuales: relativo, dativo plural neutro"
+    ],
+    [
+     "προητοίμασεν",
+     "proētoimasen",
+     "preparó de antemano: aoristo activo, 3ª singular"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el (no se traduce)"
+    ],
+    [
+     "θεός",
+     "theos",
+     "Dios: nominativo, sujeto"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "αὐτοῖς",
+     "autois",
+     "ellas: dativo plural neutro"
+    ],
+    [
+     "περιπατήσωμεν",
+     "peripatēsōmen",
+     "anduviéramos: aoristo, subjuntivo, 1ª plural"
+    ]
+   ],
+   "etiqueta": "Versículo 10b",
+   "titulo": "Un camino preparado",
+   "nota": "Según su función, el relativo debería ir en acusativo («<b>las que</b> Dios preparó»). Pero toma el dativo de ἔργοις, que está justo antes: se llama <b>atracción</b> del relativo y es muy común."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En προητοίμασεν, ¿dónde está el aumento?",
+   "mostrar": "προητοίμασεν",
+   "opciones": [
+    "En la η, después de προ-",
+    "En la ο de προ-",
+    "No tiene, porque es presente"
+   ],
+   "correcta": 0,
+   "explica": "El verbo es πρό + ἑτοιμάζω. La ε se alarga en η entre la preposición y el tema, como en los verbos compuestos de la lección 51."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las preposiciones cuentan la historia",
+   "columnas": [
+    "Frase",
+    "Traducción",
+    "Qué lugar ocupa"
+   ],
+   "filas": [
+    [
+     "τῇ χάριτι",
+     "por la gracia",
+     "el origen: Dios da"
+    ],
+    [
+     "διὰ πίστεως",
+     "mediante la fe",
+     "el medio: se recibe"
+    ],
+    [
+     "οὐκ ἐξ ἔργων",
+     "no por obras",
+     "lo que no la produce"
+    ],
+    [
+     "ἐπὶ ἔργοις ἀγαθοῖς",
+     "para buenas obras",
+     "el fruto y la meta"
+    ]
+   ],
+   "etiqueta": "Lo que el griego deja ver",
+   "despues": "Las obras no son la <b>raíz</b> (ἐξ) de la salvación, sino su <b>propósito</b> (ἐπί). Pablo niega lo primero con la misma claridad con que afirma lo segundo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Según el pasaje, ¿qué relación hay entre la salvación y las buenas obras?",
+   "opciones": [
+    "Somos salvados para ellas, no por ellas",
+    "Somos salvados por ellas con ayuda de la gracia",
+    "No tienen ninguna relación"
+   ],
+   "correcta": 0,
+   "explica": "οὐκ ἐξ ἔργων, pero ἐπὶ ἔργοις ἀγαθοῖς. Dos preposiciones, dos lugares distintos."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "«Andar»: el principio y el final",
+   "html": "<p>El capítulo se abre con un «andar»: en otro tiempo <b>anduvieron</b> en sus delitos (2:2). Y este párrafo se cierra con el mismo verbo, περιπατέω: para que <b>anduviéramos</b> en buenas obras. Entre un camino y otro está la gracia.</p><p>Este recurso, repetir una palabra al comienzo y al final, se llama <b>inclusión</b>.</p><div class='puente'>Un comentario que diga «perfecto perifrástico pasivo: énfasis en el estado resultante» está hablando de ἐστε σεσῳσμένοι. Ya puedes comprobarlo por tu cuenta.</div>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su descripción.",
+   "pares": [
+    [
+     "χάριτι",
+     "dativo singular"
+    ],
+    [
+     "πίστεως",
+     "genitivo singular"
+    ],
+    [
+     "σεσῳσμένοι",
+     "participio perfecto pasivo"
+    ],
+    [
+     "κτισθέντες",
+     "participio aoristo pasivo"
+    ],
+    [
+     "περιπατήσωμεν",
+     "subjuntivo aoristo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Por gracia, mediante la fe, para buenas obras: hasta las preposiciones predican el evangelio.",
+ "control": {
+  "paradigma": [
+   "μένοι",
+   "ντες",
+   "προ"
+  ],
+  "cotejo": [
+   [
+    "χάριτι",
+    "N-DSF"
+   ],
+   [
+    "ἐστε",
+    "V-PAI-2P"
+   ],
+   [
+    "σεσῳσμένοι",
+    "V-RPP-NPM"
+   ],
+   [
+    "πίστεως",
+    "N-GSF"
+   ],
+   [
+    "τοῦτο",
+    "D-NSN"
+   ],
+   [
+    "αὕτη",
+    "D-NSF"
+   ],
+   [
+    "χάρις",
+    "N-NSF"
+   ],
+   [
+    "πίστις",
+    "N-NSF"
+   ],
+   [
+    "ὑμῶν",
+    "P-2GP"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "δῶρον",
+    "N-NSN"
+   ],
+   [
+    "ἔργων",
+    "N-GPN"
+   ],
+   [
+    "τις",
+    "X-NSM"
+   ],
+   [
+    "καυχήσηται",
+    "V-ADS-3S"
+   ],
+   [
+    "αὐτοῦ",
+    "P-GSM"
+   ],
+   [
+    "ἐσμεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ποίημα",
+    "N-NSN"
+   ],
+   [
+    "κτισθέντες",
+    "V-APP-NPM"
+   ],
+   [
+    "Χριστῷ",
+    "N-DSM"
+   ],
+   [
+    "ἔργοις",
+    "N-DPN"
+   ],
+   [
+    "ἀγαθοῖς",
+    "A-DPN"
+   ],
+   [
+    "οἷς",
+    "R-DPN"
+   ],
+   [
+    "προητοίμασεν",
+    "V-AAI-3S"
+   ],
+   [
+    "αὐτοῖς",
+    "P-DPN"
+   ],
+   [
+    "περιπατήσωμεν",
+    "V-AAS-1P"
+   ]
+  ]
+ }
+}

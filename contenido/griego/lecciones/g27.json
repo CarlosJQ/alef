@@ -1,0 +1,476 @@
+{
+ "id": "g27",
+ "titulo": "Voz media y pasiva",
+ "tarjetas": [
+  {
+   "id": "gr:27-erchomai",
+   "frente": "ἔρχομαι",
+   "atras": "venir, ir",
+   "tr": "erchomai",
+   "nota": "El contexto dice si alguien viene o va."
+  },
+  {
+   "id": "gr:27-ginomai",
+   "frente": "γίνομαι",
+   "atras": "llegar a ser, suceder, hacerse",
+   "tr": "ginomai",
+   "nota": "De la familia de «génesis»."
+  },
+  {
+   "id": "gr:27-poreuomai",
+   "frente": "πορεύομαι",
+   "atras": "ir, caminar, viajar",
+   "tr": "poreuomai",
+   "nota": "Movimiento de un lugar a otro."
+  },
+  {
+   "id": "gr:27-dynamai",
+   "frente": "δύναμαι",
+   "atras": "poder, ser capaz",
+   "tr": "dynamai",
+   "nota": "De la familia de δύναμις, «poder». Su vocal es α: δύναται."
+  },
+  {
+   "id": "gr:27-apokrinomai",
+   "frente": "ἀποκρίνομαι",
+   "atras": "responder, contestar",
+   "tr": "apokrinomai",
+   "nota": "Muy frecuente en los Evangelios, en pasado."
+  },
+  {
+   "id": "gr:27-proseuchomai",
+   "frente": "προσεύχομαι",
+   "atras": "orar",
+   "tr": "proseuchomai",
+   "nota": "De ahí προσευχή, «oración»."
+  },
+  {
+   "id": "gr:27-dechomai",
+   "frente": "δέχομαι",
+   "atras": "recibir, acoger",
+   "tr": "dechomai",
+   "nota": "Recibir a alguien o aceptar algo que se ofrece."
+  },
+  {
+   "id": "gr:27-phobeomai",
+   "frente": "φοβέομαι",
+   "atras": "temer, tener miedo, reverenciar",
+   "tr": "phobeomai",
+   "nota": "De ahí «fobia». En el texto aparece contraído: φοβοῦμαι."
+  },
+  {
+   "id": "gr:27-kathemai",
+   "frente": "κάθημαι",
+   "atras": "estar sentado",
+   "tr": "kathēmai",
+   "nota": "No lleva vocal de unión: κάθη-ται."
+  },
+  {
+   "id": "gr:27-ergazomai",
+   "frente": "ἐργάζομαι",
+   "atras": "trabajar, obrar",
+   "tr": "ergazomai",
+   "nota": "De ἔργον, «obra»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La voz",
+   "titulo": "¿Qué papel tiene el sujeto?",
+   "html": "<p>La <b>voz</b> dice qué relación hay entre el sujeto y la acción. El griego tiene tres:</p><ul><li><b>Activa</b>: el sujeto hace la acción. «La madre lava la ropa».</li><li><b>Pasiva</b>: el sujeto la recibe. «La ropa es lavada».</li><li><b>Media</b>: el sujeto hace la acción y <b>está implicado en ella</b>: le afecta, le interesa o la hace sobre sí. «La madre <b>se</b> lava las manos».</li></ul><p>El español no tiene voz media, pero su pequeño «se» se le parece mucho.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas frases se parece más a la voz media?",
+   "opciones": [
+    "El niño se peina",
+    "El niño peina al perro",
+    "El niño es peinado por su madre"
+   ],
+   "correcta": 0,
+   "explica": "En «se peina» el sujeto hace la acción y a la vez le afecta. La segunda es activa y la tercera, pasiva."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Presente medio y pasivo",
+   "columnas": [
+    "Persona",
+    "Final",
+    "λύω",
+    "ἔρχομαι"
+   ],
+   "filas": [
+    [
+     "yo",
+     "-μαι",
+     "λύομαι",
+     "ἔρχομαι · vengo"
+    ],
+    [
+     "tú",
+     "-ῃ",
+     "λύῃ",
+     "ἔρχῃ · vienes"
+    ],
+    [
+     "él, ella",
+     "-ται",
+     "λύεται",
+     "ἔρχεται · viene"
+    ],
+    [
+     "nosotros",
+     "-μεθα",
+     "λυόμεθα",
+     "ἐρχόμεθα · venimos"
+    ],
+    [
+     "ustedes",
+     "-σθε",
+     "λύεσθε",
+     "ἔρχεσθε · vienen"
+    ],
+    [
+     "ellos, ellas",
+     "-νται",
+     "λύονται",
+     "ἔρχονται · vienen"
+    ]
+   ],
+   "etiqueta": "Tabla clave",
+   "intro": "En el presente, la media y la pasiva se escriben <b>igual</b>. λύομαι puede ser «me desato» o «soy desatado».",
+   "despues": "Antes del final va la vocal de unión: ο o ε (λύ-<b>ο</b>-μαι, λύ-<b>ε</b>-ται). La forma de «tú» es la rara: antes era -εσαι; cayó la σ y las vocales se fundieron en -ῃ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué persona es ἔρχονται?",
+   "mostrar": "ἔρχονται",
+   "opciones": [
+    "ellos, ellas",
+    "nosotros",
+    "él, ella"
+   ],
+   "correcta": 0,
+   "explica": "El final -νται es tercera persona plural: «vienen». Con -ται sería «él viene»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada final con su persona.",
+   "pares": [
+    [
+     "-μαι",
+     "yo"
+    ],
+    [
+     "-ται",
+     "él, ella"
+    ],
+    [
+     "-μεθα",
+     "nosotros"
+    ],
+    [
+     "-σθε",
+     "ustedes"
+    ],
+    [
+     "-νται",
+     "ellos, ellas"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La pasiva",
+   "titulo": "¿Quién lo hizo? ὑπό",
+   "html": "<p>Si la media y la pasiva se escriben igual, ¿cómo distinguirlas? Por el <b>contexto</b>. Y a veces hay una pista segura: <b>ὑπό con genitivo</b>.</p><p>En la lección 14 aprendiste que ὑπό con genitivo significa «por». Con un verbo pasivo señala al <b>agente</b>: la persona que realiza la acción. «Fue escrito <b>por</b> Pablo».</p><p>Si encuentras ὑπό + genitivo junto a uno de estos verbos, casi siempre es pasivo.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Hebreos 3:4",
+   "he": "πᾶς γὰρ οἶκος κατασκευάζεται ὑπό τινος",
+   "tr": "pas gar oikos kataskeuazetai hypo tinos",
+   "es": "Porque toda casa es construida por alguien",
+   "palabras": [
+    [
+     "πᾶς",
+     "pas",
+     "toda"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "οἶκος",
+     "oikos",
+     "casa"
+    ],
+    [
+     "κατασκευάζεται",
+     "kataskeuazetai",
+     "es construida: -ται, pasiva"
+    ],
+    [
+     "ὑπό",
+     "hypo",
+     "por"
+    ],
+    [
+     "τινος",
+     "tinos",
+     "alguien (genitivo)"
+    ]
+   ],
+   "titulo": "Un pasivo con su agente",
+   "nota": "La casa no construye: es construida. ὑπό τινος dice quién lo hace. El versículo sigue: «y el que construyó todas las cosas es Dios»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué palabras te confirman que κατασκευάζεται es pasivo aquí?",
+   "opciones": [
+    "ὑπό τινος",
+    "πᾶς γάρ",
+    "οἶκος"
+   ],
+   "correcta": 0,
+   "explica": "ὑπό + genitivo señala al agente, «por alguien». El sujeto, la casa, recibe la acción."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 15:2",
+   "he": "οὐ γὰρ νίπτονται τὰς χεῖρας αὐτῶν",
+   "tr": "ou gar niptontai tas cheiras autōn",
+   "es": "pues no se lavan las manos",
+   "palabras": [
+    [
+     "οὐ",
+     "ou",
+     "no"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "pues"
+    ],
+    [
+     "νίπτονται",
+     "niptontai",
+     "se lavan: -νται, media"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "las"
+    ],
+    [
+     "χεῖρας",
+     "cheiras",
+     "manos"
+    ],
+    [
+     "αὐτῶν",
+     "autōn",
+     "de ellos"
+    ]
+   ],
+   "titulo": "Una media muy clara",
+   "nota": "El sujeto lava y es lavado: son sus propias manos. El «se» español traduce muy bien esta voz media."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué νίπτονται es aquí media y no pasiva?",
+   "mostrar": "νίπτονται",
+   "opciones": [
+    "Porque ellos mismos lavan sus manos",
+    "Porque el final -νται solo puede ser media",
+    "Porque lleva la negación οὐ"
+   ],
+   "correcta": 0,
+   "explica": "El final admite las dos voces. Aquí la frase tiene objeto directo, «las manos», y el sujeto actúa sobre sí mismo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Verbos en -ομαι y -μαι",
+   "ids": [
+    "gr:27-erchomai",
+    "gr:27-ginomai",
+    "gr:27-poreuomai",
+    "gr:27-dynamai",
+    "gr:27-apokrinomai",
+    "gr:27-proseuchomai",
+    "gr:27-dechomai",
+    "gr:27-phobeomai",
+    "gr:27-kathemai",
+    "gr:27-ergazomai"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "intro": "Estos verbos no tienen, o casi no usan, la forma activa en el presente. Su lema termina en -μαι."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "δύναται",
+   "opciones": [
+    "puede, es capaz",
+    "viene, va",
+    "está sentado"
+   ],
+   "correcta": 0,
+   "explica": "Es la tercera persona singular de δύναμαι. «Viene» sería ἔρχεται y «está sentado», κάθηται."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una etiqueta discutida",
+   "titulo": "Los verbos «deponentes»",
+   "html": "<p>ἔρχομαι tiene forma media, pero lo traducimos como activo: «vengo». La gramática tradicional llama a estos verbos <b>deponentes</b>, del latín <i>deponere</i>, «dejar a un lado»: como si hubieran dejado su sentido medio.</p><p>Hoy muchos especialistas prefieren hablar simplemente de <b>voz media</b>. Observan que estos verbos suelen expresar acciones en las que el sujeto está muy implicado: moverse, recibir, temer, orar, responder. No «perdieron» nada; nosotros no tenemos una voz igual para traducirlos.</p><div class='puente'>Encontrarás las dos maneras: «pres. <b>dep.</b>» en obras más antiguas y «pres. <b>med.</b>» o «med./pas.» en otras. Hablan de la misma forma. No construyas una doctrina sobre esa etiqueta.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué indica la abreviatura «dep.» en un análisis?",
+   "opciones": [
+    "Que el verbo tiene forma media o pasiva y se traduce como activo",
+    "Que el verbo depende de otro verbo principal",
+    "Que el verbo está en tiempo pasado"
+   ],
+   "correcta": 0,
+   "explica": "«Dep.» es deponente. Hoy muchos prefieren llamarlo simplemente «medio»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 5:17",
+   "he": "ὁ πατήρ μου ἕως ἄρτι ἐργάζεται, κἀγὼ ἐργάζομαι",
+   "tr": "ho patēr mou heōs arti ergazetai, kagō ergazomai",
+   "es": "Mi Padre trabaja hasta ahora, y yo también trabajo",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "πατήρ",
+     "patēr",
+     "Padre"
+    ],
+    [
+     "μου",
+     "mou",
+     "mío, de mí"
+    ],
+    [
+     "ἕως",
+     "heōs",
+     "hasta"
+    ],
+    [
+     "ἄρτι",
+     "arti",
+     "ahora"
+    ],
+    [
+     "ἐργάζεται",
+     "ergazetai",
+     "trabaja: -ται, «él»"
+    ],
+    [
+     "κἀγὼ",
+     "kagō",
+     "y yo, yo también (καί + ἐγώ)"
+    ],
+    [
+     "ἐργάζομαι",
+     "ergazomai",
+     "trabajo: -μαι, «yo»"
+    ]
+   ],
+   "titulo": "El mismo verbo, dos finales",
+   "nota": "Solo cambian los finales: -ται, «él», y -μαι, «yo». Jesús pone su obra junto a la del Padre, y quienes lo oían entendieron la grandeza de lo que decía (Juan 5:18)."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Si termina en -μαι, -ῃ, -ται, -μεθα, -σθε o -νται, es media o pasiva. Busca ὑπό y escucha el contexto.",
+ "control": {
+  "paradigma": [
+   "λύω",
+   "λύομαι",
+   "λύῃ",
+   "λύεται",
+   "λυόμεθα",
+   "λύεσθε",
+   "λύονται",
+   "λύ",
+   "μαι",
+   "ται",
+   "μεθα",
+   "σθε",
+   "νται",
+   "εσαι",
+   "ομαι",
+   "κάθη",
+   "φοβέομαι",
+   "ἀποκρίνομαι"
+  ],
+  "cotejo": [
+   [
+    "ἔρχομαι",
+    "V-PNI-1S"
+   ],
+   [
+    "ἔρχῃ",
+    "V-PNI-2S"
+   ],
+   [
+    "ἔρχεται",
+    "V-PNI-3S"
+   ],
+   [
+    "ἐρχόμεθα",
+    "V-PNI-1P"
+   ],
+   [
+    "ἔρχεσθε",
+    "V-PN"
+   ],
+   [
+    "ἔρχονται",
+    "V-PNI-3P"
+   ],
+   [
+    "κατασκευάζεται",
+    "V-PPI-3S"
+   ],
+   [
+    "νίπτονται",
+    "V-PMI-3P"
+   ],
+   [
+    "δύναται",
+    "V-PNI-3S"
+   ],
+   [
+    "φοβοῦμαι",
+    "V-PNI-1S"
+   ],
+   [
+    "κάθηται",
+    "V-PNI-3S"
+   ],
+   [
+    "ἐργάζεται",
+    "V-PNI-3S"
+   ],
+   [
+    "ἐργάζομαι",
+    "V-PNI-1S"
+   ]
+  ]
+ }
+}

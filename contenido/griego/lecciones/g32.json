@@ -1,0 +1,558 @@
+{
+ "id": "g32",
+ "titulo": "El aoristo primero",
+ "tarjetas": [
+  {
+   "id": "gr:32-elysa",
+   "frente": "ἔλυσα",
+   "atras": "desaté, solté",
+   "tr": "elysa",
+   "nota": "Aoristo de λύω: aumento ἐ-, tema λυ- y marca -σα."
+  },
+  {
+   "id": "gr:32-doxazo",
+   "frente": "δοξάζω",
+   "atras": "glorificar, dar gloria",
+   "tr": "doxazō",
+   "nota": "Aoristo: ἐδόξασα. De la misma familia que δόξα, «gloria»."
+  },
+  {
+   "id": "gr:32-kerysso",
+   "frente": "κηρύσσω",
+   "atras": "proclamar, predicar",
+   "tr": "kēryssō",
+   "nota": "Aoristo: ἐκήρυξα."
+  },
+  {
+   "id": "gr:32-baptizo",
+   "frente": "βαπτίζω",
+   "atras": "bautizar",
+   "tr": "baptizō",
+   "nota": "Aoristo: ἐβάπτισα. De ahí «bautizar»."
+  },
+  {
+   "id": "gr:32-pempo",
+   "frente": "πέμπω",
+   "atras": "enviar",
+   "tr": "pempō",
+   "nota": "Aoristo: ἔπεμψα."
+  },
+  {
+   "id": "gr:32-anoigo",
+   "frente": "ἀνοίγω",
+   "atras": "abrir",
+   "tr": "anoigō",
+   "nota": "Aoristo: ἤνοιξα."
+  },
+  {
+   "id": "gr:32-krazo",
+   "frente": "κράζω",
+   "atras": "gritar, clamar",
+   "tr": "krazō",
+   "nota": "Aoristo: ἔκραξα, con ξ aunque termine en -ζω."
+  },
+  {
+   "id": "gr:32-euangelizomai",
+   "frente": "εὐαγγελίζομαι",
+   "atras": "anunciar buenas noticias",
+   "tr": "euangelizomai",
+   "nota": "De ahí «evangelizar». Aoristo: εὐηγγελισάμην."
+  },
+  {
+   "id": "gr:30-egrapsa",
+   "frente": "ἔγραψα",
+   "atras": "escribí",
+   "tr": "egrapsa",
+   "nota": "De γράφω: φ + σ = ψ."
+  },
+  {
+   "id": "gr:32-tote",
+   "frente": "τότε",
+   "atras": "entonces, en ese momento",
+   "tr": "tote",
+   "nota": "Muy frecuente en Mateo para avanzar el relato."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Un tiempo nuevo",
+   "titulo": "El aoristo",
+   "html": "<p>En la lección 30 viste que el griego puede mirar una acción <b>como un todo</b>, sin detenerse en su desarrollo. El tiempo que hace eso se llama <b>aoristo</b>. El nombre significa «sin delimitar».</p><p>En español solemos traducirlo con el pasado simple: «escribí», «creyó», «vinieron». Es la forma más frecuente del indicativo en el Nuevo Testamento: más de una de cada tres.</p><p>Hay dos maneras de formarlo. Significan lo mismo. Hoy verás la primera.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo se arma ἔλυσα",
+   "columnas": [
+    "Pieza",
+    "En ἔλυσα",
+    "Qué dice"
+   ],
+   "filas": [
+    [
+     "Aumento",
+     "ἐ-",
+     "pasado, como en el imperfecto"
+    ],
+    [
+     "Tema",
+     "λυ-",
+     "la idea del verbo: desatar"
+    ],
+    [
+     "Marca",
+     "-σα-",
+     "aoristo primero"
+    ]
+   ],
+   "etiqueta": "Tres piezas",
+   "despues": "Ya conoces las tres: el <b>aumento</b> es el de la lección 28, y la σ es la del futuro. Lo propio del aoristo es tener las dos cosas a la vez, más la α."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es un aoristo?",
+   "opciones": [
+    "ἔλυσα",
+    "λύσω",
+    "ἔλυον"
+   ],
+   "correcta": 0,
+   "explica": "ἔλυσα tiene aumento y σα. λύσω tiene σ, pero no aumento: es futuro. ἔλυον tiene aumento, pero no σ: es imperfecto."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Aoristo activo",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "πιστεύω, en el NT",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἔλυσα",
+     "ἐπίστευσα",
+     "creí"
+    ],
+    [
+     "tú",
+     "ἔλυσας",
+     "ἐπίστευσας",
+     "creíste"
+    ],
+    [
+     "él, ella",
+     "ἔλυσε(ν)",
+     "ἐπίστευσεν",
+     "creyó"
+    ],
+    [
+     "nosotros",
+     "ἐλύσαμεν",
+     "ἐπιστεύσαμεν",
+     "creímos"
+    ],
+    [
+     "ustedes",
+     "ἐλύσατε",
+     "ἐπιστεύσατε",
+     "creyeron"
+    ],
+    [
+     "ellos",
+     "ἔλυσαν",
+     "ἐπίστευσαν",
+     "creyeron"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "La α aparece en casi todas las personas. La excepción es «él», que termina en <b>-σε(ν)</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Quién creyó?",
+   "mostrar": "ἐπίστευσαν",
+   "opciones": [
+    "Ellos",
+    "Nosotros",
+    "Él"
+   ],
+   "correcta": 0,
+   "explica": "La terminación -σαν señala «ellos»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 1:8",
+   "he": "ἐγὼ ἐβάπτισα ὑμᾶς ὕδατι",
+   "tr": "egō ebaptisa hymas hydati",
+   "es": "yo los bauticé con agua",
+   "palabras": [
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "ἐβάπτισα",
+     "ebaptisa",
+     "bauticé: aoristo activo, 1ª singular"
+    ],
+    [
+     "ὑμᾶς",
+     "hymas",
+     "a ustedes"
+    ],
+    [
+     "ὕδατι",
+     "hydati",
+     "con agua"
+    ]
+   ],
+   "titulo": "Juan el Bautista resume su obra",
+   "nota": "Juan bautizó a mucha gente durante un tiempo. El aoristo lo resume todo en una palabra. La frase sigue con un futuro: «él los bautizará con el Espíritu Santo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La σ que se esconde",
+   "titulo": "Cuando la σ se funde",
+   "html": "<p>A veces no verás una σ, porque se unió con la consonante anterior. Son los mismos cambios del futuro:</p><ul><li><b>π, β, φ + σ = ψ</b>: γράφω → ἔγραψα, «escribí»</li><li><b>κ, γ, χ, σσ + σ = ξ</b>: κηρύσσω → ἐκήρυξα, «proclamé»</li><li><b>τ, δ, θ, ζ + σ = σ</b>: δοξάζω → ἐδόξασα, «glorifiqué»</li></ul><p>Por eso, si ves un aumento al principio y <b>-ψα</b>, <b>-ξα</b> o <b>-σα</b> al final, piensa en un aoristo. Algún verbo se sale de la regla: κράζω hace ἔκραξα.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿De qué verbo viene esta forma?",
+   "mostrar": "ἐκήρυξαν",
+   "opciones": [
+    "κηρύσσω, proclamar",
+    "κράζω, gritar",
+    "καθίζω, sentarse"
+   ],
+   "correcta": 0,
+   "explica": "Quita el aumento ἐ- y las terminaciones: queda κηρυ-. La σσ se fundió con la σ y dio ξ. «Proclamaron» (Marcos 6:12)."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada verbo con su aoristo.",
+   "pares": [
+    [
+     "γράφω",
+     "ἔγραψα"
+    ],
+    [
+     "πέμπω",
+     "ἔπεμψα"
+    ],
+    [
+     "δοξάζω",
+     "ἐδόξασα"
+    ],
+    [
+     "κράζω",
+     "ἔκραξα"
+    ],
+    [
+     "ἀνοίγω",
+     "ἤνοιξα"
+    ]
+   ],
+   "explica": "π y φ dan ψ; γ da ξ; ζ suele caer ante la σ, aunque en κράζω da ξ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:32-elysa",
+    "gr:32-doxazo",
+    "gr:32-kerysso",
+    "gr:32-baptizo",
+    "gr:32-pempo",
+    "gr:32-anoigo",
+    "gr:32-krazo",
+    "gr:30-egrapsa"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 17:4",
+   "he": "ἐγώ σε ἐδόξασα ἐπὶ τῆς γῆς",
+   "tr": "egō se edoxasa epi tēs gēs",
+   "es": "yo te glorifiqué en la tierra",
+   "palabras": [
+    [
+     "ἐγώ",
+     "egō",
+     "yo"
+    ],
+    [
+     "σε",
+     "se",
+     "a ti"
+    ],
+    [
+     "ἐδόξασα",
+     "edoxasa",
+     "glorifiqué: aoristo activo, 1ª singular"
+    ],
+    [
+     "ἐπὶ",
+     "epi",
+     "en, sobre"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "la"
+    ],
+    [
+     "γῆς",
+     "gēs",
+     "tierra"
+    ]
+   ],
+   "titulo": "Toda una vida en un aoristo",
+   "nota": "Jesús ora al Padre y contempla su obra en la tierra <b>como un conjunto</b>. También puede traducirse «te he glorificado»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué aporta aquí el aoristo?",
+   "mostrar": "ἐδόξασα",
+   "opciones": [
+    "Presenta la obra de Jesús como un todo",
+    "Dice que glorificó al Padre solo un instante",
+    "Dice que lo seguirá haciendo en el futuro"
+   ],
+   "correcta": 0,
+   "explica": "El aoristo resume. No informa cuánto duró la acción; eso lo sabemos por el resto del Evangelio."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Aoristo medio",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "Terminación"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἐλυσάμην",
+     "-σάμην"
+    ],
+    [
+     "tú",
+     "ἐλύσω",
+     "-σω"
+    ],
+    [
+     "él, ella",
+     "ἐλύσατο",
+     "-σατο"
+    ],
+    [
+     "nosotros",
+     "ἐλυσάμεθα",
+     "-σάμεθα"
+    ],
+    [
+     "ustedes",
+     "ἐλύσασθε",
+     "-σασθε"
+    ],
+    [
+     "ellos",
+     "ἐλύσαντο",
+     "-σαντο"
+    ]
+   ],
+   "etiqueta": "La voz media",
+   "intro": "Aumento y σα, más las terminaciones medias del pasado que viste en el imperfecto.",
+   "despues": "Aquí <b>solo es media</b>. En el aoristo, la pasiva tiene una forma propia, que verás en la lección 34."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 15:16",
+   "he": "Οὐχ ὑμεῖς με ἐξελέξασθε, ἀλλ’ ἐγὼ ἐξελεξάμην ὑμᾶς",
+   "tr": "Ouch hymeis me exelexasthe, all’ egō exelexamēn hymas",
+   "es": "no me eligieron ustedes a mí, sino que yo los elegí a ustedes",
+   "palabras": [
+    [
+     "Οὐχ",
+     "Ouch",
+     "no"
+    ],
+    [
+     "ὑμεῖς",
+     "hymeis",
+     "ustedes"
+    ],
+    [
+     "με",
+     "me",
+     "a mí"
+    ],
+    [
+     "ἐξελέξασθε",
+     "exelexasthe",
+     "eligieron: aoristo medio, 2ª plural"
+    ],
+    [
+     "ἀλλ’",
+     "all’",
+     "sino"
+    ],
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "ἐξελεξάμην",
+     "exelexamēn",
+     "elegí: aoristo medio, 1ª singular"
+    ],
+    [
+     "ὑμᾶς",
+     "hymas",
+     "a ustedes"
+    ]
+   ],
+   "titulo": "Dos aoristos medios",
+   "nota": "El verbo es ἐκλέγομαι, «elegir»: γ + σ = ξ. El aumento va después de la preposición ἐκ, que ante vocal se escribe ἐξ."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué persona señala la terminación?",
+   "mostrar": "ἐξελεξάμην",
+   "opciones": [
+    "Yo",
+    "Ustedes",
+    "Él"
+   ],
+   "correcta": 0,
+   "explica": "-σάμην es «yo» en la voz media; aquí se ve como -ξάμην porque la σ se fundió. «Yo elegí»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "En los relatos",
+   "titulo": "El tiempo normal para contar",
+   "html": "<p>Cuando un evangelista narra, usa el aoristo para hacer avanzar la historia: «abrió», «gritó», «envió». Es el tiempo normal del relato, como nuestro pasado simple. Por eso, encontrar un aoristo <b>no es señal de énfasis</b>.</p><p>Lo llamativo suele ser lo contrario: que el autor deje el aoristo y use otro tiempo.</p><div class='puente'>En un análisis leerás «<b>aor. act. ind. 1ª sg.</b> de δοξάζω». Ya puedes leerlo entero: aoristo, activo, indicativo, «yo», del verbo «glorificar».</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para completar",
+   "ids": [
+    "gr:32-euangelizomai",
+    "gr:32-tote"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Aumento al principio y σα al final: así se reconoce el aoristo primero, el tiempo con que el griego cuenta lo que pasó.",
+ "control": {
+  "paradigma": [
+   "ἔλυσα",
+   "ἔλυσας",
+   "ἔλυσε",
+   "ἐλύσαμεν",
+   "ἐλύσατε",
+   "ἔλυσαν",
+   "ἐλυσάμην",
+   "ἐλύσω",
+   "ἐλύσατο",
+   "ἐλυσάμεθα",
+   "ἐλύσασθε",
+   "ἐλύσαντο",
+   "ἔλυον",
+   "λύσω",
+   "ἐκήρυξα",
+   "ἔκραξα",
+   "ἤνοιξα",
+   "ἐκλέγομαι",
+   "κηρυ",
+   "ξάμην",
+   "σάμεθα",
+   "σάμην",
+   "σαν",
+   "σαντο",
+   "σασθε",
+   "σατο"
+  ],
+  "cotejo": [
+   [
+    "ἔλυσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐπίστευσα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἐπίστευσας",
+    "V-AAI-2S"
+   ],
+   [
+    "ἐπίστευσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐπιστεύσαμεν",
+    "V-AAI-1P"
+   ],
+   [
+    "ἐπιστεύσατε",
+    "V-AAI-2P"
+   ],
+   [
+    "ἐπίστευσαν",
+    "V-AAI-3P"
+   ],
+   [
+    "ἐβάπτισα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἔγραψα",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἔπεμψα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἐκήρυξαν",
+    "V-AAI-3P"
+   ],
+   [
+    "ἐδόξασα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἔκραξεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἤνοιξεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἐξελέξασθε",
+    "V-AMI-2P"
+   ],
+   [
+    "ἐξελεξάμην",
+    "V-AMI-1S"
+   ],
+   [
+    "εὐηγγελισάμην",
+    "V-AMI-1S"
+   ]
+  ]
+ }
+}

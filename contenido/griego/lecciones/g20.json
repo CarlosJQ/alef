@@ -1,0 +1,602 @@
+{
+ "id": "g20",
+ "titulo": "Temas en consonante",
+ "tarjetas": [
+  {
+   "id": "gr:20-sarx",
+   "frente": "σάρξ",
+   "atras": "carne",
+   "tr": "sarx",
+   "nota": "Genitivo: σαρκός (femenino). De ahí «sarcófago»."
+  },
+  {
+   "id": "gr:20-elpis",
+   "frente": "ἐλπίς",
+   "atras": "esperanza",
+   "tr": "elpis",
+   "nota": "Genitivo: ἐλπίδος (femenino)."
+  },
+  {
+   "id": "gr:20-nyx",
+   "frente": "νύξ",
+   "atras": "noche",
+   "tr": "nyx",
+   "nota": "Genitivo: νυκτός (femenino). Compara con «nocturno»."
+  },
+  {
+   "id": "gr:20-aion",
+   "frente": "αἰών",
+   "atras": "era, siglo, eternidad",
+   "tr": "aiōn",
+   "nota": "Genitivo: αἰῶνος (masculino). De ahí «eón»."
+  },
+  {
+   "id": "gr:20-cheir",
+   "frente": "χείρ",
+   "atras": "mano",
+   "tr": "cheir",
+   "nota": "Genitivo: χειρός (femenino). De ahí «quirófano» y «quiromancia»."
+  },
+  {
+   "id": "gr:20-pous",
+   "frente": "πούς",
+   "atras": "pie",
+   "tr": "pous",
+   "nota": "Genitivo: ποδός (masculino). De ahí «podólogo»."
+  },
+  {
+   "id": "gr:20-aner",
+   "frente": "ἀνήρ",
+   "atras": "hombre, varón, esposo",
+   "tr": "anēr",
+   "nota": "Genitivo: ἀνδρός. De ahí «androide»."
+  },
+  {
+   "id": "gr:20-gyne",
+   "frente": "γυνή",
+   "atras": "mujer, esposa",
+   "tr": "gynē",
+   "nota": "Genitivo: γυναικός. De ahí «ginecología»."
+  },
+  {
+   "id": "gr:20-meter",
+   "frente": "μήτηρ",
+   "atras": "madre",
+   "tr": "mētēr",
+   "nota": "Genitivo: μητρός. Se declina como πατήρ."
+  },
+  {
+   "id": "gr:20-soter",
+   "frente": "σωτήρ",
+   "atras": "salvador",
+   "tr": "sōtēr",
+   "nota": "Genitivo: σωτῆρος (masculino)."
+  },
+  {
+   "id": "gr:20-poimen",
+   "frente": "ποιμήν",
+   "atras": "pastor",
+   "tr": "poimēn",
+   "nota": "Acusativo: ποιμένα (masculino)."
+  },
+  {
+   "id": "gr:20-sarkos",
+   "frente": "σαρκός",
+   "atras": "de la carne",
+   "tr": "sarkos",
+   "nota": "Genitivo singular de σάρξ: aquí se ve el tema, σαρκ-."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La tercera declinación",
+   "titulo": "El nominativo se disfraza",
+   "html": "<p>Hasta ahora has visto dos familias de sustantivos: los que siguen a λόγος y los que siguen a ἀρχή. Queda la <b>tercera declinación</b>, donde viven palabras tan importantes como σάρξ, «carne», y πατήρ, «padre».</p><p>En las palabras de hoy, el tema termina en <b>consonante</b>. Recuerda: el <b>tema</b> es la parte fija de la palabra, a la que se añaden las terminaciones.</p><p>El problema es que el nominativo lo esconde. Mira σάρξ: ¿dónde está la κ? Aparece en el <b>genitivo</b>: σαρκός. Quita -ος y tienes el tema: <b>σαρκ-</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Busca el tema en el genitivo",
+   "columnas": [
+    "Nominativo",
+    "Genitivo",
+    "Tema",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "σάρξ",
+     "σαρκός",
+     "σαρκ-",
+     "carne"
+    ],
+    [
+     "ἐλπίς",
+     "ἐλπίδος",
+     "ἐλπιδ-",
+     "esperanza"
+    ],
+    [
+     "νύξ",
+     "νυκτός",
+     "νυκτ-",
+     "noche"
+    ],
+    [
+     "χάρις",
+     "χάριτος",
+     "χαριτ-",
+     "gracia"
+    ],
+    [
+     "αἰών",
+     "αἰῶνος",
+     "αἰων-",
+     "era"
+    ],
+    [
+     "πούς",
+     "ποδός",
+     "ποδ-",
+     "pie"
+    ]
+   ],
+   "etiqueta": "Regla de oro",
+   "despues": "Por eso los léxicos dan siempre las dos formas: <b>σάρξ, σαρκός, ἡ</b>. El artículo del final indica el género: aquí, femenino."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "El genitivo de esta palabra es ἐλπίδος. ¿Cuál es su tema?",
+   "mostrar": "ἐλπίς",
+   "opciones": [
+    "ἐλπιδ-",
+    "ἐλπι-",
+    "ἐλπις-"
+   ],
+   "correcta": 0,
+   "explica": "Al genitivo se le quita -ος. El nominativo, ἐλπίς, había perdido la δ."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario I",
+   "ids": [
+    "gr:20-sarx",
+    "gr:20-sarkos",
+    "gr:20-elpis",
+    "gr:20-nyx",
+    "gr:20-aion",
+    "gr:20-cheir",
+    "gr:20-pous"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las terminaciones",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural",
+    "Terminación"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "σάρξ",
+     "σάρκες",
+     "-ς o nada · -ες"
+    ],
+    [
+     "Genitivo",
+     "σαρκός",
+     "σαρκῶν",
+     "-ος · -ων"
+    ],
+    [
+     "Dativo",
+     "σαρκί",
+     "σαρξίν",
+     "-ι · -σι(ν)"
+    ],
+    [
+     "Acusativo",
+     "σάρκα",
+     "σάρκας",
+     "-α · -ας"
+    ]
+   ],
+   "etiqueta": "Masculinos y femeninos",
+   "intro": "Una sola serie de terminaciones sirve para los dos géneros. En la última columna, primero el singular y después el plural.",
+   "despues": "σάρκες y σαρξίν no aparecen en el Nuevo Testamento; están aquí para completar el modelo. La ν entre paréntesis va y viene sin cambiar el sentido."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué caso está esta palabra?",
+   "mostrar": "σαρκί",
+   "opciones": [
+    "Dativo singular",
+    "Genitivo singular",
+    "Nominativo plural",
+    "Acusativo singular"
+   ],
+   "correcta": 0,
+   "explica": "La -ι es la marca del dativo singular: «a la carne, en la carne»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es esta forma?",
+   "mostrar": "ἐλπίδα",
+   "opciones": [
+    "Acusativo singular de ἐλπίς",
+    "Nominativo singular de la primera declinación",
+    "Nominativo plural neutro"
+   ],
+   "correcta": 0,
+   "explica": "Tema ἐλπιδ- + -α. En la tercera declinación, -α suele marcar el acusativo singular."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Por qué cambia",
+   "titulo": "Cuando la consonante choca con la sigma",
+   "html": "<p>El nominativo singular añade <b>-ς</b>, y el dativo plural, <b>-σι(ν)</b>. Al chocar con la sigma, la consonante del tema cambia:</p><ul><li>κ, γ, χ + σ = <b>ξ</b>: σαρκ- + ς → σάρξ.</li><li>π, β, φ + σ = <b>ψ</b>.</li><li>τ, δ, θ + σ = <b>σ</b> (la consonante cae): ἐλπιδ- + ς → ἐλπίς</li></ul><p>Otras palabras no añaden sigma, sino que alargan su última vocal: ποιμήν, pero ποιμένα.</p><p>No hace falta memorizarlo. Basta con saber por qué el nominativo «no se parece» a las demás formas.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:6",
+   "he": "Τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν",
+   "tr": "To gegennēmenon ek tēs sarkos sarx estin",
+   "es": "Lo que ha nacido de la carne es carne",
+   "palabras": [
+    [
+     "Τὸ",
+     "To",
+     "lo"
+    ],
+    [
+     "γεγεννημένον",
+     "gegennēmenon",
+     "que ha nacido"
+    ],
+    [
+     "ἐκ",
+     "ek",
+     "de (pide genitivo)"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "la (genitivo singular femenino)"
+    ],
+    [
+     "σαρκὸς",
+     "sarkos",
+     "carne: genitivo singular"
+    ],
+    [
+     "σάρξ",
+     "sarx",
+     "carne: nominativo singular"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ]
+   ],
+   "titulo": "La misma palabra, dos caras",
+   "nota": "El artículo τῆς te ayuda: aunque no reconocieras σαρκός, sabrías que es genitivo singular femenino."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario II",
+   "ids": [
+    "gr:20-aner",
+    "gr:20-gyne",
+    "gr:20-meter",
+    "gr:20-soter",
+    "gr:20-poimen"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "πατήρ, «padre»",
+   "columnas": [
+    "Caso",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "πατήρ",
+     "πατέρες"
+    ],
+    [
+     "Genitivo",
+     "πατρός",
+     "πατέρων"
+    ],
+    [
+     "Dativo",
+     "πατρί",
+     "πατράσιν"
+    ],
+    [
+     "Acusativo",
+     "πατέρα",
+     "πατέρας"
+    ],
+    [
+     "Vocativo",
+     "πάτερ",
+     "πατέρες"
+    ]
+   ],
+   "etiqueta": "Una familia especial",
+   "intro": "Las terminaciones son las mismas, pero la ε del tema aparece y desaparece.",
+   "despues": "μήτηρ sigue el mismo modelo: μητρός, μητρί y μητέρα. Y ἀνήρ mete una δ: ἀνδρός, ἀνδρί y ἄνδρα."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "πατρί",
+   "opciones": [
+    "al padre",
+    "del padre",
+    "los padres",
+    "padre (al llamarlo)"
+   ],
+   "correcta": 0,
+   "explica": "La -ι marca el dativo singular. «Del padre» sería πατρός."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada genitivo con su nominativo.",
+   "pares": [
+    [
+     "ἀνδρός",
+     "ἀνήρ"
+    ],
+    [
+     "γυναικός",
+     "γυνή"
+    ],
+    [
+     "χειρός",
+     "χείρ"
+    ],
+    [
+     "νυκτός",
+     "νύξ"
+    ],
+    [
+     "ποδός",
+     "πούς"
+    ]
+   ],
+   "explica": "Todos terminan en -ος: es el genitivo singular de la tercera declinación."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 10:11",
+   "he": "ἐγώ εἰμι ὁ ποιμὴν ὁ καλός",
+   "tr": "egō eimi ho poimēn ho kalos",
+   "es": "Yo soy el buen pastor",
+   "palabras": [
+    [
+     "ἐγώ",
+     "egō",
+     "yo"
+    ],
+    [
+     "εἰμι",
+     "eimi",
+     "soy"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ποιμὴν",
+     "poimēn",
+     "pastor: nominativo singular"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "καλός",
+     "kalos",
+     "bueno"
+    ]
+   ],
+   "titulo": "Dos declinaciones que concuerdan",
+   "nota": "ποιμήν es de la tercera declinación y καλός de la segunda. Terminan distinto, pero concuerdan en caso, género y número: los dos son nominativo singular masculino."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Una palabra, varios sentidos",
+   "html": "<p>Dos sustantivos de esta lección piden atención al contexto: ἀνήρ es «varón» o «esposo», y γυνή, «mujer» o «esposa».</p><p>Con σάρξ el abanico es más amplio. Puede ser la carne del cuerpo, el ser humano en su fragilidad, o la naturaleza humana opuesta a Dios, como en τὰ ἔργα τῆς σαρκός, «las obras de la carne» (Gálatas 5:19).</p><p>Cuando Juan escribe ὁ λόγος σὰρξ ἐγένετο, «el Verbo se hizo carne» (1:14), habla del Hijo de Dios que se hizo verdadero hombre, no de un Cristo pecador.</p><div class='puente'>Al leer «<i>sarx</i> significa…», pregúntate siempre: ¿en qué pasaje? El léxico ofrece las posibilidades; el contexto escoge.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En un léxico lees «ἐλπίς, ἐλπίδος, ἡ». ¿Para qué sirve la segunda forma?",
+   "opciones": [
+    "Muestra el tema, ἐλπιδ-",
+    "Indica el plural",
+    "Da otra manera de escribir el nominativo"
+   ],
+   "correcta": 0,
+   "explica": "La segunda forma es el genitivo singular, y el artículo ἡ dice que la palabra es femenina."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "En la tercera declinación, pregúntale al genitivo: quítale -ος y tendrás el tema.",
+ "control": {
+  "paradigma": [
+   "σάρκες",
+   "σαρξίν",
+   "σαρκ",
+   "ἐλπιδ",
+   "ἐλπι",
+   "ἐλπις",
+   "νυκτ",
+   "χαριτ",
+   "αἰων",
+   "ποδ"
+  ],
+  "cotejo": [
+   [
+    "σάρξ",
+    "N-NSF"
+   ],
+   [
+    "σαρκός",
+    "N-GSF"
+   ],
+   [
+    "σαρκί",
+    "N-DSF"
+   ],
+   [
+    "σάρκα",
+    "N-ASF"
+   ],
+   [
+    "σάρκας",
+    "N-APF"
+   ],
+   [
+    "σαρκῶν",
+    "N-GPF"
+   ],
+   [
+    "ἐλπίδα",
+    "N-ASF"
+   ],
+   [
+    "ἐλπίδος",
+    "N-GSF"
+   ],
+   [
+    "νυκτός",
+    "N-GSF"
+   ],
+   [
+    "χάριτος",
+    "N-GSF"
+   ],
+   [
+    "αἰῶνος",
+    "N-GSM"
+   ],
+   [
+    "ποδός",
+    "N-GSM"
+   ],
+   [
+    "χειρός",
+    "N-GSF"
+   ],
+   [
+    "ἀνδρός",
+    "N-GSM"
+   ],
+   [
+    "ἀνδρί",
+    "N-DSM"
+   ],
+   [
+    "ἄνδρα",
+    "N-ASM"
+   ],
+   [
+    "γυναικός",
+    "N-GSF"
+   ],
+   [
+    "μητρός",
+    "N-GSF"
+   ],
+   [
+    "μητρί",
+    "N-DSF"
+   ],
+   [
+    "μητέρα",
+    "N-ASF"
+   ],
+   [
+    "σωτῆρος",
+    "N-GSM"
+   ],
+   [
+    "ποιμένα",
+    "N-ASM"
+   ],
+   [
+    "ποιμήν",
+    "N-NSM"
+   ],
+   [
+    "πατήρ",
+    "N-NSM"
+   ],
+   [
+    "πατρός",
+    "N-GSM"
+   ],
+   [
+    "πατρί",
+    "N-DSM"
+   ],
+   [
+    "πατέρα",
+    "N-ASM"
+   ],
+   [
+    "πάτερ",
+    "N-VSM"
+   ],
+   [
+    "πατέρες",
+    "N-NPM"
+   ],
+   [
+    "πατέρες",
+    "N-VPM"
+   ],
+   [
+    "πατέρων",
+    "N-GPM"
+   ],
+   [
+    "πατράσιν",
+    "N-DPM"
+   ],
+   [
+    "πατέρας",
+    "N-APM"
+   ],
+   [
+    "γεγεννημένον",
+    "V-RPP-NSN"
+   ],
+   [
+    "καλός",
+    "A-NSM"
+   ]
+  ]
+ }
+}

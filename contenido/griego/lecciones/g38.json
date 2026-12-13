@@ -1,0 +1,490 @@
+{
+ "id": "g38",
+ "titulo": "Lectura: Juan 3:16",
+ "tarjetas": [
+  {
+   "id": "gr:38-houtos",
+   "frente": "οὕτως",
+   "atras": "así, de esta manera",
+   "tr": "houtōs",
+   "nota": "Ante consonante puede aparecer οὕτω."
+  },
+  {
+   "id": "gr:38-monogenes",
+   "frente": "μονογενής",
+   "atras": "único; unigénito",
+   "tr": "monogenēs",
+   "nota": "μόνος, «único», y la raíz de γένος, «linaje, clase»."
+  },
+  {
+   "id": "gr:38-egapesen",
+   "frente": "ἠγάπησεν",
+   "atras": "amó",
+   "tr": "ēgapēsen",
+   "nota": "Aoristo activo de ἀγαπάω, «amar»."
+  },
+  {
+   "id": "gr:38-edoken",
+   "frente": "ἔδωκεν",
+   "atras": "dio",
+   "tr": "edōken",
+   "nota": "Aoristo activo de δίδωμι, «dar»."
+  },
+  {
+   "id": "gr:38-ho-pisteuon",
+   "frente": "ὁ πιστεύων",
+   "atras": "el que cree",
+   "tr": "ho pisteuōn",
+   "nota": "Participio presente de πιστεύω, con artículo."
+  },
+  {
+   "id": "gr:38-apoletai",
+   "frente": "ἀπόληται",
+   "atras": "se pierda, perezca",
+   "tr": "apolētai",
+   "nota": "De ἀπόλλυμι. Aoristo medio de subjuntivo."
+  },
+  {
+   "id": "gr:38-eche",
+   "frente": "ἔχῃ",
+   "atras": "tenga",
+   "tr": "echē",
+   "nota": "De ἔχω. Presente de subjuntivo."
+  },
+  {
+   "id": "gr:38-zoe-aionios",
+   "frente": "ζωὴν αἰώνιον",
+   "atras": "vida eterna",
+   "tr": "zōēn aiōnion",
+   "nota": "En acusativo: es lo que el creyente tiene."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Antes de leer",
+   "titulo": "Un versículo que ya conoces",
+   "html": "<p>Seguramente sabes Juan 3:16 de memoria. Hoy lo leerás en griego, frase por frase. Casi todas las palabras ya pasaron por este curso.</p><p>Jesús ha hablado con Nicodemo y le ha recordado la serpiente de bronce que Moisés levantó en el desierto (Juan 3:14). Quien la miraba, vivía. Enseguida viene la explicación: de dónde nace todo eso y para qué.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para esta lectura",
+   "ids": [
+    "gr:38-houtos",
+    "gr:38-monogenes",
+    "gr:38-egapesen",
+    "gr:38-edoken"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:16",
+   "he": "οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον",
+   "tr": "houtōs gar ēgapēsen ho theos ton kosmon",
+   "es": "porque de tal manera amó Dios al mundo",
+   "palabras": [
+    [
+     "οὕτως",
+     "houtōs",
+     "así, de tal manera"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἠγάπησεν",
+     "ēgapēsen",
+     "amó: aoristo activo, 3ª singular, de ἀγαπάω"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "κόσμον",
+     "kosmon",
+     "mundo"
+    ]
+   ],
+   "titulo": "Primera frase",
+   "nota": "ὁ θεός, en nominativo, es el sujeto. τὸν κόσμον, en acusativo, es a quien ama."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo sabes que es Dios quien ama al mundo, y no al revés?",
+   "opciones": [
+    "Por los casos: ὁ θεὸς es nominativo y τὸν κόσμον, acusativo",
+    "Por el orden: θεὸς va antes que κόσμον",
+    "Por el verbo, que solo se usa con Dios"
+   ],
+   "correcta": 0,
+   "explica": "El caso señala la función. Además, este verbo no es exclusivo de Dios: en Juan 3:19 los hombres «amaron más las tinieblas», con el mismo verbo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "οὕτως",
+   "titulo": "¿«Tanto» o «de esta manera»?",
+   "html": "<p>Solemos oír «<b>tanto</b> amó Dios». Pero οὕτως significa ante todo «<b>así, de esta manera</b>». Es la misma palabra de Juan 3:14: «como Moisés levantó la serpiente, <b>así</b> es necesario que el Hijo del Hombre sea levantado».</p><p>El versículo dice, pues, <b>cómo</b> amó Dios: de tal manera que dio a su Hijo. La grandeza de ese amor no se pierde. Se ve precisamente en el regalo, y por eso algunos oyen en οὕτως las dos ideas.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el sentido principal de οὕτως?",
+   "mostrar": "οὕτως",
+   "opciones": [
+    "De esta manera, así",
+    "Tanto, muchísimo",
+    "Por eso, por tanto"
+   ],
+   "correcta": 0,
+   "explica": "Es un adverbio de manera. La medida del amor se entiende por lo que Dios dio."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:16",
+   "he": "ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν",
+   "tr": "hōste ton hyion ton monogenē edōken",
+   "es": "que dio al Hijo unigénito",
+   "palabras": [
+    [
+     "ὥστε",
+     "hōste",
+     "de modo que"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "υἱὸν",
+     "hyion",
+     "Hijo"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "μονογενῆ",
+     "monogenē",
+     "único, unigénito: acusativo"
+    ],
+    [
+     "ἔδωκεν",
+     "edōken",
+     "dio: aoristo activo, 3ª singular, de δίδωμι"
+    ]
+   ],
+   "titulo": "Segunda frase",
+   "nota": "El amor se hizo hecho. Muchos manuscritos añaden αὐτοῦ, «su»; aunque falte, es claro de quién es Hijo. El artículo repetido destaca el adjetivo: «al Hijo, al único»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos aoristos",
+   "titulo": "ἠγάπησεν y ἔδωκεν",
+   "html": "<p>Los dos verbos están en aoristo. Aplica lo que viste en la lección 37: presentan los hechos <b>como un todo</b>. No dicen que Dios amó «una sola vez» y dejó de amar.</p><p>ἔδωκεν lleva una κ que puede engañarte. ¿Es un perfecto? No: tiene <b>aumento</b>, no reduplicación. «Ha dado» sería δέδωκεν. Unos pocos verbos, como δίδωμι, hacen el aoristo con κα (lección 49).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es ἔδωκεν?",
+   "mostrar": "ἔδωκεν",
+   "opciones": [
+    "Aoristo: «dio»",
+    "Perfecto: «ha dado»",
+    "Futuro: «dará»"
+   ],
+   "correcta": 0,
+   "explica": "La ἐ- es aumento. El perfecto repite la consonante: δέδωκεν."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra debatida",
+   "titulo": "μονογενής",
+   "html": "<p>¿«Unigénito» o «único»? Hay creyentes serios en las dos posturas.</p><ul><li>Muchos relacionan -γενής con γένος, «clase, linaje»: «<b>único en su clase</b>». En Lucas 7:12 es el hijo «único» de una viuda. En Hebreos 11:17 es Isaac, aunque Abraham tenía otro hijo.</li><li>Otros defienden «<b>unigénito</b>», el único engendrado: así lo entendió buena parte de la iglesia antigua, y Juan siempre lo usa del Hijo en relación con el Padre.</li></ul><p>Ambas afirman que Jesús es Hijo de Dios como ningún otro. Nosotros llegamos a ser hijos por gracia; él lo es eternamente, de la misma naturaleza del Padre.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué afirman en común las dos traducciones de μονογενής?",
+   "mostrar": "μονογενής",
+   "opciones": [
+    "Que Jesús es Hijo de Dios como ningún otro",
+    "Que Jesús fue la primera criatura de Dios",
+    "Que Jesús llegó a ser Hijo al nacer en Belén"
+   ],
+   "correcta": 0,
+   "explica": "«Único» y «unigénito» señalan una relación sin igual con el Padre. Juan ya dijo que el Verbo era Dios y que todo fue hecho por medio de él (1:1–3)."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para la segunda mitad",
+   "ids": [
+    "gr:38-ho-pisteuon",
+    "gr:38-apoletai",
+    "gr:38-eche",
+    "gr:38-zoe-aionios"
+   ],
+   "etiqueta": "Formas nuevas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:16",
+   "he": "ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν",
+   "tr": "hina pas ho pisteuōn eis auton",
+   "es": "para que todo el que cree en él",
+   "palabras": [
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "πᾶς",
+     "pas",
+     "todo"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "πιστεύων",
+     "pisteuōn",
+     "cree: participio presente activo, nominativo singular masculino"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "en, hacia"
+    ],
+    [
+     "αὐτὸν",
+     "auton",
+     "él"
+    ]
+   ],
+   "titulo": "Tercera frase",
+   "nota": "πᾶς ὁ πιστεύων es «todo el que cree»: la invitación está abierta a cualquiera, y la condición es la fe. Con εἰς, creer es <b>poner la confianza en</b> una persona, no solo aceptar una información."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce πᾶς ὁ πιστεύων?",
+   "opciones": [
+    "Todo el que cree",
+    "Todos creyeron",
+    "El que cree todo"
+   ],
+   "correcta": 0,
+   "explica": "πᾶς acompaña al participio con artículo: «todo el que cree». El participio se estudia en la lección 43."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:16",
+   "he": "μὴ ἀπόληται ἀλλ’ ἔχῃ ζωὴν αἰώνιον",
+   "tr": "mē apolētai all’ echē zōēn aiōnion",
+   "es": "no se pierda, sino que tenga vida eterna",
+   "palabras": [
+    [
+     "μὴ",
+     "mē",
+     "no"
+    ],
+    [
+     "ἀπόληται",
+     "apolētai",
+     "se pierda, perezca: aoristo medio de subjuntivo, 3ª singular"
+    ],
+    [
+     "ἀλλ’",
+     "all’",
+     "sino"
+    ],
+    [
+     "ἔχῃ",
+     "echē",
+     "tenga: presente activo de subjuntivo, 3ª singular"
+    ],
+    [
+     "ζωὴν",
+     "zōēn",
+     "vida"
+    ],
+    [
+     "αἰώνιον",
+     "aiōnion",
+     "eterna"
+    ]
+   ],
+   "titulo": "Cuarta frase",
+   "nota": "Los dos verbos están en <b>subjuntivo</b>, el modo que pide ἵνα (lecciones 39 y 40). Fuera del indicativo no hay aumento, y la diferencia entre ellos es de aspecto, no de fecha."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La diferencia de tiempos",
+   "titulo": "Perderse y tener",
+   "html": "<p>¿Por qué un aoristo y luego un presente?</p><ul><li><b>ἀπόληται</b>, aoristo: mira el perderse <b>como un todo</b>, la ruina completa de la que Dios libra.</li><li><b>ἔχῃ</b>, presente: mira el tener <b>en su curso</b>. La vida eterna se posee y se disfruta.</li></ul><p>No cargues todo el peso en el tiempo verbal. Juan lo confirma con palabras claras poco después: «el que cree en el Hijo <b>tiene</b> vida eterna» (3:36). No solo la tendrá: ya la tiene.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué matiz da el presente ἔχῃ junto al aoristo ἀπόληται?",
+   "mostrar": "ἔχῃ",
+   "opciones": [
+    "Mira el tener vida en su curso, como algo que se posee",
+    "Indica que la vida eterna empieza solo después de morir",
+    "Indica que la vida eterna puede acabarse"
+   ],
+   "correcta": 0,
+   "explica": "El presente mira la acción en desarrollo. Que la vida se tiene ya lo confirma Juan 3:36."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su análisis.",
+   "pares": [
+    [
+     "ἠγάπησεν",
+     "aoristo indicativo: amó"
+    ],
+    [
+     "πιστεύων",
+     "participio presente: que cree"
+    ],
+    [
+     "ἀπόληται",
+     "aoristo subjuntivo: se pierda"
+    ],
+    [
+     "ἔχῃ",
+     "presente subjuntivo: tenga"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:16",
+   "he": "οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον, ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλ’ ἔχῃ ζωὴν αἰώνιον.",
+   "tr": "houtōs gar ēgapēsen ho theos ton kosmon, hōste ton hyion ton monogenē edōken, hina pas ho pisteuōn eis auton mē apolētai all’ echē zōēn aiōnion.",
+   "es": "Porque de tal manera amó Dios al mundo, que dio al Hijo unigénito, para que todo el que cree en él no se pierda, sino que tenga vida eterna.",
+   "palabras": [
+    [
+     "οὕτως γὰρ ἠγάπησεν",
+     "houtōs gar ēgapēsen",
+     "porque de tal manera amó"
+    ],
+    [
+     "ὁ θεὸς τὸν κόσμον",
+     "ho theos ton kosmon",
+     "Dios al mundo"
+    ],
+    [
+     "ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν",
+     "hōste ton hyion ton monogenē edōken",
+     "que dio al Hijo unigénito"
+    ],
+    [
+     "ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν",
+     "hina pas ho pisteuōn eis auton",
+     "para que todo el que cree en él"
+    ],
+    [
+     "μὴ ἀπόληται",
+     "mē apolētai",
+     "no se pierda"
+    ],
+    [
+     "ἀλλ’ ἔχῃ ζωὴν αἰώνιον",
+     "all’ echē zōēn aiōnion",
+     "sino que tenga vida eterna"
+    ]
+   ],
+   "titulo": "El versículo entero",
+   "etiqueta": "Léelo en voz alta",
+   "nota": "<div class='puente'>Ya puedes seguir un análisis de este versículo: «<b>aor. act. ind. 3ª sg.</b>» para ἠγάπησεν y ἔδωκεν, «<b>aor. med. subj.</b>» para ἀπόληται y «<b>pres. act. subj.</b>» para ἔχῃ. Y sabes qué dice cada tiempo, y qué no.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "¡Leíste Juan 3:16 entero en griego! Dios amó, Dios dio; quien cree, tiene vida. Terminaste el Módulo 6. En el siguiente conocerás los demás modos del verbo y el participio.",
+ "control": {
+  "paradigma": [
+   "γενής",
+   "ἀπόλλυμι"
+  ],
+  "cotejo": [
+   [
+    "ἠγάπησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἠγάπησαν",
+    "V-AAI-3P"
+   ],
+   [
+    "ἔδωκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "δέδωκεν",
+    "V-RAI-3S"
+   ],
+   [
+    "θεὸς",
+    "N-NSM"
+   ],
+   [
+    "κόσμον",
+    "N-ASM"
+   ],
+   [
+    "μονογενῆ",
+    "A-ASM"
+   ],
+   [
+    "μονογενής",
+    "A-NSM"
+   ],
+   [
+    "πιστεύων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἀπόληται",
+    "V-2AMS-3S"
+   ],
+   [
+    "ἔχῃ",
+    "V-PAS-3S"
+   ],
+   [
+    "ζωὴν",
+    "N-ASF"
+   ],
+   [
+    "αἰώνιον",
+    "A-ASF"
+   ],
+   [
+    "οὕτως",
+    "ADV"
+   ]
+  ]
+ }
+}

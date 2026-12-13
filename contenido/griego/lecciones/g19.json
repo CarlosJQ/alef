@@ -1,0 +1,494 @@
+{
+ "id": "g19",
+ "titulo": "Negación y conjunciones · lectura de 1 Juan 4:8",
+ "tarjetas": [
+  {
+   "id": "gr:19-ou",
+   "frente": "οὐ",
+   "atras": "no (con indicativo)",
+   "tr": "ou",
+   "nota": "Ante vocal: οὐκ; ante espíritu áspero: οὐχ."
+  },
+  {
+   "id": "gr:19-me",
+   "frente": "μή",
+   "atras": "no (con las demás formas verbales)",
+   "tr": "mē",
+   "nota": "Mandatos, deseos, infinitivos, participios."
+  },
+  {
+   "id": "gr:19-oude",
+   "frente": "οὐδέ",
+   "atras": "ni, y no, ni siquiera",
+   "tr": "oude",
+   "nota": "De οὐ + δέ."
+  },
+  {
+   "id": "gr:19-de",
+   "frente": "δέ",
+   "atras": "pero, y, por su parte",
+   "tr": "de",
+   "nota": "Nunca va primero. Ante vocal: δ’."
+  },
+  {
+   "id": "gr:19-gar",
+   "frente": "γάρ",
+   "atras": "porque, pues",
+   "tr": "gar",
+   "nota": "Nunca va primero. Da la razón de lo dicho."
+  },
+  {
+   "id": "gr:19-oun",
+   "frente": "οὖν",
+   "atras": "por tanto, pues, entonces",
+   "tr": "oun",
+   "nota": "Nunca va primero. Saca una consecuencia o continúa el relato."
+  },
+  {
+   "id": "gr:19-alla",
+   "frente": "ἀλλά",
+   "atras": "sino, pero",
+   "tr": "alla",
+   "nota": "Contraste más fuerte que δέ. Ante vocal: ἀλλ’."
+  },
+  {
+   "id": "gr:19-hoti",
+   "frente": "ὅτι",
+   "atras": "que; porque",
+   "tr": "hoti",
+   "nota": "También introduce citas, como nuestros dos puntos."
+  },
+  {
+   "id": "gr:19-te",
+   "frente": "τε",
+   "atras": "y (une muy de cerca)",
+   "tr": "te",
+   "nota": "Va detrás de la palabra que une. Frecuente en τε καί, «tanto… como»."
+  },
+  {
+   "id": "gr:19-kathos",
+   "frente": "καθώς",
+   "atras": "así como, según",
+   "tr": "kathōs",
+   "nota": "Compara: «así como el Padre me ha enviado»."
+  },
+  {
+   "id": "gr:19-hos-como",
+   "frente": "ὡς",
+   "atras": "como; cuando",
+   "tr": "hōs",
+   "nota": "Con omega. No es ὅς, «que»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Dos maneras de decir «no»",
+   "html": "<p>El griego tiene dos negaciones, <b>οὐ</b> y <b>μή</b>. La elección depende de la forma del verbo:</p><ul><li><b>οὐ</b> con el <b>indicativo</b>, el modo que presenta algo como un hecho: «no conoce».</li><li><b>μή</b> con <b>lo demás</b>: mandatos, deseos, posibilidades, infinitivos y participios. «No temas», «el que no ama».</li></ul><p>Es una regla general, con algunas excepciones. En español las dos se traducen «no».</p><p>οὐ cambia un poco según lo que sigue: <b>οὐκ</b> ante vocal con espíritu suave y <b>οὐχ</b> ante espíritu áspero.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "El ángel dice a María: «No temas» (Lucas 1:30). ¿Qué negación usa el griego?",
+   "opciones": [
+    "μή, porque es un mandato",
+    "οὐ, porque es un hecho",
+    "οὐχ, porque es una pregunta"
+   ],
+   "correcta": 0,
+   "explica": "El texto dice μὴ φοβοῦ. Con mandatos, la negación es μή."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "οὐ y μή en el texto",
+   "columnas": [
+    "Griego",
+    "Traducción",
+    "Por qué"
+   ],
+   "filas": [
+    [
+     "οὐκ εἰμὶ ὁ χριστός",
+     "no soy el Cristo (Juan 1:20)",
+     "afirma un hecho"
+    ],
+    [
+     "οὐ γὰρ ἐπαισχύνομαι",
+     "porque no me avergüenzo (Romanos 1:16)",
+     "afirma un hecho"
+    ],
+    [
+     "μὴ φοβοῦ",
+     "no temas (Lucas 1:30)",
+     "mandato"
+    ],
+    [
+     "ὁ μὴ ἀγαπῶν",
+     "el que no ama (1 Juan 4:8)",
+     "participio"
+    ]
+   ],
+   "etiqueta": "Ejemplos"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué se escribe οὐχ en οὐχ ὁ ἄνθρωπος (Marcos 2:27)?",
+   "mostrar": "οὐχ ὁ ἄνθρωπος",
+   "opciones": [
+    "Porque la palabra siguiente lleva espíritu áspero",
+    "Porque la negación es más fuerte",
+    "Porque la palabra siguiente es masculina"
+   ],
+   "correcta": 0,
+   "explica": "La κ de οὐκ se suaviza a χ ante el sonido h. El sentido no cambia."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "En las preguntas",
+   "titulo": "La respuesta que se espera",
+   "html": "<p>En una pregunta de «sí» o «no», la negación deja ver qué respuesta espera quien habla:</p><ul><li><b>οὐ</b> espera un <b>sí</b>. οὐκ εἰμὶ ἀπόστολος; «¿<b>Acaso no</b> soy apóstol?» (1 Corintios 9:1). Claro que lo es.</li><li><b>μή</b> espera un <b>no</b>, o al menos lo sugiere. μὴ πάντες ἀπόστολοι; «¿<b>Acaso son</b> todos apóstoles?» (1 Corintios 12:29). No, no todos.</li></ul><p>Recuerda que el «;» es el signo de pregunta.</p><div class='puente'>El español suele perder este matiz. Cuando un comentario dice que la pregunta «espera respuesta negativa», se apoya en la negación μή. Indica la expectativa de quien pregunta, no necesariamente la respuesta que recibe.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué respuesta espera Pablo a esta pregunta de 1 Corintios 12:29?",
+   "mostrar": "μὴ πάντες προφῆται;",
+   "opciones": [
+    "No, no todos",
+    "Sí, todos",
+    "Ninguna: es una duda sincera"
+   ],
+   "correcta": 0,
+   "explica": "μή en una pregunta directa espera un «no». Dios da dones distintos a su iglesia."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:19-ou",
+    "gr:19-me",
+    "gr:19-oude",
+    "gr:19-de",
+    "gr:19-gar",
+    "gr:19-oun",
+    "gr:19-alla",
+    "gr:19-hoti",
+    "gr:19-te",
+    "gr:19-kathos",
+    "gr:19-hos-como"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "intro": "Una conjunción une palabras u oraciones. Son pequeñas, pero muestran cómo avanza el pensamiento."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Nunca en primer lugar",
+   "titulo": "Las conjunciones pospositivas",
+   "html": "<p>Algunas conjunciones <b>no pueden abrir la oración</b>. Se colocan en segundo lugar, a veces en tercero. Se llaman <b>pospositivas</b>, «puestas después». Las principales son δέ, γάρ y οὖν.</p><p>ἐγὼ <b>δὲ</b> λέγω ὑμῖν: yo · <b>pero</b> · digo · a ustedes → «<b>pero</b> yo les digo» (Mateo 5:22).</p><p>Por eso a veces separan al artículo de su sustantivo: ὁ <b>δὲ</b> δίκαιος, «<b>pero</b> el justo» (Romanos 1:17). Al traducir, llévalas al comienzo.</p><p>En cambio, ἀλλά, ὅτι y καθώς sí pueden ir primero.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce esta frase?",
+   "mostrar": "ὁ δὲ δίκαιος",
+   "opciones": [
+    "pero el justo",
+    "el pero justo",
+    "el justo, sin embargo, es"
+   ],
+   "correcta": 0,
+   "explica": "δέ es pospositiva: va en segundo lugar, pero en español se traduce al comienzo."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada conjunción con la relación que suele expresar.",
+   "pares": [
+    [
+     "γάρ",
+     "da la razón"
+    ],
+    [
+     "οὖν",
+     "saca una consecuencia"
+    ],
+    [
+     "ἀλλά",
+     "contrasta con fuerza"
+    ],
+    [
+     "καθώς",
+     "compara"
+    ],
+    [
+     "οὐδέ",
+     "añade otra negación"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 4:8",
+   "he": "ὁ μὴ ἀγαπῶν οὐκ ἔγνω τὸν θεόν, ὅτι ὁ θεὸς ἀγάπη ἐστίν",
+   "tr": "ho mē agapōn ouk egnō ton theon, hoti ho theos agapē estin",
+   "es": "El que no ama no ha conocido a Dios, porque Dios es amor",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el que"
+    ],
+    [
+     "μὴ",
+     "mē",
+     "no (con participio)"
+    ],
+    [
+     "ἀγαπῶν",
+     "agapōn",
+     "ama (participio: «amante»)"
+    ],
+    [
+     "οὐκ",
+     "ouk",
+     "no (con indicativo)"
+    ],
+    [
+     "ἔγνω",
+     "egnō",
+     "conoció, ha conocido"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "a (artículo, acusativo)"
+    ],
+    [
+     "θεόν",
+     "theon",
+     "Dios (acusativo: objeto)"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "porque"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "(artículo; no se traduce)"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios (nominativo: sujeto)"
+    ],
+    [
+     "ἀγάπη",
+     "agapē",
+     "amor (nominativo: predicado)"
+    ],
+    [
+     "ἐστίν",
+     "estin",
+     "es"
+    ]
+   ],
+   "titulo": "Lectura: las dos negaciones juntas",
+   "etiqueta": "Lectura",
+   "nota": "μή niega el participio y οὐκ niega el verbo en indicativo. Es la regla completa en media línea."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Para entender la lectura",
+   "titulo": "Dios es amor",
+   "html": "<p>Reúne lo aprendido en este módulo:</p><ul><li><b>ὅτι</b> da aquí la razón: no conoce a Dios quien no ama, <b>porque</b> Dios es amor.</li><li><b>ὁ θεός</b> lleva artículo: es el sujeto. <b>ἀγάπη</b> no lo lleva: dice <b>cómo es</b> Dios.</li></ul><p>Por eso la frase no puede darse vuelta. Juan no dice que «el amor es Dios», ni que todo lo que llamamos amor lo sea. La estructura recuerda a Juan 1:1: un predicado sin artículo, delante del verbo, que habla de la naturaleza del sujeto.</p><p>Los versículos 9 y 10 muestran ese amor: Dios envió a su Hijo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta frase, ¿qué indica que «Dios» es el sujeto?",
+   "mostrar": "ὁ θεὸς ἀγάπη ἐστίν",
+   "opciones": [
+    "El artículo ὁ",
+    "El lugar que ocupa",
+    "El verbo en singular"
+   ],
+   "correcta": 0,
+   "explica": "θεός y ἀγάπη están en nominativo y los dos son singulares. El artículo señala de quién se habla."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:17",
+   "he": "οὐ γὰρ ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον",
+   "tr": "ou gar apesteilen ho theos ton hyion eis ton kosmon hina krinē ton kosmon",
+   "es": "Porque Dios no envió al Hijo al mundo para condenar al mundo",
+   "palabras": [
+    [
+     "οὐ",
+     "ou",
+     "no"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἀπέστειλεν",
+     "apesteilen",
+     "envió"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "(artículo; no se traduce)"
+    ],
+    [
+     "θεὸς",
+     "theos",
+     "Dios (nominativo)"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "υἱὸν",
+     "hyion",
+     "Hijo (acusativo)"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "a, hacia"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "κόσμον",
+     "kosmon",
+     "mundo (acusativo)"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "κρίνῃ",
+     "krinē",
+     "juzgara, condenara"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "κόσμον",
+     "kosmon",
+     "mundo (acusativo)"
+    ]
+   ],
+   "titulo": "Una más, tú primero",
+   "nota": "Casos, artículo, preposición, negación y una conjunción en segundo lugar: ya reconoces todo el esqueleto de la oración. Continúa con ἀλλ’: «<b>sino</b> para que el mundo sea salvo por medio de él»."
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Terminaste el Módulo 3. Las palabras pequeñas muestran el razonamiento: búscalas primero.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "οὐ",
+    "PRT-N"
+   ],
+   [
+    "μή",
+    "PRT-N"
+   ],
+   [
+    "οὐκ",
+    "PRT-N"
+   ],
+   [
+    "οὐχ",
+    "PRT-N"
+   ],
+   [
+    "φοβοῦ",
+    "V-PNM-2S"
+   ],
+   [
+    "ἀγαπῶν",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἔγνω",
+    "V-2AAI-3S"
+   ],
+   [
+    "εἰμί",
+    "V-PAI-1S"
+   ],
+   [
+    "ἐπαισχύνομαι",
+    "V-PNI-1S"
+   ],
+   [
+    "θεόν",
+    "N-ASM"
+   ],
+   [
+    "θεός",
+    "N-NSM"
+   ],
+   [
+    "ἀγάπη",
+    "N-NSF"
+   ],
+   [
+    "ἐστίν",
+    "V-PAI-3S"
+   ],
+   [
+    "υἱόν",
+    "N-ASM"
+   ],
+   [
+    "κόσμον",
+    "N-ASM"
+   ],
+   [
+    "κρίνῃ",
+    "V-PAS-3S"
+   ],
+   [
+    "ἀπέστειλεν",
+    "V-AAI-3S"
+   ],
+   [
+    "δέ",
+    "CONJ"
+   ],
+   [
+    "γάρ",
+    "CONJ"
+   ],
+   [
+    "οὖν",
+    "CONJ"
+   ],
+   [
+    "οὐδέ",
+    "CONJ-N"
+   ]
+  ]
+ }
+}

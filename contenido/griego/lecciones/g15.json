@@ -1,0 +1,480 @@
+{
+ "id": "g15",
+ "titulo": "El adjetivo",
+ "tarjetas": [
+  {
+   "id": "gr:15-agathos",
+   "frente": "ἀγαθός",
+   "atras": "bueno",
+   "tr": "agathos",
+   "nota": "Femenino ἀγαθή, neutro ἀγαθόν. De ahí el nombre «Ágata»."
+  },
+  {
+   "id": "gr:15-kalos",
+   "frente": "καλός",
+   "atras": "bueno, hermoso, excelente",
+   "tr": "kalos",
+   "nota": "De ahí «caligrafía». A menudo equivale a ἀγαθός."
+  },
+  {
+   "id": "gr:15-poneros",
+   "frente": "πονηρός",
+   "atras": "malo, malvado",
+   "tr": "ponēros",
+   "nota": "Con artículo puede ser «el maligno»."
+  },
+  {
+   "id": "gr:15-kakos",
+   "frente": "κακός",
+   "atras": "malo, dañino",
+   "tr": "kakos",
+   "nota": "De ahí «cacofonía»."
+  },
+  {
+   "id": "gr:15-dikaios",
+   "frente": "δίκαιος",
+   "atras": "justo, recto",
+   "tr": "dikaios",
+   "nota": "Femenino: δικαία. De la familia de δικαιοσύνη."
+  },
+  {
+   "id": "gr:15-pistos",
+   "frente": "πιστός",
+   "atras": "fiel, digno de confianza; creyente",
+   "tr": "pistos",
+   "nota": "De la familia de πίστις."
+  },
+  {
+   "id": "gr:15-nekros",
+   "frente": "νεκρός",
+   "atras": "muerto",
+   "tr": "nekros",
+   "nota": "De ahí «necrología»."
+  },
+  {
+   "id": "gr:15-protos",
+   "frente": "πρῶτος",
+   "atras": "primero",
+   "tr": "prōtos",
+   "nota": "De ahí «prototipo» y «protagonista»."
+  },
+  {
+   "id": "gr:15-eschatos",
+   "frente": "ἔσχατος",
+   "atras": "último",
+   "tr": "eschatos",
+   "nota": "De ahí «escatología», la doctrina de las últimas cosas."
+  },
+  {
+   "id": "gr:15-mikros",
+   "frente": "μικρός",
+   "atras": "pequeño",
+   "tr": "mikros",
+   "nota": "De ahí «microscopio»."
+  },
+  {
+   "id": "gr:15-aionios",
+   "frente": "αἰώνιος",
+   "atras": "eterno",
+   "tr": "aiōnios",
+   "nota": "Suele tener la misma forma en masculino y femenino: ζωὴ αἰώνιος."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "El adjetivo se pone de acuerdo",
+   "html": "<p>Un <b>adjetivo</b> describe a un sustantivo: «pastor <b>bueno</b>», «ley <b>santa</b>». En griego toma el mismo <b>género, número y caso</b> que la palabra que describe. A eso se le llama <b>concordar</b>.</p><p>Las terminaciones ya las conoces. El masculino se declina como λόγος, el femenino como ἀρχή o ἁμαρτία y el neutro como ἔργον.</p><p>Gracias a la concordancia sabes a qué palabra describe un adjetivo, aunque esté lejos de ella.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "ἀγαθός, «bueno», en singular",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "ἀγαθός",
+     "ἀγαθή",
+     "ἀγαθόν"
+    ],
+    [
+     "Genitivo",
+     "ἀγαθοῦ",
+     "ἀγαθῆς",
+     "ἀγαθοῦ"
+    ],
+    [
+     "Dativo",
+     "ἀγαθῷ",
+     "ἀγαθῇ",
+     "ἀγαθῷ"
+    ],
+    [
+     "Acusativo",
+     "ἀγαθόν",
+     "ἀγαθήν",
+     "ἀγαθόν"
+    ]
+   ],
+   "etiqueta": "Tabla",
+   "despues": "Si la raíz termina en <b>ε, ι, ρ</b>, el femenino lleva α: δίκαιος, pero δικαία. Concordar no siempre es rimar: en ἡ αἰώνιος ζωή, «la vida eterna» (Juan 17:3), el adjetivo termina en -ος y, sin embargo, es femenino."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma de «bueno» acompañaría a ἐντολήν, «mandamiento», en acusativo?",
+   "opciones": [
+    "ἀγαθήν",
+    "ἀγαθόν",
+    "ἀγαθή"
+   ],
+   "correcta": 0,
+   "explica": "ἐντολήν es acusativo singular femenino. El adjetivo toma los mismos tres datos: ἀγαθήν."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Posición atributiva",
+   "titulo": "«El buen pastor»",
+   "html": "<p>Cuando el adjetivo forma una unidad con el sustantivo («el <b>buen</b> pastor»), decimos que es <b>atributivo</b>. El griego lo muestra con el artículo: el adjetivo va <b>inmediatamente después de un artículo</b>. Hay dos modelos comunes:</p><ul><li>ὁ ἀγαθὸς ἄνθρωπος: el · bueno · hombre (Mateo 12:35).</li><li>ὁ ποιμὴν ὁ καλός: el · pastor · el · bueno (Juan 10:11).</li></ul><p>Los dos se traducen igual: «el hombre bueno», «el buen pastor». El segundo repite el artículo, y eso puede dar algo más de relieve al adjetivo.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 10:11",
+   "he": "ἐγώ εἰμι ὁ ποιμὴν ὁ καλός",
+   "tr": "egō eimi ho poimēn ho kalos",
+   "es": "Yo soy el buen pastor",
+   "palabras": [
+    [
+     "ἐγώ",
+     "egō",
+     "yo"
+    ],
+    [
+     "εἰμι",
+     "eimi",
+     "soy"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ποιμὴν",
+     "poimēn",
+     "pastor"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "καλός",
+     "kalos",
+     "bueno"
+    ]
+   ],
+   "titulo": "El adjetivo con su propio artículo",
+   "nota": "Palabra por palabra: «el pastor, el bueno». Jesús explica enseguida qué lo hace bueno: da su vida por las ovejas."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce esta frase?",
+   "mostrar": "ὁ ἀγαθὸς ἄνθρωπος",
+   "opciones": [
+    "el hombre bueno",
+    "el hombre es bueno",
+    "un hombre es el bueno"
+   ],
+   "correcta": 0,
+   "explica": "El adjetivo va entre el artículo y el sustantivo: posición atributiva."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Posición predicativa",
+   "titulo": "«El pastor es bueno»",
+   "html": "<p>Cuando el adjetivo <b>afirma</b> algo del sustantivo («el pastor <b>es bueno</b>»), es <b>predicativo</b>. En ese caso el adjetivo <b>no lleva artículo delante</b>, aunque el sustantivo sí lo tenga.</p><p>Muchas veces el verbo «ser» ni siquiera aparece: hay que suplirlo. En 1 Timoteo 1:15, πιστὸς ὁ λόγος es una oración completa: «fiel [es] la palabra».</p><p>En resumen: con artículo delante, describe; sin artículo delante, afirma. Si ninguno de los dos lleva artículo, como en ζωὴ αἰώνιος, «vida eterna», decide el contexto.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 7:12",
+   "he": "ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή",
+   "tr": "hē entolē hagia kai dikaia kai agathē",
+   "es": "el mandamiento es santo, justo y bueno",
+   "palabras": [
+    [
+     "ἡ",
+     "hē",
+     "el (femenino en griego)"
+    ],
+    [
+     "ἐντολὴ",
+     "entolē",
+     "mandamiento"
+    ],
+    [
+     "ἁγία",
+     "hagia",
+     "santo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "δικαία",
+     "dikaia",
+     "justo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἀγαθή",
+     "agathē",
+     "bueno"
+    ]
+   ],
+   "titulo": "Tres adjetivos que afirman",
+   "nota": "Ninguno de los tres lleva artículo: son predicativos, y en español añadimos «es». Los tres son femeninos porque ἐντολή lo es."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce πιστὸς ὁ λόγος en 1 Timoteo 1:15?",
+   "mostrar": "πιστὸς ὁ λόγος",
+   "opciones": [
+    "La palabra es fiel",
+    "La palabra fiel",
+    "El fiel de la palabra"
+   ],
+   "correcta": 0,
+   "explica": "πιστός no tiene artículo delante y λόγος sí: el adjetivo afirma algo, así que suplimos «es»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un adjetivo solo",
+   "titulo": "El adjetivo sustantivado",
+   "html": "<p>Un adjetivo con artículo y sin sustantivo funciona como sustantivo. También lo hacemos en español: «los pobres», «lo bueno».</p><ul><li>οἱ ἔσχατοι: los últimos.</li><li>ὁ δίκαιος: el justo.</li><li>τὸ ἀγαθόν: lo bueno.</li></ul><p>El género ayuda: masculino para personas, neutro para cosas o ideas.</p><div class='puente'>En Mateo 6:13, ἀπὸ τοῦ πονηροῦ puede ser masculino («del <b>maligno</b>») o neutro («del <b>mal</b>»), porque en genitivo ambos se escriben igual. Por eso las traducciones varían, y los comentarios deciden por el contexto y no por la forma.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 20:16",
+   "he": "ἔσονται οἱ ἔσχατοι πρῶτοι καὶ οἱ πρῶτοι ἔσχατοι",
+   "tr": "esontai hoi eschatoi prōtoi kai hoi prōtoi eschatoi",
+   "es": "los últimos serán primeros, y los primeros, últimos",
+   "palabras": [
+    [
+     "ἔσονται",
+     "esontai",
+     "serán"
+    ],
+    [
+     "οἱ",
+     "hoi",
+     "los"
+    ],
+    [
+     "ἔσχατοι",
+     "eschatoi",
+     "últimos"
+    ],
+    [
+     "πρῶτοι",
+     "prōtoi",
+     "primeros"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "οἱ",
+     "hoi",
+     "los"
+    ],
+    [
+     "πρῶτοι",
+     "prōtoi",
+     "primeros"
+    ],
+    [
+     "ἔσχατοι",
+     "eschatoi",
+     "últimos"
+    ]
+   ],
+   "titulo": "El artículo lo aclara todo",
+   "nota": "Con artículo, el adjetivo es el sujeto: «los últimos». Sin artículo, es lo que se afirma de ellos: «primeros». Luego se invierten los papeles."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En οἱ πρῶτοι ἔσχατοι, ¿cuál es el sujeto?",
+   "mostrar": "οἱ πρῶτοι ἔσχατοι",
+   "opciones": [
+    "οἱ πρῶτοι, porque lleva artículo",
+    "ἔσχατοι, porque va al final",
+    "Ninguno: es una lista"
+   ],
+   "correcta": 0,
+   "explica": "«Los primeros [serán] últimos». El artículo señala de quién se habla."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Adjetivos frecuentes",
+   "ids": [
+    "gr:15-agathos",
+    "gr:15-kalos",
+    "gr:15-poneros",
+    "gr:15-kakos",
+    "gr:15-dikaios",
+    "gr:15-pistos",
+    "gr:15-nekros",
+    "gr:15-protos",
+    "gr:15-eschatos",
+    "gr:15-mikros",
+    "gr:15-aionios"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada expresión con su traducción.",
+   "pares": [
+    [
+     "ὁ ποιμὴν ὁ καλός",
+     "el buen pastor"
+    ],
+    [
+     "πιστὸς ὁ λόγος",
+     "la palabra es fiel"
+    ],
+    [
+     "οἱ ἔσχατοι",
+     "los últimos"
+    ],
+    [
+     "ζωὴ αἰώνιος",
+     "vida eterna"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Artículo delante del adjetivo: describe. Sin artículo delante: afirma.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἀγαθός",
+    "A-NSM"
+   ],
+   [
+    "ἀγαθή",
+    "A-NSF"
+   ],
+   [
+    "ἀγαθόν",
+    "A-NSN"
+   ],
+   [
+    "ἀγαθοῦ",
+    "A-GSM"
+   ],
+   [
+    "ἀγαθοῦ",
+    "A-GSN"
+   ],
+   [
+    "ἀγαθῆς",
+    "A-GSF"
+   ],
+   [
+    "ἀγαθῷ",
+    "A-DSM"
+   ],
+   [
+    "ἀγαθῷ",
+    "A-DSN"
+   ],
+   [
+    "ἀγαθῇ",
+    "A-DSF"
+   ],
+   [
+    "ἀγαθόν",
+    "A-ASM"
+   ],
+   [
+    "ἀγαθόν",
+    "A-ASN"
+   ],
+   [
+    "ἀγαθήν",
+    "A-ASF"
+   ],
+   [
+    "δικαία",
+    "A-NSF"
+   ],
+   [
+    "ἁγία",
+    "A-NSF"
+   ],
+   [
+    "αἰώνιος",
+    "A-NSF"
+   ],
+   [
+    "ἐντολήν",
+    "N-ASF"
+   ],
+   [
+    "ἐντολή",
+    "N-NSF"
+   ],
+   [
+    "καλός",
+    "A-NSM"
+   ],
+   [
+    "πιστός",
+    "A-NSM"
+   ],
+   [
+    "ἔσχατοι",
+    "A-NPM"
+   ],
+   [
+    "πρῶτοι",
+    "A-NPM"
+   ],
+   [
+    "πονηροῦ",
+    "A-GSM"
+   ],
+   [
+    "πονηροῦ",
+    "A-GSN"
+   ],
+   [
+    "ἔσονται",
+    "V-FDI-3P"
+   ]
+  ]
+ }
+}

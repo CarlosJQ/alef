@@ -1,0 +1,530 @@
+{
+ "id": "g44",
+ "titulo": "El participio aoristo y perfecto",
+ "tarjetas": [
+  {
+   "id": "gr:44-apolyo",
+   "frente": "ἀπολύω",
+   "atras": "soltar, despedir",
+   "tr": "apolyō",
+   "nota": "ἀπό + λύω. También «repudiar», según el contexto."
+  },
+  {
+   "id": "gr:44-prosphero",
+   "frente": "προσφέρω",
+   "atras": "ofrecer, presentar",
+   "tr": "prospherō",
+   "nota": "πρός + φέρω, «llevar hacia». Se usa de los sacrificios."
+  },
+  {
+   "id": "gr:44-lysas",
+   "frente": "λύσας",
+   "atras": "habiendo desatado",
+   "tr": "lysas",
+   "nota": "Aoristo activo: -σας, -σαντος."
+  },
+  {
+   "id": "gr:44-lytheis",
+   "frente": "λυθείς",
+   "atras": "habiendo sido desatado",
+   "tr": "lytheis",
+   "nota": "Aoristo pasivo: -θείς, -θέντος."
+  },
+  {
+   "id": "gr:44-lelykos",
+   "frente": "λελυκώς",
+   "atras": "que ha desatado",
+   "tr": "lelykōs",
+   "nota": "Perfecto activo: reduplicación y -κώς."
+  },
+  {
+   "id": "gr:44-idon",
+   "frente": "ἰδών",
+   "atras": "al ver, habiendo visto",
+   "tr": "idōn",
+   "nota": "De εἶδον, «vi». Sin aumento."
+  },
+  {
+   "id": "gr:44-labon",
+   "frente": "λαβών",
+   "atras": "tomando, habiendo tomado",
+   "tr": "labōn",
+   "nota": "De ἔλαβον, «tomé»."
+  },
+  {
+   "id": "gr:44-akousas",
+   "frente": "ἀκούσας",
+   "atras": "al oír, habiendo oído",
+   "tr": "akousas",
+   "nota": "Aoristo activo de ἀκούω."
+  },
+  {
+   "id": "gr:44-apokritheis",
+   "frente": "ἀποκριθείς",
+   "atras": "respondiendo",
+   "tr": "apokritheis",
+   "nota": "Casi siempre en «respondiendo, dijo»."
+  },
+  {
+   "id": "gr:44-eidos",
+   "frente": "εἰδώς",
+   "atras": "sabiendo",
+   "tr": "eidōs",
+   "nota": "Participio de οἶδα: perfecto en la forma, presente en el sentido."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Otros dos participios",
+   "titulo": "Como un todo, o en su resultado",
+   "html": "<p>El participio presente mira la acción en desarrollo. Los otros dos tiempos que más verás miran de otra manera:</p><ul><li><b>Aoristo</b>: la acción como un todo. «<b>Habiendo despedido</b> a la gente, subió».</li><li><b>Perfecto</b>: el estado que quedó. «<b>Cansado</b> del camino, se sentó».</li></ul><p>Son los mismos aspectos del Módulo 6, ahora en forma de adjetivo. Y, como siempre fuera del indicativo, <b>sin aumento</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo reconocerlos",
+   "columnas": [
+    "Clase",
+    "Masculino",
+    "Femenino",
+    "Neutro",
+    "Genitivo masc."
+   ],
+   "filas": [
+    [
+     "Aoristo activo",
+     "λύσας",
+     "λύσασα",
+     "λῦσαν",
+     "λύσαντος"
+    ],
+    [
+     "Aoristo pasivo",
+     "λυθείς",
+     "λυθεῖσα",
+     "λυθέν",
+     "λυθέντος"
+    ],
+    [
+     "Perfecto activo",
+     "λελυκώς",
+     "λελυκυῖα",
+     "λελυκός",
+     "λελυκότος"
+    ],
+    [
+     "Perfecto medio y pasivo",
+     "λελυμένος",
+     "λελυμένη",
+     "λελυμένον",
+     "λελυμένου"
+    ]
+   ],
+   "etiqueta": "Las formas",
+   "despues": "Las señales: <b>-σαντ-</b>, aoristo activo; <b>-θεντ-</b>, aoristo pasivo; <b>reduplicación</b> con <b>-κοτ-</b> o <b>-μέν-</b>, perfecto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué participio es βαπτισθείς?",
+   "mostrar": "βαπτισθείς",
+   "opciones": [
+    "Aoristo pasivo",
+    "Aoristo activo",
+    "Perfecto activo"
+   ],
+   "correcta": 0,
+   "explica": "-θείς es la señal del aoristo pasivo: «habiendo sido bautizado». Así se dice de Jesús en Mateo 3:16."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un disfraz",
+   "titulo": "El aoristo segundo",
+   "html": "<p>Los verbos con aoristo segundo toman las terminaciones del participio <b>presente</b>: -ών, -οῦσα, -όν. Parecen presentes, pero la <b>raíz</b> es la del aoristo.</p><p>De ἔλαβον, «tomé», sale <b>λαβών</b>. De εἶδον, «vi», sale <b>ἰδών</b>. De ἦλθον, «vine», sale <b>ἐλθών</b>.</p><p>La otra pista es el acento, que va sobre la terminación: λαβ<b>ών</b>, pero λαμβ<b>ά</b>νων en el presente.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las formas de la lección",
+   "ids": [
+    "gr:44-lysas",
+    "gr:44-lytheis",
+    "gr:44-lelykos",
+    "gr:44-idon",
+    "gr:44-labon",
+    "gr:44-akousas"
+   ],
+   "etiqueta": "Formas"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "ἐλθών parece un presente. ¿Por qué es aoristo?",
+   "mostrar": "ἐλθών",
+   "opciones": [
+    "Porque usa la raíz ἐλθ-, de ἦλθον",
+    "Porque termina en ν",
+    "Porque lleva aumento"
+   ],
+   "correcta": 0,
+   "explica": "El presente de ese verbo es ἔρχομαι. La raíz ἐλθ- es la del aoristo segundo."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 14:23",
+   "he": "Καὶ ἀπολύσας τοὺς ὄχλους ἀνέβη εἰς τὸ ὄρος κατ’ ἰδίαν προσεύξασθαι",
+   "tr": "Kai apolysas tous ochlous anebē eis to oros kat’ idian proseuxasthai",
+   "es": "Y después de despedir a las multitudes, subió al monte, a solas, para orar",
+   "palabras": [
+    [
+     "Καὶ",
+     "Kai",
+     "y"
+    ],
+    [
+     "ἀπολύσας",
+     "apolysas",
+     "habiendo despedido"
+    ],
+    [
+     "τοὺς",
+     "tous",
+     "a las"
+    ],
+    [
+     "ὄχλους",
+     "ochlous",
+     "multitudes"
+    ],
+    [
+     "ἀνέβη",
+     "anebē",
+     "subió"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "a"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "ὄρος",
+     "oros",
+     "monte"
+    ],
+    [
+     "κατ’ ἰδίαν",
+     "kat’ idian",
+     "a solas"
+    ],
+    [
+     "προσεύξασθαι",
+     "proseuxasthai",
+     "a orar"
+    ]
+   ],
+   "titulo": "Primero una cosa, luego la otra",
+   "nota": "Aquí el participio aoristo es <b>anterior</b> al verbo principal: despidió y después subió. El infinitivo final indica el propósito."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Tendencia, no regla",
+   "titulo": "¿Siempre es anterior?",
+   "html": "<p>El participio aoristo <b>suele</b> referirse a algo <b>anterior</b> al verbo principal. Pero no es una regla fija: muchas veces es <b>simultáneo</b>, sobre todo cuando el verbo principal también está en aoristo.</p><p>El caso más claro se repite en los Evangelios: <b>ἀποκριθεὶς εἶπεν</b>, «respondiendo, dijo» (Mateo 4:4). No respondió primero y habló después: es una sola acción contada con dos verbos.</p><p>La pregunta correcta no es «¿qué tiempo tiene?», sino «¿qué orden pide la historia?».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En ἀποκριθεὶς εἶπεν, ¿qué relación hay entre los dos verbos?",
+   "mostrar": "ἀποκριθεὶς εἶπεν",
+   "opciones": [
+    "Son la misma acción",
+    "Primero responde y luego habla",
+    "Primero habla y luego responde"
+   ],
+   "correcta": 0,
+   "explica": "Responder y decir coinciden. El participio aoristo no siempre es anterior."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El matiz lo decide el contexto",
+   "columnas": [
+    "Matiz",
+    "Pregunta",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Tiempo",
+     "¿Cuándo?",
+     "Mateo 2:10: al ver (ἰδόντες) la estrella, se alegraron"
+    ],
+    [
+     "Causa",
+     "¿Por qué?",
+     "Mateo 1:19: como era (ὤν) justo…"
+    ],
+    [
+     "Medio",
+     "¿Cómo?",
+     "Filipenses 2:7: se vació tomando (λαβών) forma de siervo"
+    ],
+    [
+     "Concesión",
+     "¿A pesar de qué?",
+     "Hebreos 5:8: aunque era (ὤν) Hijo, aprendió la obediencia"
+    ]
+   ],
+   "etiqueta": "Participios adverbiales",
+   "intro": "El participio solo une dos acciones. Somos nosotros quienes decimos «cuando», «porque», «al» o «aunque».",
+   "despues": "Compara la segunda fila con la cuarta: es la misma forma, ὤν, con dos matices. En Hebreos una palabra lo aclara: <b>καίπερ</b>, «aunque». Lo normal es que no haya ninguna ayuda así."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 1:19 y en Hebreos 5:8 aparece ὤν. ¿Qué decide si es «como era» o «aunque era»?",
+   "mostrar": "ὤν",
+   "opciones": [
+    "El contexto de cada frase",
+    "La terminación -ων",
+    "El acento de la palabra"
+   ],
+   "correcta": 0,
+   "explica": "La forma es la misma. El matiz adverbial no está en la gramática, sino en la relación entre las ideas."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un ejemplo que importa",
+   "titulo": "«Tomando forma de siervo»",
+   "html": "<p>Filipenses 2:7 dice que Cristo «se vació a sí mismo, <b>λαβών</b> forma de siervo». Leído como <b>medio</b>, el participio explica <b>cómo</b> se vació: <b>tomando</b> la condición de siervo, no dejando de ser Dios. Sin dejar de ser quien era, asumió nuestra humanidad y se hizo siervo.</p><div class='puente'>Cuando un comentario hable de participio <b>temporal</b>, <b>causal</b>, <b>instrumental</b> o <b>concesivo</b>, está interpretando. Puede tener buenas razones, pero pregúntate cuáles son. Frases como «el griego dice <i>porque</i>» prometen más de lo que el participio da por sí solo.</div>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 4:6",
+   "he": "Ὁ οὖν Ἰησοῦς κεκοπιακὼς ἐκ τῆς ὁδοιπορίας ἐκαθέζετο οὕτως ἐπὶ τῇ πηγῇ",
+   "tr": "Ho oun Iēsous kekopiakōs ek tēs hodoiporias ekathezeto houtōs epi tē pēgē",
+   "es": "Entonces Jesús, cansado del viaje, estaba sentado así junto al pozo",
+   "palabras": [
+    [
+     "Ὁ",
+     "Ho",
+     "el"
+    ],
+    [
+     "οὖν",
+     "oun",
+     "entonces"
+    ],
+    [
+     "Ἰησοῦς",
+     "Iēsous",
+     "Jesús"
+    ],
+    [
+     "κεκοπιακὼς",
+     "kekopiakōs",
+     "cansado, que se ha cansado"
+    ],
+    [
+     "ἐκ",
+     "ek",
+     "a causa de, por"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "el"
+    ],
+    [
+     "ὁδοιπορίας",
+     "hodoiporias",
+     "viaje, caminata"
+    ],
+    [
+     "ἐκαθέζετο",
+     "ekathezeto",
+     "estaba sentado"
+    ],
+    [
+     "οὕτως",
+     "houtōs",
+     "así"
+    ],
+    [
+     "ἐπὶ",
+     "epi",
+     "junto a"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "el"
+    ],
+    [
+     "πηγῇ",
+     "pēgē",
+     "pozo, manantial"
+    ]
+   ],
+   "titulo": "El perfecto: un estado",
+   "nota": "κε- (reduplicación) y -κώς forman el perfecto. No importa tanto la caminata como <b>el estado en que lo dejó</b>. El Verbo hecho carne se cansó de verdad."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué presenta el perfecto κεκοπιακώς?",
+   "mostrar": "κεκοπιακὼς",
+   "opciones": [
+    "El cansancio en que quedó Jesús",
+    "El momento en que empezó el viaje",
+    "Un cansancio que vendría después"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto mira el estado que resulta de la acción: estaba cansado."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:44-apolyo",
+    "gr:44-prosphero",
+    "gr:44-apokritheis",
+    "gr:44-eidos"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "despues": "De Cristo dice Hebreos 10:12 que, <b>habiendo ofrecido</b> (προσενέγκας, de προσφέρω) un solo sacrificio por los pecados, se sentó a la diestra de Dios."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἰδών",
+     "al ver"
+    ],
+    [
+     "ἀκούσας",
+     "al oír"
+    ],
+    [
+     "λαβών",
+     "tomando"
+    ],
+    [
+     "εἰδώς",
+     "sabiendo"
+    ],
+    [
+     "ἀποκριθείς",
+     "respondiendo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El aoristo mira el todo; el perfecto, el estado que queda. El «cuando», el «porque» y el «aunque» los pone el contexto.",
+ "control": {
+  "paradigma": [
+   "θεντ",
+   "κοτ",
+   "οῦσα",
+   "σαντ",
+   "σαντος",
+   "σας",
+   "ἐλθ",
+   "θέντος",
+   "λύσασα",
+   "λῦσαν",
+   "λύσαντος",
+   "λυθείς",
+   "λυθεῖσα",
+   "λυθέν",
+   "λυθέντος",
+   "λελυκώς",
+   "λελυκυῖα",
+   "λελυκός",
+   "λελυκότος",
+   "λελυμένος",
+   "λελυμένη",
+   "λελυμένου",
+   "λαμβάνων"
+  ],
+  "cotejo": [
+   [
+    "λύσας",
+    "V-AAP-NSM"
+   ],
+   [
+    "λελυμένον",
+    "V-RPP-NSN"
+   ],
+   [
+    "βαπτισθείς",
+    "V-APP-NSM"
+   ],
+   [
+    "λαβών",
+    "V-2AAP-NSM"
+   ],
+   [
+    "ἰδών",
+    "V-2AAP-NSM"
+   ],
+   [
+    "ἐλθών",
+    "V-2AAP-NSM"
+   ],
+   [
+    "λαμβάνων",
+    "V-PAP-NSM"
+   ],
+   [
+    "ἀκούσας",
+    "V-AAP-NSM"
+   ],
+   [
+    "ἀπολύσας",
+    "V-AAP-NSM"
+   ],
+   [
+    "ἀνέβη",
+    "V-2AAI-3S"
+   ],
+   [
+    "προσεύξασθαι",
+    "V-ADN"
+   ],
+   [
+    "ἀποκριθεὶς",
+    "V-AOP-NSM"
+   ],
+   [
+    "ἰδόντες",
+    "V-2AAP-NPM"
+   ],
+   [
+    "ὤν",
+    "V-PAP-NSM"
+   ],
+   [
+    "κεκοπιακὼς",
+    "V-RAP-NSM"
+   ],
+   [
+    "ἐκαθέζετο",
+    "V-INI-3S"
+   ],
+   [
+    "προσενέγκας",
+    "V-2AAP-NSM"
+   ],
+   [
+    "εἰδώς",
+    "V-RAP-NSM"
+   ]
+  ]
+ }
+}

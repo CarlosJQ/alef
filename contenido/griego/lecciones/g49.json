@@ -1,0 +1,587 @@
+{
+ "id": "g49",
+ "titulo": "Verbos en -μι",
+ "tarjetas": [
+  {
+   "id": "gr:49-didomi",
+   "frente": "δίδωμι",
+   "atras": "dar",
+   "tr": "didōmi",
+   "nota": "De ahí «dosis», la cantidad que se da."
+  },
+  {
+   "id": "gr:49-tithemi",
+   "frente": "τίθημι",
+   "atras": "poner, colocar",
+   "tr": "tithēmi",
+   "nota": "De ahí «tesis», lo que se propone."
+  },
+  {
+   "id": "gr:49-histemi",
+   "frente": "ἵστημι",
+   "atras": "poner en pie; estar en pie",
+   "tr": "histēmi",
+   "nota": "Con objeto, «poner»; sin objeto, «estar» o «ponerse en pie»."
+  },
+  {
+   "id": "gr:49-aphiemi",
+   "frente": "ἀφίημι",
+   "atras": "dejar, soltar, perdonar",
+   "tr": "aphiēmi",
+   "nota": "El contexto decide cuál de los sentidos conviene."
+  },
+  {
+   "id": "gr:49-apollymi",
+   "frente": "ἀπόλλυμι",
+   "atras": "destruir, perder",
+   "tr": "apollymi",
+   "nota": "En voz media, «perecer, perderse»."
+  },
+  {
+   "id": "gr:49-paradidomi",
+   "frente": "παραδίδωμι",
+   "atras": "entregar, transmitir",
+   "tr": "paradidōmi",
+   "nota": "De παρά + δίδωμι."
+  },
+  {
+   "id": "gr:49-anistemi",
+   "frente": "ἀνίστημι",
+   "atras": "levantar; levantarse, resucitar",
+   "tr": "anistēmi",
+   "nota": "De la familia de ἀνάστασις, «resurrección»."
+  },
+  {
+   "id": "gr:49-phemi",
+   "frente": "φημί",
+   "atras": "decir, afirmar",
+   "tr": "phēmi",
+   "nota": "Muy a menudo aparece como ἔφη, «dijo»."
+  },
+  {
+   "id": "gr:49-deiknymi",
+   "frente": "δείκνυμι",
+   "atras": "mostrar",
+   "tr": "deiknymi",
+   "nota": "Futuro: δείξω, «mostraré»."
+  },
+  {
+   "id": "gr:38-edoken",
+   "frente": "ἔδωκεν",
+   "atras": "dio",
+   "tr": "edōken",
+   "nota": "Aoristo de δίδωμι, con κ en lugar de σ."
+  },
+  {
+   "id": "gr:49-etheken",
+   "frente": "ἔθηκεν",
+   "atras": "puso",
+   "tr": "ethēken",
+   "nota": "Aoristo de τίθημι."
+  },
+  {
+   "id": "gr:49-este",
+   "frente": "ἔστη",
+   "atras": "se puso en pie, se detuvo",
+   "tr": "estē",
+   "nota": "Aoristo segundo de ἵστημι."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Otra terminación para «yo»",
+   "html": "<p>La mayoría de los verbos griegos termina en -ω: λύω, «yo desato». Un grupo pequeño y muy antiguo termina en <b>-μι</b>: δίδωμι, «yo doy».</p><p>Ya conoces uno desde hace tiempo: <b>εἰμί</b>, «soy».</p><p>Son pocos, pero salen a cada paso. δίδωμι, por ejemplo, aparece más de <b>400 veces</b> en el Nuevo Testamento. Lo raro está sobre todo en el <b>presente</b>; en los demás tiempos se parecen bastante a los otros verbos.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La marca del presente",
+   "titulo": "Repetir con ι",
+   "html": "<p>La raíz de «dar» es <b>δο-</b>, que se alarga en δω-. En el presente, el verbo repite su primera consonante con una <b>ι</b>: <b>δί-δω-μι</b>.</p><p>Esa repetición se llama <b>reduplicación</b>. Ya viste una en el perfecto, pero allí la vocal es ε:</p><ul><li><b>ι</b> → presente: <b>δί</b>δωσιν, «da»</li><li><b>ε</b> → perfecto: <b>δέ</b>δωκεν, «ha dado»</li></ul><p>Lo mismo pasa con τίθημι, de la raíz <b>θε-</b> (repite con τ), y con ἵστημι, de la raíz <b>στα-</b> (la σ que repetía quedó en el espíritu áspero).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa δέδωκεν?",
+   "mostrar": "δέδωκεν",
+   "opciones": [
+    "ha dado",
+    "da",
+    "dará"
+   ],
+   "correcta": 0,
+   "explica": "Reduplicación con ε y una κ: es el perfecto. El presente repite con ι: δίδωσιν."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El presente de δίδωμι",
+   "columnas": [
+    "Persona",
+    "Forma",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "δίδωμι",
+     "doy"
+    ],
+    [
+     "tú",
+     "δίδως",
+     "das"
+    ],
+    [
+     "él, ella",
+     "δίδωσιν",
+     "da"
+    ],
+    [
+     "nosotros",
+     "δίδομεν",
+     "damos"
+    ],
+    [
+     "ustedes",
+     "δίδοτε",
+     "dan"
+    ],
+    [
+     "ellos, ellas",
+     "διδόασιν",
+     "dan"
+    ]
+   ],
+   "etiqueta": "Paradigma",
+   "despues": "En singular la vocal es larga (ω); en plural, breve (ο). En δίδωσιν, «da», la terminación -σιν es de <b>singular</b>: no la confundas con el plural -ουσιν."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Quién da, si leemos δίδωσιν?",
+   "mostrar": "δίδωσιν",
+   "opciones": [
+    "él o ella",
+    "ellos o ellas",
+    "ustedes"
+   ],
+   "correcta": 0,
+   "explica": "-σιν es aquí 3ª singular: «da». «Dan (ellos)» es διδόασιν."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 10:28",
+   "he": "κἀγὼ δίδωμι αὐτοῖς ζωὴν αἰώνιον",
+   "tr": "kagō didōmi autois zōēn aiōnion",
+   "es": "y yo les doy vida eterna",
+   "palabras": [
+    [
+     "κἀγὼ",
+     "kagō",
+     "y yo (καί + ἐγώ)"
+    ],
+    [
+     "δίδωμι",
+     "didōmi",
+     "doy"
+    ],
+    [
+     "αὐτοῖς",
+     "autois",
+     "a ellas"
+    ],
+    [
+     "ζωὴν",
+     "zōēn",
+     "vida"
+    ],
+    [
+     "αἰώνιον",
+     "aiōnion",
+     "eterna"
+    ]
+   ],
+   "titulo": "El regalo del Pastor",
+   "nota": "δίδωμι está en presente. Jesús no habla solo de algo futuro: es lo que él da a sus ovejas."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las tres raíces fuera del presente",
+   "columnas": [
+    "Forma",
+    "δίδωμι (δο-)",
+    "τίθημι (θε-)",
+    "ἵστημι (στα-)"
+   ],
+   "filas": [
+    [
+     "Futuro",
+     "δώσω",
+     "θήσω",
+     "στήσει"
+    ],
+    [
+     "Aoristo",
+     "ἔδωκεν",
+     "ἔθηκεν",
+     "ἔστησεν / ἔστη"
+    ],
+    [
+     "Perfecto",
+     "δέδωκεν",
+     "τέθεικα",
+     "ἕστηκεν"
+    ],
+    [
+     "Aoristo pasivo",
+     "ἐδόθη",
+     "ἐτέθη",
+     "ἐστάθη"
+    ],
+    [
+     "Infinitivo aoristo",
+     "δοῦναι",
+     "θεῖναι",
+     "στῆσαι / στῆναι"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Los aoristos ἔδωκεν, ἔθηκεν y ἀφῆκεν llevan <b>κ</b>, no σ. No son perfectos: el perfecto tiene además la reduplicación con ε."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué forma es ἔθηκεν?",
+   "mostrar": "ἔθηκεν",
+   "opciones": [
+    "Aoristo: «puso»",
+    "Perfecto: «ha puesto»",
+    "Presente: «pone»"
+   ],
+   "correcta": 0,
+   "explica": "Tiene aumento ἐ- y no tiene reduplicación. La κ es propia del aoristo de unos pocos verbos en -μι."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los más importantes",
+   "ids": [
+    "gr:49-didomi",
+    "gr:49-tithemi",
+    "gr:49-histemi",
+    "gr:49-aphiemi",
+    "gr:49-paradidomi",
+    "gr:49-anistemi"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un verbo, dos caras",
+   "titulo": "ἵστημι: poner en pie o estar en pie",
+   "html": "<p>ἵστημι puede llevar objeto («pone en pie <b>a alguien</b>») o no llevarlo («<b>está</b> en pie»). Las formas se reparten el trabajo:</p><ul><li><b>Con objeto</b> (transitivo): futuro <b>στήσει</b>, «pondrá»; aoristo <b>ἔστησεν</b>, «puso en pie».</li><li><b>Sin objeto</b> (intransitivo): aoristo <b>ἔστη</b>, «se puso en pie»; perfecto <b>ἕστηκεν</b>, que se traduce en presente: «<b>está</b> en pie».</li></ul><div class='puente'>Por eso los comentarios distinguen <b>ἀνέστησεν</b>, «a quien Dios <b>resucitó</b>» (Hechos 2:24), de <b>ἀνέστη</b>, «Jesús murió y <b>resucitó</b>» (1 Tesalonicenses 4:14). El Nuevo Testamento dice las dos cosas.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas necesita un objeto, «a alguien»?",
+   "opciones": [
+    "ἀνέστησεν",
+    "ἀνέστη",
+    "ἕστηκεν"
+   ],
+   "correcta": 0,
+   "explica": "ἀνέστησεν es «levantó a alguien, lo resucitó». Las otras no llevan objeto: «se levantó», «está en pie»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 5:2",
+   "he": "εἰς τὴν χάριν ταύτην ἐν ᾗ ἑστήκαμεν",
+   "tr": "eis tēn charin tautēn en hē hestēkamen",
+   "es": "a esta gracia en la cual estamos firmes",
+   "palabras": [
+    [
+     "εἰς",
+     "eis",
+     "a, hacia"
+    ],
+    [
+     "τὴν",
+     "tēn",
+     "la"
+    ],
+    [
+     "χάριν",
+     "charin",
+     "gracia"
+    ],
+    [
+     "ταύτην",
+     "tautēn",
+     "esta"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "ᾗ",
+     "hē",
+     "la cual"
+    ],
+    [
+     "ἑστήκαμεν",
+     "hestēkamen",
+     "estamos en pie, firmes"
+    ]
+   ],
+   "titulo": "En pie sobre la gracia",
+   "nota": "ἑστήκαμεν es perfecto, 1ª plural: nos pusieron en pie y en pie seguimos. El español lo expresa mejor con un presente."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres verbos y tres formas",
+   "ids": [
+    "gr:49-apollymi",
+    "gr:49-phemi",
+    "gr:49-deiknymi",
+    "gr:38-edoken",
+    "gr:49-etheken",
+    "gr:49-este"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Juan 10:28 sigue así: «y no ἀπόλωνται jamás». Es una forma media de ἀπόλλυμι. ¿Qué significa?",
+   "mostrar": "ἀπόλωνται",
+   "opciones": [
+    "perecerán",
+    "destruirán",
+    "entregarán"
+   ],
+   "correcta": 0,
+   "explica": "En voz media, ἀπόλλυμι es «perecer, perderse»: «no perecerán jamás». Nadie las arrebatará de su mano."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra del evangelio",
+   "titulo": "ἀφίημι, «soltar»",
+   "html": "<p>ἀφίημι está formado por ἀπό, «lejos de», y ἵημι, un verbo antiguo que significa «enviar». Es una de las palabras más frecuentes para el perdón. Según el contexto significa:</p><ul><li><b>dejar</b> un lugar: «dejo el mundo» (Juan 16:28);</li><li><b>permitir</b>: «dejen a los niños» (Mateo 19:14);</li><li><b>perdonar</b> una deuda o un pecado (Mateo 6:12).</li></ul><p>Formas que verás: ἀφῆκεν, «dejó, perdonó»; ἄφες, «perdona, deja»; ἀφεθήσεται, «será perdonado».</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lucas 7:48",
+   "he": "ἀφέωνταί σου αἱ ἁμαρτίαι",
+   "tr": "apheōntai sou hai hamartiai",
+   "es": "Tus pecados han sido perdonados",
+   "palabras": [
+    [
+     "ἀφέωνταί",
+     "apheōntai",
+     "han sido perdonados, están perdonados"
+    ],
+    [
+     "σου",
+     "sou",
+     "de ti"
+    ],
+    [
+     "αἱ",
+     "hai",
+     "los"
+    ],
+    [
+     "ἁμαρτίαι",
+     "hamartiai",
+     "pecados"
+    ]
+   ],
+   "titulo": "Perdón que permanece",
+   "nota": "ἀφέωνται es perfecto pasivo, 3ª plural: el perdón ya está dado y sigue en pie. En Marcos 2:5 las ediciones actuales tienen el presente ἀφίενται, «son perdonados». Los dos relatos muestran la autoridad de Jesús para perdonar."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἔδωκεν",
+     "dio"
+    ],
+    [
+     "δώσω",
+     "daré"
+    ],
+    [
+     "ἔστη",
+     "se puso en pie"
+    ],
+    [
+     "ἐδόθη",
+     "fue dado"
+    ],
+    [
+     "ἀφῆκεν",
+     "dejó, perdonó"
+    ]
+   ]
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 3:35 leemos que el Padre δέδωκεν todas las cosas en manos del Hijo. ¿Qué destaca el perfecto?",
+   "mostrar": "δέδωκεν",
+   "opciones": [
+    "Que lo dado sigue en manos del Hijo",
+    "Que el Padre lo dará en el futuro",
+    "Que lo dio y después lo retiró"
+   ],
+   "correcta": 0,
+   "explica": "El perfecto presenta un resultado que permanece: todo está en su mano."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "ι repetida, presente; ε repetida, perfecto. Y si ves ἔδωκεν, ἔθηκεν o ἀφῆκεν, la κ es de aoristo.",
+ "control": {
+  "paradigma": [
+   "δίδως",
+   "δίδομεν",
+   "ἵημι",
+   "ουσιν",
+   "σιν",
+   "στα",
+   "ἀπόλλυμι"
+  ],
+  "cotejo": [
+   [
+    "δίδωμι",
+    "V-PAI-1S"
+   ],
+   [
+    "δίδωσιν",
+    "V-PAI-3S"
+   ],
+   [
+    "διδόασιν",
+    "V-PAI-3P"
+   ],
+   [
+    "δέδωκεν",
+    "V-RAI-3S"
+   ],
+   [
+    "δώσω",
+    "V-FAI-1S"
+   ],
+   [
+    "ἔδωκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐδόθη",
+    "V-API-3S"
+   ],
+   [
+    "δοῦναι",
+    "V-2AAN"
+   ],
+   [
+    "τίθημι",
+    "V-PAI-1S"
+   ],
+   [
+    "θήσω",
+    "V-FAI-1S"
+   ],
+   [
+    "ἔθηκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "τέθεικα",
+    "V-RAI-1S"
+   ],
+   [
+    "ἐτέθη",
+    "V-API-3S"
+   ],
+   [
+    "θεῖναι",
+    "V-2AAN"
+   ],
+   [
+    "στήσει",
+    "V-FAI-3S"
+   ],
+   [
+    "ἔστησεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἔστη",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἕστηκεν",
+    "V-RAI-3S"
+   ],
+   [
+    "ἑστήκαμεν",
+    "V-RAI-1P"
+   ],
+   [
+    "ἐστάθη",
+    "V-API-3S"
+   ],
+   [
+    "στῆσαι",
+    "V-AAN"
+   ],
+   [
+    "στῆναι",
+    "V-2AAN"
+   ],
+   [
+    "ἀνέστησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἀνέστη",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἀφῆκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἄφες",
+    "V-2AAM-2S"
+   ],
+   [
+    "ἀφεθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "ἀφέωνται",
+    "V-RPI-3P"
+   ],
+   [
+    "ἀφίενται",
+    "V-PPI-3P"
+   ],
+   [
+    "ἔφη",
+    "V-IAI-3S"
+   ],
+   [
+    "δείξω",
+    "V-FAI-1S"
+   ],
+   [
+    "ἀπόλωνται",
+    "V-2AMS-3P"
+   ]
+  ]
+ }
+}

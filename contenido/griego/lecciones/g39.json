@@ -1,0 +1,495 @@
+{
+ "id": "g39",
+ "titulo": "El subjuntivo",
+ "tarjetas": [
+  {
+   "id": "gr:39-ean",
+   "frente": "ἐάν",
+   "atras": "si (posibilidad)",
+   "tr": "ean",
+   "nota": "εἰ + ἄν. Pide subjuntivo: «si confesamos»."
+  },
+  {
+   "id": "gr:39-hotan",
+   "frente": "ὅταν",
+   "atras": "cuando, cada vez que",
+   "tr": "hotan",
+   "nota": "Pide subjuntivo: no fija el momento."
+  },
+  {
+   "id": "gr:39-an",
+   "frente": "ἄν",
+   "atras": "(partícula de lo indefinido)",
+   "tr": "an",
+   "nota": "Suele no traducirse. Con ὅς da «cualquiera que»."
+  },
+  {
+   "id": "gr:39-proserchomai",
+   "frente": "προσέρχομαι",
+   "atras": "acercarse",
+   "tr": "proserchomai",
+   "nota": "πρός, «hacia», + ἔρχομαι, «venir»."
+  },
+  {
+   "id": "gr:39-echomen",
+   "frente": "ἔχωμεν",
+   "atras": "tengamos",
+   "tr": "echōmen",
+   "nota": "Con omega. ἔχομεν, con ómicron, es «tenemos»."
+  },
+  {
+   "id": "gr:39-agapomen",
+   "frente": "ἀγαπῶμεν",
+   "atras": "amemos",
+   "tr": "agapōmen",
+   "nota": "Puede ser también «amamos»: lo decide el contexto."
+  },
+  {
+   "id": "gr:39-e",
+   "frente": "ᾖ",
+   "atras": "sea, esté",
+   "tr": "ē",
+   "nota": "Subjuntivo de εἰμί. Tiene iota suscrita."
+  },
+  {
+   "id": "gr:39-elthe",
+   "frente": "ἔλθῃ",
+   "atras": "venga",
+   "tr": "elthē",
+   "nota": "Aoristo subjuntivo de ἔρχομαι."
+  },
+  {
+   "id": "gr:39-genoito",
+   "frente": "μὴ γένοιτο",
+   "atras": "¡de ninguna manera!",
+   "tr": "mē genoito",
+   "nota": "Optativo: «que no suceda». Frecuente en Romanos."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Otro modo",
+   "titulo": "De los hechos a las posibilidades",
+   "html": "<p>Hasta ahora casi todos los verbos estaban en <b>indicativo</b>, el modo que presenta la acción como un hecho: «él viene».</p><p>El <b>subjuntivo</b> la presenta como algo <b>posible, esperado o propuesto</b>: «quiero que <b>venga</b>», «si <b>viene</b>…», «¡<b>vayamos</b>!». El español también tiene subjuntivo, así que la idea te resultará conocida.</p><p>El modo no dice si la acción ocurrirá o no. Dice <b>cómo la presenta el que habla</b>.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "La vocal se alarga",
+   "columnas": [
+    "Persona",
+    "Indicativo presente",
+    "Subjuntivo presente",
+    "Subjuntivo aoristo"
+   ],
+   "filas": [
+    [
+     "yo",
+     "λύω",
+     "λύω",
+     "λύσω"
+    ],
+    [
+     "tú",
+     "λύεις",
+     "λύῃς",
+     "λύσῃς"
+    ],
+    [
+     "él, ella",
+     "λύει",
+     "λύῃ",
+     "λύσῃ"
+    ],
+    [
+     "nosotros",
+     "λύομεν",
+     "λύωμεν",
+     "λύσωμεν"
+    ],
+    [
+     "ustedes",
+     "λύετε",
+     "λύητε",
+     "λύσητε"
+    ],
+    [
+     "ellos",
+     "λύουσιν",
+     "λύωσιν",
+     "λύσωσιν"
+    ]
+   ],
+   "etiqueta": "La señal",
+   "intro": "Busca una <b>ω</b> donde esperabas ο, y una <b>η</b> (o ῃ) donde esperabas ε.",
+   "despues": "Las terminaciones son casi las mismas del presente. Solo cambia la vocal que une la raíz con la terminación."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas está en subjuntivo?",
+   "opciones": [
+    "ἔχωμεν",
+    "ἔχομεν",
+    "ἔχουσιν"
+   ],
+   "correcta": 0,
+   "explica": "La omega es la señal: ἔχωμεν, «tengamos». ἔχομεν, con ómicron, es «tenemos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Sin aumento",
+   "titulo": "Presente y aoristo: cambia la mirada",
+   "html": "<p>El subjuntivo aoristo <b>no lleva aumento</b>. El aumento marca el pasado, y solo aparece en el indicativo. Compara ἔλυσα, «desaté», con λύσω, «que yo desate».</p><p>Entonces, ¿qué distingue el presente del aoristo? El <b>aspecto</b>: el presente mira la acción en su desarrollo; el aoristo la mira como un todo. Ninguno de los dos indica tiempo pasado.</p><p>Algunos aoristos cambian además la raíz. ἔλθῃ, «venga», sale de ἦλθον, el aoristo de ἔρχομαι. Y el subjuntivo aoristo pasivo termina en <b>-θῇ</b>, como σωθῇ, «sea salvo».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué λύσῃ no lleva la ε- inicial de ἔλυσεν?",
+   "mostrar": "λύσῃ",
+   "opciones": [
+    "Porque el aumento solo va en el indicativo",
+    "Porque está en plural",
+    "Porque es una forma irregular"
+   ],
+   "correcta": 0,
+   "explica": "El aumento señala el pasado en el indicativo. El subjuntivo no habla de un pasado."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres palabras que lo anuncian",
+   "ids": [
+    "gr:39-ean",
+    "gr:39-hotan",
+    "gr:39-an"
+   ],
+   "etiqueta": "Señales",
+   "despues": "Cuando veas una de ellas, espera casi siempre un subjuntivo cerca. Las tres contienen <b>ἄν</b>, que deja la frase abierta: «si acaso», «cuando sea», «quien sea»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 1:9",
+   "he": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος",
+   "tr": "ean homologōmen tas hamartias hēmōn, pistos estin kai dikaios",
+   "es": "si confesamos nuestros pecados, él es fiel y justo",
+   "palabras": [
+    [
+     "ἐὰν",
+     "ean",
+     "si"
+    ],
+    [
+     "ὁμολογῶμεν",
+     "homologōmen",
+     "confesamos (subjuntivo)"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "los"
+    ],
+    [
+     "ἁμαρτίας",
+     "hamartias",
+     "pecados"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "πιστός",
+     "pistos",
+     "fiel"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "δίκαιος",
+     "dikaios",
+     "justo"
+    ]
+   ],
+   "titulo": "Una puerta abierta",
+   "nota": "En español decimos «si confesamos», en indicativo; el griego usa ἐάν con subjuntivo. El «si» queda abierto, pero la respuesta de Dios va en indicativo: <b>es</b> fiel."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Cuando oren, digan…» (Lucas 11:2) empieza con ὅταν. ¿Qué sugiere?",
+   "mostrar": "ὅταν προσεύχησθε",
+   "opciones": [
+    "Cada vez que oren",
+    "El día en que oraron",
+    "Porque ya han orado"
+   ],
+   "correcta": 0,
+   "explica": "ὅταν con subjuntivo no señala una ocasión concreta del pasado, sino cualquier momento en que suceda."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "En oraciones independientes",
+   "titulo": "«Hagamos» y «¿qué haremos?»",
+   "html": "<p>El subjuntivo puede ser también el verbo principal. Dos usos son fáciles de reconocer, casi siempre en primera persona:</p><ul><li><b>Exhortativo</b>: quien habla se incluye y anima a los demás. ἔχωμεν χάριν, «<b>tengamos</b> gratitud» (Hebreos 12:28).</li><li><b>Deliberativo</b>: una pregunta sobre qué conviene hacer. τί φάγωμεν; «¿qué <b>comeremos</b>?» (Mateo 6:31).</li></ul><p>Pablo usa el segundo en Romanos 6:1: ἐπιμένωμεν τῇ ἁμαρτίᾳ; «¿permaneceremos en el pecado?».</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 6:31, los preocupados preguntan τί φάγωμεν; ¿Qué uso del subjuntivo es?",
+   "mostrar": "τί φάγωμεν;",
+   "opciones": [
+    "Deliberativo: «¿qué comeremos?»",
+    "Exhortativo: «¡comamos!»",
+    "Condicional: «si comemos»"
+   ],
+   "correcta": 0,
+   "explica": "Es una pregunta en primera persona sobre qué hacer. Si fuera una invitación, no llevaría τί ni signo de pregunta."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 4:7",
+   "he": "Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους, ὅτι ἡ ἀγάπη ἐκ τοῦ θεοῦ ἐστιν",
+   "tr": "Agapētoi, agapōmen allēlous, hoti hē agapē ek tou theou estin",
+   "es": "Amados, amémonos unos a otros, porque el amor es de Dios",
+   "palabras": [
+    [
+     "Ἀγαπητοί",
+     "Agapētoi",
+     "amados"
+    ],
+    [
+     "ἀγαπῶμεν",
+     "agapōmen",
+     "amemos"
+    ],
+    [
+     "ἀλλήλους",
+     "allēlous",
+     "unos a otros"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "porque"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el"
+    ],
+    [
+     "ἀγάπη",
+     "agapē",
+     "amor"
+    ],
+    [
+     "ἐκ",
+     "ek",
+     "de, procedente de"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ]
+   ],
+   "titulo": "Juan se incluye",
+   "nota": "En 1 Juan 4:19 aparece la misma forma, ἀγαπῶμεν, y suele leerse como indicativo: «nosotros <b>amamos</b>, porque él nos amó primero». En este verbo los dos modos coinciden por escrito, y decide el contexto."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para reconocer",
+   "ids": [
+    "gr:39-echomen",
+    "gr:39-agapomen",
+    "gr:39-e",
+    "gr:39-elthe",
+    "gr:39-proserchomai"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "En Hebreos 4:16 encontrarás <b>προσερχώμεθα</b>, «acerquémonos», al trono de la gracia. La omega lo delata."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce mejor προσερχώμεθα en Hebreos 4:16?",
+   "mostrar": "προσερχώμεθα",
+   "opciones": [
+    "Acerquémonos",
+    "Nos acercamos",
+    "Nos acercábamos"
+   ],
+   "correcta": 0,
+   "explica": "La omega indica subjuntivo, y la primera persona del plural suena a invitación: es un exhortativo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un pariente escaso",
+   "titulo": "El optativo",
+   "html": "<p>El <b>optativo</b> es el modo del deseo: «¡ojalá…!», «que Dios los santifique». En el Nuevo Testamento quedan menos de setenta casos.</p><p>El que más verás es <b>μὴ γένοιτο</b>, literalmente «que no suceda». Pablo lo usa para rechazar una conclusión falsa. A la pregunta de Romanos 6:1 responde: «¡De ninguna manera!» (6:2).</p><div class='puente'>En Romanos 5:1, unos manuscritos dicen ἔχομεν, «<b>tenemos</b> paz con Dios», y otros ἔχωμεν, «<b>tengamos</b> paz». Una sola letra separa el indicativo del subjuntivo. Las ediciones actuales imprimen «tenemos», que encaja con el argumento de Pablo, y los comentarios suelen explicar la diferencia.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Una respuesta de Pablo",
+   "ids": [
+    "gr:39-genoito"
+   ]
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἔχωμεν",
+     "tengamos"
+    ],
+    [
+     "ἔχομεν",
+     "tenemos"
+    ],
+    [
+     "ἐάν",
+     "si"
+    ],
+    [
+     "ὅταν",
+     "cada vez que"
+    ],
+    [
+     "ᾖ",
+     "sea"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Una ω o una η donde esperabas una vocal breve: piensa en el subjuntivo, el modo de lo posible y lo propuesto.",
+ "control": {
+  "paradigma": [
+   "ἔλυσα",
+   "λύω",
+   "λύεις",
+   "λύῃς",
+   "λύῃ",
+   "λύομεν",
+   "λύωμεν",
+   "λύητε",
+   "λύωσιν",
+   "λύσωμεν",
+   "λύσωσιν"
+  ],
+  "cotejo": [
+   [
+    "λύσω",
+    "V-AAS-1S"
+   ],
+   [
+    "λύσῃς",
+    "V-AAS-2S"
+   ],
+   [
+    "λύσῃ",
+    "V-AAS-3S"
+   ],
+   [
+    "λύσητε",
+    "V-AAS-2P"
+   ],
+   [
+    "λύει",
+    "V-PAI-3S"
+   ],
+   [
+    "λύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "λύουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἔχωμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ἔχομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἔχουσιν",
+    "V-PAI-3P"
+   ],
+   [
+    "ἔλθῃ",
+    "V-2AAS-3S"
+   ],
+   [
+    "σωθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "ὁμολογῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "προσεύχησθε",
+    "V-PNS-2P"
+   ],
+   [
+    "φάγωμεν",
+    "V-AAS-1P"
+   ],
+   [
+    "ἐπιμένωμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ἀγαπῶμεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ᾖ",
+    "V-PAS-3S"
+   ],
+   [
+    "προσερχώμεθα",
+    "V-PNS-1P"
+   ],
+   [
+    "γένοιτο",
+    "V-2ADO-3S"
+   ],
+   [
+    "ἦλθον",
+    "V-2AAI"
+   ],
+   [
+    "ἔλυσεν",
+    "V-AAI-3S"
+   ]
+  ]
+ }
+}

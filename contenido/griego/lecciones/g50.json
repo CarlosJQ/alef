@@ -1,0 +1,500 @@
+{
+ "id": "g50",
+ "titulo": "Verbos con varias raíces",
+ "tarjetas": [
+  {
+   "id": "gr:50-horao",
+   "frente": "ὁράω",
+   "atras": "ver",
+   "tr": "horaō",
+   "nota": "Presente. Las demás formas usan otras raíces."
+  },
+  {
+   "id": "gr:50-opsomai",
+   "frente": "ὄψομαι",
+   "atras": "veré",
+   "tr": "opsomai",
+   "nota": "Futuro de ὁράω. De esa raíz, «óptica»."
+  },
+  {
+   "id": "gr:35-heoraka",
+   "frente": "ἑώρακα",
+   "atras": "he visto",
+   "tr": "heōraka",
+   "nota": "Perfecto de ὁράω (Juan 20:18)."
+  },
+  {
+   "id": "gr:50-ophthe",
+   "frente": "ὤφθη",
+   "atras": "apareció, fue visto",
+   "tr": "ōphthē",
+   "nota": "Aoristo pasivo de ὁράω. Pablo lo usa para el Resucitado (1 Corintios 15:5)."
+  },
+  {
+   "id": "gr:50-ero",
+   "frente": "ἐρῶ",
+   "atras": "diré",
+   "tr": "erō",
+   "nota": "Futuro de λέγω, sin σ, como los verbos líquidos."
+  },
+  {
+   "id": "gr:50-eireka",
+   "frente": "εἴρηκα",
+   "atras": "he dicho",
+   "tr": "eirēka",
+   "nota": "Perfecto de λέγω."
+  },
+  {
+   "id": "gr:50-eleusomai",
+   "frente": "ἐλεύσομαι",
+   "atras": "vendré, iré",
+   "tr": "eleusomai",
+   "nota": "Futuro de ἔρχομαι."
+  },
+  {
+   "id": "gr:50-elelytha",
+   "frente": "ἐλήλυθα",
+   "atras": "he venido",
+   "tr": "elēlytha",
+   "nota": "Perfecto de ἔρχομαι (Juan 16:28)."
+  },
+  {
+   "id": "gr:50-enenken",
+   "frente": "ἤνεγκεν",
+   "atras": "llevó, trajo",
+   "tr": "ēnenken",
+   "nota": "Aoristo de φέρω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Un verbo hecho de varios",
+   "html": "<p>En español decimos «yo <b>voy</b>», «yo <b>iba</b>», «yo <b>fui</b>». Tres raíces distintas, un solo verbo: <b>ir</b>. Un extranjero tendría que aprenderlas una por una.</p><p>El griego hace lo mismo con algunos de sus verbos más usados. «Digo» es <b>λέγω</b>, pero «dije» es <b>εἶπον</b>. «Veo» es <b>ὁράω</b>, pero «vi» es <b>εἶδον</b>.</p><p>Aquí no hay regla que aplicar. Son pocos verbos y salen tanto que pronto te serán familiares.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué verbo español se comporta como λέγω y εἶπον?",
+   "opciones": [
+    "ir: voy, iba, fui",
+    "cantar: canto, cantaba, canté",
+    "vivir: vivo, vivía, viví"
+   ],
+   "correcta": 0,
+   "explica": "«Ir» cambia de raíz de un tiempo a otro. «Cantar» y «vivir» conservan siempre la suya."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una herramienta",
+   "titulo": "Las partes principales",
+   "html": "<p>Los léxicos y las gramáticas resumen cada verbo en sus <b>partes principales</b>: las formas de «yo» en los tiempos básicos, de las que salen todas las demás.</p><p>El orden habitual es: presente, futuro, aoristo, perfecto y aoristo pasivo. (Entre los dos últimos muchos añaden el perfecto pasivo.)</p><div class='puente'>Si en un léxico lees «<b>λέγω</b>, fut. <b>ἐρῶ</b>, aor. <b>εἶπον</b>, pf. <b>εἴρηκα</b>», te está dando las partes principales. Con ellas puedes reconocer cualquier forma del verbo.</div>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cinco verbos de muchas caras",
+   "columnas": [
+    "Presente",
+    "Futuro",
+    "Aoristo",
+    "Perfecto",
+    "Aoristo pasivo"
+   ],
+   "filas": [
+    [
+     "λέγω · decir",
+     "ἐρῶ",
+     "εἶπον",
+     "εἴρηκα",
+     "ἐρρέθη"
+    ],
+    [
+     "ὁράω · ver",
+     "ὄψομαι",
+     "εἶδον",
+     "ἑώρακα",
+     "ὤφθη"
+    ],
+    [
+     "ἔρχομαι · venir, ir",
+     "ἐλεύσομαι",
+     "ἦλθον",
+     "ἐλήλυθα",
+     "—"
+    ],
+    [
+     "φέρω · llevar",
+     "οἴσω",
+     "ἤνεγκα",
+     "ἐνήνοχα",
+     "ἠνέχθη"
+    ],
+    [
+     "ἐσθίω · comer",
+     "φάγομαι",
+     "ἔφαγον",
+     "—",
+     "—"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "No la memorices de una vez. Vuelve a ella cuando una forma no se parezca a nada que conozcas. οἴσω, ἐνήνοχα y φάγομαι no aparecen en el Nuevo Testamento en la forma de «yo», pero sí, por ejemplo, οἴσει, «llevará», y φάγεται, «comerá»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Encuentras εἶπον. ¿A qué verbo pertenece?",
+   "mostrar": "εἶπον",
+   "opciones": [
+    "λέγω, «decir»",
+    "ὁράω, «ver»",
+    "ἔρχομαι, «venir»"
+   ],
+   "correcta": 0,
+   "explica": "εἶπον es el aoristo de λέγω: «dije» o «dijeron»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Y εἶδον?",
+   "mostrar": "εἶδον",
+   "opciones": [
+    "ὁράω, «ver»",
+    "λέγω, «decir»",
+    "ἐσθίω, «comer»"
+   ],
+   "correcta": 0,
+   "explica": "εἶδον, con δ, es «vi» o «vieron». Se parece a εἶπον: fíjate en la consonante del medio."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Ver y decir",
+   "ids": [
+    "gr:50-horao",
+    "gr:50-opsomai",
+    "gr:35-heoraka",
+    "gr:50-ophthe",
+    "gr:50-ero",
+    "gr:50-eireka"
+   ],
+   "etiqueta": "Formas clave"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 14:9",
+   "he": "ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα",
+   "tr": "ho heōrakōs eme heōraken ton patera",
+   "es": "El que me ha visto a mí ha visto al Padre",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "ἑωρακὼς",
+     "heōrakōs",
+     "que ha visto"
+    ],
+    [
+     "ἐμὲ",
+     "eme",
+     "a mí"
+    ],
+    [
+     "ἑώρακεν",
+     "heōraken",
+     "ha visto"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "πατέρα",
+     "patera",
+     "Padre"
+    ]
+   ],
+   "titulo": "Ver a Jesús",
+   "nota": "Las dos formas son perfectos de ὁράω: un participio, «el que ha visto», y un indicativo, «ha visto». Lo visto permanece. Jesús no dice que él <i>sea</i> el Padre: dice que en él el Padre se da a conocer plenamente."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 1:50, Jesús promete a Natanael: «cosas mayores que estas ὄψῃ». ¿Qué significa?",
+   "mostrar": "ὄψῃ",
+   "opciones": [
+    "verás",
+    "dirás",
+    "vendrás"
+   ],
+   "correcta": 0,
+   "explica": "Es futuro de ὁράω, de la raíz ὀπ-, la misma de «óptica»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἐρῶ",
+     "diré"
+    ],
+    [
+     "ὄψομαι",
+     "veré"
+    ],
+    [
+     "ἐλεύσομαι",
+     "vendré"
+    ],
+    [
+     "ἤνεγκεν",
+     "llevó"
+    ],
+    [
+     "ὤφθη",
+     "apareció"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Venir y llevar",
+   "ids": [
+    "gr:50-eleusomai",
+    "gr:50-elelytha",
+    "gr:50-enenken"
+   ],
+   "etiqueta": "Formas clave"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 16:28",
+   "he": "ἐξῆλθον παρὰ τοῦ πατρὸς καὶ ἐλήλυθα εἰς τὸν κόσμον",
+   "tr": "exēlthon para tou patros kai elēlytha eis ton kosmon",
+   "es": "Salí del Padre y he venido al mundo",
+   "palabras": [
+    [
+     "ἐξῆλθον",
+     "exēlthon",
+     "salí (ἐκ + ἦλθον)"
+    ],
+    [
+     "παρὰ",
+     "para",
+     "de junto a"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "πατρὸς",
+     "patros",
+     "Padre"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἐλήλυθα",
+     "elēlytha",
+     "he venido"
+    ],
+    [
+     "εἰς",
+     "eis",
+     "a"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "κόσμον",
+     "kosmon",
+     "mundo"
+    ]
+   ],
+   "titulo": "Dos raíces en una frase",
+   "nota": "ἦλθον y ἐλήλυθα son aoristo y perfecto de ἔρχομαι. El aoristo mira la salida como un todo; el perfecto, la presencia que resulta de ella: ha venido y está aquí."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia hay entre ἦλθον y ἐλήλυθα?",
+   "opciones": [
+    "Aoristo y perfecto del mismo verbo",
+    "Dos verbos distintos: «ir» y «venir»",
+    "Presente y futuro del mismo verbo"
+   ],
+   "correcta": 0,
+   "explica": "Las dos pertenecen a ἔρχομαι. Cambia el aspecto: la acción como un todo, o su resultado."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Por qué una forma tiene otro número",
+   "html": "<p>Las herramientas no siempre ordenan estos verbos igual. La numeración de Strong, que verás en la lección 53, da <b>números distintos</b> a las raíces:</p><ul><li>λέγω, G3004; pero εἶπον, G2036</li><li>ὁράω, G3708; pero εἶδον, G1492</li><li>ἐσθίω, G2068; pero ἔφαγον, G5315</li></ul><div class='puente'>Si una concordancia dice que «decir» sale tantas veces en un libro, comprueba si contó <b>todas</b> las raíces. Y no construyas una enseñanza sobre la diferencia entre λέγω y εἶπον como si fueran dos verbos: son el presente y el aoristo de uno solo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Alguien dice: «Aquí Juan cambia de λέγω a εἶπον, así que son dos maneras distintas de hablar». ¿Qué le responderías?",
+   "opciones": [
+    "Que εἶπον es simplemente el aoristo de λέγω",
+    "Que εἶπον es una forma más solemne de hablar",
+    "Que λέγω solo se usa para Dios"
+   ],
+   "correcta": 0,
+   "explica": "Es como suponer que «voy» y «fui» son dos clases de viaje."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:39",
+   "he": "ἔρχεσθε καὶ ὄψεσθε",
+   "tr": "erchesthe kai opsesthe",
+   "es": "Vengan y verán",
+   "palabras": [
+    [
+     "ἔρχεσθε",
+     "erchesthe",
+     "vengan"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ὄψεσθε",
+     "opsesthe",
+     "verán"
+    ]
+   ],
+   "titulo": "Una invitación",
+   "nota": "ἔρχεσθε es imperativo presente de ἔρχομαι; ὄψεσθε, futuro de ὁράω. En el mismo versículo ellos «fueron y vieron», con las otras raíces: ἦλθαν y εἶδαν."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Voy, iba, fui: un solo verbo. Así también λέγω, ἐρῶ y εἶπον.",
+ "control": {
+  "paradigma": [
+   "οἴσω",
+   "ἐνήνοχα",
+   "φάγομαι",
+   "λέγω",
+   "ἐρῶ",
+   "εἶπον",
+   "εἴρηκα"
+  ],
+  "cotejo": [
+   [
+    "ἐρῶ",
+    "V-FAI-1S"
+   ],
+   [
+    "εἶπον",
+    "V-2AAI"
+   ],
+   [
+    "εἴρηκα",
+    "V-RAI-1S"
+   ],
+   [
+    "ἐρρέθη",
+    "V-API-3S"
+   ],
+   [
+    "ὄψομαι",
+    "V-FDI-1S"
+   ],
+   [
+    "εἶδον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἑώρακα",
+    "V-RAI-1S"
+   ],
+   [
+    "ἑώρακεν",
+    "V-RAI-3S"
+   ],
+   [
+    "ἑωρακώς",
+    "V-RAP-NSM"
+   ],
+   [
+    "ὤφθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐλεύσομαι",
+    "V-FDI-1S"
+   ],
+   [
+    "ἦλθον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἐλήλυθα",
+    "V-2RAI-1S"
+   ],
+   [
+    "οἴσει",
+    "V-FAI-3S"
+   ],
+   [
+    "ἤνεγκα",
+    "V-AAI-1S"
+   ],
+   [
+    "ἤνεγκεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἠνέχθη",
+    "V-API-3S"
+   ],
+   [
+    "φάγεται",
+    "V-FMI-3S"
+   ],
+   [
+    "ἔφαγον",
+    "V-AAI-1S"
+   ],
+   [
+    "ὄψῃ",
+    "V-FDI-2S"
+   ],
+   [
+    "ὄψεσθε",
+    "V-FDI-2P"
+   ],
+   [
+    "ἔρχεσθε",
+    "V-PNM-2P"
+   ],
+   [
+    "ἐξῆλθον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἦλθαν",
+    "V-2AAI-3P"
+   ],
+   [
+    "εἶδαν",
+    "V-2AAI-3P"
+   ]
+  ]
+ }
+}

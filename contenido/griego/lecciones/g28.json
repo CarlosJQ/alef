@@ -1,0 +1,543 @@
+{
+ "id": "g28",
+ "titulo": "El imperfecto y el aumento",
+ "tarjetas": [
+  {
+   "id": "gr:28-ago",
+   "frente": "ἄγω",
+   "atras": "conducir, guiar, llevar",
+   "tr": "agō",
+   "nota": "Está detrás de «pedagogo», el que conduce al niño."
+  },
+  {
+   "id": "gr:28-phero",
+   "frente": "φέρω",
+   "atras": "cargar, traer, llevar",
+   "tr": "pherō",
+   "nota": "Está detrás de «semáforo», que lleva señales."
+  },
+  {
+   "id": "gr:28-ekballo",
+   "frente": "ἐκβάλλω",
+   "atras": "echar fuera, expulsar",
+   "tr": "ekballō",
+   "nota": "ἐκ, «fuera», + βάλλω, «echar»."
+  },
+  {
+   "id": "gr:28-synago",
+   "frente": "συνάγω",
+   "atras": "reunir, juntar",
+   "tr": "synagō",
+   "nota": "σύν, «con», + ἄγω, «llevar». De ahí «sinagoga»."
+  },
+  {
+   "id": "gr:28-elegen",
+   "frente": "ἔλεγεν",
+   "atras": "decía (él, ella)",
+   "tr": "elegen",
+   "nota": "Imperfecto de λέγω."
+  },
+  {
+   "id": "gr:28-eichen",
+   "frente": "εἶχεν",
+   "atras": "tenía (él, ella)",
+   "tr": "eichen",
+   "nota": "Imperfecto de ἔχω. El aumento es irregular: εἰ-."
+  },
+  {
+   "id": "gr:28-ekouon",
+   "frente": "ἤκουον",
+   "atras": "oían, escuchaban",
+   "tr": "ēkouon",
+   "nota": "Imperfecto de ἀκούω: α se alarga en η."
+  },
+  {
+   "id": "gr:28-edidasken",
+   "frente": "ἐδίδασκεν",
+   "atras": "enseñaba (él, ella)",
+   "tr": "edidasken",
+   "nota": "Imperfecto de διδάσκω."
+  },
+  {
+   "id": "gr:28-eporeueto",
+   "frente": "ἐπορεύετο",
+   "atras": "iba, caminaba (él, ella)",
+   "tr": "eporeueto",
+   "nota": "Imperfecto de πορεύομαι."
+  },
+  {
+   "id": "gr:28-erchonto",
+   "frente": "ἤρχοντο",
+   "atras": "venían, iban",
+   "tr": "ērchonto",
+   "nota": "Imperfecto de ἔρχομαι: ε se alarga en η."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Un pasado por dentro",
+   "titulo": "El imperfecto",
+   "html": "<p>El <b>imperfecto</b> presenta una acción <b>pasada en desarrollo</b>, vista por dentro, sin decir cuándo terminó: «enseñaba», «estaba enseñando», «solía enseñar».</p><p>Se llama así porque muestra la acción <b>sin completar</b>; no porque tenga un defecto. Es muy parecido al imperfecto español: <i>cantaba, comía, iban</i>.</p><p>Usa el mismo tema que el presente. Solo añade una pieza delante y cambia los finales.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "La pieza nueva",
+   "titulo": "El aumento",
+   "html": "<p>El <b>aumento</b> es la marca del pasado en el indicativo. Tiene dos formas:</p><ul><li>Si el verbo empieza con <b>consonante</b>, se añade <b>ἐ-</b>: λέγει, «dice» → <b>ἔ</b>λεγεν, «decía». Se llama aumento <b>silábico</b>, porque agrega una sílaba.</li><li>Si empieza con <b>vocal</b>, la vocal se <b>alarga</b>: ἀκούει, «oye» → <b>ἤ</b>κουεν, «oía». Se llama aumento <b>temporal</b>, porque la vocal dura más tiempo.</li></ul>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas lleva aumento?",
+   "opciones": [
+    "ἐδίδασκεν",
+    "διδάσκει",
+    "διδάσκω"
+   ],
+   "correcta": 0,
+   "explica": "La ἐ- inicial no pertenece al verbo διδάσκω: es el aumento. «Enseñaba»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuando el verbo empieza con vocal",
+   "columnas": [
+    "Cambio",
+    "Presente",
+    "Con aumento"
+   ],
+   "filas": [
+    [
+     "α → η",
+     "ἀκούω",
+     "ἤκουεν · oía"
+    ],
+    [
+     "ε → η",
+     "ἔρχομαι",
+     "ἤρχετο · venía"
+    ],
+    [
+     "οι → ῳ",
+     "οἰκοδομέω",
+     "ᾠκοδόμουν · edificaban"
+    ],
+    [
+     "αι → ῃ",
+     "αἰτέω",
+     "ᾐτοῦντο · pedían"
+    ],
+    [
+     "ε → ει",
+     "ἔχω",
+     "εἶχεν · tenía"
+    ]
+   ],
+   "etiqueta": "Aumento temporal",
+   "despues": "La última fila es una excepción muy frecuente. Si una palabra empieza con η, ω, ῃ o ῳ y no está en el léxico, busca por α, ε, ο, αι u οι."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Encuentras ἤκουον. ¿Por qué letra empieza su lema?",
+   "mostrar": "ἤκουον",
+   "opciones": [
+    "α",
+    "η",
+    "κ"
+   ],
+   "correcta": 0,
+   "explica": "La η es una α alargada por el aumento. El lema es ἀκούω, «oír»."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El imperfecto de λύω",
+   "columnas": [
+    "Persona",
+    "Activo",
+    "Medio y pasivo"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἔλυον (-ον)",
+     "ἐλυόμην (-όμην)"
+    ],
+    [
+     "tú",
+     "ἔλυες (-ες)",
+     "ἐλύου (-ου)"
+    ],
+    [
+     "él, ella",
+     "ἔλυε(ν) (-ε)",
+     "ἐλύετο (-ετο)"
+    ],
+    [
+     "nosotros",
+     "ἐλύομεν (-ομεν)",
+     "ἐλυόμεθα (-όμεθα)"
+    ],
+    [
+     "ustedes",
+     "ἐλύετε (-ετε)",
+     "ἐλύεσθε (-εσθε)"
+    ],
+    [
+     "ellos, ellas",
+     "ἔλυον (-ον)",
+     "ἐλύοντο (-οντο)"
+    ]
+   ],
+   "etiqueta": "Tabla clave",
+   "intro": "Activo: «yo desataba…». Medio y pasivo: «yo me desataba» o «yo era desatado…».",
+   "despues": "«Yo» y «ellos» se escriben igual en el activo: ἔλυον. El contexto decide. Los finales -ομεν, -ετε, -όμεθα y -εσθε ya los conoces del presente: ahí el aumento marca la diferencia."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué puede significar ἔλεγον?",
+   "mostrar": "ἔλεγον",
+   "opciones": [
+    "«yo decía» o «ellos decían»",
+    "«él decía» o «él dice»",
+    "«nosotros decíamos» o «ustedes decían»"
+   ],
+   "correcta": 0,
+   "explica": "El final -ον sirve para la primera singular y la tercera plural. En el Nuevo Testamento suele ser «ellos decían»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su traducción.",
+   "pares": [
+    [
+     "λέγει",
+     "dice"
+    ],
+    [
+     "ἔλεγεν",
+     "decía"
+    ],
+    [
+     "ἔρχονται",
+     "vienen"
+    ],
+    [
+     "ἤρχοντο",
+     "venían"
+    ],
+    [
+     "εἶχεν",
+     "tenía"
+    ]
+   ],
+   "explica": "Las formas con aumento están en pasado."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 4:30",
+   "he": "ἐξῆλθον ἐκ τῆς πόλεως καὶ ἤρχοντο πρὸς αὐτόν",
+   "tr": "exēlthon ek tēs poleōs kai ērchonto pros auton",
+   "es": "Salieron de la ciudad y venían hacia él",
+   "palabras": [
+    [
+     "ἐξῆλθον",
+     "exēlthon",
+     "salieron: aoristo, un todo (lección 33)"
+    ],
+    [
+     "ἐκ",
+     "ek",
+     "de, desde"
+    ],
+    [
+     "τῆς",
+     "tēs",
+     "la"
+    ],
+    [
+     "πόλεως",
+     "poleōs",
+     "ciudad"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἤρχοντο",
+     "ērchonto",
+     "venían: -οντο, imperfecto"
+    ],
+    [
+     "πρὸς",
+     "pros",
+     "hacia"
+    ],
+    [
+     "αὐτόν",
+     "auton",
+     "él"
+    ]
+   ],
+   "titulo": "La cámara sigue el camino",
+   "nota": "«Salieron» cuenta el hecho entero. «<b>Venían</b>» nos deja ver a los samaritanos en camino. Mientras se acercan, Jesús habla a sus discípulos de los campos listos para la siega (Juan 4:35)."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuatro matices del imperfecto",
+   "columnas": [
+    "Matiz",
+    "Ejemplo",
+    "Idea"
+   ],
+   "filas": [
+    [
+     "En curso",
+     "ἤρχοντο (Juan 4:30)",
+     "venían, estaban en camino"
+    ],
+    [
+     "Repetido",
+     "ἐπορεύοντο (Lucas 2:41)",
+     "iban cada año a Jerusalén"
+    ],
+    [
+     "Iniciado",
+     "ἐδίδασκεν (Mateo 5:2)",
+     "comenzó a enseñarles"
+    ],
+    [
+     "Intentado",
+     "διεκώλυεν (Mateo 3:14)",
+     "trataba de impedírselo"
+    ]
+   ],
+   "etiqueta": "Matices",
+   "intro": "La forma solo dice «pasado, en desarrollo». El resto lo aporta el contexto.",
+   "despues": "<div class='puente'>Los comentarios ponen nombre a estos matices: imperfecto <b>progresivo</b>, <b>iterativo</b> o habitual, <b>ingresivo</b> (comienzo) y <b>conativo</b> (intento). Son lecturas del contexto, no formas distintas. Por eso dos comentarios pueden elegir nombres diferentes.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Lucas 2:41, los padres de Jesús «iban cada año a Jerusalén». ¿Qué matiz tiene ἐπορεύοντο?",
+   "mostrar": "ἐπορεύοντο",
+   "opciones": [
+    "Acción repetida",
+    "Acción intentada",
+    "Acción que apenas empieza"
+   ],
+   "correcta": 0,
+   "explica": "Lo dice el contexto: κατ’ ἔτος, «cada año»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 3:14",
+   "he": "ὁ δὲ Ἰωάννης διεκώλυεν αὐτόν",
+   "tr": "ho de Iōannēs diekōlyen auton",
+   "es": "Pero Juan trataba de impedírselo",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el (no se traduce ante nombre propio)"
+    ],
+    [
+     "δὲ",
+     "de",
+     "pero"
+    ],
+    [
+     "Ἰωάννης",
+     "Iōannēs",
+     "Juan"
+    ],
+    [
+     "διεκώλυεν",
+     "diekōlyen",
+     "trataba de impedir: imperfecto de διακωλύω"
+    ],
+    [
+     "αὐτόν",
+     "auton",
+     "a él, se lo"
+    ]
+   ],
+   "titulo": "Un intento",
+   "nota": "Juan no logró impedirlo: en el versículo siguiente bautiza a Jesús. Por eso muchas versiones traducen «trataba de». El aumento está dentro: δι-<b>ε</b>-κώλυεν."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dónde mirar",
+   "titulo": "El aumento en los verbos compuestos",
+   "html": "<p>Muchos verbos llevan una preposición pegada delante: ἐκ + βάλλω = ἐκβάλλω. En ellos el aumento va <b>entre la preposición y el verbo</b>:</p><ul><li>ἐκβάλλω → ἐξ<b>έ</b>βαλλον, «echaban fuera» (ἐκ se vuelve ἐξ ante vocal)</li><li>προσεύχομαι → προσ<b>η</b>ύχετο, «oraba»</li><li>συνάγω → συν<b>ή</b>γαγεν, «reunió» (aoristo)</li></ul><p>La preposición puede perder su vocal final: διακωλύω → διεκώλυεν.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es el lema de ἐξέβαλλον, «echaban fuera»?",
+   "mostrar": "ἐξέβαλλον",
+   "opciones": [
+    "ἐκβάλλω",
+    "ἐξέρχομαι",
+    "βάλλω"
+   ],
+   "correcta": 0,
+   "explica": "Quita el aumento -ε- y ἐξ vuelve a ser ἐκ: ἐκβάλλω. βάλλω, sin preposición, es solo «echar»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario e imperfectos",
+   "ids": [
+    "gr:28-ago",
+    "gr:28-phero",
+    "gr:28-ekballo",
+    "gr:28-synago",
+    "gr:28-elegen",
+    "gr:28-eichen",
+    "gr:28-ekouon",
+    "gr:28-edidasken",
+    "gr:28-eporeueto",
+    "gr:28-erchonto"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "intro": "Cuatro verbos nuevos y seis imperfectos de verbos que ya conoces."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Hechos 27:41 la popa del barco ἐλύετο ὑπὸ τῆς βίας, «___ por la violencia». ¿Cómo se completa?",
+   "mostrar": "ἐλύετο",
+   "opciones": [
+    "se iba deshaciendo",
+    "se deshará",
+    "deshace"
+   ],
+   "correcta": 0,
+   "explica": "ἐ- de pasado y -ετο, medio-pasivo, tercera singular. Además ὑπό + genitivo indica la causa. Es nuestro verbo modelo, λύω."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Aumento delante y tema de presente: un pasado visto por dentro, «estaba haciendo».",
+ "control": {
+  "paradigma": [
+   "λύω",
+   "ἔλυον",
+   "ἔλυες",
+   "ἔλυε",
+   "ἐλύομεν",
+   "ἐλύετε",
+   "ἐλυόμην",
+   "ἐλύου",
+   "ἐλυόμεθα",
+   "ἐλύεσθε",
+   "ἐλύοντο",
+   "όμην",
+   "ετο",
+   "όμεθα",
+   "εσθε",
+   "οντο",
+   "ομεν",
+   "ετε",
+   "κώλυεν"
+  ],
+  "cotejo": [
+   [
+    "ἔλυεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἐλύετο",
+    "V-IPI-3S"
+   ],
+   [
+    "λέγει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἔλεγεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἔλεγον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἔλεγον",
+    "V-IAI-1S"
+   ],
+   [
+    "ἀκούει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἤκουεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἤκουον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἤρχετο",
+    "V-INI-3S"
+   ],
+   [
+    "ᾠκοδόμουν",
+    "V-IAI-3P"
+   ],
+   [
+    "ᾐτοῦντο",
+    "V-IMI-3P"
+   ],
+   [
+    "εἶχεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἐδίδασκεν",
+    "V-IAI-3S"
+   ],
+   [
+    "διδάσκει",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐπορεύετο",
+    "V-INI-3S"
+   ],
+   [
+    "ἐπορεύοντο",
+    "V-INI-3P"
+   ],
+   [
+    "ἤρχοντο",
+    "V-INI-3P"
+   ],
+   [
+    "ἔρχονται",
+    "V-PNI-3P"
+   ],
+   [
+    "ἐξῆλθον",
+    "V-2AAI-3P"
+   ],
+   [
+    "διεκώλυεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἐξέβαλλον",
+    "V-IAI-3P"
+   ],
+   [
+    "προσηύχετο",
+    "V-INI-3S"
+   ],
+   [
+    "συνήγαγεν",
+    "V-2AAI-3S"
+   ]
+  ]
+ }
+}

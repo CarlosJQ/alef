@@ -1,0 +1,622 @@
+{
+ "id": "g17",
+ "titulo": "Pronombres personales y αὐτός",
+ "tarjetas": [
+  {
+   "id": "gr:17-sy",
+   "frente": "σύ",
+   "atras": "tú",
+   "tr": "sy",
+   "nota": "Genitivo: σοῦ o σου."
+  },
+  {
+   "id": "gr:17-hemeis",
+   "frente": "ἡμεῖς",
+   "atras": "nosotros",
+   "tr": "hēmeis",
+   "nota": "Con η. Genitivo: ἡμῶν, «nuestro»."
+  },
+  {
+   "id": "gr:17-hymeis",
+   "frente": "ὑμεῖς",
+   "atras": "ustedes",
+   "tr": "hymeis",
+   "nota": "Con υ. Genitivo: ὑμῶν, «de ustedes»."
+  },
+  {
+   "id": "gr:17-autos",
+   "frente": "αὐτός",
+   "atras": "él; mismo",
+   "tr": "autos",
+   "nota": "Femenino αὐτή, neutro αὐτό. De ahí «autógrafo»."
+  },
+  {
+   "id": "gr:17-heautou",
+   "frente": "ἑαυτοῦ",
+   "atras": "de sí mismo",
+   "tr": "heautou",
+   "nota": "Reflexivo: la acción vuelve al sujeto."
+  },
+  {
+   "id": "gr:17-allelon",
+   "frente": "ἀλλήλων",
+   "atras": "unos de otros",
+   "tr": "allēlōn",
+   "nota": "Recíproco. No tiene nominativo."
+  },
+  {
+   "id": "gr:17-idios",
+   "frente": "ἴδιος",
+   "atras": "propio, suyo",
+   "tr": "idios",
+   "nota": "De ahí «idioma», la lengua propia."
+  },
+  {
+   "id": "gr:17-monos",
+   "frente": "μόνος",
+   "atras": "solo, único",
+   "tr": "monos",
+   "nota": "De ahí «monólogo»."
+  },
+  {
+   "id": "gr:17-mou",
+   "frente": "μου",
+   "atras": "de mí, mi",
+   "tr": "mou",
+   "nota": "Genitivo de ἐγώ. También ἐμοῦ, más enfático."
+  },
+  {
+   "id": "gr:17-autou",
+   "frente": "αὐτοῦ",
+   "atras": "de él, su",
+   "tr": "autou",
+   "nota": "Genitivo singular de αὐτός, masculino y neutro."
+  },
+  {
+   "id": "gr:17-auton-pl",
+   "frente": "αὐτῶν",
+   "atras": "de ellos, de ellas",
+   "tr": "autōn",
+   "nota": "Genitivo plural de αὐτός. No es αὐτόν, «a él»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "La idea central",
+   "titulo": "Palabras que reemplazan nombres",
+   "html": "<p>Un <b>pronombre</b> ocupa el lugar de un sustantivo: «yo», «tú», «él». En griego también cambia según el caso, igual que en español: <b>yo</b>, <b>me</b>, <b>mí</b>.</p><p>El griego indica la posesión con el <b>genitivo</b> del pronombre, que suele ir detrás: ὁ υἱός <b>μου</b>, «el hijo <b>de mí</b>», es decir, «mi hijo».</p><p>Como el verbo ya muestra la persona en su terminación, el pronombre sujeto muchas veces no hace falta. Cuando aparece, conviene prestarle atención.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Primera y segunda persona",
+   "columnas": [
+    "Caso",
+    "yo",
+    "tú",
+    "nosotros",
+    "ustedes"
+   ],
+   "filas": [
+    [
+     "Nominativo",
+     "ἐγώ",
+     "σύ",
+     "ἡμεῖς",
+     "ὑμεῖς"
+    ],
+    [
+     "Genitivo",
+     "ἐμοῦ / μου",
+     "σοῦ / σου",
+     "ἡμῶν",
+     "ὑμῶν"
+    ],
+    [
+     "Dativo",
+     "ἐμοί / μοι",
+     "σοί / σοι",
+     "ἡμῖν",
+     "ὑμῖν"
+    ],
+    [
+     "Acusativo",
+     "ἐμέ / με",
+     "σέ / σε",
+     "ἡμᾶς",
+     "ὑμᾶς"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Solo una letra separa «nosotros» de «ustedes»: <b>ἡ</b>μεῖς con eta, <b>ὑ</b>μεῖς con ípsilon."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa esta forma?",
+   "mostrar": "ὑμῶν",
+   "opciones": [
+    "de ustedes",
+    "de nosotros",
+    "a ustedes"
+   ],
+   "correcta": 0,
+   "explica": "Empieza con ípsilon (ustedes) y termina en -ῶν (genitivo)."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Pronombres",
+   "ids": [
+    "gr:17-sy",
+    "gr:17-hemeis",
+    "gr:17-hymeis",
+    "gr:17-autos",
+    "gr:17-mou",
+    "gr:17-autou",
+    "gr:17-auton-pl"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Énfasis",
+   "titulo": "Cuando el griego dice «yo»",
+   "html": "<p>En griego basta λέγω para decir «digo» o «yo digo». Si el autor añade <b>ἐγώ</b>, casi siempre quiere destacar a la persona, marcar un contraste o ser solemne.</p><p>En el Sermón del monte, Jesús repite: ἐγὼ δὲ λέγω ὑμῖν, «pero <b>yo</b> les digo» (Mateo 5:22). El pronombre subraya la autoridad con que habla.</p><p>No conviene exagerar: con el verbo εἰμί el pronombre es muy común, y no todo «yo soy» lleva una carga especial. El contexto lo muestra, como en Juan 8:58: «antes que Abraham existiera, <b>yo soy</b>».</p><div class='puente'>Un comentario dirá que «ἐγώ es <b>enfático</b>». Es una observación sobre el relieve, no sobre el significado: el español la refleja con la entonación o con un «yo» que podría haberse omitido.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué añade ἐγώ en ἐγὼ δὲ λέγω ὑμῖν?",
+   "mostrar": "ἐγὼ δὲ λέγω ὑμῖν",
+   "opciones": [
+    "Destaca a quien habla",
+    "Convierte la frase en pregunta",
+    "Nada: sin él no se sabría la persona"
+   ],
+   "correcta": 0,
+   "explica": "λέγω ya significa «yo digo». El pronombre pone el acento en Jesús y en su autoridad."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "αὐτός completo",
+   "columnas": [
+    "Caso",
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "filas": [
+    [
+     "Nominativo sg.",
+     "αὐτός",
+     "αὐτή",
+     "αὐτό"
+    ],
+    [
+     "Genitivo sg.",
+     "αὐτοῦ",
+     "αὐτῆς",
+     "αὐτοῦ"
+    ],
+    [
+     "Dativo sg.",
+     "αὐτῷ",
+     "αὐτῇ",
+     "αὐτῷ"
+    ],
+    [
+     "Acusativo sg.",
+     "αὐτόν",
+     "αὐτήν",
+     "αὐτό"
+    ],
+    [
+     "Nominativo pl.",
+     "αὐτοί",
+     "αὐταί",
+     "αὐτά"
+    ],
+    [
+     "Genitivo pl.",
+     "αὐτῶν",
+     "αὐτῶν",
+     "αὐτῶν"
+    ],
+    [
+     "Dativo pl.",
+     "αὐτοῖς",
+     "αὐταῖς",
+     "αὐτοῖς"
+    ],
+    [
+     "Acusativo pl.",
+     "αὐτούς",
+     "αὐτάς",
+     "αὐτά"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "intro": "Es una de las palabras más repetidas del Nuevo Testamento: más de 5500 veces. Casi todas sus terminaciones son las del artículo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una palabra, tres usos",
+   "titulo": "Él, mismo, el mismo",
+   "html": "<p><b>1. Él, ella, ello.</b> Es lo más común, sobre todo fuera del nominativo: δι’ αὐτοῦ, «por medio de <b>él</b>» (Juan 1:3).</p><p><b>2. Mismo, en persona.</b> Acompaña a un sustantivo, pero va <b>fuera</b> del artículo: αὐτὸ τὸ πνεῦμα, «el Espíritu <b>mismo</b>» (Romanos 8:16). En nominativo y solo, también suele dar énfasis: «él mismo».</p><p><b>3. El mismo, no otro.</b> Va <b>inmediatamente después</b> del artículo: τὸ δὲ αὐτὸ πνεῦμα, «pero <b>el mismo</b> Espíritu» (1 Corintios 12:4; δέ, «pero», se mete en medio).</p><p>La clave está en el lugar del artículo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce αὐτὸ τὸ πνεῦμα en Romanos 8:16?",
+   "mostrar": "αὐτὸ τὸ πνεῦμα",
+   "opciones": [
+    "el Espíritu mismo",
+    "el mismo Espíritu, no otro",
+    "el espíritu de él"
+   ],
+   "correcta": 0,
+   "explica": "αὐτό va fuera del artículo: da énfasis, «mismo, en persona». «De él» sería αὐτοῦ."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Mateo 1:21",
+   "he": "αὐτὸς γὰρ σώσει τὸν λαὸν αὐτοῦ ἀπὸ τῶν ἁμαρτιῶν αὐτῶν",
+   "tr": "autos gar sōsei ton laon autou apo tōn hamartiōn autōn",
+   "es": "porque él salvará a su pueblo de sus pecados",
+   "palabras": [
+    [
+     "αὐτὸς",
+     "autos",
+     "él (nominativo, con énfasis)"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "σώσει",
+     "sōsei",
+     "salvará"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "al"
+    ],
+    [
+     "λαὸν",
+     "laon",
+     "pueblo"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él, su"
+    ],
+    [
+     "ἀπὸ",
+     "apo",
+     "de, desde"
+    ],
+    [
+     "τῶν",
+     "tōn",
+     "los"
+    ],
+    [
+     "ἁμαρτιῶν",
+     "hamartiōn",
+     "pecados (genitivo)"
+    ],
+    [
+     "αὐτῶν",
+     "autōn",
+     "de ellos, sus"
+    ]
+   ],
+   "titulo": "Tres veces αὐτός",
+   "nota": "El verbo ya dice «salvará». αὐτός al comienzo destaca al sujeto: él, y no otro. En español «su» es ambiguo; el griego distingue αὐτοῦ, «de él», y αὐτῶν, «de ellos»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 1:21, ¿de quiénes son los pecados?",
+   "mostrar": "τῶν ἁμαρτιῶν αὐτῶν",
+   "opciones": [
+    "Del pueblo",
+    "Del ángel",
+    "De Jesús"
+   ],
+   "correcta": 0,
+   "explica": "αὐτῶν es plural, «de ellos»: se refiere a las personas del pueblo. Jesús es quien salva."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 8:16",
+   "he": "αὐτὸ τὸ πνεῦμα συμμαρτυρεῖ τῷ πνεύματι ἡμῶν",
+   "tr": "auto to pneuma symmartyrei tō pneumati hēmōn",
+   "es": "El Espíritu mismo da testimonio a nuestro espíritu",
+   "palabras": [
+    [
+     "αὐτὸ",
+     "auto",
+     "mismo"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el (neutro en griego)"
+    ],
+    [
+     "πνεῦμα",
+     "pneuma",
+     "Espíritu"
+    ],
+    [
+     "συμμαρτυρεῖ",
+     "symmartyrei",
+     "da testimonio, testifica con"
+    ],
+    [
+     "τῷ",
+     "tō",
+     "al, con el"
+    ],
+    [
+     "πνεύματι",
+     "pneumati",
+     "espíritu (dativo)"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ]
+   ],
+   "titulo": "El Espíritu en persona",
+   "nota": "También puede traducirse «da testimonio <b>junto con</b> nuestro espíritu». αὐτό es neutro solo porque πνεῦμα lo es. El género gramatical no dice que el Espíritu Santo sea una cosa."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada forma con su sentido.",
+   "pares": [
+    [
+     "ἡμῖν",
+     "a nosotros"
+    ],
+    [
+     "ὑμᾶς",
+     "a ustedes, como objeto"
+    ],
+    [
+     "αὐτόν",
+     "a él"
+    ],
+    [
+     "αὐτῶν",
+     "de ellos"
+    ],
+    [
+     "μου",
+     "mi, de mí"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Hacia uno mismo y entre varios",
+   "titulo": "Reflexivo y recíproco",
+   "html": "<p><b>ἑαυτοῦ</b>, «de sí mismo», indica que la acción vuelve al sujeto. Filipenses 2:7 dice de Cristo: ἑαυτὸν ἐκένωσεν, «se vació <b>a sí mismo</b>». Nadie lo obligó.</p><p><b>ἀλλήλων</b>, «unos de otros», indica una acción mutua. En acusativo es ἀλλήλους: «que se amen <b>unos a otros</b>» (Juan 13:34). Aparece cien veces en el Nuevo Testamento, y muchas describen la vida en la iglesia.</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuatro más",
+   "ids": [
+    "gr:17-heautou",
+    "gr:17-allelon",
+    "gr:17-idios",
+    "gr:17-monos"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Mira dónde está el artículo: αὐτός fuera es «mismo»; después del artículo, «el mismo»; solo, casi siempre «él».",
+ "control": {
+  "paradigma": [
+   "αὐταί"
+  ],
+  "cotejo": [
+   [
+    "ἐγώ",
+    "P-1NS"
+   ],
+   [
+    "μου",
+    "P-1GS"
+   ],
+   [
+    "ἐμοί",
+    "P-1DS"
+   ],
+   [
+    "μοι",
+    "P-1DS"
+   ],
+   [
+    "ἐμέ",
+    "P-1AS"
+   ],
+   [
+    "με",
+    "P-1AS"
+   ],
+   [
+    "σύ",
+    "P-2NS"
+   ],
+   [
+    "σοῦ",
+    "P-2GS"
+   ],
+   [
+    "σου",
+    "P-2GS"
+   ],
+   [
+    "σοί",
+    "P-2DS"
+   ],
+   [
+    "σοι",
+    "P-2DS"
+   ],
+   [
+    "σέ",
+    "P-2AS"
+   ],
+   [
+    "σε",
+    "P-2AS"
+   ],
+   [
+    "ἡμεῖς",
+    "P-1NP"
+   ],
+   [
+    "ἡμῶν",
+    "P-1GP"
+   ],
+   [
+    "ἡμῖν",
+    "P-1DP"
+   ],
+   [
+    "ἡμᾶς",
+    "P-1AP"
+   ],
+   [
+    "ὑμεῖς",
+    "P-2NP"
+   ],
+   [
+    "ὑμῶν",
+    "P-2GP"
+   ],
+   [
+    "ὑμῖν",
+    "P-2DP"
+   ],
+   [
+    "ὑμᾶς",
+    "P-2AP"
+   ],
+   [
+    "αὐτός",
+    "P-NSM"
+   ],
+   [
+    "αὐτή",
+    "P-NSF"
+   ],
+   [
+    "αὐτό",
+    "P-NSN"
+   ],
+   [
+    "αὐτοῦ",
+    "P-GSM"
+   ],
+   [
+    "αὐτῆς",
+    "P-GSF"
+   ],
+   [
+    "αὐτοῦ",
+    "P-GSN"
+   ],
+   [
+    "αὐτῷ",
+    "P-DSM"
+   ],
+   [
+    "αὐτῇ",
+    "P-DSF"
+   ],
+   [
+    "αὐτῷ",
+    "P-DSN"
+   ],
+   [
+    "αὐτόν",
+    "P-ASM"
+   ],
+   [
+    "αὐτήν",
+    "P-ASF"
+   ],
+   [
+    "αὐτό",
+    "P-ASN"
+   ],
+   [
+    "αὐτοί",
+    "P-NPM"
+   ],
+   [
+    "αὐτά",
+    "P-NPN"
+   ],
+   [
+    "αὐτῶν",
+    "P-GPM"
+   ],
+   [
+    "αὐτῶν",
+    "P-GPF"
+   ],
+   [
+    "αὐτῶν",
+    "P-GPN"
+   ],
+   [
+    "αὐτοῖς",
+    "P-DPM"
+   ],
+   [
+    "αὐταῖς",
+    "P-DPF"
+   ],
+   [
+    "αὐτοῖς",
+    "P-DPN"
+   ],
+   [
+    "αὐτούς",
+    "P-APM"
+   ],
+   [
+    "αὐτάς",
+    "P-APF"
+   ],
+   [
+    "αὐτά",
+    "P-APN"
+   ],
+   [
+    "ἑαυτόν",
+    "F-3ASM"
+   ],
+   [
+    "ἀλλήλους",
+    "C-APM"
+   ],
+   [
+    "σώσει",
+    "V-FAI-3S"
+   ]
+  ]
+ }
+}

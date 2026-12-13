@@ -1,0 +1,484 @@
+{
+ "id": "g35",
+ "titulo": "El perfecto",
+ "tarjetas": [
+  {
+   "id": "gr:35-lelyka",
+   "frente": "λέλυκα",
+   "atras": "he desatado",
+   "tr": "lelyka",
+   "nota": "De λύω: reduplicación λε-, tema λυ- y marca -κα."
+  },
+  {
+   "id": "gr:35-pepisteuka",
+   "frente": "πεπίστευκα",
+   "atras": "he creído",
+   "tr": "pepisteuka",
+   "nota": "De πιστεύω. Lo dice Marta en Juan 11:27."
+  },
+  {
+   "id": "gr:35-sesoken",
+   "frente": "σέσωκεν",
+   "atras": "ha salvado; ha sanado",
+   "tr": "sesōken",
+   "nota": "De σῴζω: «tu fe te ha salvado»."
+  },
+  {
+   "id": "gr:35-heoraka",
+   "frente": "ἑώρακα",
+   "atras": "he visto",
+   "tr": "heōraka",
+   "nota": "De ὁράω, «ver»."
+  },
+  {
+   "id": "gr:35-gegonen",
+   "frente": "γέγονεν",
+   "atras": "ha llegado a ser; ha sucedido",
+   "tr": "gegonen",
+   "nota": "De γίνομαι. Perfecto sin κ."
+  },
+  {
+   "id": "gr:35-gegraptai",
+   "frente": "γέγραπται",
+   "atras": "está escrito",
+   "tr": "gegraptai",
+   "nota": "De γράφω. Introduce citas del Antiguo Testamento."
+  },
+  {
+   "id": "gr:35-tetelestai",
+   "frente": "τετέλεσται",
+   "atras": "está cumplido, consumado",
+   "tr": "tetelestai",
+   "nota": "De τελέω, «completar». Juan 19:30."
+  },
+  {
+   "id": "gr:35-oida",
+   "frente": "οἶδα",
+   "atras": "saber (yo sé)",
+   "tr": "oida",
+   "nota": "Perfecto en la forma, presente en el sentido."
+  },
+  {
+   "id": "gr:35-peitho",
+   "frente": "πείθω",
+   "atras": "persuadir, convencer",
+   "tr": "peithō",
+   "nota": "Su perfecto πέποιθα significa «confío»."
+  },
+  {
+   "id": "gr:35-ede",
+   "frente": "ἤδη",
+   "atras": "ya, ahora ya",
+   "tr": "ēdē"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Una idea nueva",
+   "titulo": "Un hecho y su resultado",
+   "html": "<p>Compara: «la puerta <b>se cerró</b>» y «la puerta <b>está cerrada</b>». La primera cuenta el hecho. La segunda muestra cómo quedaron las cosas.</p><p>El <b>perfecto</b> griego une las dos ideas: algo ocurrió, y <b>su resultado permanece</b> cuando se habla. Por eso se traduce a veces «ha hecho» y a veces «está hecho».</p><p>«Perfecto» no quiere decir aquí «sin defecto», sino «completado».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo se arma λέλυκα",
+   "columnas": [
+    "Pieza",
+    "En λέλυκα",
+    "Qué dice"
+   ],
+   "filas": [
+    [
+     "Reduplicación",
+     "λε-",
+     "perfecto"
+    ],
+    [
+     "Tema",
+     "λυ-",
+     "la idea del verbo: desatar"
+    ],
+    [
+     "Marca",
+     "-κα",
+     "perfecto activo"
+    ]
+   ],
+   "etiqueta": "Tres piezas",
+   "despues": "<b>Reduplicar</b> es repetir: se toma la primera consonante del verbo, se le añade ε y se pone delante. <b>λ</b>ύω → <b>λέ</b>λυκα; <b>π</b>ιστεύω → <b>πε</b>πίστευκα."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es un perfecto?",
+   "opciones": [
+    "πεπίστευκα",
+    "ἐπίστευσα",
+    "πιστεύσω"
+   ],
+   "correcta": 0,
+   "explica": "πε- repite la π inicial, y al final está -κα. ἐπίστευσα es aoristo y πιστεύσω, la forma del futuro."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Perfecto activo",
+   "columnas": [
+    "Persona",
+    "λύω",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "λέλυκα",
+     "he desatado"
+    ],
+    [
+     "tú",
+     "λέλυκας",
+     "has desatado"
+    ],
+    [
+     "él, ella",
+     "λέλυκε(ν)",
+     "ha desatado"
+    ],
+    [
+     "nosotros",
+     "λελύκαμεν",
+     "hemos desatado"
+    ],
+    [
+     "ustedes",
+     "λελύκατε",
+     "han desatado"
+    ],
+    [
+     "ellos",
+     "λελύκασι(ν)",
+     "han desatado"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Las terminaciones se parecen a las del aoristo, con <b>κ en lugar de σ</b>."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Quién ha creído?",
+   "mostrar": "πεπιστεύκαμεν",
+   "opciones": [
+    "Nosotros",
+    "Ustedes",
+    "Yo"
+   ],
+   "correcta": 0,
+   "explica": "-καμεν señala «nosotros»: «hemos creído» (Juan 6:69)."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 11:27",
+   "he": "ἐγὼ πεπίστευκα ὅτι σὺ εἶ ὁ χριστὸς",
+   "tr": "egō pepisteuka hoti sy ei ho christos",
+   "es": "yo he creído que tú eres el Cristo",
+   "palabras": [
+    [
+     "ἐγὼ",
+     "egō",
+     "yo"
+    ],
+    [
+     "πεπίστευκα",
+     "pepisteuka",
+     "he creído: perfecto activo, 1ª singular"
+    ],
+    [
+     "ὅτι",
+     "hoti",
+     "que"
+    ],
+    [
+     "σὺ",
+     "sy",
+     "tú"
+    ],
+    [
+     "εἶ",
+     "ei",
+     "eres"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "χριστὸς",
+     "christos",
+     "Cristo, Mesías"
+    ]
+   ],
+   "titulo": "La confesión de Marta",
+   "nota": "Marta habla junto a la pena por su hermano muerto. El perfecto une pasado y presente: llegó a creer, y esa fe está en pie ahora. Algunas versiones traducen simplemente «yo creo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Cuando no es tan regular",
+   "titulo": "Otras maneras de reduplicar",
+   "html": "<p>No siempre se repite la consonante:</p><ul><li><b>φ, θ, χ</b> se repiten como π, τ, κ: φανερόω → <b>πε</b>φανέρωται, «ha sido manifestado».</li><li>Si el verbo empieza por <b>vocal</b>, esta suele alargarse: ἁμαρτάνω → ἡμαρτήκαμεν, «hemos pecado».</li><li>Ante <b>algunos grupos de consonantes</b> solo aparece ἐ-: γινώσκω → ἔγνωκα, «he conocido». Aquí te orienta la κ.</li></ul><p>Y varios verbos frecuentes <b>no llevan κ</b>: γέγονα, «he llegado a ser»; γέγραφα, «he escrito»; ἀκηκόαμεν, «hemos oído»; ἐλήλυθα, «he venido».</p>"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada perfecto con su verbo.",
+   "pares": [
+    [
+     "σέσωκεν",
+     "σῴζω"
+    ],
+    [
+     "γέγονεν",
+     "γίνομαι"
+    ],
+    [
+     "ἔγνωκα",
+     "γινώσκω"
+    ],
+    [
+     "γέγραφα",
+     "γράφω"
+    ],
+    [
+     "πεπίστευκα",
+     "πιστεύω"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos palabras famosas",
+   "titulo": "γέγραπται",
+   "html": "<p>En Mateo 4, cuando Jesús responde al tentador, usa siempre la misma palabra: <b>γέγραπται</b>, «está escrito». Es un perfecto pasivo: la Escritura <b>fue escrita y permanece escrita</b>. Lo que Dios dijo sigue en pie y sigue hablando.</p><p>La forma aparece más de sesenta veces en el Nuevo Testamento, casi siempre para citar el Antiguo.</p><p>Compárala con el aoristo ἐγράφη, «fue escrito» (Romanos 15:4), que solo cuenta el hecho.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué γέγραπται se traduce «está escrito» y no solo «fue escrito»?",
+   "mostrar": "γέγραπται",
+   "opciones": [
+    "Porque el perfecto señala un resultado que sigue vigente",
+    "Porque es un presente de γράφω",
+    "Porque anuncia lo que se escribirá"
+   ],
+   "correcta": 0,
+   "explica": "Reduplicación γε-: es un perfecto. El texto se escribió y ahí está, con toda su autoridad."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 19:30",
+   "he": "ὁ Ἰησοῦς εἶπεν· τετέλεσται",
+   "tr": "ho Iēsous eipen; tetelestai",
+   "es": "Jesús dijo: «Está consumado»",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "Ἰησοῦς",
+     "Iēsous",
+     "Jesús"
+    ],
+    [
+     "εἶπεν",
+     "eipen",
+     "dijo: aoristo segundo"
+    ],
+    [
+     "τετέλεσται",
+     "tetelestai",
+     "está cumplido, consumado: perfecto pasivo, 3ª singular, de τελέω"
+    ]
+   ],
+   "titulo": "La palabra de la cruz",
+   "nota": "τελέω es «completar, llevar a su fin». Dos versículos antes Juan usó la misma forma: Jesús sabía que «ya todo estaba cumplido». No es un grito de derrota: la obra que el Padre le dio está completa, y completa queda."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Con cuidado",
+   "titulo": "¿Significaba «pagado»?",
+   "html": "<p>Quizá hayas oído que τετέλεσται se escribía en los recibos antiguos con el sentido de «<b>pagado por completo</b>». Conviene ser prudente.</p><p>El verbo τελέω sí podía usarse para pagar impuestos (Mateo 17:24). Pero lo de los recibos se apoya en abreviaturas de papiros, y <b>se discute cómo deben completarse</b>. Además, Juan 19:28–30 habla de cumplir: la obra de Jesús y la Escritura.</p><p>Que Cristo pagó nuestro rescate lo enseña la Biblia con claridad en otros lugares, como Marcos 10:45 y 1 Pedro 1:18–19. No depende de este dato.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 19:30, ¿qué sentido de τετέλεσται apoya con más claridad el contexto?",
+   "mostrar": "τετέλεσται",
+   "opciones": [
+    "La obra de Jesús quedó cumplida",
+    "La factura quedó sellada como pagada",
+    "La vida de Jesús terminó en fracaso"
+   ],
+   "correcta": 0,
+   "explica": "Juan 19:28 usa la misma forma: todo estaba cumplido. La idea de un recibo se apoya en datos discutidos."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Timoteo 1:12",
+   "he": "οἶδα γὰρ ᾧ πεπίστευκα",
+   "tr": "oida gar hō pepisteuka",
+   "es": "porque sé a quién he creído",
+   "palabras": [
+    [
+     "οἶδα",
+     "oida",
+     "sé: perfecto con sentido presente"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ᾧ",
+     "hō",
+     "a quien: relativo en dativo"
+    ],
+    [
+     "πεπίστευκα",
+     "pepisteuka",
+     "he creído: perfecto activo, 1ª singular"
+    ]
+   ],
+   "titulo": "Dos perfectos de Pablo",
+   "nota": "<b>οἶδα</b> tiene forma de perfecto, pero se traduce siempre como presente: «sé». Pablo, preso, no dice solo «sé qué he creído», sino «sé <b>a quién</b>»: su confianza está puesta en una persona."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce οἴδαμεν?",
+   "mostrar": "οἴδαμεν",
+   "opciones": [
+    "Sabemos",
+    "Supimos",
+    "Hemos visto"
+   ],
+   "correcta": 0,
+   "explica": "οἶδα es perfecto en la forma, pero su sentido es presente: «sé, sabes, sabe, sabemos…»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas y palabras",
+   "ids": [
+    "gr:35-lelyka",
+    "gr:35-pepisteuka",
+    "gr:35-sesoken",
+    "gr:35-heoraka",
+    "gr:35-gegonen",
+    "gr:35-gegraptai",
+    "gr:35-tetelestai",
+    "gr:35-oida",
+    "gr:35-peitho",
+    "gr:35-ede"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "<div class='puente'>Un análisis puede decir: «el perfecto subraya <b>el estado resultante</b>». Ya sabes qué significa. Pero el peso de esa idea varía: a veces un perfecto equivale a un simple «ha hecho». Pregunta siempre al contexto.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El perfecto mira un hecho completo y el resultado que permanece: está escrito, está cumplido.",
+ "control": {
+  "paradigma": [
+   "λέλυκα",
+   "λέλυκας",
+   "λέλυκε",
+   "λελύκαμεν",
+   "λελύκατε",
+   "λελύκασι",
+   "πιστεύσω",
+   "καμεν"
+  ],
+  "cotejo": [
+   [
+    "πεπίστευκα",
+    "V-RAI-1S"
+   ],
+   [
+    "ἐπίστευσα",
+    "V-AAI-1S"
+   ],
+   [
+    "πεπιστεύκαμεν",
+    "V-RAI-1P"
+   ],
+   [
+    "πεφανέρωται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἡμαρτήκαμεν",
+    "V-RAI-1P"
+   ],
+   [
+    "ἔγνωκα",
+    "V-RAI-1S"
+   ],
+   [
+    "γέγονα",
+    "V-2RAI-1S"
+   ],
+   [
+    "γέγονεν",
+    "V-2RAI-3S"
+   ],
+   [
+    "γέγραφα",
+    "V-2RAI-1S"
+   ],
+   [
+    "ἀκηκόαμεν",
+    "V-2RAI-1P"
+   ],
+   [
+    "ἐλήλυθα",
+    "V-2RAI-1S"
+   ],
+   [
+    "σέσωκεν",
+    "V-RAI-3S"
+   ],
+   [
+    "ἑώρακα",
+    "V-RAI-1S"
+   ],
+   [
+    "γέγραπται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἐγράφη",
+    "V-2API-3S"
+   ],
+   [
+    "τετέλεσται",
+    "V-RPI-3S"
+   ],
+   [
+    "οἶδα",
+    "V-RAI-1S"
+   ],
+   [
+    "οἴδαμεν",
+    "V-RAI-1P"
+   ],
+   [
+    "πέποιθα",
+    "V-2RAI-1S"
+   ],
+   [
+    "εἶπεν",
+    "V-2AAI-3S"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "id": "g33",
+ "titulo": "El aoristo segundo",
+ "tarjetas": [
+  {
+   "id": "gr:33-elthon",
+   "frente": "ἦλθον",
+   "atras": "vine, vinieron",
+   "tr": "ēlthon",
+   "nota": "Aoristo de ἔρχομαι. Sirve para «yo» y para «ellos»."
+  },
+  {
+   "id": "gr:33-eipon",
+   "frente": "εἶπον",
+   "atras": "dije, dijeron",
+   "tr": "eipon",
+   "nota": "Aoristo de λέγω. «Él dijo» es εἶπεν, frecuentísimo."
+  },
+  {
+   "id": "gr:33-eidon",
+   "frente": "εἶδον",
+   "atras": "vi, vieron",
+   "tr": "eidon",
+   "nota": "Aoristo que se usa con ὁράω, «ver»."
+  },
+  {
+   "id": "gr:33-elabon",
+   "frente": "ἔλαβον",
+   "atras": "recibí, recibieron",
+   "tr": "elabon",
+   "nota": "Aoristo de λαμβάνω; también «tomé, tomaron»."
+  },
+  {
+   "id": "gr:33-ebalon",
+   "frente": "ἔβαλον",
+   "atras": "eché, echaron",
+   "tr": "ebalon",
+   "nota": "Aoristo de βάλλω. Con una sola λ."
+  },
+  {
+   "id": "gr:33-ephagon",
+   "frente": "ἔφαγον",
+   "atras": "comí, comieron",
+   "tr": "ephagon",
+   "nota": "Aoristo de ἐσθίω. Compara «sarcófago», literalmente «que come carne»."
+  },
+  {
+   "id": "gr:33-egeneto",
+   "frente": "ἐγένετο",
+   "atras": "llegó a ser; sucedió",
+   "tr": "egeneto",
+   "nota": "Aoristo de γίνομαι. Muchas veces abre un relato: «sucedió que…»."
+  },
+  {
+   "id": "gr:33-pipto",
+   "frente": "πίπτω",
+   "atras": "caer",
+   "tr": "piptō",
+   "nota": "Aoristo: ἔπεσον o ἔπεσα; «cayó» es ἔπεσεν."
+  },
+  {
+   "id": "gr:33-apothnesko",
+   "frente": "ἀποθνῄσκω",
+   "atras": "morir",
+   "tr": "apothnēskō",
+   "nota": "Aoristo: ἀπέθανον; «murió» es ἀπέθανεν."
+  },
+  {
+   "id": "gr:33-pheugo",
+   "frente": "φεύγω",
+   "atras": "huir",
+   "tr": "pheugō",
+   "nota": "Aoristo: ἔφυγον."
+  },
+  {
+   "id": "gr:33-ekei",
+   "frente": "ἐκεῖ",
+   "atras": "allí, allá",
+   "tr": "ekei"
+  },
+  {
+   "id": "gr:33-eutheos",
+   "frente": "εὐθέως",
+   "atras": "enseguida, inmediatamente",
+   "tr": "eutheōs",
+   "nota": "Marcos usa mucho la forma εὐθύς."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Otra manera",
+   "titulo": "Cambia la raíz",
+   "html": "<p>En español decimos «hablo, hablé», con una terminación regular. Pero también «digo, <b>dije</b>» o «vengo, <b>vine</b>»: ahí cambia la raíz.</p><p>Al griego le pasa lo mismo. El <b>aoristo segundo</b> no lleva σα. Se reconoce porque tiene aumento y una <b>raíz distinta</b> de la del presente:</p><p>λαμβάνω, «recibo» → ἔλαβον, «recibí»<br>βάλλω, «echo» → ἔβαλον, «eché»</p><p>«Primero» y «segundo» son solo dos maneras de formarlo. <b>El sentido es el mismo.</b></p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las terminaciones",
+   "columnas": [
+    "Persona",
+    "λαμβάνω, aoristo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "yo",
+     "ἔλαβον",
+     "recibí"
+    ],
+    [
+     "tú",
+     "ἔλαβες",
+     "recibiste"
+    ],
+    [
+     "él, ella",
+     "ἔλαβεν",
+     "recibió"
+    ],
+    [
+     "nosotros",
+     "ἐλάβομεν",
+     "recibimos"
+    ],
+    [
+     "ustedes",
+     "ἐλάβετε",
+     "recibieron"
+    ],
+    [
+     "ellos",
+     "ἔλαβον",
+     "recibieron"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Son <b>las terminaciones del imperfecto</b>: -ον, -ες, -ε(ν), -ομεν, -ετε, -ον. «Yo» y «ellos» son iguales; decide el contexto."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué significa?",
+   "mostrar": "ἐλάβομεν",
+   "opciones": [
+    "Recibimos",
+    "Recibieron ustedes",
+    "Recibí"
+   ],
+   "correcta": 0,
+   "explica": "-ομεν señala «nosotros». La raíz λαβ- es la del aoristo."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El punto delicado",
+   "titulo": "¿Imperfecto o aoristo segundo?",
+   "html": "<p>Si los dos tienen aumento y las mismas terminaciones, ¿cómo se distinguen? <b>Por la raíz.</b></p><ul><li>Si es la raíz del <b>presente</b>, es imperfecto: βάλλω → ἔβα<b>λλ</b>ον, «echaban».</li><li>Si la raíz es <b>otra</b>, es aoristo: ἔβα<b>λ</b>ον, «echaron».</li></ul><p>A veces todo depende de una sola letra. Por eso hay que saber cómo es el presente: es la forma que da el léxico.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Compara",
+   "columnas": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo"
+   ],
+   "filas": [
+    [
+     "βάλλω, echo",
+     "ἔβαλλον, echaban",
+     "ἔβαλον, echaron"
+    ],
+    [
+     "λαμβάνω, recibo",
+     "ἐλάμβανον, recibían",
+     "ἔλαβον, recibieron"
+    ],
+    [
+     "ἐσθίω, como",
+     "ἤσθιον, comían",
+     "ἔφαγον, comieron"
+    ],
+    [
+     "ἔρχομαι, vengo",
+     "ἤρχοντο, venían",
+     "ἦλθον, vinieron"
+    ],
+    [
+     "λέγω, digo",
+     "ἔλεγον, decían",
+     "εἶπον, dijeron"
+    ]
+   ],
+   "etiqueta": "Lado a lado",
+   "despues": "El imperfecto conserva siempre la raíz del presente."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál es aoristo?",
+   "opciones": [
+    "ἔβαλον",
+    "ἔβαλλον",
+    "βάλλω"
+   ],
+   "correcta": 0,
+   "explica": "Con una sola λ es aoristo: «echaron». Con dos λ conserva la raíz del presente: es imperfecto, «echaban»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué tiempo es?",
+   "mostrar": "ἐλάμβανον",
+   "opciones": [
+    "Imperfecto: «recibían»",
+    "Aoristo: «recibieron»",
+    "Presente: «reciben»"
+   ],
+   "correcta": 0,
+   "explica": "Conserva λαμβαν-, la raíz del presente, y lleva aumento. Está en Hechos 8:17. El aoristo sería ἔλαβον."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 12:41",
+   "he": "πολλοὶ πλούσιοι ἔβαλλον πολλά",
+   "tr": "polloi plousioi eballon polla",
+   "es": "muchos ricos echaban mucho",
+   "palabras": [
+    [
+     "πολλοὶ",
+     "polloi",
+     "muchos"
+    ],
+    [
+     "πλούσιοι",
+     "plousioi",
+     "ricos"
+    ],
+    [
+     "ἔβαλλον",
+     "eballon",
+     "echaban: imperfecto activo, 3ª plural"
+    ],
+    [
+     "πολλά",
+     "polla",
+     "muchas [monedas]"
+    ]
+   ],
+   "titulo": "La escena, en imperfecto",
+   "nota": "Jesús mira a la gente que va dejando su ofrenda en el templo. El imperfecto muestra la escena <b>en desarrollo</b>."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Marcos 12:42",
+   "he": "μία χήρα πτωχὴ ἔβαλεν λεπτὰ δύο",
+   "tr": "mia chēra ptōchē ebalen lepta dyo",
+   "es": "una viuda pobre echó dos moneditas",
+   "palabras": [
+    [
+     "μία",
+     "mia",
+     "una"
+    ],
+    [
+     "χήρα",
+     "chēra",
+     "viuda"
+    ],
+    [
+     "πτωχὴ",
+     "ptōchē",
+     "pobre"
+    ],
+    [
+     "ἔβαλεν",
+     "ebalen",
+     "echó: aoristo activo, 3ª singular"
+    ],
+    [
+     "λεπτὰ",
+     "lepta",
+     "moneditas de cobre"
+    ],
+    [
+     "δύο",
+     "dyo",
+     "dos"
+    ]
+   ],
+   "titulo": "El hecho, en aoristo",
+   "nota": "El mismo verbo, ahora con una sola λ. El relato presenta el gesto de la viuda como un hecho completo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En esta escena, ¿qué diferencia hay entre ἔβαλλον y ἔβαλεν?",
+   "opciones": [
+    "El imperfecto muestra la acción en curso; el aoristo, como un todo",
+    "El imperfecto habla de algo más antiguo que el aoristo",
+    "El aoristo indica que la viuda dio de mala gana"
+   ],
+   "correcta": 0,
+   "explica": "Los dos hablan del pasado. Cambia la manera de mirar la acción, no la fecha ni la actitud."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los más frecuentes",
+   "ids": [
+    "gr:33-elthon",
+    "gr:33-eipon",
+    "gr:33-eidon",
+    "gr:33-elabon",
+    "gr:33-ebalon",
+    "gr:33-ephagon",
+    "gr:33-egeneto"
+   ],
+   "etiqueta": "Apréndelos enteros",
+   "intro": "Estos aoristos aparecen en casi todas las páginas. Aprende cada uno como una palabra."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une el presente con su aoristo.",
+   "pares": [
+    [
+     "λέγω",
+     "εἶπον"
+    ],
+    [
+     "ἔρχομαι",
+     "ἦλθον"
+    ],
+    [
+     "λαμβάνω",
+     "ἔλαβον"
+    ],
+    [
+     "ἐσθίω",
+     "ἔφαγον"
+    ],
+    [
+     "γίνομαι",
+     "ἐγένετο"
+    ]
+   ],
+   "explica": "Algunos usan una raíz completamente distinta, como «voy» y «fui» en español."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 1:14",
+   "he": "ὁ λόγος σὰρξ ἐγένετο",
+   "tr": "ho logos sarx egeneto",
+   "es": "el Verbo se hizo carne",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "λόγος",
+     "logos",
+     "Verbo, Palabra"
+    ],
+    [
+     "σὰρξ",
+     "sarx",
+     "carne"
+    ],
+    [
+     "ἐγένετο",
+     "egeneto",
+     "llegó a ser, se hizo: aoristo medio, 3ª singular"
+    ]
+   ],
+   "titulo": "Un aoristo que sostiene la fe cristiana",
+   "nota": "En Juan 1:1 el Verbo <b>ἦν</b>, «era»: ya existía. Aquí <b>ἐγένετο</b>, «se hizo»: entró en nuestra condición humana. Siguió siendo el Verbo, y se hizo verdadero hombre."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Una mezcla",
+   "titulo": "εἶπον y εἶπαν",
+   "html": "<p>En tiempos del Nuevo Testamento las dos maneras se estaban mezclando. Algunos aoristos segundos toman las terminaciones con <b>α</b> del primero: verás εἶπαν, «dijeron», y ἦλθαν, «vinieron», junto a εἶπον y ἦλθον. Significan lo mismo.</p><div class='puente'>Un análisis puede decir «<b>2 aor.</b>» o «aoristo segundo». No es un segundo momento ni una acción repetida: solo indica cómo se forma el verbo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Un comentario dice que ἦλθεν es «aoristo segundo». ¿Qué te informa eso?",
+   "mostrar": "ἦλθεν",
+   "opciones": [
+    "Que cambia la raíz y no lleva σα",
+    "Que la persona vino por segunda vez",
+    "Que vino después que los demás"
+   ],
+   "correcta": 0,
+   "explica": "Es una cuestión de forma. ἦλθεν significa sencillamente «vino»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:33-pipto",
+    "gr:33-apothnesko",
+    "gr:33-pheugo",
+    "gr:33-ekei",
+    "gr:33-eutheos"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Aumento y raíz cambiada: aoristo segundo. Si la raíz es la del presente, es imperfecto.",
+ "control": {
+  "paradigma": [
+   "ἔπεσον",
+   "ετε",
+   "ομεν",
+   "λαβ",
+   "λαμβαν"
+  ],
+  "cotejo": [
+   [
+    "ἔλαβον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἔλαβον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἔλαβες",
+    "V-2AAI-2S"
+   ],
+   [
+    "ἔλαβεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἐλάβομεν",
+    "V-2AAI-1P"
+   ],
+   [
+    "ἐλάβετε",
+    "V-2AAI-2P"
+   ],
+   [
+    "ἔβαλλον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἔβαλον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἔβαλεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἐλάμβανον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἤσθιον",
+    "V-IAI-3P"
+   ],
+   [
+    "ἔφαγον",
+    "V-AAI-3P"
+   ],
+   [
+    "ἔφαγον",
+    "V-AAI-1S"
+   ],
+   [
+    "ἤρχοντο",
+    "V-INI-3P"
+   ],
+   [
+    "ἦλθον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἦλθον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἦλθεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἦλθαν",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἔλεγον",
+    "V-IAI-3P"
+   ],
+   [
+    "εἶπον",
+    "V-2AAI-3P"
+   ],
+   [
+    "εἶπον",
+    "V-2AAI-1S"
+   ],
+   [
+    "εἶπεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "εἶπαν",
+    "V-2AAI-3P"
+   ],
+   [
+    "εἶδον",
+    "V-2AAI-1S"
+   ],
+   [
+    "εἶδον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἐγένετο",
+    "V-2ADI-3S"
+   ],
+   [
+    "ἔπεσα",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἔπεσεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἀπέθανον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἀπέθανεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἔφυγον",
+    "V-2AAI-3P"
+   ]
+  ]
+ }
+}

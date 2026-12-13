@@ -1,0 +1,605 @@
+{
+ "id": "g42",
+ "titulo": "El infinitivo",
+ "tarjetas": [
+  {
+   "id": "gr:42-dei",
+   "frente": "δεῖ",
+   "atras": "es necesario, hay que",
+   "tr": "dei",
+   "nota": "Impersonal: siempre en tercera persona. Va con infinitivo."
+  },
+  {
+   "id": "gr:42-mello",
+   "frente": "μέλλω",
+   "atras": "estar a punto de, ir a",
+   "tr": "mellō",
+   "nota": "Va con infinitivo."
+  },
+  {
+   "id": "gr:42-archomai",
+   "frente": "ἄρχομαι",
+   "atras": "comenzar a",
+   "tr": "archomai",
+   "nota": "Muy usado en la forma ἤρξατο, «comenzó». Compara ἀρχή."
+  },
+  {
+   "id": "gr:42-exestin",
+   "frente": "ἔξεστιν",
+   "atras": "está permitido, es lícito",
+   "tr": "exestin",
+   "nota": "Impersonal, con infinitivo."
+  },
+  {
+   "id": "gr:42-pro",
+   "frente": "πρό",
+   "atras": "antes de, delante de",
+   "tr": "pro",
+   "nota": "Pide genitivo. De ahí «prólogo»."
+  },
+  {
+   "id": "gr:42-einai",
+   "frente": "εἶναι",
+   "atras": "ser, estar",
+   "tr": "einai",
+   "nota": "Infinitivo de εἰμί."
+  },
+  {
+   "id": "gr:42-legein",
+   "frente": "λέγειν",
+   "atras": "decir",
+   "tr": "legein",
+   "nota": "Presente infinitivo: termina en -ειν."
+  },
+  {
+   "id": "gr:42-lysai",
+   "frente": "λῦσαι",
+   "atras": "desatar",
+   "tr": "lysai",
+   "nota": "Aoristo infinitivo: termina en -σαι."
+  },
+  {
+   "id": "gr:42-elthein",
+   "frente": "ἐλθεῖν",
+   "atras": "venir",
+   "tr": "elthein",
+   "nota": "Aoristo segundo: -εῖν con acento."
+  },
+  {
+   "id": "gr:42-sothenai",
+   "frente": "σωθῆναι",
+   "atras": "ser salvo",
+   "tr": "sōthēnai",
+   "nota": "Aoristo pasivo infinitivo: -θῆναι."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Un verbo que es sustantivo",
+   "titulo": "«El vivir»",
+   "html": "<p>El <b>infinitivo</b> es la forma que en español termina en <i>-ar, -er, -ir</i>: «amar», «creer», «vivir». No dice quién ni cuándo: solo nombra la acción.</p><p>Por eso es mitad verbo y mitad <b>sustantivo</b>. En «<b>creer</b> es confiar», hace de sujeto. En «quiero <b>creer</b>», completa a otro verbo. En griego ocurre lo mismo, y además puede llevar artículo, siempre <b>neutro</b>: τό, «el».</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo reconocerlo",
+   "columnas": [
+    "Clase",
+    "Terminación",
+    "Ejemplo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "Presente activo",
+     "-ειν",
+     "λέγειν",
+     "decir"
+    ],
+    [
+     "Aoristo activo",
+     "-σαι",
+     "λῦσαι",
+     "desatar"
+    ],
+    [
+     "Aoristo segundo",
+     "-εῖν",
+     "ἐλθεῖν",
+     "venir"
+    ],
+    [
+     "Aoristo pasivo",
+     "-θῆναι",
+     "σωθῆναι",
+     "ser salvo"
+    ],
+    [
+     "Presente medio",
+     "-εσθαι",
+     "προσεύχεσθαι",
+     "orar"
+    ],
+    [
+     "De εἰμί",
+     "irregular",
+     "εἶναι",
+     "ser, estar"
+    ]
+   ],
+   "etiqueta": "Terminaciones",
+   "despues": "Todos terminan en <b>-ν</b> o en <b>-αι</b>. Entre presente y aoristo cambia, otra vez, el <b>aspecto</b>. El aoristo de infinitivo no lleva aumento."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas formas es un infinitivo?",
+   "opciones": [
+    "σωθῆναι",
+    "σωθήσεται",
+    "σωθῇ"
+   ],
+   "correcta": 0,
+   "explica": "-θῆναι es la terminación del infinitivo aoristo pasivo: «ser salvo». σωθήσεται es futuro y σωθῇ, subjuntivo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Infinitivos frecuentes",
+   "ids": [
+    "gr:42-einai",
+    "gr:42-legein",
+    "gr:42-lysai",
+    "gr:42-elthein",
+    "gr:42-sothenai"
+   ],
+   "etiqueta": "Formas"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Filipenses 1:21",
+   "he": "Ἐμοὶ γὰρ τὸ ζῆν Χριστὸς καὶ τὸ ἀποθανεῖν κέρδος",
+   "tr": "Emoi gar to zēn Christos kai to apothanein kerdos",
+   "es": "Porque para mí el vivir es Cristo, y el morir, ganancia",
+   "palabras": [
+    [
+     "Ἐμοὶ",
+     "Emoi",
+     "para mí"
+    ],
+    [
+     "γὰρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "τὸ",
+     "to",
+     "el"
+    ],
+    [
+     "ζῆν",
+     "zēn",
+     "vivir"
+    ],
+    [
+     "Χριστὸς",
+     "Christos",
+     "Cristo"
+    ],
+    [
+     "καὶ",
+     "kai",
+     "y"
+    ],
+    [
+     "ἀποθανεῖν",
+     "apothanein",
+     "morir"
+    ],
+    [
+     "κέρδος",
+     "kerdos",
+     "ganancia"
+    ]
+   ],
+   "titulo": "El infinitivo como sujeto",
+   "nota": "El artículo τό convierte cada infinitivo en sustantivo: «el vivir», «el morir». El verbo «es» se sobreentiende."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Filipenses 1:21, ¿qué función cumple τὸ ζῆν?",
+   "mostrar": "τὸ ζῆν",
+   "opciones": [
+    "Es un sustantivo, sujeto de la frase",
+    "Es un mandato: «vive»",
+    "Completa al verbo «poder»"
+   ],
+   "correcta": 0,
+   "explica": "El artículo τό lo muestra: «el vivir» es aquello de lo que se afirma que es Cristo."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Verbos que piden infinitivo",
+   "columnas": [
+    "Verbo",
+    "Ejemplo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "δύναμαι, poder",
+     "οὐ δύναται ἰδεῖν (Juan 3:3)",
+     "no puede ver"
+    ],
+    [
+     "θέλω, querer",
+     "θέλεις ὑγιὴς γενέσθαι (Juan 5:6)",
+     "¿quieres quedar sano?"
+    ],
+    [
+     "δεῖ, es necesario",
+     "δεῖ ὑμᾶς γεννηθῆναι (Juan 3:7)",
+     "es necesario que ustedes nazcan"
+    ],
+    [
+     "ἄρχομαι, comenzar",
+     "ἤρξατο ὁ Ἰησοῦς κηρύσσειν (Mateo 4:17)",
+     "Jesús comenzó a predicar"
+    ],
+    [
+     "ἔξεστιν, está permitido",
+     "ἔξεστιν τοῖς σάββασιν θεραπεῦσαι (Mateo 12:10)",
+     "¿está permitido sanar en sábado?"
+    ]
+   ],
+   "etiqueta": "Infinitivo complementario",
+   "intro": "Se llama <b>complementario</b> porque completa la idea del otro verbo. Casi siempre se traduce igual en español."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Verbos y una preposición",
+   "ids": [
+    "gr:42-dei",
+    "gr:42-mello",
+    "gr:42-archomai",
+    "gr:42-exestin",
+    "gr:42-pro"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce ἤμελλεν ἀποθνῄσκειν (Juan 12:33)?",
+   "mostrar": "ἤμελλεν ἀποθνῄσκειν",
+   "opciones": [
+    "iba a morir",
+    "quería morir",
+    "podía morir"
+   ],
+   "correcta": 0,
+   "explica": "μέλλω con infinitivo mira a lo que está por suceder: «iba a morir», «estaba por morir»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "¿Quién hace la acción?",
+   "titulo": "El sujeto va en acusativo",
+   "html": "<p>Cuando el infinitivo tiene su propio sujeto, el griego lo pone en <b>acusativo</b>. Al español suele pasar como «que» más un verbo conjugado.</p><p>δεῖ <b>ὑμᾶς</b> γεννηθῆναι: palabra por palabra, «es necesario <b>a ustedes</b> nacer»; en buen español, «es necesario que <b>ustedes</b> nazcan» (Juan 3:7).</p><p>Por eso, cuando veas un acusativo junto a un infinitivo, pregunta: ¿recibe la acción o la realiza?</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 3:30",
+   "he": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι",
+   "tr": "ekeinon dei auxanein, eme de elattousthai",
+   "es": "Es necesario que él crezca, y que yo disminuya",
+   "palabras": [
+    [
+     "ἐκεῖνον",
+     "ekeinon",
+     "él (acusativo)"
+    ],
+    [
+     "δεῖ",
+     "dei",
+     "es necesario"
+    ],
+    [
+     "αὐξάνειν",
+     "auxanein",
+     "crecer"
+    ],
+    [
+     "ἐμὲ",
+     "eme",
+     "yo (acusativo)"
+    ],
+    [
+     "δὲ",
+     "de",
+     "y, pero"
+    ],
+    [
+     "ἐλαττοῦσθαι",
+     "elattousthai",
+     "disminuir"
+    ]
+   ],
+   "titulo": "Dos sujetos en acusativo",
+   "nota": "ἐκεῖνον y ἐμέ no reciben la acción: son quienes crecen y disminuyen. Así habló Juan el Bautista de Jesús."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En δεῖ ὑμᾶς γεννηθῆναι, ¿qué función cumple ὑμᾶς?",
+   "mostrar": "ὑμᾶς",
+   "opciones": [
+    "Es el sujeto del infinitivo",
+    "Es el objeto de δεῖ",
+    "Es un vocativo"
+   ],
+   "correcta": 0,
+   "explica": "El sujeto de un infinitivo va en acusativo: son ustedes quienes deben nacer."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Preposición + artículo + infinitivo",
+   "columnas": [
+    "Fórmula",
+    "Sentido habitual",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "εἰς τό",
+     "para, a fin de",
+     "εἰς τὸ εἶναι αὐτὸν πρωτότοκον (Ro 8:29): para que él sea el primogénito"
+    ],
+    [
+     "διὰ τό",
+     "porque, por",
+     "διὰ τὸ αὐτὸν γινώσκειν πάντας (Jn 2:24): porque él conocía a todos"
+    ],
+    [
+     "ἐν τῷ",
+     "mientras, al",
+     "ἐν τῷ εὐλογεῖν αὐτὸν αὐτούς (Lc 24:51): mientras él los bendecía"
+    ],
+    [
+     "πρὸ τοῦ",
+     "antes de",
+     "πρὸ τοῦ ὑμᾶς αἰτῆσαι αὐτόν (Mt 6:8): antes de que ustedes le pidan"
+    ],
+    [
+     "μετὰ τό",
+     "después de",
+     "μετὰ δὲ τὸ ἐγερθῆναί με (Mt 26:32): después de que yo sea resucitado"
+    ]
+   ],
+   "etiqueta": "Para consultar",
+   "despues": "El artículo toma el caso que pide la preposición. El infinitivo no cambia nunca."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada fórmula con su sentido.",
+   "pares": [
+    [
+     "εἰς τό",
+     "para"
+    ],
+    [
+     "διὰ τό",
+     "porque"
+    ],
+    [
+     "ἐν τῷ",
+     "mientras"
+    ],
+    [
+     "πρὸ τοῦ",
+     "antes de"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "τοῦ μηκέτι δουλεύειν ἡμᾶς τῇ ἁμαρτίᾳ",
+   "tr": "tou mēketi douleuein hēmas tē hamartia",
+   "es": "para que ya no sirvamos al pecado",
+   "palabras": [
+    [
+     "τοῦ",
+     "tou",
+     "de (introduce el infinitivo)"
+    ],
+    [
+     "μηκέτι",
+     "mēketi",
+     "ya no"
+    ],
+    [
+     "δουλεύειν",
+     "douleuein",
+     "servir como esclavos"
+    ],
+    [
+     "ἡμᾶς",
+     "hēmas",
+     "nosotros (sujeto)"
+    ],
+    [
+     "τῇ",
+     "tē",
+     "al"
+    ],
+    [
+     "ἁμαρτίᾳ",
+     "hamartia",
+     "pecado"
+    ]
+   ],
+   "titulo": "τοῦ + infinitivo",
+   "nota": "ἡμᾶς es el sujeto, en acusativo. Y τοῦ con infinitivo, sin preposición, suele expresar <b>propósito</b> o <b>resultado</b>.<div class='puente'>Los comentarios discuten si esta frase es el <b>fin</b> («para que ya no sirvamos»), el <b>resultado</b> («de modo que ya no servimos») o una <b>explicación</b> de lo anterior. El sentido general es el mismo: quien fue unido a Cristo ya no tiene al pecado por amo.</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Romanos 6:6, ¿quiénes son los que ya no sirven al pecado?",
+   "mostrar": "δουλεύειν ἡμᾶς",
+   "opciones": [
+    "Nosotros (ἡμᾶς)",
+    "El pecado (ἁμαρτίᾳ)",
+    "No se dice quiénes"
+   ],
+   "correcta": 0,
+   "explica": "ἡμᾶς, en acusativo, es el sujeto del infinitivo δουλεύειν."
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El infinitivo nombra la acción. Busca el artículo, la preposición y el acusativo que hace de sujeto.",
+ "control": {
+  "paradigma": [
+   "ἄρχομαι",
+   "ειν",
+   "εσθαι",
+   "εῖν",
+   "θῆναι",
+   "σαι"
+  ],
+  "cotejo": [
+   [
+    "λέγειν",
+    "V-PAN"
+   ],
+   [
+    "λῦσαι",
+    "V-AAN"
+   ],
+   [
+    "ἐλθεῖν",
+    "V-2AAN"
+   ],
+   [
+    "σωθῆναι",
+    "V-APN"
+   ],
+   [
+    "προσεύχεσθαι",
+    "V-PNN"
+   ],
+   [
+    "εἶναι",
+    "V-PAN"
+   ],
+   [
+    "σωθήσεται",
+    "V-FPI-3S"
+   ],
+   [
+    "σωθῇ",
+    "V-APS-3S"
+   ],
+   [
+    "ζῆν",
+    "V-PAN"
+   ],
+   [
+    "ἀποθανεῖν",
+    "V-2AAN"
+   ],
+   [
+    "δύναται",
+    "V-PNI-3S"
+   ],
+   [
+    "ἰδεῖν",
+    "V-2AAN"
+   ],
+   [
+    "θέλεις",
+    "V-PAI-2S"
+   ],
+   [
+    "γενέσθαι",
+    "V-2ADN"
+   ],
+   [
+    "δεῖ",
+    "V-PAI-3S"
+   ],
+   [
+    "ὑμᾶς",
+    "P-2AP"
+   ],
+   [
+    "γεννηθῆναι",
+    "V-APN"
+   ],
+   [
+    "ἤρξατο",
+    "V-ADI-3S"
+   ],
+   [
+    "κηρύσσειν",
+    "V-PAN"
+   ],
+   [
+    "ἔξεστιν",
+    "V-PAI-3S"
+   ],
+   [
+    "θεραπεῦσαι",
+    "V-AAN"
+   ],
+   [
+    "ἤμελλεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἀποθνῄσκειν",
+    "V-PAN"
+   ],
+   [
+    "ἐκεῖνον",
+    "D-ASM"
+   ],
+   [
+    "ἐμὲ",
+    "P-1AS"
+   ],
+   [
+    "αὐξάνειν",
+    "V-PAN"
+   ],
+   [
+    "ἐλαττοῦσθαι",
+    "V-PEN"
+   ],
+   [
+    "γινώσκειν",
+    "V-PAN"
+   ],
+   [
+    "εὐλογεῖν",
+    "V-PAN"
+   ],
+   [
+    "αἰτῆσαι",
+    "V-AAN"
+   ],
+   [
+    "ἐγερθῆναί",
+    "V-APN"
+   ],
+   [
+    "δουλεύειν",
+    "V-PAN"
+   ],
+   [
+    "ἡμᾶς",
+    "P-1AP"
+   ]
+  ]
+ }
+}

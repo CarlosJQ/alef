@@ -1,0 +1,440 @@
+{
+ "id": "g56",
+ "titulo": "Crítica textual",
+ "tarjetas": [
+  {
+   "id": "gr:56-p52",
+   "frente": "P52",
+   "atras": "papiro con unas líneas de Juan 18; siglo II",
+   "tr": "",
+   "nota": "Suele considerarse el fragmento más antiguo del Nuevo Testamento."
+  },
+  {
+   "id": "gr:56-p46",
+   "frente": "P46",
+   "atras": "papiro con cartas de Pablo; hacia el año 200",
+   "tr": ""
+  },
+  {
+   "id": "gr:56-sin",
+   "frente": "א · 01",
+   "atras": "códice Sinaítico; siglo IV",
+   "tr": "",
+   "nota": "Contiene el Nuevo Testamento completo."
+  },
+  {
+   "id": "gr:56-vat",
+   "frente": "B · 03",
+   "atras": "códice Vaticano; siglo IV",
+   "tr": "",
+   "nota": "Muy valorado. Le faltan las últimas hojas."
+  },
+  {
+   "id": "gr:56-alej",
+   "frente": "A · 02",
+   "atras": "códice Alejandrino; siglo V",
+   "tr": ""
+  },
+  {
+   "id": "gr:56-echomen",
+   "frente": "ἔχομεν",
+   "atras": "tenemos",
+   "tr": "echomen",
+   "nota": "Con ο: indicativo, afirma."
+  },
+  {
+   "id": "gr:39-echomen",
+   "frente": "ἔχωμεν",
+   "atras": "tengamos",
+   "tr": "echōmen",
+   "nota": "Con ω: subjuntivo, invita."
+  },
+  {
+   "id": "gr:56-mysterion",
+   "frente": "μυστήριον",
+   "atras": "misterio, secreto revelado",
+   "tr": "mystērion",
+   "nota": "En Pablo, algo antes oculto que Dios ha dado a conocer."
+  },
+  {
+   "id": "gr:56-parousia",
+   "frente": "παρουσία",
+   "atras": "venida, presencia",
+   "tr": "parousia",
+   "nota": "Se usa a menudo para la segunda venida de Cristo."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Concepto nuevo",
+   "titulo": "Comparar para acercarse al original",
+   "html": "<p>Copiar a mano un libro entero produce diferencias: una letra cambiada, una línea saltada, una nota del margen que entra en el texto. Cada diferencia entre manuscritos se llama <b>variante</b>.</p><p>La <b>crítica textual</b> las compara para reconocer la lectura más antigua. «Crítica» significa aquí <b>examen cuidadoso</b>, no ataque a la Biblia.</p><p>Hay muchísimas variantes <b>porque hay muchísimos manuscritos</b>. La gran mayoría son de ortografía o de orden de palabras, y no cambian la traducción.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué hay tantas variantes en el Nuevo Testamento?",
+   "opciones": [
+    "Porque se conservan muchísimas copias",
+    "Porque los apóstoles escribieron varias versiones de cada libro",
+    "Porque los copistas no respetaban el texto"
+   ],
+   "correcta": 0,
+   "explica": "Cuantas más copias, más diferencias pequeñas, y también más medios para corregirlas."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los testigos del texto",
+   "columnas": [
+    "Testigo",
+    "Qué es",
+    "Ejemplos"
+   ],
+   "filas": [
+    [
+     "Papiros",
+     "los más antiguos; hechos de una planta",
+     "P46, P52, P66, P75"
+    ],
+    [
+     "Mayúsculos",
+     "códices de pergamino en letra mayúscula",
+     "Sinaítico, Vaticano, Alejandrino"
+    ],
+    [
+     "Minúsculos",
+     "en letra ligada, desde el siglo IX",
+     "la mayoría de los manuscritos"
+    ],
+    [
+     "Versiones",
+     "traducciones antiguas",
+     "latina, siríaca, copta"
+    ],
+    [
+     "Padres",
+     "citas de autores cristianos",
+     "Ireneo, Orígenes"
+    ]
+   ],
+   "etiqueta": "Panorama",
+   "despues": "Un <b>códice</b> es un libro con páginas, no un rollo. Los papiros se citan con P y un número; los mayúsculos, con una letra o con un número que empieza por 0."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Siete nombres que verás a menudo",
+   "columnas": [
+    "Sigla",
+    "Fecha aproximada",
+    "Contiene"
+   ],
+   "filas": [
+    [
+     "P52",
+     "siglo II",
+     "unas líneas de Juan 18"
+    ],
+    [
+     "P46",
+     "hacia el 200",
+     "cartas de Pablo y Hebreos"
+    ],
+    [
+     "P66",
+     "hacia el 200",
+     "gran parte de Juan"
+    ],
+    [
+     "P75",
+     "siglo III",
+     "partes de Lucas y Juan"
+    ],
+    [
+     "א (Sinaítico)",
+     "siglo IV",
+     "Nuevo Testamento completo"
+    ],
+    [
+     "B (Vaticano)",
+     "siglo IV",
+     "casi todo, hasta Hebreos 9"
+    ],
+    [
+     "A (Alejandrino)",
+     "siglo V",
+     "casi todo el Nuevo Testamento"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "La sigla del Sinaítico es <b>א</b>, la primera letra del alfabeto hebreo. Las fechas de los papiros se calculan por el tipo de letra: son aproximadas y algunas se discuten."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué contiene P46?",
+   "mostrar": "P46",
+   "opciones": [
+    "Cartas de Pablo",
+    "El Evangelio de Juan",
+    "El Apocalipsis"
+   ],
+   "correcta": 0,
+   "explica": "P66 y P52 son de Juan; P75, de Lucas y Juan; P46, de Pablo, e incluye Hebreos."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Siglas de manuscritos",
+   "ids": [
+    "gr:56-p52",
+    "gr:56-p46",
+    "gr:56-sin",
+    "gr:56-vat",
+    "gr:56-alej"
+   ],
+   "etiqueta": "Para reconocer"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada testigo con su descripción.",
+   "pares": [
+    [
+     "P52",
+     "fragmento de Juan 18"
+    ],
+    [
+     "א",
+     "códice Sinaítico"
+    ],
+    [
+     "B",
+     "códice Vaticano"
+    ],
+    [
+     "Minúsculos",
+     "la mayoría de los manuscritos"
+    ],
+    [
+     "Versiones",
+     "traducciones antiguas"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo se valora una variante",
+   "columnas": [
+    "Criterio",
+    "Pregunta"
+   ],
+   "filas": [
+    [
+     "Externo: antigüedad",
+     "¿Qué testigos antiguos la traen?"
+    ],
+    [
+     "Externo: variedad",
+     "¿Viene de regiones y familias distintas?"
+    ],
+    [
+     "Interno: origen",
+     "¿Qué lectura explica cómo nacieron las otras?"
+    ],
+    [
+     "Interno: dificultad",
+     "¿Cuál es la más difícil? Los copistas tienden a facilitar"
+    ],
+    [
+     "Interno: autor",
+     "¿Cuál va con su estilo y su argumento?"
+    ]
+   ],
+   "etiqueta": "Criterios",
+   "intro": "Los criterios externos miran los manuscritos; los internos, el texto mismo.",
+   "despues": "Ninguno es automático. Los manuscritos <b>se pesan, no solo se cuentan</b>: cien copias de un mismo modelo valen como un testigo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es un criterio externo?",
+   "opciones": [
+    "El apoyo que dan los manuscritos",
+    "El estilo propio del autor",
+    "La dificultad de la lectura"
+   ],
+   "correcta": 0,
+   "explica": "Lo externo mira a los testigos: antigüedad, calidad y variedad. El estilo y la dificultad son criterios internos."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 5:1",
+   "he": "εἰρήνην ἔχομεν πρὸς τὸν θεόν",
+   "tr": "eirēnēn echomen pros ton theon",
+   "es": "tenemos paz con Dios",
+   "palabras": [
+    [
+     "εἰρήνην",
+     "eirēnēn",
+     "paz"
+    ],
+    [
+     "ἔχομεν",
+     "echomen",
+     "tenemos"
+    ],
+    [
+     "πρὸς",
+     "pros",
+     "con, hacia"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "(artículo)"
+    ],
+    [
+     "θεόν",
+     "theon",
+     "Dios"
+    ]
+   ],
+   "titulo": "Caso 1: una ο o una ω",
+   "nota": "Varios de los mejores manuscritos traen <b>ἔχωμεν</b>, «<b>tengamos</b> paz». Cuando se hicieron esas copias, ο y ω sonaban casi igual, y era fácil confundirlas."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Caso 1",
+   "titulo": "¿Tenemos o tengamos?",
+   "html": "<p>El apoyo <b>externo</b> favorece «tengamos». Pero el argumento de Pablo, criterio <b>interno</b>, favorece «tenemos»: está explicando los resultados de haber sido justificados por la fe, no dando una orden.</p><p>Por eso NA28 y SBLGNT imprimen ἔχομεν, aunque alguna edición reciente prefiere ἔχωμεν.</p><p>¿Cambia la doctrina? No. Si leemos «tengamos», Pablo invita a vivir y disfrutar la paz que Cristo ya consiguió, pues el mismo pasaje dice que fuimos reconciliados con Dios por la muerte de su Hijo (5:10).</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Romanos 5:1, ¿qué inclina a muchos editores hacia «tenemos»?",
+   "mostrar": "ἔχομεν / ἔχωμεν",
+   "opciones": [
+    "El argumento del pasaje",
+    "La cantidad de letras",
+    "Que es la lectura de todos los manuscritos antiguos"
+   ],
+   "correcta": 0,
+   "explica": "Es un criterio interno: Pablo enumera lo que ya tienen los justificados. El apoyo antiguo, en cambio, se inclina a «tengamos»."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Timoteo 3:16",
+   "he": "ὃς ἐφανερώθη ἐν σαρκί, ἐδικαιώθη ἐν πνεύματι",
+   "tr": "hos ephanerōthē en sarki, edikaiōthē en pneumati",
+   "es": "el cual fue manifestado en carne, vindicado en el Espíritu",
+   "palabras": [
+    [
+     "ὃς",
+     "hos",
+     "el cual, quien"
+    ],
+    [
+     "ἐφανερώθη",
+     "ephanerōthē",
+     "fue manifestado"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "σαρκί",
+     "sarki",
+     "carne"
+    ],
+    [
+     "ἐδικαιώθη",
+     "edikaiōthē",
+     "fue declarado justo, vindicado"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en, por"
+    ],
+    [
+     "πνεύματι",
+     "pneumati",
+     "Espíritu"
+    ]
+   ],
+   "titulo": "Caso 2: «el cual» o «Dios»",
+   "nota": "El Textus Receptus y el texto bizantino leen θεός: «<b>Dios</b> fue manifestado en carne». Los testigos más antiguos leen ὅς, «el cual». En mayúsculas y con la abreviatura de los nombres sagrados, las dos se parecían mucho: ΟΣ y ΘΣ. Un par de rayas hace la diferencia."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Dos pasajes largos",
+   "titulo": "Marcos 16:9–20 y Juan 7:53–8:11",
+   "html": "<p>Son las dos variantes más extensas, y tu Biblia quizá las pone entre corchetes o con una nota.</p><p><b>Marcos 16:9–20</b> falta en los códices Sinaítico y Vaticano, pero está en la gran mayoría de los manuscritos, e Ireneo ya lo cita en el siglo II.</p><p><b>Juan 7:53–8:11</b>, la mujer sorprendida en adulterio, falta en los testigos más antiguos de Juan, y algunos manuscritos la colocan en otro lugar. Muchos estudiosos piensan que no la escribió Juan, pero que conserva un recuerdo verdadero de Jesús.</p><p>Al enseñar estos textos basta la honestidad: mencionar la nota con serenidad.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué sucede con Marcos 16:9–20 en los manuscritos?",
+   "opciones": [
+    "Falta en dos códices muy antiguos, pero la mayoría lo tiene",
+    "Falta en todos los manuscritos griegos",
+    "Está en todos, y solo lo omiten las traducciones"
+   ],
+   "correcta": 0,
+   "explica": "Por eso las ediciones actuales lo imprimen, señalado con corchetes."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Lo que no está en juego",
+   "html": "<p>La plena deidad de Cristo no depende de 1 Timoteo 3:16. Juan escribe que el Verbo era Dios (Juan 1:1) y Tomás adora a Jesús como «mi Señor y mi Dios» (Juan 20:28), y esos textos no están en duda. Además, con «el cual» el versículo sigue hablando de Cristo, manifestado en carne.</p><div class='puente'><b>Ninguna doctrina central de la fe cristiana depende de una variante.</b> Cuando veas en un comentario «א B P46» frente a «Byz TR», ya sabes leerlo: está presentando a los testigos de cada lectura.</div>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas y vocabulario",
+   "ids": [
+    "gr:56-echomen",
+    "gr:39-echomen",
+    "gr:56-mysterion",
+    "gr:56-parousia"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué es o qué significa?",
+   "preguntaInversa": "¿Cuál corresponde?"
+  }
+ ],
+ "cierre": "Tantas copias no debilitan la confianza en el texto: son la razón por la que podemos comprobarlo.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἔχομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "ἔχωμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "ὃς",
+    "R-NSM"
+   ],
+   [
+    "ἐφανερώθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐδικαιώθη",
+    "V-API-3S"
+   ],
+   [
+    "μυστήριον",
+    "N-NSN"
+   ],
+   [
+    "παρουσία",
+    "N-NSF"
+   ]
+  ]
+ }
+}

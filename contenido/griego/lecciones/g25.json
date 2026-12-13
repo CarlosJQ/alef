@@ -1,0 +1,420 @@
+{
+ "id": "g25",
+ "titulo": "Cómo está hecho un verbo griego",
+ "tarjetas": [
+  {
+   "id": "gr:25-lyo",
+   "frente": "λύω",
+   "atras": "desatar, soltar",
+   "tr": "lyō",
+   "nota": "Es el verbo modelo de casi todas las gramáticas. Está detrás de «análisis»."
+  },
+  {
+   "id": "gr:25-pisteuo",
+   "frente": "πιστεύω",
+   "atras": "creer, confiar",
+   "tr": "pisteuō",
+   "nota": "De la misma familia que πίστις, «fe»."
+  },
+  {
+   "id": "gr:25-lego",
+   "frente": "λέγω",
+   "atras": "decir, hablar",
+   "tr": "legō",
+   "nota": "Uno de los verbos más frecuentes del Nuevo Testamento."
+  },
+  {
+   "id": "gr:25-grapho",
+   "frente": "γράφω",
+   "atras": "escribir",
+   "tr": "graphō",
+   "nota": "De ahí «gráfico» y «caligrafía»."
+  },
+  {
+   "id": "gr:25-akouo",
+   "frente": "ἀκούω",
+   "atras": "oír, escuchar",
+   "tr": "akouō",
+   "nota": "De ahí «acústica»."
+  },
+  {
+   "id": "gr:25-blepo",
+   "frente": "βλέπω",
+   "atras": "ver, mirar",
+   "tr": "blepō",
+   "nota": "Es lo que dice el ciego sanado en Juan 9:25."
+  },
+  {
+   "id": "gr:25-lambano",
+   "frente": "λαμβάνω",
+   "atras": "tomar, recibir",
+   "tr": "lambanō",
+   "nota": "Está detrás de «sílaba»: letras tomadas juntas."
+  },
+  {
+   "id": "gr:25-echo",
+   "frente": "ἔχω",
+   "atras": "tener",
+   "tr": "echō",
+   "nota": "Su espíritu es suave: se lee sin h."
+  },
+  {
+   "id": "gr:25-pisteuomen",
+   "frente": "πιστεύομεν",
+   "atras": "creemos",
+   "tr": "pisteuomen",
+   "nota": "El final -μεν ya dice «nosotros»."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Módulo 5",
+   "titulo": "El motor de la frase",
+   "html": "<p>Hasta aquí has estudiado palabras que nombran: sustantivos, adjetivos, pronombres. Ahora llega la palabra que <b>mueve</b> la frase: el <b>verbo</b>.</p><p>Un verbo griego reúne mucha información en una sola palabra. El español hace algo parecido: en <i>cantábamos</i> sabes quién (nosotros), qué (cantar) y cuándo (antes). El griego trabaja igual: une piezas, como bloques.</p><p>En este módulo no vas a memorizar cientos de formas. Vas a aprender a <b>reconocer las piezas</b>.</p>"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Quién",
+   "titulo": "La persona va dentro del verbo",
+   "html": "<p>El final del verbo dice <b>quién</b> hace la acción. Por eso πιστεύομεν, él solo, ya significa «<b>creemos</b>». No hace falta escribir «nosotros».</p><p>Hay tres <b>personas</b>: la primera habla (yo, nosotros), la segunda escucha (tú, ustedes) y la tercera es de quien se habla (él, ella, ellos). Cada una puede ser singular o plural.</p><p>Si el griego añade además el pronombre, como ἐγώ, «yo», suele ser para dar énfasis o marcar un contraste.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Por qué πιστεύομεν puede ser una oración completa?",
+   "mostrar": "πιστεύομεν",
+   "opciones": [
+    "Porque su terminación ya dice quién cree",
+    "Porque el griego no tiene pronombres personales",
+    "Porque es un sustantivo plural"
+   ],
+   "correcta": 0,
+   "explica": "El final -μεν significa «nosotros». El pronombre existe, pero no es necesario."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 9:25",
+   "he": "τυφλὸς ὢν ἄρτι βλέπω",
+   "tr": "typhlos ōn arti blepō",
+   "es": "siendo yo ciego, ahora veo",
+   "palabras": [
+    [
+     "τυφλὸς",
+     "typhlos",
+     "ciego"
+    ],
+    [
+     "ὢν",
+     "ōn",
+     "siendo: participio del verbo «ser»"
+    ],
+    [
+     "ἄρτι",
+     "arti",
+     "ahora"
+    ],
+    [
+     "βλέπω",
+     "blepō",
+     "veo: el final -ω dice «yo»"
+    ]
+   ],
+   "titulo": "Un «yo» que no se ve",
+   "nota": "No aparece la palabra «yo», y sin embargo no hay duda de quién habla. El hombre que era ciego no sabe responder a todas las preguntas, pero sabe lo que el Señor hizo con él."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las cinco piezas",
+   "columnas": [
+    "Pieza",
+    "Qué hace",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Aumento",
+     "señala el pasado (va delante)",
+     "ἐ-"
+    ],
+    [
+     "Tema",
+     "lleva el significado",
+     "πιστευ-"
+    ],
+    [
+     "Marca de tiempo",
+     "distingue algunos tiempos",
+     "-σ-"
+    ],
+    [
+     "Vocal de unión",
+     "enlaza las piezas",
+     "-ο- o -ε-"
+    ],
+    [
+     "Terminación",
+     "dice la persona y el número",
+     "-μεν"
+    ]
+   ],
+   "etiqueta": "Los bloques",
+   "intro": "Siempre van en este orden, de izquierda a derecha. Casi nunca están las cinco a la vez.",
+   "despues": "El <b>tema</b> es la parte que no cambia dentro de un mismo tiempo. La <b>vocal de unión</b> solo facilita la pronunciación; no añade significado."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué pieza te dice el significado básico del verbo?",
+   "opciones": [
+    "El tema",
+    "El aumento",
+    "La terminación"
+   ],
+   "correcta": 0,
+   "explica": "El tema πιστευ- lleva la idea de «creer». Las demás piezas precisan quién y cuándo."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El mismo verbo, desarmado",
+   "columnas": [
+    "Forma",
+    "Piezas",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "πιστεύομεν",
+     "πιστευ + ο + μεν",
+     "creemos"
+    ],
+    [
+     "πιστεύσομεν",
+     "πιστευ + σ + ο + μεν",
+     "creeremos"
+    ],
+    [
+     "ἐπιστεύετε",
+     "ἐ + πιστευ + ε + τε",
+     "ustedes creían"
+    ],
+    [
+     "ἐπιστεύσαμεν",
+     "ἐ + πιστευ + σα + μεν",
+     "creímos"
+    ]
+   ],
+   "etiqueta": "Bloques",
+   "intro": "Las cuatro formas están en el Nuevo Testamento. Fíjate en lo que no cambia: el tema.",
+   "despues": "No las memorices todavía. Cada una tiene su lección: presente (26), imperfecto (28), futuro (29) y aoristo (32). Más adelante conocerás otras piezas."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué pieza tiene ἐπιστεύετε que no tiene πιστεύετε?",
+   "mostrar": "ἐπιστεύετε",
+   "opciones": [
+    "El aumento",
+    "La terminación",
+    "El tema"
+   ],
+   "correcta": 0,
+   "explica": "La ἐ- del comienzo es el aumento. Convierte «ustedes creen» en «ustedes creían»."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada pieza de ἐπιστεύσαμεν, «creímos», con su nombre.",
+   "pares": [
+    [
+     "ἐ-",
+     "aumento"
+    ],
+    [
+     "πιστευ-",
+     "tema"
+    ],
+    [
+     "-σα-",
+     "marca de tiempo"
+    ],
+    [
+     "-μεν",
+     "terminación"
+    ]
+   ],
+   "explica": "Pasado + creer + aoristo + nosotros: «creímos»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "De la forma al léxico",
+   "titulo": "El lema",
+   "html": "<p>El <b>lema</b> es la forma con que una palabra aparece en el diccionario. En español buscas <i>cantábamos</i> en <b>cantar</b>, el infinitivo.</p><p>Los léxicos griegos tienen otra costumbre, que viene de los gramáticos antiguos: usan la <b>primera persona singular del presente</b>, «yo creo». Es la forma más sencilla y muestra el tema del presente.</p><p>Así, πιστεύω significa literalmente «creo», pero el léxico anota «creer». Encontrarás πιστεύομεν y ἐπιστεύσαμεν en la misma entrada: πιστεύω.</p><div class='puente'>Cuando un análisis dice «<b>de</b> πιστεύω» o «lema: πιστεύω», te está diciendo dónde buscar la palabra en el léxico. No afirma que en ese versículo el verbo signifique «yo creo».</div>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Encuentras λέγομεν, «decimos». ¿Con qué forma la buscas en el léxico?",
+   "mostrar": "λέγομεν",
+   "opciones": [
+    "λέγω",
+    "λέγειν",
+    "λέγομεν"
+   ],
+   "correcta": 0,
+   "explica": "El lema es la primera persona singular del presente: λέγω. Buscar por el infinitivo es la costumbre del español; los léxicos griegos no usan λέγειν como lema."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tus primeros verbos",
+   "ids": [
+    "gr:25-lyo",
+    "gr:25-pisteuo",
+    "gr:25-lego",
+    "gr:25-grapho",
+    "gr:25-akouo",
+    "gr:25-blepo",
+    "gr:25-lambano",
+    "gr:25-echo",
+    "gr:25-pisteuomen"
+   ],
+   "etiqueta": "Palabras nuevas",
+   "intro": "Los traducimos con infinitivo, como los léxicos en español."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Lo que un verbo puede decirte",
+   "columnas": [
+    "Pregunta",
+    "Nombre",
+    "Opciones"
+   ],
+   "filas": [
+    [
+     "¿Cómo se mira la acción, y cuándo?",
+     "tiempo y aspecto",
+     "presente, imperfecto, futuro, aoristo, perfecto, pluscuamperfecto"
+    ],
+    [
+     "¿Qué relación tiene el sujeto con la acción?",
+     "voz",
+     "activa, media, pasiva"
+    ],
+    [
+     "¿Se presenta como hecho, posibilidad u orden?",
+     "modo",
+     "indicativo, subjuntivo, imperativo, optativo"
+    ],
+    [
+     "¿Quién?",
+     "persona",
+     "primera, segunda, tercera"
+    ],
+    [
+     "¿Cuántos?",
+     "número",
+     "singular, plural"
+    ]
+   ],
+   "etiqueta": "Panorama",
+   "intro": "Es el mapa de los módulos 5 a 8. Míralo como quien mira un mapa antes de salir.",
+   "despues": "El <b>aspecto</b> es la manera de mirar la acción: por dentro, mientras ocurre, o desde fuera, como un todo. Lo verás en la lección 30. Además hay dos formas sin persona, el infinitivo y el participio (Módulo 7)."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En «fue llevado», ¿qué te dice la voz?",
+   "opciones": [
+    "Que el sujeto recibe la acción",
+    "Que la acción es una orden",
+    "Que hay un solo sujeto"
+   ],
+   "correcta": 0,
+   "explica": "Es voz pasiva: el sujeto no lleva, sino que es llevado. La orden sería asunto del modo, y la cantidad, del número."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Lucas 19:33",
+   "he": "τί λύετε τὸν πῶλον;",
+   "tr": "ti lyete ton pōlon?",
+   "es": "¿Por qué desatan el pollino?",
+   "palabras": [
+    [
+     "τί",
+     "ti",
+     "¿por qué?"
+    ],
+    [
+     "λύετε",
+     "lyete",
+     "desatan ustedes: λυ- «desatar», ε de unión, -τε «ustedes»"
+    ],
+    [
+     "τὸν",
+     "ton",
+     "el"
+    ],
+    [
+     "πῶλον",
+     "pōlon",
+     "pollino, asno joven"
+    ]
+   ],
+   "titulo": "λύω en acción",
+   "nota": "Es la pregunta de los dueños cuando los discípulos desatan el animal en que entrará Jesús a Jerusalén. Ya puedes separar el verbo: λύ-ε-τε."
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "Un verbo griego se arma con piezas: el tema dice qué, la terminación dice quién, y las otras ayudan a saber cuándo y cómo.",
+ "control": {
+  "paradigma": [
+   "πιστευ",
+   "λυ",
+   "λύ",
+   "μεν",
+   "τε",
+   "σα"
+  ],
+  "cotejo": [
+   [
+    "πιστεύομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "πιστεύσομεν",
+    "V-FAI-1P"
+   ],
+   [
+    "ἐπιστεύετε",
+    "V-IAI-2P"
+   ],
+   [
+    "ἐπιστεύσαμεν",
+    "V-AAI-1P"
+   ],
+   [
+    "βλέπω",
+    "V-PAI-1S"
+   ],
+   [
+    "ὢν",
+    "V-PAP-NSM"
+   ],
+   [
+    "λύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "πιστεύετε",
+    "V-PAI-2P"
+   ],
+   [
+    "λέγομεν",
+    "V-PAI-1P"
+   ],
+   [
+    "λέγειν",
+    "V-PAN"
+   ]
+  ]
+ }
+}

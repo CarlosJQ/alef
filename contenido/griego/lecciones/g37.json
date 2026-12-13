@@ -1,0 +1,422 @@
+{
+ "id": "g37",
+ "titulo": "Lo que el aoristo dice y lo que no dice",
+ "tarjetas": [
+  {
+   "id": "gr:37-hapax",
+   "frente": "ἅπαξ",
+   "atras": "una vez, una sola vez",
+   "tr": "hapax",
+   "nota": "La forma reforzada es ἐφάπαξ, «de una vez por todas»."
+  },
+  {
+   "id": "gr:37-pascho",
+   "frente": "πάσχω",
+   "atras": "padecer, sufrir",
+   "tr": "paschō",
+   "nota": "De su raíz παθ- viene «patético»."
+  },
+  {
+   "id": "gr:37-hamartano",
+   "frente": "ἁμαρτάνω",
+   "atras": "pecar",
+   "tr": "hamartanō",
+   "nota": "De la familia de ἁμαρτία, «pecado»."
+  },
+  {
+   "id": "gr:37-epathen",
+   "frente": "ἔπαθεν",
+   "atras": "padeció, sufrió",
+   "tr": "epathen",
+   "nota": "Aoristo segundo de πάσχω."
+  },
+  {
+   "id": "gr:37-hemarton",
+   "frente": "ἥμαρτον",
+   "atras": "pequé, pecaron",
+   "tr": "hēmarton",
+   "nota": "Aoristo segundo de ἁμαρτάνω. Lucas 15:21 y Romanos 3:23."
+  },
+  {
+   "id": "gr:37-ebasileusen",
+   "frente": "ἐβασίλευσεν",
+   "atras": "reinó",
+   "tr": "ebasileusen",
+   "nota": "De βασιλεύω. Romanos 5:14."
+  },
+  {
+   "id": "gr:37-enikesen",
+   "frente": "ἐνίκησεν",
+   "atras": "venció, ha vencido",
+   "tr": "enikēsen",
+   "nota": "De νικάω. Apocalipsis 5:5."
+  },
+  {
+   "id": "gr:37-ezesen",
+   "frente": "ἔζησεν",
+   "atras": "vivió; volvió a vivir",
+   "tr": "ezēsen",
+   "nota": "De ζάω. Romanos 14:9."
+  },
+  {
+   "id": "gr:37-synestaurothe",
+   "frente": "συνεσταυρώθη",
+   "atras": "fue crucificado con [él]",
+   "tr": "synestaurōthē",
+   "nota": "De συσταυρόω. Romanos 6:6."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Una idea muy repetida",
+   "titulo": "El mito del aoristo",
+   "html": "<p>A veces se oye: «el verbo está en aoristo; por lo tanto, ocurrió <b>una sola vez y para siempre</b>». Suena profundo, pero <b>el aoristo no dice eso</b>.</p><p>El aoristo presenta la acción <b>como un todo</b>, vista desde fuera, como una foto del conjunto. No informa si duró un instante o mil años, si ocurrió una vez o muchas, ni si sus efectos continúan.</p><p>Mira qué cosas puede resumir.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 5:14",
+   "he": "ἐβασίλευσεν ὁ θάνατος ἀπὸ Ἀδὰμ μέχρι Μωϋσέως",
+   "tr": "ebasileusen ho thanatos apo Adam mechri Mōyseōs",
+   "es": "reinó la muerte desde Adán hasta Moisés",
+   "palabras": [
+    [
+     "ἐβασίλευσεν",
+     "ebasileusen",
+     "reinó: aoristo activo, 3ª singular"
+    ],
+    [
+     "ὁ",
+     "ho",
+     "la"
+    ],
+    [
+     "θάνατος",
+     "thanatos",
+     "muerte"
+    ],
+    [
+     "ἀπὸ",
+     "apo",
+     "desde"
+    ],
+    [
+     "Ἀδὰμ",
+     "Adam",
+     "Adán"
+    ],
+    [
+     "μέχρι",
+     "mechri",
+     "hasta"
+    ],
+    [
+     "Μωϋσέως",
+     "Mōyseōs",
+     "Moisés"
+    ]
+   ],
+   "titulo": "Un aoristo que dura siglos",
+   "nota": "La acción abarca generaciones enteras. El aoristo las abarca con una sola mirada, pero la duración la da la frase «desde Adán hasta Moisés»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué muestra este ejemplo?",
+   "mostrar": "ἐβασίλευσεν",
+   "opciones": [
+    "Que un aoristo puede resumir una acción larga",
+    "Que la muerte reinó solo un instante",
+    "Que todo aoristo dura mucho tiempo"
+   ],
+   "correcta": 0,
+   "explica": "El aoristo ni acorta ni alarga la acción. Solo la presenta completa; la duración la dice el contexto."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Corintios 11:25",
+   "he": "τρὶς ἐρραβδίσθην, ἅπαξ ἐλιθάσθην",
+   "tr": "tris errabdisthēn, hapax elithasthēn",
+   "es": "tres veces fui azotado con varas, una vez fui apedreado",
+   "palabras": [
+    [
+     "τρὶς",
+     "tris",
+     "tres veces"
+    ],
+    [
+     "ἐρραβδίσθην",
+     "errabdisthēn",
+     "fui azotado con varas: aoristo pasivo, 1ª singular"
+    ],
+    [
+     "ἅπαξ",
+     "hapax",
+     "una vez"
+    ],
+    [
+     "ἐλιθάσθην",
+     "elithasthēn",
+     "fui apedreado: aoristo pasivo, 1ª singular"
+    ]
+   ],
+   "titulo": "Tres veces y una vez, con el mismo tiempo",
+   "nota": "Pablo recuerda lo que sufrió por el evangelio. Los dos verbos son aoristos. Uno ocurrió tres veces y el otro, una. <b>El número lo dicen los adverbios</b>, no el tiempo verbal."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué palabra dice aquí que algo ocurrió una sola vez?",
+   "opciones": [
+    "ἅπαξ",
+    "ἐλιθάσθην",
+    "τρὶς"
+   ],
+   "correcta": 0,
+   "explica": "ἅπαξ significa «una vez». El verbo ἐλιθάσθην, por sí solo, no da el número. τρίς es «tres veces»."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario",
+   "ids": [
+    "gr:37-hapax",
+    "gr:37-pascho",
+    "gr:37-hamartano",
+    "gr:37-epathen",
+    "gr:37-hemarton"
+   ],
+   "etiqueta": "Palabras nuevas"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Entonces, ¿qué matices hay?",
+   "titulo": "El contexto enfoca la acción",
+   "html": "<p>El aoristo da la vista general. Según el verbo y el contexto, la atención puede ir a un punto. Los comentarios usan estos nombres:</p><ul><li><b>Ingresivo</b>: mira el comienzo. Cristo <b>ἐπτώχευσεν</b>, «se hizo pobre» (2 Corintios 8:9).</li><li><b>Resultativo</b>: mira el logro. El León de Judá <b>ἐνίκησεν</b>, «ha vencido» (Apocalipsis 5:5).</li><li><b>Gnómico</b>: expresa algo que siempre es así. «<b>Se seca</b> la hierba», ἐξηράνθη (1 Pedro 1:24).</li></ul><p>No son formas distintas del verbo. Son maneras de leerlo en su contexto.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 11:35, ἐδάκρυσεν puede traducirse «rompió a llorar». ¿Qué matiz ve ahí el traductor?",
+   "mostrar": "ἐδάκρυσεν",
+   "opciones": [
+    "Ingresivo",
+    "Resultativo",
+    "Gnómico"
+   ],
+   "correcta": 0,
+   "explica": "«Rompió a llorar» mira el comienzo de la acción. También es correcto «lloró», que la mira entera."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los nombres que verás",
+   "columnas": [
+    "Nombre",
+    "A qué presta atención",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Constativo o global",
+     "a la acción entera",
+     "ἐβασίλευσεν, reinó"
+    ],
+    [
+     "Ingresivo",
+     "al comienzo",
+     "ἔζησεν, volvió a vivir (Romanos 14:9)"
+    ],
+    [
+     "Resultativo",
+     "al logro",
+     "ἐπείσθησαν, se convencieron (Hechos 17:4)"
+    ],
+    [
+     "Gnómico",
+     "a una verdad general",
+     "ἐξηράνθη, se seca (1 Pedro 1:24)"
+    ]
+   ],
+   "etiqueta": "Tabla de consulta",
+   "despues": "Sobre Hechos 17:4, compara 18:4, donde Pablo ἔπειθεν, «<b>trataba</b> de persuadir», en imperfecto."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada nombre con lo que destaca.",
+   "pares": [
+    [
+     "Constativo",
+     "la acción entera"
+    ],
+    [
+     "Ingresivo",
+     "el comienzo"
+    ],
+    [
+     "Resultativo",
+     "el logro"
+    ],
+    [
+     "Gnómico",
+     "una verdad general"
+    ]
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 6:6",
+   "he": "ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη",
+   "tr": "ho palaios hēmōn anthrōpos synestaurōthē",
+   "es": "nuestro viejo hombre fue crucificado con él",
+   "palabras": [
+    [
+     "ὁ",
+     "ho",
+     "el"
+    ],
+    [
+     "παλαιὸς",
+     "palaios",
+     "viejo"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "hombre"
+    ],
+    [
+     "συνεσταυρώθη",
+     "synestaurōthē",
+     "fue crucificado con: aoristo pasivo, 3ª singular"
+    ]
+   ],
+   "titulo": "El caso de Romanos 6:6",
+   "nota": "Analiza el verbo: aumento dentro de la palabra, después de συν-, y -θη al final. Aoristo pasivo: Pablo lo cuenta como un hecho, y lo presenta como algo que nosotros <b>recibimos</b>, no que hicimos."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "De dónde sale la idea",
+   "titulo": "Por qué es un hecho definitivo",
+   "html": "<p>Muchos comentarios dicen que esta crucifixión es un hecho definitivo. <b>Tienen razón, pero no por el aoristo solo.</b> La razón está en el argumento de Pablo:</p><ul><li>Fuimos unidos a Cristo <b>en su muerte</b> (6:3–5).</li><li>Y esa muerte fue única: «murió al pecado <b>ἐφάπαξ</b>», de una vez por todas (6:10).</li><li>«Cristo ya no muere» (6:9).</li></ul><p>El adverbio ἐφάπαξ lo dice. El contexto lo dice. Por eso puedes considerarte «muerto al pecado» (6:11): tu seguridad descansa en lo que Cristo hizo, no en un detalle de gramática.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Romanos 6, ¿qué palabra afirma que la muerte de Cristo fue «de una vez por todas»?",
+   "opciones": [
+    "ἐφάπαξ",
+    "συνεσταυρώθη",
+    "ἄνθρωπος"
+   ],
+   "correcta": 0,
+   "explica": "ἐφάπαξ (6:10) es un adverbio que significa justamente eso. συνεσταυρώθη presenta el hecho, pero no dice cuántas veces."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cuál de estas frases usa bien la gramática?",
+   "opciones": [
+    "El aoristo presenta la acción como un todo; el contexto muestra que es única",
+    "El aoristo prueba que la acción no puede repetirse",
+    "El aoristo indica que la acción fue instantánea"
+   ],
+   "correcta": 0,
+   "explica": "El tiempo verbal da la perspectiva. El número de veces y la duración se deducen de otras palabras y del contexto."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas para reconocer",
+   "ids": [
+    "gr:37-ebasileusen",
+    "gr:37-enikesen",
+    "gr:37-ezesen",
+    "gr:37-synestaurothe"
+   ],
+   "etiqueta": "Vocabulario",
+   "despues": "<div class='puente'>Si lees «<b>el aoristo indica un hecho de una vez para siempre</b>», busca si el pasaje tiene otra prueba: un adverbio como ἅπαξ o ἐφάπαξ, o el argumento del autor. Si la tiene, la conclusión es buena aunque la razón esté incompleta.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 9,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  }
+ ],
+ "cierre": "El aoristo dice «ocurrió» y lo mira entero. Cuántas veces, cuánto duró y qué dejó lo dice el contexto.",
+ "control": {
+  "paradigma": [
+   "παθ",
+   "συν",
+   "συσταυρόω"
+  ],
+  "cotejo": [
+   [
+    "ἐδάκρυσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐβασίλευσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐρραβδίσθην",
+    "V-API-1S"
+   ],
+   [
+    "ἐλιθάσθην",
+    "V-API-1S"
+   ],
+   [
+    "ἔπαθεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἥμαρτον",
+    "V-2AAI-1S"
+   ],
+   [
+    "ἥμαρτον",
+    "V-2AAI-3P"
+   ],
+   [
+    "ἐπτώχευσεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐνίκησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐξηράνθη",
+    "V-API-3S"
+   ],
+   [
+    "ἔζησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἐπείσθησαν",
+    "V-API-3P"
+   ],
+   [
+    "ἔπειθέν",
+    "V-IAI-3S"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "ἀπέθανεν",
+    "V-2AAI-3S"
+   ],
+   [
+    "ἐφάπαξ",
+    "ADV"
+   ],
+   [
+    "ἅπαξ",
+    "ADV"
+   ]
+  ]
+ }
+}

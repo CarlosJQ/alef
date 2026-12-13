@@ -1,0 +1,580 @@
+{
+ "id": "g63",
+ "titulo": "Examen final",
+ "tarjetas": [
+  {
+   "id": "gr:63-gnonta",
+   "frente": "γνόντα",
+   "atras": "al que conoció",
+   "tr": "gnonta",
+   "nota": "Participio aoristo segundo activo, acusativo singular masculino, de γινώσκω."
+  },
+  {
+   "id": "gr:63-epoiesen",
+   "frente": "ἐποίησεν",
+   "atras": "hizo",
+   "tr": "epoiēsen",
+   "nota": "Aoristo activo, 3ª singular, de ποιέω."
+  },
+  {
+   "id": "gr:63-genometha",
+   "frente": "γενώμεθα",
+   "atras": "que lleguemos a ser",
+   "tr": "genōmetha",
+   "nota": "Aoristo segundo, subjuntivo, 1ª plural, de γίνομαι."
+  },
+  {
+   "id": "gr:63-hyperhemon",
+   "frente": "ὑπὲρ ἡμῶν",
+   "atras": "por nosotros, en favor de nosotros",
+   "tr": "hyper hēmōn",
+   "nota": "ὑπέρ con genitivo."
+  },
+  {
+   "id": "gr:63-dikaiosynetheou",
+   "frente": "δικαιοσύνη θεοῦ",
+   "atras": "justicia de Dios",
+   "tr": "dikaiosynē theou",
+   "nota": "Nominativo + genitivo."
+  },
+  {
+   "id": "gr:63-ouketi",
+   "frente": "οὐκέτι",
+   "atras": "ya no",
+   "tr": "ouketi",
+   "nota": "Hermano de μηκέτι; se usa con el indicativo."
+  },
+  {
+   "id": "gr:36-synestauromai",
+   "frente": "συνεσταύρωμαι",
+   "atras": "he sido crucificado con, estoy crucificado con",
+   "tr": "synestaurōmai",
+   "nota": "Perfecto pasivo, 1ª singular, de συσταυρόω."
+  },
+  {
+   "id": "gr:63-zei",
+   "frente": "ζῇ",
+   "atras": "vive",
+   "tr": "zē",
+   "nota": "Presente activo, 3ª singular, de ζάω."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Examen final",
+   "titulo": "Tres pruebas",
+   "html": "<p>Has llegado a la última lección. El examen tiene tres partes:</p><ul><li><b>1.</b> Reconocer <b>formas</b> de todo el curso, sin ayuda.</li><li><b>2.</b> Leer un versículo <b>nuevo</b> con léxico.</li><li><b>3.</b> Descifrar un <b>análisis léxico</b> completo.</li></ul><p>No busques la perfección. Se trata de comprobar cuánto puedes hacer ya por ti mismo.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Parte 1. ¿Qué es esta forma?",
+   "mostrar": "γέγραπται",
+   "opciones": [
+    "Perfecto pasivo: «está escrito»",
+    "Imperfecto activo: «escribía»",
+    "Aoristo pasivo: «fue escrito»",
+    "Futuro activo: «escribirá»"
+   ],
+   "correcta": 0,
+   "explica": "Reduplicación γε- y terminación -ται: perfecto medio o pasivo. Lo escrito sigue en pie."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Con qué palabra la buscarías en un léxico?",
+   "mostrar": "ἠγέρθη",
+   "opciones": [
+    "ἐγείρω",
+    "ἔρχομαι",
+    "ἀγοράζω",
+    "γίνομαι"
+   ],
+   "correcta": 0,
+   "explica": "ἠ- es ἐ- con aumento, y -θη, la marca del pasivo: «fue levantado, resucitó»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué caso y número tiene esta palabra?",
+   "mostrar": "ἐθνῶν",
+   "opciones": [
+    "Genitivo plural",
+    "Acusativo singular",
+    "Dativo singular",
+    "Nominativo plural"
+   ],
+   "correcta": 0,
+   "explica": "-ων es genitivo plural en todas las declinaciones: «de las naciones»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué es esta forma?",
+   "mostrar": "πορευθέντες",
+   "opciones": [
+    "Participio aoristo, nominativo plural masculino",
+    "Participio presente, genitivo singular femenino",
+    "Aoristo de indicativo, 3ª plural",
+    "Infinitivo aoristo pasivo"
+   ],
+   "correcta": 0,
+   "explica": "De πορεύομαι: -θε- de aoristo y -ντες de participio. Es la palabra con que empieza el mandato de Mateo 28:19."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Juan 6:37 Jesús dice que al que viene a él οὐ μὴ ἐκβάλω ἔξω. ¿Cómo se traduce?",
+   "mostrar": "οὐ μὴ ἐκβάλω",
+   "opciones": [
+    "De ningún modo lo echaré fuera",
+    "Quizá no lo eche fuera",
+    "Que nadie lo eche fuera",
+    "No lo eches fuera"
+   ],
+   "correcta": 0,
+   "explica": "οὐ μή con subjuntivo aoristo es la negación más fuerte del griego. Y aquí es una promesa."
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada etiqueta con su descripción.",
+   "pares": [
+    [
+     "V-API-3S",
+     "aoristo pasivo, indicativo, 3ª singular"
+    ],
+    [
+     "V-RPI-3S",
+     "perfecto pasivo, indicativo, 3ª singular"
+    ],
+    [
+     "V-PAP-NSM",
+     "participio presente activo, nominativo singular masculino"
+    ],
+    [
+     "V-AAS-1P",
+     "aoristo activo, subjuntivo, 1ª plural"
+    ],
+    [
+     "N-GSF",
+     "sustantivo, genitivo singular femenino"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la parte 2",
+   "ids": [
+    "gr:63-gnonta",
+    "gr:63-epoiesen",
+    "gr:63-genometha",
+    "gr:63-hyperhemon",
+    "gr:63-dikaiosynetheou"
+   ],
+   "intro": "Las demás palabras del versículo ya las conoces."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Parte 2",
+   "titulo": "Un versículo nuevo",
+   "html": "<p>Lee varias veces, en voz alta:</p><p lang='el' style='font-size:1.4em;text-align:center'>τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ</p><p>Una ayuda: el versículo anterior habla de Dios, que nos llama a reconciliarnos con él por medio de Cristo. Responde a las preguntas antes de ver la traducción.</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué función tiene «τὸν μὴ γνόντα ἁμαρτίαν» en la oración?",
+   "mostrar": "τὸν μὴ γνόντα ἁμαρτίαν",
+   "opciones": [
+    "Objeto directo de ἐποίησεν",
+    "Sujeto de ἐποίησεν",
+    "Destinatario de la acción"
+   ],
+   "correcta": 0,
+   "explica": "τὸν γνόντα es acusativo: «al que no conoció pecado». El sujeto, Dios, está en el verbo y viene del versículo anterior."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Cómo se traduce ὑπὲρ ἡμῶν?",
+   "mostrar": "ὑπὲρ ἡμῶν",
+   "opciones": [
+    "por nosotros",
+    "sobre nosotros",
+    "contra nosotros",
+    "con nosotros"
+   ],
+   "correcta": 0,
+   "explica": "ὑπέρ con genitivo: «en favor de». A veces, como aquí, el contexto incluye también la idea de «en lugar de»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué expresa ἵνα… γενώμεθα?",
+   "mostrar": "γενώμεθα",
+   "opciones": [
+    "Propósito: «para que lleguemos a ser»",
+    "Causa: «porque llegamos a ser»",
+    "Tiempo: «cuando llegamos a ser»"
+   ],
+   "correcta": 0,
+   "explica": "ἵνα con subjuntivo. La ω larga delata el modo."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿En qué caso está δικαιοσύνη, y por qué?",
+   "mostrar": "δικαιοσύνη",
+   "opciones": [
+    "Nominativo: es el predicado de γενώμεθα",
+    "Acusativo: es su objeto directo",
+    "Dativo: indica el medio"
+   ],
+   "correcta": 0,
+   "explica": "γίνομαι, como εἰμί, une el sujeto con un predicado en nominativo: nosotros – justicia."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "2 Corintios 5:21",
+   "he": "τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ",
+   "tr": "ton mē gnonta hamartian hyper hēmōn hamartian epoiēsen, hina hēmeis genōmetha dikaiosynē theou en autō",
+   "es": "Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros llegáramos a ser justicia de Dios en él",
+   "palabras": [
+    [
+     "τὸν",
+     "ton",
+     "al que (con γνόντα)"
+    ],
+    [
+     "μὴ",
+     "mē",
+     "no"
+    ],
+    [
+     "γνόντα",
+     "gnonta",
+     "conoció: participio aoristo activo, acusativo singular masculino"
+    ],
+    [
+     "ἁμαρτίαν",
+     "hamartian",
+     "pecado: acusativo, objeto de γνόντα"
+    ],
+    [
+     "ὑπὲρ",
+     "hyper",
+     "por, en favor de (con genitivo)"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "nosotros: genitivo"
+    ],
+    [
+     "ἁμαρτίαν",
+     "hamartian",
+     "pecado: acusativo, lo que «lo hizo»"
+    ],
+    [
+     "ἐποίησεν",
+     "epoiēsen",
+     "hizo: aoristo activo, 3ª singular"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "para que"
+    ],
+    [
+     "ἡμεῖς",
+     "hēmeis",
+     "nosotros: nominativo, con énfasis"
+    ],
+    [
+     "γενώμεθα",
+     "genōmetha",
+     "llegáramos a ser: aoristo, subjuntivo, 1ª plural"
+    ],
+    [
+     "δικαιοσύνη",
+     "dikaiosynē",
+     "justicia: nominativo, predicado"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "de Dios: genitivo"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "αὐτῷ",
+     "autō",
+     "él: dativo"
+    ]
+   ],
+   "titulo": "Compara con tu traducción"
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Profundiza",
+   "titulo": "El gran intercambio",
+   "html": "<p>La palabra ἁμαρτίαν aparece dos veces, con dos papeles. Primero es lo que Cristo <b>no conoció</b>. Después, lo que Dios <b>lo hizo</b> por nosotros.</p><p>¿Qué significa «lo hizo pecado»? No que Cristo se volviera pecador: el mismo versículo lo descarta. La mayoría entiende que Dios lo trató como si nuestro pecado fuera suyo, al llevarlo él en nuestro lugar. Otros oyen además un eco de la «ofrenda por el pecado», que la Septuaginta llama a veces con esta misma palabra.</p><p>El énfasis de ἡμεῖς completa el cambio: él, nuestro pecado; <b>nosotros</b>, justicia de Dios. Y no por nosotros mismos, sino ἐν αὐτῷ, «en él».</p>"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Léxico para la parte 3",
+   "ids": [
+    "gr:36-synestauromai",
+    "gr:63-ouketi",
+    "gr:63-zei"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Parte 3",
+   "titulo": "Un análisis completo",
+   "html": "<p>Este es un análisis como los que hallarás en un estudio exegético. Léelo entero:</p><div class='puente'><b>Gálatas 2:20a</b> (2:19b en las ediciones griegas) · συνεσταύρωμαι (<i>synestaurōmai</i>) · G4957 · V-RPI-1S<br>Perf. pas. ind. 1ª sg. de συσταυρόω, «crucificar con» (σύν + σταυρόω). Cinco veces en el NT: tres en sentido literal, de los que fueron crucificados junto a Jesús (Mt 27:44; Mr 15:32; Jn 19:32), y dos en sentido figurado (Ro 6:6 y aquí). Χριστῷ: dativo regido por συν-, antepuesto por énfasis. El perfecto destaca el estado que resulta de la acción; compárese el aoristo συνεσταυρώθη en Ro 6:6, que presenta el hecho en su conjunto. La voz pasiva, sin agente expreso, sugiere que es Dios quien une al creyente con la muerte de Cristo.</div><p>¿Recuerdas cuando esto era un idioma desconocido?</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Según el análisis, ¿quién es el sujeto del verbo?",
+   "mostrar": "συνεσταύρωμαι",
+   "opciones": [
+    "Pablo: «yo», 1ª singular",
+    "Cristo, que está en dativo",
+    "Los que fueron crucificados junto a Jesús"
+   ],
+   "correcta": 0,
+   "explica": "La etiqueta termina en 1S. Χριστῷ, en dativo, dice con quién."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué diferencia señala entre συνεσταύρωμαι y συνεσταυρώθη?",
+   "opciones": [
+    "Uno mira el estado que queda; el otro, el hecho",
+    "Uno es activo, y el otro, pasivo",
+    "Uno tiene sentido literal, y el otro, figurado",
+    "Uno lleva el prefijo σύν, y el otro, no"
+   ],
+   "correcta": 0,
+   "explica": "Perfecto y aoristo del mismo verbo. Los dos son pasivos y, en estos pasajes, figurados."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "«Χριστῷ: dativo regido por συν-» quiere decir que…",
+   "mostrar": "Χριστῷ",
+   "opciones": [
+    "el prefijo del verbo pide ese caso",
+    "Cristo recibe algo del creyente",
+    "Cristo es quien realiza la acción"
+   ],
+   "correcta": 0,
+   "explica": "Igual que αὐτῷ con συνετάφημεν en Romanos 6:4."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué parte del análisis es interpretación, y no simple descripción de la forma?",
+   "opciones": [
+    "Que Dios es quien une al creyente con Cristo",
+    "Que el verbo está en 1ª singular",
+    "Que la palabra aparece cinco veces"
+   ],
+   "correcta": 0,
+   "explica": "La etiqueta dice «pasivo»; quién actúa lo sugiere el contexto. Por eso el análisis escribe «sugiere», y no «demuestra». Aprende a notar esa diferencia."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Gálatas 2:19-20",
+   "he": "Χριστῷ συνεσταύρωμαι· ζῶ δὲ οὐκέτι ἐγώ, ζῇ δὲ ἐν ἐμοὶ Χριστός",
+   "tr": "Christō synestaurōmai; zō de ouketi egō, zē de en emoi Christos",
+   "es": "Con Cristo he sido crucificado; y ya no vivo yo, sino que Cristo vive en mí",
+   "palabras": [
+    [
+     "Χριστῷ",
+     "Christō",
+     "con Cristo: dativo"
+    ],
+    [
+     "συνεσταύρωμαι",
+     "synestaurōmai",
+     "he sido crucificado con: perfecto pasivo, 1ª singular"
+    ],
+    [
+     "ζῶ",
+     "zō",
+     "vivo: presente, 1ª singular"
+    ],
+    [
+     "δὲ",
+     "de",
+     "y, pero"
+    ],
+    [
+     "οὐκέτι",
+     "ouketi",
+     "ya no"
+    ],
+    [
+     "ἐγώ",
+     "egō",
+     "yo: nominativo, con énfasis"
+    ],
+    [
+     "ζῇ",
+     "zē",
+     "vive: presente, 3ª singular"
+    ],
+    [
+     "δὲ",
+     "de",
+     "sino que, pero"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "ἐμοὶ",
+     "emoi",
+     "mí: dativo"
+    ],
+    [
+     "Χριστός",
+     "Christos",
+     "Cristo: nominativo, sujeto"
+    ]
+   ],
+   "etiqueta": "Puente con los análisis",
+   "titulo": "La frase completa",
+   "nota": "Empieza con Χριστῷ y termina con Χριστός. En medio queda ἐγώ, «yo»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Con qué te quedas",
+   "html": "<p>Ya puedes:</p><ul><li>leer el alfabeto, los acentos y los espíritus;</li><li>reconocer los casos y decir qué hace cada sustantivo;</li><li>identificar el tiempo, la voz y el modo de muchos verbos, y hallar su lema;</li><li>usar un léxico, una etiqueta y una nota textual;</li><li>seguir un debate exegético y <b>comprobar</b> en qué se apoya.</li></ul><p>Y conoces los límites: este curso es una <b>base</b>, no una especialidad. Ante una cuestión difícil, sigue consultando gramáticas, léxicos y comentarios.</p><div class='puente'><b>Para no perderlo:</b> haz el repaso de tarjetas cada día y lee un versículo en griego. Cinco minutos diarios valen más que una tarde al mes. Empieza por 1 Juan: es el libro más amable con los principiantes.</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 10,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Apocalipsis 22:21",
+   "he": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ μετὰ πάντων",
+   "tr": "Hē charis tou kyriou Iēsou meta pantōn",
+   "es": "La gracia del Señor Jesús sea con todos",
+   "titulo": "La última línea del Nuevo Testamento",
+   "nota": "Una última lectura, para llevarte contigo. No te damos el análisis: ya puedes hacerlo. Una pista: falta el verbo, y μετά pide genitivo."
+  }
+ ],
+ "cierre": "¡Terminaste el curso! τέλος, «fin», y también «meta»: ahora el Nuevo Testamento griego está abierto delante de ti.",
+ "control": {
+  "paradigma": [
+   "ται",
+   "ντες",
+   "συν",
+   "συσταυρόω"
+  ],
+  "cotejo": [
+   [
+    "γέγραπται",
+    "V-RPI-3S"
+   ],
+   [
+    "ἠγέρθη",
+    "V-API-3S"
+   ],
+   [
+    "ἐθνῶν",
+    "N-GPN"
+   ],
+   [
+    "πορευθέντες",
+    "V-AOP-NPM"
+   ],
+   [
+    "ἐκβάλω",
+    "V-2AAS-1S"
+   ],
+   [
+    "γνόντα",
+    "V-2AAP-ASM"
+   ],
+   [
+    "ἁμαρτίαν",
+    "N-ASF"
+   ],
+   [
+    "ἡμῶν",
+    "P-1GP"
+   ],
+   [
+    "ἐποίησεν",
+    "V-AAI-3S"
+   ],
+   [
+    "ἡμεῖς",
+    "P-1NP"
+   ],
+   [
+    "γενώμεθα",
+    "V-2ADS-1P"
+   ],
+   [
+    "δικαιοσύνη",
+    "N-NSF"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "αὐτῷ",
+    "P-DSM"
+   ],
+   [
+    "Χριστῷ",
+    "N-DSM"
+   ],
+   [
+    "συνεσταύρωμαι",
+    "V-RPI-1S"
+   ],
+   [
+    "συνεσταυρώθη",
+    "V-API-3S"
+   ],
+   [
+    "ζῶ",
+    "V-PAI-1S"
+   ],
+   [
+    "ζῇ",
+    "V-PAI-3S"
+   ],
+   [
+    "ἐγώ",
+    "P-1NS"
+   ],
+   [
+    "ἐμοί",
+    "P-1DS"
+   ],
+   [
+    "Χριστός",
+    "N-NSM"
+   ],
+   [
+    "χάρις",
+    "N-NSF"
+   ],
+   [
+    "κυρίου",
+    "N-GSM"
+   ],
+   [
+    "πάντων",
+    "A-GPM"
+   ]
+  ]
+ }
+}

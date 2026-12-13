@@ -1,0 +1,608 @@
+{
+ "id": "g23",
+ "titulo": "Usos del genitivo",
+ "tarjetas": [
+  {
+   "id": "gr:23-eleos",
+   "frente": "ἔλεος",
+   "atras": "misericordia",
+   "tr": "eleos",
+   "nota": "Neutro: genitivo ἐλέους."
+  },
+  {
+   "id": "gr:23-krisis",
+   "frente": "κρίσις",
+   "atras": "juicio",
+   "tr": "krisis",
+   "nota": "Genitivo: κρίσεως (femenino). De ahí «crisis»."
+  },
+  {
+   "id": "gr:23-thlipsis",
+   "frente": "θλῖψις",
+   "atras": "aflicción, tribulación",
+   "tr": "thlipsis",
+   "nota": "Genitivo: θλίψεως (femenino)."
+  },
+  {
+   "id": "gr:23-gnosis",
+   "frente": "γνῶσις",
+   "atras": "conocimiento",
+   "tr": "gnōsis",
+   "nota": "Genitivo: γνώσεως (femenino). De ahí «diagnóstico»."
+  },
+  {
+   "id": "gr:23-agapetheou",
+   "frente": "ἡ ἀγάπη τοῦ θεοῦ",
+   "atras": "el amor de Dios",
+   "tr": "hē agapē tou theou",
+   "nota": "Puede ser el amor que Dios tiene o el amor que se le tiene a Dios."
+  },
+  {
+   "id": "gr:23-kritesadikias",
+   "frente": "ὁ κριτὴς τῆς ἀδικίας",
+   "atras": "el juez injusto",
+   "tr": "ho kritēs tēs adikias",
+   "nota": "Genitivo de cualidad: «el juez de la injusticia» (Lucas 18:6)."
+  },
+  {
+   "id": "gr:23-henaprof",
+   "frente": "ἕνα τῶν προφητῶν",
+   "atras": "uno de los profetas",
+   "tr": "hena tōn prophētōn",
+   "nota": "Genitivo partitivo: el todo del que se toma una parte (Mateo 16:14)."
+  },
+  {
+   "id": "gr:23-pistischristou",
+   "frente": "ἐκ πίστεως Χριστοῦ",
+   "atras": "por la fe en Cristo, o por la fidelidad de Cristo",
+   "tr": "ek pisteōs Christou",
+   "nota": "Frase debatida de Gálatas 2:16."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "texto",
+   "etiqueta": "Más que «de»",
+   "titulo": "Una palabra muy trabajadora",
+   "html": "<p>Desde la lección 11 traduces el genitivo con «<b>de</b>». Es un buen comienzo. Pero piensa en lo que hace «de» en español:</p><ul><li>«el libro <b>de</b> Ana»: es suyo;</li><li>«un hombre <b>de</b> honor»: cómo es;</li><li>«la ciudad <b>de</b> Lima»: se llama así;</li><li>«uno <b>de</b> los alumnos»: parte de un grupo.</li></ul><p>El genitivo griego es igual de flexible. La forma no cambia; lo que cambia es la <b>relación</b> entre las dos palabras, y la descubre el contexto. Los gramáticos han puesto nombre a esas relaciones.</p>"
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuatro usos que verás a menudo",
+   "columnas": [
+    "Uso",
+    "Pregunta",
+    "Ejemplo",
+    "Sentido"
+   ],
+   "filas": [
+    [
+     "Posesión",
+     "¿De quién es?",
+     "τὴν ψυχὴν αὐτοῦ",
+     "su vida (Juan 10:11)"
+    ],
+    [
+     "Cualidad",
+     "¿Cómo es?",
+     "ὁ κριτὴς τῆς ἀδικίας",
+     "el juez injusto (Lucas 18:6)"
+    ],
+    [
+     "Aposición",
+     "¿Qué es, en concreto?",
+     "τοῦ ναοῦ τοῦ σώματος αὐτοῦ",
+     "el templo, es decir, su cuerpo (Juan 2:21)"
+    ],
+    [
+     "Partitivo",
+     "¿De qué grupo?",
+     "ἕνα τῶν προφητῶν",
+     "uno de los profetas (Mateo 16:14)"
+    ]
+   ],
+   "etiqueta": "Mapa",
+   "despues": "El genitivo de <b>cualidad</b> refleja a veces una costumbre hebrea: donde nosotros ponemos un adjetivo («injusto»), el hebreo usa un sustantivo («de injusticia»). El de <b>aposición</b> se llama también <i>epexegético</i>, «que explica»."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En Mateo 10:15 leemos ἡμέρᾳ κρίσεως, «día de juicio». ¿Qué hace el genitivo?",
+   "mostrar": "ἡμέρᾳ κρίσεως",
+   "opciones": [
+    "Dice qué clase de día es",
+    "Dice quién posee el día",
+    "Nombra un grupo del que se toma una parte"
+   ],
+   "correcta": 0,
+   "explica": "Es un genitivo descriptivo o de cualidad: el día caracterizado por el juicio."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Juan 2:21",
+   "he": "ἐκεῖνος δὲ ἔλεγεν περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ",
+   "tr": "ekeinos de elegen peri tou naou tou sōmatos autou",
+   "es": "Pero él hablaba del templo de su cuerpo",
+   "palabras": [
+    [
+     "ἐκεῖνος",
+     "ekeinos",
+     "aquel, él"
+    ],
+    [
+     "δὲ",
+     "de",
+     "pero"
+    ],
+    [
+     "ἔλεγεν",
+     "elegen",
+     "hablaba"
+    ],
+    [
+     "περὶ",
+     "peri",
+     "acerca de (pide genitivo)"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "el"
+    ],
+    [
+     "ναοῦ",
+     "naou",
+     "templo"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "del"
+    ],
+    [
+     "σώματος",
+     "sōmatos",
+     "cuerpo: genitivo de aposición"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él: genitivo de posesión"
+    ]
+   ],
+   "titulo": "Dos usos en una frase",
+   "nota": "No se trata de un templo que pertenece a su cuerpo: el templo <b>es</b> su cuerpo. Prueba a cambiar «de» por «es decir»: si el sentido queda claro, probablemente sea aposición."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Vocabulario y ejemplos",
+   "ids": [
+    "gr:23-eleos",
+    "gr:23-krisis",
+    "gr:23-thlipsis",
+    "gr:23-gnosis",
+    "gr:23-kritesadikias",
+    "gr:23-henaprof"
+   ],
+   "etiqueta": "Vocabulario"
+  },
+  {
+   "tipo": "emparejar",
+   "pregunta": "Une cada frase con el uso del genitivo.",
+   "pares": [
+    [
+     "τὴν ψυχὴν αὐτοῦ",
+     "posesión: su vida"
+    ],
+    [
+     "ὁ κριτὴς τῆς ἀδικίας",
+     "cualidad: el juez injusto"
+    ],
+    [
+     "ἕνα τῶν προφητῶν",
+     "partitivo: uno de los profetas"
+    ],
+    [
+     "τοῦ ναοῦ τοῦ σώματος",
+     "aposición: el templo que es su cuerpo"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "El par más importante",
+   "titulo": "¿Quién ama a quién?",
+   "html": "<p>Algunos sustantivos esconden una <b>acción</b>: amor (amar), conocimiento (conocer), fe (creer), temor (temer). Con ellos, el genitivo puede señalar dos cosas opuestas:</p><ul><li><b>Genitivo subjetivo</b>: el que <b>hace</b> la acción. «El amor de la madre por su hijo»: la madre ama.</li><li><b>Genitivo objetivo</b>: el que la <b>recibe</b>. «El amor de los libros»: los libros son amados.</li></ul><p>Un truco: convierte el sustantivo en verbo. ¿La palabra en genitivo sería el <b>sujeto</b> o el <b>objeto</b> de ese verbo?</p>"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Mateo 12:31 habla de «la blasfemia τοῦ πνεύματος», literalmente «del Espíritu». ¿Qué genitivo es?",
+   "mostrar": "βλασφημία",
+   "opciones": [
+    "Objetivo: se blasfema contra el Espíritu",
+    "Subjetivo: el Espíritu blasfema",
+    "Partitivo: una parte del Espíritu"
+   ],
+   "correcta": 0,
+   "explica": "Conviértelo en verbo: alguien blasfema contra el Espíritu. El Espíritu recibe la acción; es el objeto. El griego mete el genitivo entre el artículo y el sustantivo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dos frases para pensar",
+   "ids": [
+    "gr:23-agapetheou",
+    "gr:23-pistischristou"
+   ],
+   "etiqueta": "Frases clave"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Romanos 5:5",
+   "he": "ἡ ἀγάπη τοῦ θεοῦ ἐκκέχυται ἐν ταῖς καρδίαις ἡμῶν",
+   "tr": "hē agapē tou theou ekkechytai en tais kardiais hēmōn",
+   "es": "El amor de Dios ha sido derramado en nuestros corazones",
+   "palabras": [
+    [
+     "ἡ",
+     "hē",
+     "el"
+    ],
+    [
+     "ἀγάπη",
+     "agapē",
+     "amor"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "de"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios: genitivo"
+    ],
+    [
+     "ἐκκέχυται",
+     "ekkechytai",
+     "ha sido derramado"
+    ],
+    [
+     "ἐν",
+     "en",
+     "en"
+    ],
+    [
+     "ταῖς",
+     "tais",
+     "los"
+    ],
+    [
+     "καρδίαις",
+     "kardiais",
+     "corazones"
+    ],
+    [
+     "ἡμῶν",
+     "hēmōn",
+     "de nosotros"
+    ]
+   ],
+   "titulo": "Primer caso: ἡ ἀγάπη τοῦ θεοῦ",
+   "nota": "Tres versículos después, Pablo lo explica: «Dios muestra su amor para con nosotros». Es el amor que <b>Dios tiene</b>: genitivo subjetivo. Así lo entiende la mayoría de los intérpretes."
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "1 Juan 5:3",
+   "he": "αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ, ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν",
+   "tr": "hautē gar estin hē agapē tou theou, hina tas entolas autou tērōmen",
+   "es": "Porque este es el amor de Dios: que guardemos sus mandamientos",
+   "palabras": [
+    [
+     "αὕτη",
+     "hautē",
+     "este (femenino en griego)"
+    ],
+    [
+     "γάρ",
+     "gar",
+     "porque"
+    ],
+    [
+     "ἐστιν",
+     "estin",
+     "es"
+    ],
+    [
+     "ἡ",
+     "hē",
+     "el"
+    ],
+    [
+     "ἀγάπη",
+     "agapē",
+     "amor"
+    ],
+    [
+     "τοῦ",
+     "tou",
+     "de"
+    ],
+    [
+     "θεοῦ",
+     "theou",
+     "Dios: genitivo"
+    ],
+    [
+     "ἵνα",
+     "hina",
+     "que"
+    ],
+    [
+     "τὰς",
+     "tas",
+     "los"
+    ],
+    [
+     "ἐντολὰς",
+     "entolas",
+     "mandamientos"
+    ],
+    [
+     "αὐτοῦ",
+     "autou",
+     "de él"
+    ],
+    [
+     "τηρῶμεν",
+     "tērōmen",
+     "guardemos"
+    ]
+   ],
+   "titulo": "Segundo caso: las mismas palabras"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "En 1 Juan 5:3, ¿qué clase de genitivo es τοῦ θεοῦ?",
+   "mostrar": "ἡ ἀγάπη τοῦ θεοῦ",
+   "opciones": [
+    "Objetivo: nuestro amor a Dios",
+    "Subjetivo: el amor de Dios a nosotros",
+    "De aposición: el amor, es decir, Dios"
+   ],
+   "correcta": 0,
+   "explica": "Guardar sus mandamientos es lo que hacemos nosotros: así se muestra que amamos a Dios. La frase griega es la misma que en Romanos 5:5; el contexto decide."
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "Filipenses 3:8 habla de «la excelencia τῆς γνώσεως Χριστοῦ». ¿Qué sentido pide el contexto?",
+   "mostrar": "γνώσεως Χριστοῦ",
+   "opciones": [
+    "Conocer a Cristo",
+    "Los conocimientos que Cristo tiene",
+    "Un conocimiento que forma parte de Cristo"
+   ],
+   "correcta": 0,
+   "explica": "Es objetivo. Pablo lo ha perdido todo por conocer a Cristo, y lo repite dos versículos después: «a fin de conocerle»."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Un debate abierto",
+   "titulo": "πίστις Χριστοῦ: la fe y Cristo",
+   "html": "<p>Gálatas 2:16 dice que somos justificados διὰ πίστεως Ἰησοῦ Χριστοῦ. La palabra πίστις puede ser «fe» o «fidelidad», y el genitivo admite dos lecturas:</p><ul><li><b>Objetivo: «la fe en Jesucristo»</b>. Es la lectura de la mayoría de las traducciones. En el mismo versículo Pablo añade: «hemos <b>creído en</b> Cristo Jesús». Y πίστιν θεοῦ, en Marcos 11:22, suele entenderse como «fe en Dios».</li><li><b>Subjetivo: «la fidelidad de Jesucristo»</b>. En Romanos 3:3, τὴν πίστιν τοῦ θεοῦ es «la fidelidad de Dios». Así Pablo no se repetiría: Cristo fue fiel hasta la cruz, y nosotros creímos en él.</li></ul><p>El griego, por sí solo, no lo decide, y hay creyentes y especialistas serios en ambos lados.</p>"
+  },
+  {
+   "tipo": "ejemplo",
+   "ref": "Gálatas 2:16",
+   "he": "οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως Ἰησοῦ Χριστοῦ",
+   "tr": "ou dikaioutai anthrōpos ex ergōn nomou ean mē dia pisteōs Iēsou Christou",
+   "es": "Nadie es justificado por obras de la ley, sino por la fe de Jesucristo",
+   "palabras": [
+    [
+     "οὐ",
+     "ou",
+     "no"
+    ],
+    [
+     "δικαιοῦται",
+     "dikaioutai",
+     "es justificado, declarado justo"
+    ],
+    [
+     "ἄνθρωπος",
+     "anthrōpos",
+     "una persona"
+    ],
+    [
+     "ἐξ",
+     "ex",
+     "por, a partir de"
+    ],
+    [
+     "ἔργων",
+     "ergōn",
+     "obras"
+    ],
+    [
+     "νόμου",
+     "nomou",
+     "de la ley"
+    ],
+    [
+     "ἐὰν",
+     "ean",
+     "si"
+    ],
+    [
+     "μὴ",
+     "mē",
+     "no (juntos: «sino»)"
+    ],
+    [
+     "διὰ",
+     "dia",
+     "por medio de"
+    ],
+    [
+     "πίστεως",
+     "pisteōs",
+     "fe, o fidelidad: genitivo singular"
+    ],
+    [
+     "Ἰησοῦ",
+     "Iēsou",
+     "de Jesús"
+    ],
+    [
+     "Χριστοῦ",
+     "Christou",
+     "Cristo"
+    ]
+   ],
+   "titulo": "La frase del debate",
+   "nota": "Literalmente: «no es justificado un hombre». La traducción «de Jesucristo» deja abierta la pregunta, como el griego: ¿la fe <b>en</b> él, o la fidelidad <b>suya</b>?"
+  },
+  {
+   "tipo": "opcion",
+   "pregunta": "¿Qué afirman las dos lecturas de Gálatas 2:16?",
+   "opciones": [
+    "Que la justificación no viene de obras de la ley",
+    "Que Pablo no habla de creer en Cristo",
+    "Que las obras completan lo que falta a la fe"
+   ],
+   "correcta": 0,
+   "explica": "El debate trata del matiz de una frase. En ambas lecturas la salvación descansa en Cristo, no en nuestras obras, y el versículo habla expresamente de creer en él."
+  },
+  {
+   "tipo": "texto",
+   "etiqueta": "Puente con los análisis",
+   "titulo": "Cómo leer las etiquetas",
+   "html": "<p>Cuando un comentario diga «genitivo objetivo» o «genitivo de cualidad», recuerda que esa etiqueta <b>no está en la forma griega</b>: es una interpretación del contexto. A veces es segura; otras, discutible.</p><p>Tampoco hay que forzar la elección. Algunos piensan que en «el amor de Cristo nos apremia» (2 Corintios 5:14) resuenan ambos sentidos, aunque el contexto, la muerte de Cristo por todos, destaca su amor por nosotros.</p><div class='puente'>Abreviaturas frecuentes: <b>gen. subj.</b> (subjetivo), <b>gen. obj.</b> (objetivo), <b>gen. epexeg.</b> (de aposición), <b>gen. part.</b> (partitivo).</div>"
+  },
+  {
+   "tipo": "quiz",
+   "n": 8,
+   "pregunta": "¿Qué significa?",
+   "preguntaInversa": "¿Cuál es la palabra griega?",
+   "ids": [
+    "gr:23-eleos",
+    "gr:23-krisis",
+    "gr:23-thlipsis",
+    "gr:23-gnosis",
+    "gr:23-agapetheou",
+    "gr:23-kritesadikias",
+    "gr:23-henaprof",
+    "gr:23-pistischristou"
+   ]
+  }
+ ],
+ "cierre": "Ante un genitivo no preguntes solo «¿de quién?», sino «¿qué relación hay?». Y deja que el contexto responda.",
+ "control": {
+  "paradigma": [],
+  "cotejo": [
+   [
+    "ἐλέους",
+    "N-GSN"
+   ],
+   [
+    "ἔλεος",
+    "N-NSN"
+   ],
+   [
+    "κρίσεως",
+    "N-GSF"
+   ],
+   [
+    "θλίψεως",
+    "N-GSF"
+   ],
+   [
+    "γνώσεως",
+    "N-GSF"
+   ],
+   [
+    "κριτής",
+    "N-NSM"
+   ],
+   [
+    "ἀδικίας",
+    "N-GSF"
+   ],
+   [
+    "ἕνα",
+    "A-ASM"
+   ],
+   [
+    "προφητῶν",
+    "N-GPM"
+   ],
+   [
+    "ναοῦ",
+    "N-GSM"
+   ],
+   [
+    "σώματος",
+    "N-GSN"
+   ],
+   [
+    "ἡμέρᾳ",
+    "N-DSF"
+   ],
+   [
+    "πνεύματος",
+    "N-GSN"
+   ],
+   [
+    "βλασφημία",
+    "N-NSF"
+   ],
+   [
+    "ἀγάπη",
+    "N-NSF"
+   ],
+   [
+    "θεοῦ",
+    "N-GSM"
+   ],
+   [
+    "ἐκκέχυται",
+    "V-RPI-3S"
+   ],
+   [
+    "τηρῶμεν",
+    "V-PAS-1P"
+   ],
+   [
+    "αὕτη",
+    "D-NSF"
+   ],
+   [
+    "δικαιοῦται",
+    "V-PPI-3S"
+   ],
+   [
+    "πίστεως",
+    "N-GSF"
+   ],
+   [
+    "πίστιν",
+    "N-ASF"
+   ],
+   [
+    "Χριστοῦ",
+    "N-GSM"
+   ],
+   [
+    "ἔλεγεν",
+    "V-IAI-3S"
+   ],
+   [
+    "ἔργων",
+    "N-GPN"
+   ],
+   [
+    "νόμου",
+    "N-GSM"
+   ]
+  ]
+ }
+}

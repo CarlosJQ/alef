@@ -216,7 +216,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "Una palabra invariable, dos lecturas",
-   "html": "<p>La cláusula אֲשֶׁר לְיִרְאָתֶךָ no tiene verbo y אֲשֶׁר no aclara su antecedente. Por eso las versiones difieren:</p><ul><li><b>Se refiere a la palabra</b>, que está justo antes: «tu palabra, <b>que</b> lleva a temerte».</li><li><b>Se refiere al siervo</b>: «tu siervo, <b>que</b> te teme». Así lo entiende la Reina-Valera 1960.</li></ul><div class='puente'>Tu análisis llama a esto una «cláusula relativa elíptica», es decir, sin verbo, y lo presenta como el debate central del versículo. Ahora puedes ver en el hebreo de dónde nace la discusión.</div>"
+   "html": "<p>La cláusula אֲשֶׁר לְיִרְאָתֶךָ no tiene verbo y אֲשֶׁר no aclara su antecedente. Por eso las versiones difieren:</p><ul><li><b>Se refiere a la palabra</b>, que está justo antes: «tu palabra, <b>que</b> lleva a temerte».</li><li><b>Se refiere al siervo</b>: «tu siervo, <b>que</b> te teme». Así lo entiende la Reina-Valera 1960.</li></ul><div class='puente'>Los comentarios llaman a esto una «cláusula relativa elíptica», es decir, sin verbo, y es el debate central del versículo. Ahora puedes ver en el hebreo de dónde nace la discusión.</div>"
   },
   {
    "tipo": "opcion",
@@ -236,5 +236,5 @@
    "preguntaInversa": "¿Cuál es la palabra hebrea?"
   }
  ],
- "cierre": "Ya puedes seguir en el hebreo el debate central de tu investigación del Salmo 119:38."
+ "cierre": "Ya puedes seguir en el hebreo el debate central del Salmo 119:38."
 }

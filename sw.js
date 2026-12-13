@@ -1,6 +1,6 @@
 /* Service worker: guarda la app para usarla sin conexión.
    Al publicar contenido nuevo, cambia VERSION y ajusta el número de lecciones (length) en ARCHIVOS. */
-const VERSION = 'alef-v10';
+const VERSION = 'alef-v11';
 const ARCHIVOS = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'img/icono.svg', 'img/icono-180.png', 'img/icono-192.png', 'img/icono-512.png',

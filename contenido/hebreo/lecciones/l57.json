@@ -295,7 +295,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "Frecuencias que parecen no coincidir",
-   "html": "<p>Tu investigación de Salmo 119:38 da <b>36</b> apariciones de אִמְרָה, y aquí contamos <b>37</b>. No es un error: el TAHOT separa una aparición con otra vocalización y otro sentido (H565<b>B</b>, «amenaza») de las demás (H565<b>A</b>).</p><div class='puente'>Cuando dos herramientas den cifras distintas, pregunta <b>qué están contando</b>: ¿el lema o un sentido?, ¿apariciones o versículos? Y di siempre de dónde sale el dato: «según el TAHOT».</div>"
+   "html": "<p>Un estudio puede dar <b>36</b> apariciones de אִמְרָה, y aquí contamos <b>37</b>. No es un error: el TAHOT separa una aparición con otra vocalización y otro sentido (H565<b>B</b>, «amenaza») de las demás (H565<b>A</b>).</p><div class='puente'>Cuando dos herramientas den cifras distintas, pregunta <b>qué están contando</b>: ¿el lema o un sentido?, ¿apariciones o versículos? Y di siempre de dónde sale el dato: «según el TAHOT».</div>"
   },
   {
    "tipo": "quiz",

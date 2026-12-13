@@ -40,7 +40,7 @@
     { "tipo": "texto", "etiqueta": "Vocales reducidas", "titulo": "Las jatef",
       "html": "<p>Las letras guturales (א ה ח ע) no aceptan bien la shevá sonora simple. En su lugar llevan una <b>shevá compuesta</b> o <i>jatef</i>: una shevá junto a una vocal breve.</p><ul><li>מֲ jatef pataj = <b>ă</b> → אֲשֶׁר <i>ʾăšer</i>, «que»</li><li>מֱ jatef segol = <b>ĕ</b> → אֱלֹהִים <i>ʾĕlōhîm</i>, «Dios»</li><li>מֳ jatef qamets = <b>ŏ</b> → חֳלִי <i>ḥŏlî</i>, «enfermedad»</li></ul><p>En la transliteración se escriben con una pequeña curva encima (ă ĕ ŏ).</p>" },
     { "tipo": "tarjetas", "titulo": "La shevá y las jatef", "ids": ["v-sheva", "v-jatef-pataj", "v-jatef-segol", "v-jatef-qamets"] },
-    { "tipo": "ejemplo", "etiqueta": "Puente con los análisis", "titulo": "Descifra una palabra de tus análisis", "ref": "Salmo 119:38", "he": "לְעַבְדְּךָ", "tr": "lᵉʿabdᵉkā", "es": "a tu siervo",
+    { "tipo": "ejemplo", "etiqueta": "Puente con los análisis", "titulo": "Descifra una palabra de un análisis", "ref": "Salmo 119:38", "he": "לְעַבְדְּךָ", "tr": "lᵉʿabdᵉkā", "es": "a tu siervo",
       "palabras": [["לְ", "lᵉ", "shevá sonora: inicio de palabra"], ["עַבְ", "ʿab", "pataj; la shevá bajo ב es muda y cierra la sílaba"], ["דְּ", "dᵉ", "shevá sonora: viene después de otra shevá"], ["ךָ", "kā", "Kaf final con qamets"]],
       "nota": "Ahora entiendes la ᵉ pequeña de los análisis: marca la shevá sonora. Y el daguesh de דּ aparece porque la sílaba anterior (ʿab) es cerrada." },
     { "tipo": "tarjetas", "titulo": "Vocabulario", "ids": ["melek", "erets", "bayit", "yad", "ben", "dabar", "elohim", "ebed", "asher", "kol-ctr"] },

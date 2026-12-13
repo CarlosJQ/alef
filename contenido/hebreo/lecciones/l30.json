@@ -250,7 +250,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "El objeto también predica",
-   "html": "<p>En Salmo 119:2, el final de <span class='he' lang='he'>יִדְרְשׁוּ<b>הוּ</b></span> es «<b>le</b> buscan». Tu investigación lo destaca: los dichosos guardan sus testimonios, pero lo que buscan no es una cosa, sino <b>a él</b>.</p><div class='puente'>En el TAHOT, יִדְרְשׁוּהוּ es HVqi3mp/Sp3ms. Antes de la barra está el <b>sujeto</b> (3mp, «ellos»); después, el <b>objeto</b> (3ms, «lo»). En el texto, pregunta siempre por el antecedente: ¿quién es ese «lo»?</div>"
+   "html": "<p>En Salmo 119:2, el final de <span class='he' lang='he'>יִדְרְשׁוּ<b>הוּ</b></span> es «<b>le</b> buscan». Es un detalle importante: los dichosos guardan sus testimonios, pero lo que buscan no es una cosa, sino <b>a él</b>.</p><div class='puente'>En el TAHOT, יִדְרְשׁוּהוּ es HVqi3mp/Sp3ms. Antes de la barra está el <b>sujeto</b> (3mp, «ellos»); después, el <b>objeto</b> (3ms, «lo»). En el texto, pregunta siempre por el antecedente: ¿quién es ese «lo»?</div>"
   },
   {
    "tipo": "opcion",

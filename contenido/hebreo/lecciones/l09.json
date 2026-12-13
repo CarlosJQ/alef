@@ -215,7 +215,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "Tu primera etiqueta morfológica",
-   "html": "<p>El TAHOT de los dossiers describe cada palabra con un código. נְבִיאָה lleva <b>HNcfsa</b>. Ya puedes leer casi todo:</p><ul><li><b>H</b>: hebreo</li><li><b>N</b>: sustantivo (en inglés, <i>noun</i>)</li><li><b>c</b>: común, es decir, no es un nombre propio</li><li><b>f</b>: femenino (m = masculino)</li><li><b>s</b>: singular (p = plural, d = dual)</li><li><b>a</b>: estado absoluto (lo verás en la lección 20)</li></ul><div class='puente'>En un análisis escrito aparece así: «sustantivo común, femenino singular», o abreviado, «fs».</div>"
+   "html": "<p>El TAHOT, un texto hebreo con análisis de STEPBible, describe cada palabra con un código. נְבִיאָה lleva <b>HNcfsa</b>. Ya puedes leer casi todo:</p><ul><li><b>H</b>: hebreo</li><li><b>N</b>: sustantivo (en inglés, <i>noun</i>)</li><li><b>c</b>: común, es decir, no es un nombre propio</li><li><b>f</b>: femenino (m = masculino)</li><li><b>s</b>: singular (p = plural, d = dual)</li><li><b>a</b>: estado absoluto (lo verás en la lección 20)</li></ul><div class='puente'>En un análisis escrito aparece así: «sustantivo común, femenino singular», o abreviado, «fs».</div>"
   },
   {
    "tipo": "opcion",

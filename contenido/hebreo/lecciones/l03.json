@@ -41,7 +41,7 @@
     { "tipo": "tarjetas", "titulo": "Con punto y sin punto", "ids": ["bet-daguesh", "bet", "kaf-daguesh", "kaf", "pe-daguesh"] },
     { "tipo": "emparejar", "pregunta": "Une cada letra con su sonido.", "pares": [["בּ", "b"], ["ב", "v"], ["כּ", "k"], ["כ", "j"], ["פּ", "p"], ["פ", "f"]] },
     { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "¿Por qué los análisis no lo marcan?",
-      "html": "<p>Algunos sistemas de transliteración marcan el sonido suave con una raya: ḇ, ḡ, ḏ, ḵ, p̄, ṯ. Otros, como el de tus análisis, escriben siempre la letra simple.</p><div class='puente'>En <i>lᵉʿabdᵉkā</i> («a tu siervo», Sal 119:38), la última consonante es una Kaf sin punto: se pronuncia «-ja», aunque se escriba <i>k</i>.</div>" },
+      "html": "<p>Algunos sistemas de transliteración marcan el sonido suave con una raya: ḇ, ḡ, ḏ, ḵ, p̄, ṯ. Otros, como el de este curso, escriben siempre la letra simple.</p><div class='puente'>En <i>lᵉʿabdᵉkā</i> («a tu siervo», Sal 119:38), la última consonante es una Kaf sin punto: se pronuncia «-ja», aunque se escriba <i>k</i>.</div>" },
     { "tipo": "opcion", "pregunta": "¿Cómo suena esta letra?", "mostrar": "פ", "opciones": ["p", "f", "b", "v"], "correcta": 1, "explica": " Sin daguesh, la Pe suena f." },
     { "tipo": "quiz", "n": 10, "pregunta": "¿Qué letra es esta?", "preguntaInversa": "¿Cuál es esta letra?" }
   ],

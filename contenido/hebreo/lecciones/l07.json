@@ -19,7 +19,7 @@
     { "tipo": "texto", "etiqueta": "Concepto nuevo", "titulo": "¿Dónde va el acento?",
       "html": "<p>La mayoría de las palabras hebreas llevan el acento en la <b>última sílaba</b>: <i>dā-BĀR</i>, <i>šā-LÔM</i>, <i>ʾĕ-lō-HÎM</i>.</p><p>Un grupo importante lo lleva en la <b>penúltima</b>: los sustantivos llamados <b>segolados</b>, que suelen tener dos segol: <i>ME-lek</i>, <i>DE-rek</i>, <i>NE-peš</i>, <i>ḤE-sed</i>.</p><p>En el texto masorético cada palabra lleva un <b>acento</b> (un pequeño signo arriba o abajo) que marca la sílaba tónica. Los estudiarás en la lección 55.</p>" },
     { "tipo": "opcion", "pregunta": "¿Qué sílaba lleva el acento en חֶסֶד (ḥesed)?", "opciones": ["ḤE-sed (penúltima)", "ḥe-SED (última)"], "correcta": 0, "explica": " Es un sustantivo segolado: acento en la penúltima." },
-    { "tipo": "tabla", "etiqueta": "Referencia", "titulo": "Transliteración académica: consonantes", "columnas": ["Signo", "Letra", "Ejemplo de tus análisis"],
+    { "tipo": "tabla", "etiqueta": "Referencia", "titulo": "Transliteración académica: consonantes", "columnas": ["Signo", "Letra", "Ejemplo del Salmo 119"],
       "filas": [
         ["ʾ", "א Álef", "ʾimrâ, ʾăšer"],
         ["ʿ", "ע Áyin", "ʿebed, ʿēdût"],
@@ -43,7 +43,7 @@
     { "tipo": "opcion", "pregunta": "En piqqûdîm, ¿qué indica la doble q?", "opciones": ["Un daguesh fuerte en la ק", "Que hay dos letras ק escritas", "Una vocal larga"], "correcta": 0, "explica": " En hebreo hay una sola ק, con daguesh fuerte: פִּקּוּדִים." },
     { "tipo": "opcion", "pregunta": "En un análisis lees ʿēdût. ¿Con qué letra empieza en hebreo?", "opciones": ["ע Áyin", "א Álef", "ה He"], "correcta": 0, "explica": " ʿ es Áyin: עֵדוּת." },
     { "tipo": "texto", "etiqueta": "Puente con los análisis", "titulo": "Los términos del Salmo 119",
-      "html": "<p>Tus análisis del Salmo 119 citan los términos que el salmista usa para la Palabra de Dios. Ahora puedes leerlos en hebreo:</p><p>תּוֹרָה <i>tôrâ</i> · עֵדוּת <i>ʿēdût</i> · פִּקּוּדִים <i>piqqûdîm</i> · חֻקִּים <i>ḥuqqîm</i> · מִצְוָה <i>miṣwâ</i> · מִשְׁפָּט <i>mišpāṭ</i> · דֶּרֶךְ <i>derek</i> · דָּבָר <i>dābār</i> · אִמְרָה <i>ʾimrâ</i></p><div class='puente'>Un análisis dice: «Imperativo hifil, segunda persona masculina singular, de <i>qûm</i> (קוּם)». Ya puedes leer <i>qûm</i>: ק + וּ (û con circunflejo porque se escribe con ו) + ם. Lo de «imperativo hifil» llegará en los módulos 6 y 7.</div>" },
+      "html": "<p>Los estudios del Salmo 119 citan los términos que el salmista usa para la Palabra de Dios. Ahora puedes leerlos en hebreo:</p><p>תּוֹרָה <i>tôrâ</i> · עֵדוּת <i>ʿēdût</i> · פִּקּוּדִים <i>piqqûdîm</i> · חֻקִּים <i>ḥuqqîm</i> · מִצְוָה <i>miṣwâ</i> · מִשְׁפָּט <i>mišpāṭ</i> · דֶּרֶךְ <i>derek</i> · דָּבָר <i>dābār</i> · אִמְרָה <i>ʾimrâ</i></p><div class='puente'>Un análisis dice: «Imperativo hifil, segunda persona masculina singular, de <i>qûm</i> (קוּם)». Ya puedes leer <i>qûm</i>: ק + וּ (û con circunflejo porque se escribe con ו) + ם. Lo de «imperativo hifil» llegará en los módulos 6 y 7.</div>" },
     { "tipo": "tarjetas", "titulo": "Vocabulario del Salmo 119", "ids": ["edut", "mitswa", "piqqudim", "mishpat", "joq", "derek", "imra", "shalom", "adam"] },
     { "tipo": "emparejar", "pregunta": "Une cada transliteración con su palabra hebrea.", "pares": [["tôrâ", "תּוֹרָה"], ["ʿēdût", "עֵדוּת"], ["miṣwâ", "מִצְוָה"], ["mišpāṭ", "מִשְׁפָּט"], ["ʾimrâ", "אִמְרָה"]] },
     { "tipo": "quiz", "n": 8, "pregunta": "¿Qué significa?", "preguntaInversa": "¿Cuál es la palabra hebrea?" }

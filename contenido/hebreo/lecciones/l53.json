@@ -64,7 +64,7 @@
    "tipo": "texto",
    "etiqueta": "Módulo 9",
    "titulo": "De aprender hebreo a usar las herramientas",
-   "html": "<p>Ya tienes la gramática. En este módulo aprenderás a manejar con criterio lo que aparece en tus análisis: números, léxicos, etiquetas, acentos, variantes y frecuencias.</p><p>La meta no es reunir más datos, sino saber <b>qué prueba cada dato y qué no</b>.</p>"
+   "html": "<p>Ya tienes la gramática. En este módulo aprenderás a manejar con criterio lo que aparece en los análisis de versículos: números, léxicos, etiquetas, acentos, variantes y frecuencias.</p><p>La meta no es reunir más datos, sino saber <b>qué prueba cada dato y qué no</b>.</p>"
   },
   {
    "tipo": "texto",
@@ -276,7 +276,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "Tres errores que conviene evitar",
-   "html": "<ul><li><b>Elegir a gusto</b>: tomar de la lista el sentido que más nos agrada. El contexto elige, no el predicador.</li><li><b>Sumarlo todo</b>: suponer que la palabra significa a la vez todo lo que aparece en la entrada.</li><li><b>Confundir glosa con definición</b>: «palabra» es una traducción rápida de אִמְרָה, no una explicación.</li></ul><div class='puente'>En tu investigación de Salmo 119:38, el dossier usa <b>H6965I</b>: la letra señala la acepción «establecer, confirmar, cumplir». Esa letra ya es una <b>interpretación</b> del contexto, hecha por los editores. Es útil, pero se puede discutir.</div>"
+   "html": "<ul><li><b>Elegir a gusto</b>: tomar de la lista el sentido que más nos agrada. El contexto elige, no el predicador.</li><li><b>Sumarlo todo</b>: suponer que la palabra significa a la vez todo lo que aparece en la entrada.</li><li><b>Confundir glosa con definición</b>: «palabra» es una traducción rápida de אִמְרָה, no una explicación.</li></ul><div class='puente'>En Salmo 119:38, הָקֵם lleva <b>H6965I</b>: la letra señala la acepción «establecer, confirmar, cumplir». Esa letra ya es una <b>interpretación</b> del contexto, hecha por los editores. Es útil, pero se puede discutir.</div>"
   },
   {
    "tipo": "opcion",

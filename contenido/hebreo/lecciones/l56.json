@@ -256,7 +256,7 @@
    "tipo": "texto",
    "etiqueta": "Puente con los análisis",
    "titulo": "¿Variante o traducción?",
-   "html": "<p>No toda diferencia de la Septuaginta supone otro texto hebreo. En Salmo 119:10, donde el hebreo dice «no me dejes <b>desviarme</b>», la Septuaginta pone «no me <b>rechaces</b>». Tu investigación lo explica bien: el traductor tenía probablemente el <b>mismo</b> hebreo y lo entendió de otra manera.</p><div class='puente'>Antes de escribir «la Septuaginta tiene otra lectura», pregunta: ¿leía <b>otro texto</b>, o <b>interpretaba</b> el mismo? Y recuerda la proporción: las variantes que afectan el sentido son pocas, y ninguna doctrina central de la fe depende de un solo texto dudoso.</div>"
+   "html": "<p>No toda diferencia de la Septuaginta supone otro texto hebreo. En Salmo 119:10, donde el hebreo dice «no me dejes <b>desviarme</b>», la Septuaginta pone «no me <b>rechaces</b>». La explicación más probable: el traductor tenía el <b>mismo</b> hebreo y lo entendió de otra manera.</p><div class='puente'>Antes de escribir «la Septuaginta tiene otra lectura», pregunta: ¿leía <b>otro texto</b>, o <b>interpretaba</b> el mismo? Y recuerda la proporción: las variantes que afectan el sentido son pocas, y ninguna doctrina central de la fe depende de un solo texto dudoso.</div>"
   },
   {
    "tipo": "opcion",

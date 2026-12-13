@@ -3,16 +3,16 @@
    más allá de cómo mostrarlo: el mismo motor servirá para el griego. */
 
 const BASE = 'contenido/hebreo/';
-const CLAVE = 'alef.v1';
 const app = document.getElementById('app');
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-/* ---------------- Estado guardado en el dispositivo ---------------- */
+/* ---------------- Estado guardado en el dispositivo ----------------
+   Cada cuenta tiene su propia copia (claveActual, en cuentas.js); sin cuenta se usa «alef.v1». */
 
 const estadoInicial = () => ({
   lecciones: {},            // id -> { completada, mejor, fecha }
-  tarjetas: {},             // id -> { f, a, tr, nota, ef, iv, n, vence }
+  tarjetas: {},             // id -> { f, a, tr, nota, ef, iv, n, vence, m }
   racha: { ultimo: null, dias: 0 },
   ajustes: { audio: true },
 });
@@ -20,11 +20,12 @@ let E = cargarEstado();
 
 function cargarEstado() {
   try {
-    const g = JSON.parse(localStorage.getItem(CLAVE));
+    const g = JSON.parse(localStorage.getItem(claveActual()));
     return g ? { ...estadoInicial(), ...g } : estadoInicial();
   } catch { return estadoInicial(); }
 }
-function guardar() { localStorage.setItem(CLAVE, JSON.stringify(E)); pintarRacha(); }
+function guardarLocal() { localStorage.setItem(claveActual(), JSON.stringify(E)); }
+function guardar() { guardarLocal(); pintarRacha(); avisarCambio(); }
 
 const dosDig = n => String(n).padStart(2, '0');
 const fecha = d => `${d.getFullYear()}-${dosDig(d.getMonth() + 1)}-${dosDig(d.getDate())}`;
@@ -111,7 +112,7 @@ async function todasLasLecciones() {
 
 /* ---------------- Router ---------------- */
 
-const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alefato: vistaAlefato, glosario: vistaGlosario, ajustes: vistaAjustes };
+const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alefato: vistaAlefato, glosario: vistaGlosario, ajustes: vistaAjustes, cuenta: vistaCuenta, grupo: vistaGrupo };
 async function router() {
   const [r, arg] = location.hash.replace(/^#\/?/, '').split('/');
   document.body.classList.toggle('en-leccion', r === 'leccion');
@@ -385,6 +386,7 @@ function calificar(t, q) {           // q: 1 otra vez · 3 difícil · 4 bien ·
     t.ef = Math.max(1.3, t.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
   }
   t.vence = sumarDias(hoy(), t.iv);
+  t.m = Date.now();                  // para saber qué repaso es el más reciente al unir dispositivos
 }
 
 function vistaRepaso(modo) {
@@ -496,13 +498,14 @@ function vistaAjustes() {
   const nT = Object.keys(E.tarjetas).length, nL = Object.values(E.lecciones).filter(l => l.completada).length;
   mostrar(`
     <h2>Ajustes</h2>
+    ${tarjetaCuenta()}
     <div class="card">
       <label class="ajuste"><span><b>Audio</b><br><span class="muted chico">${vozHe ? `Voz del sistema: ${esc(vozHe.name)} (pronunciación israelí moderna).` : 'Este dispositivo no tiene una voz en hebreo instalada.'}</span></span>
         <input type="checkbox" id="audio" ${E.ajustes.audio ? 'checked' : ''}></label>
     </div>
     <div class="card">
       <h3>Tu progreso</h3>
-      <p class="muted chico">${nL} lecciones completadas y ${nT} tarjetas. Se guarda solo en este dispositivo: haz un respaldo para pasarlo a otro.</p>
+      <p class="muted chico">${nL} lecciones completadas y ${nT} tarjetas. ${S ? 'Se guarda en este dispositivo y en tu cuenta.' : 'Se guarda solo en este dispositivo: haz un respaldo para pasarlo a otro.'}</p>
       <div class="fila-botones">
         <button class="btn" id="exportar">Exportar respaldo</button>
         <label class="btn" for="archivo">Importar respaldo</label>
@@ -524,12 +527,13 @@ function vistaAjustes() {
     try {
       const datos = JSON.parse(await e.target.files[0].text());
       if (!datos.lecciones || !datos.tarjetas) throw new Error();
-      E = { ...estadoInicial(), ...datos }; guardar(); alert('Respaldo importado.'); location.hash = '#/';
+      if (S) sumarAvance(datos); else { E = { ...estadoInicial(), ...datos }; guardar(); }
+      alert(S ? 'El respaldo se sumó al avance de tu cuenta.' : 'Respaldo importado.'); location.hash = '#/';
     } catch { alert('El archivo no es un respaldo válido de Alef.'); }
   };
   $('#borrar').onclick = () => {
-    if (confirm('¿Borrar todas tus lecciones completadas y tarjetas? Esta acción no se puede deshacer.')) {
-      E = estadoInicial(); guardar(); location.hash = '#/';
+    if (confirm(`¿Borrar todas tus lecciones completadas y tarjetas${S ? ', también en tu cuenta y en tus otros dispositivos' : ''}? Esta acción no se puede deshacer.`)) {
+      E = { ...estadoInicial(), desde: Date.now() }; guardar(); location.hash = '#/';
     }
   };
 }
@@ -553,6 +557,7 @@ document.addEventListener('keydown', e => {
 
 pintarRacha();
 router();
+iniciarCuentas();
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

@@ -1,0 +1,35 @@
+rules_version = '2';
+
+// Alef: cada persona lee y escribe solo su avance. Quien figure en «admins» puede ver el de todos, sin cambiarlo.
+service cloud.firestore {
+  match /databases/{db}/documents {
+
+    function conSesion() { return request.auth != null; }
+    function esAdmin() {
+      return conSesion() && exists(/databases/$(db)/documents/admins/$(request.auth.uid));
+    }
+    function valido() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['nombre', 'correo', 'visto', 'resumen', 'estado'])
+        && d.keys().hasAll(['nombre', 'correo', 'visto', 'resumen', 'estado'])
+        && d.nombre is string && d.nombre.size() > 0 && d.nombre.size() <= 60
+        && d.correo == request.auth.token.email
+        && d.visto is int
+        && d.resumen is string && d.resumen.size() < 20000
+        && d.estado is string && d.estado.size() < 900000;
+    }
+
+    match /usuarios/{uid} {
+      allow get: if conSesion() && (request.auth.uid == uid || esAdmin());
+      allow list: if esAdmin();
+      allow create, update: if conSesion() && request.auth.uid == uid && valido();
+      allow delete: if conSesion() && request.auth.uid == uid;
+    }
+
+    // La lista de administradores solo se cambia desde la consola de Firebase.
+    match /admins/{uid} {
+      allow get: if conSesion() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+  }
+}

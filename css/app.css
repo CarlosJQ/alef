@@ -325,3 +325,20 @@ th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color:
 
 /* Letra resaltada dentro de una palabra hebrea */
 .he b { color: var(--oro); font-weight: 600; }
+
+/* ---------------- Cuentas ---------------- */
+.formulario { display: grid; gap: 12px; }
+.formulario label { display: grid; gap: 4px; font-weight: 600; font-size: .95rem; }
+.formulario input { font: inherit; font-weight: 400; font-size: 1rem; padding: 11px 12px; border: 1px solid var(--borde); border-radius: 10px; background: var(--fondo); color: var(--tinta); width: 100%; }
+.formulario input:focus-visible { outline: 2px solid var(--acento); outline-offset: 1px; }
+.error { color: var(--mal); margin: 0; }
+.error:empty { display: none; }
+.persona summary { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center; cursor: pointer; list-style: none; }
+.persona summary::-webkit-details-marker { display: none; }
+.persona-nombre, .persona-cuenta { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.persona-cuenta { text-align: right; }
+.persona small { color: var(--suave); }
+.persona .barra { grid-column: 1 / -1; }
+.notas { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; }
+.notas span { display: grid; text-align: center; padding: 5px 2px; border: 1px solid var(--borde); border-radius: 8px; font-size: .9rem; }
+.notas .baja { color: var(--mal); border-color: var(--mal); }

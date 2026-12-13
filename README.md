@@ -37,6 +37,14 @@ El texto hebreo se detecta solo y se muestra con la fuente y dirección correcta
 
 Se guarda en el dispositivo (localStorage). Desde Ajustes se puede exportar e importar un respaldo.
 
+## Cuentas (opcional)
+
+Con `js/config.js` completo, cada persona puede crear una cuenta y su avance se une entre dispositivos (`js/cuentas.js`, Firebase Authentication y Firestore, sin librerías). Con `js/config.js` vacío, la app funciona sin cuentas.
+
+- `firebase/firestore.rules`: reglas de seguridad; se pegan en la consola de Firebase. Cada persona accede solo a su documento `usuarios/{uid}`.
+- Administradores: un documento `admins/{uid}` creado a mano en la consola. Pueden ver el avance de todos, no modificarlo.
+- `node herramientas/firebase-simulado.mjs`: versión de prueba con un Firebase simulado.
+
 ## Fuentes
 
 Texto hebreo cotejado con TAHOT, de [STEPBible.org](https://www.stepbible.org) (CC BY 4.0), basado en el códice de Leningrado. Para repetir el cotejo: `python3 herramientas/cotejar.py CARPETA_CON_TAHOT`. Fuente tipográfica: Noto Serif Hebrew (SIL Open Font License).

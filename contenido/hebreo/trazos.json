@@ -1,0 +1,47 @@
+{
+  "titulo": "Escribir en hebreo",
+  "intro": "Letra cuadrada, la de las Biblias, en una forma sencilla para escribir a mano.",
+  "direccion": "rtl",
+  "fuente": { "familia": "Noto Serif Hebrew", "tam": 1000 },
+  "renglones": [215, 755],
+  "fuentes": [
+    "2times2.com, Introduction to the Hebrew Alphabet: diagramas de orden de trazos (https://www.2times2.com/hebrew/alefbet.html)",
+    "how-to-write-letters, datos de trazos de letra cuadrada, licencia MIT (https://github.com/motizzle/how-to-write-letters)"
+  ],
+  "letras": [
+    {
+      "id": "h-alef", "letra": "א", "audio": "אָלֶף", "nombre": "Álef", "sonido": "Muda; sostiene una vocal",
+      "origen": [200, 810],
+      "consejo": "Primero la diagonal larga; luego los dos brazos.",
+      "trazos": [
+        { "nombre": "la diagonal", "puntos": [[283,205],[318,300],[410,412],[600,617],[685,712],[703,775]] },
+        { "nombre": "el brazo derecho", "puntos": [[675,250],[648,350],[610,430],[580,525]] },
+        { "nombre": "la pierna izquierda", "puntos": [[362,412],[328,480],[299,560],[312,630],[338,710],[335,785]] }
+      ],
+      "palabra": { "he": "אָב", "tr": "ʾāb", "es": "padre", "ref": "Proverbios 10:1", "cita": "El hijo sabio alegra al padre", "leccion": "l58" },
+      "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una cabeza de buey: ʾálef se relaciona con una palabra para «buey»."
+    },
+    {
+      "id": "h-bet", "letra": "ב", "audio": "בֵּית", "nombre": "Bet", "sonido": "b con punto; v sin punto",
+      "origen": [236, 810],
+      "consejo": "El techo baja en una curva. La base sobresale un poco a la derecha.",
+      "trazos": [
+        { "nombre": "el techo y la pared", "puntos": [[318,270],[450,272],[565,272],[630,308],[653,390],[653,550],[643,752]] },
+        { "nombre": "la base", "libre": true, "puntos": [[708,755],[500,755],[298,755]] }
+      ],
+      "palabra": { "he": "בֵּן", "tr": "bēn", "es": "hijo", "ref": "Isaías 9:6", "cita": "Porque un niño nos es nacido, hijo nos es dado", "leccion": "l28" },
+      "historia": "En la escritura semítica más antigua, esta letra se dibujaba como el plano de una casa: bet significa «casa»."
+    },
+    {
+      "id": "h-shin", "letra": "ש", "audio": "שִׁין", "nombre": "Shin", "sonido": "sh o s, según dónde va su punto",
+      "origen": [132, 810],
+      "consejo": "Empieza por la derecha, recorre la base y sube. El brazo del centro va al final.",
+      "trazos": [
+        { "nombre": "el contorno", "puntos": [[784,240],[784,390],[764,500],[733,600],[675,690],[590,748],[470,757],[340,755],[275,735],[250,640],[240,520],[250,400],[272,240]] },
+        { "nombre": "el brazo del centro", "puntos": [[522,240],[508,350],[480,520],[452,690],[440,750]] }
+      ],
+      "palabra": { "he": "שָׁלוֹם", "tr": "šālôm", "es": "paz, bienestar", "ref": "Números 6:26", "cita": "Jehová alce sobre ti su rostro, y ponga en ti paz", "leccion": "l52" },
+      "historia": "El nombre shin se relaciona con «diente». Qué representaba su dibujo más antiguo se discute: unos dientes o un arco."
+    }
+  ]
+}

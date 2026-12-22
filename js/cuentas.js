@@ -84,6 +84,18 @@ function unirTarjeta(a, b) {
   }
   return texto(a) >= texto(b) ? a : b;
 }
+function unirEscritura(a = {}, b = {}) {                                // de cada paso queda la mejor nota
+  const r = {};
+  for (const c of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    r[c] = {};
+    for (const id of new Set([...Object.keys(a[c] || {}), ...Object.keys(b[c] || {})])) {
+      const x = a[c]?.[id] || {}, y = b[c]?.[id] || {}, l = r[c][id] = { fecha: mayor(x.fecha || '', y.fecha || '') };
+      for (const p of ['repasa', 'completa', 'memoria']) if (x[p] || y[p]) l[p] = Math.max(x[p] || 0, y[p] || 0);
+    }
+  }
+  return r;
+}
+const conEscritura = e => Object.keys(e || {}).length ? { escritura: e } : {};   // sin letras escritas, el avance queda como siempre
 function unirAvances(a, b) {
   const da = a.desde || 0, db = b.desde || 0;
   if (da !== db) return da > db ? a : b;                             // uno se borró a propósito: ese manda
@@ -94,16 +106,16 @@ function unirAvances(a, b) {
     r.lecciones[id] = { completada: !!(x.completada || y.completada), mejor: Math.max(x.mejor || 0, y.mejor || 0), fecha: mayor(x.fecha || '', y.fecha || '') };
   }
   for (const id of new Set([...Object.keys(a.tarjetas), ...Object.keys(b.tarjetas)])) r.tarjetas[id] = unirTarjeta(a.tarjetas[id], b.tarjetas[id]);
-  return r;
+  return { ...r, ...conEscritura(unirEscritura(a.escritura, b.escritura)) };
 }
-const paraNube = e => ({ lecciones: e.lecciones, tarjetas: e.tarjetas, racha: e.racha, ...(e.desde ? { desde: e.desde } : {}) });
-const tieneAvance = e => !!e && (Object.keys(e.lecciones || {}).length > 0 || Object.keys(e.tarjetas || {}).length > 0);
+const paraNube = e => ({ lecciones: e.lecciones, tarjetas: e.tarjetas, racha: e.racha, ...conEscritura(e.escritura), ...(e.desde ? { desde: e.desde } : {}) });
+const tieneAvance = e => !!e && (Object.keys(e.lecciones || {}).length > 0 || Object.keys(e.tarjetas || {}).length > 0 || Object.keys(e.escritura || {}).length > 0);
 
 /* Cambia E sin sustituir los objetos que una pantalla abierta pueda estar usando. */
 function aplicarAvance(n) {
   for (const id of Object.keys(E.tarjetas)) if (!n.tarjetas[id]) delete E.tarjetas[id];
   for (const [id, t] of Object.entries(n.tarjetas)) E.tarjetas[id] = E.tarjetas[id] ? Object.assign(E.tarjetas[id], t) : { ...t };
-  E.lecciones = { ...n.lecciones }; E.racha = { ...n.racha };
+  E.lecciones = { ...n.lecciones }; E.racha = { ...n.racha }; E.escritura = { ...n.escritura };
   if (n.desde) E.desde = n.desde; else delete E.desde;
   guardarLocal();
 }
@@ -195,7 +207,7 @@ function textoSinc() {
 }
 function alTraerAvance(reinicio) {   // llegó avance de otro dispositivo: refresca, sin interrumpir una lección
   const r = location.hash.replace(/^#\/?/, '').split('/')[0];
-  if (reinicio && (r === 'leccion' || r === 'repaso')) location.hash = '#/';
+  if (reinicio && (r === 'leccion' || r === 'repaso' || r === 'escribir')) location.hash = '#/';
   else if (r === '') router();
 }
 
@@ -274,7 +286,7 @@ function vistaCuenta(modo) {
       ${nueva ? '<label>Tu nombre<input name="nombre" required maxlength="60" autocomplete="name"></label>' : ''}
       <label>Correo<input name="correo" type="email" required autocomplete="username" autocapitalize="none" value="${esc(S?.correo || '')}"></label>
       <label>Contraseña<input name="clave" type="password" required minlength="6" autocomplete="${nueva ? 'new-password' : 'current-password'}"></label>
-      ${nueva ? '<p class="muted chico">Quien administra Alef puede ver tu nombre, tu correo y tu avance: lecciones, puntajes, tarjetas y días de estudio. Nadie puede ver tu contraseña.</p>' : ''}
+      ${nueva ? '<p class="muted chico">Quien administra Alef puede ver tu nombre, tu correo y tu avance: lecciones, puntajes, tarjetas, letras escritas y días de estudio. Nadie puede ver tu contraseña.</p>' : ''}
       <p class="error" id="aviso" role="alert"></p>
       <button class="btn primario">${nueva ? 'Crear mi cuenta' : 'Entrar'}</button>
     </form>
@@ -328,7 +340,7 @@ function vistaMiCuenta() {
         <button class="btn" style="color:var(--mal)">Eliminar mi cuenta y mi avance</button>
       </form>
     </div>`);
-  if (g) $('#sumar').onclick = async () => { sumarAvance(g); localStorage.removeItem('alef.v1'); await sincronizar(); router(); };
+  if (g) $('#sumar').onclick = async () => { sumarAvance(g); traerDibujos('alef.v1.dibujos'); localStorage.removeItem('alef.v1'); await sincronizar(); router(); };
   $('#ahora').onclick = sincronizar;
   $('#salir').onclick = async ev => {
     ev.target.disabled = true;
@@ -345,7 +357,7 @@ function vistaMiCuenta() {
       await pedirDatos(`usuarios/${uid}`, { method: 'DELETE' });
       await pedirAuth('delete', { idToken: d.idToken });
     } catch (e) { $('#aviso').textContent = mensaje(e); return; }
-    S = null; ficha = { t: '', hasta: 0 }; clearTimeout(reloj); guardarSesion(); localStorage.removeItem(claveDe(uid));
+    S = null; ficha = { t: '', hasta: 0 }; clearTimeout(reloj); guardarSesion(); localStorage.removeItem(claveDe(uid)); localStorage.removeItem(`${claveDe(uid)}.dibujos`);
     E = { ...cargarEstado(), ajustes: E.ajustes }; pintarRacha();
     alert('Tu cuenta y tu avance se eliminaron.'); location.hash = '#/';
   };

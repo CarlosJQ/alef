@@ -38,6 +38,7 @@ const estadoInicial = () => ({
   lecciones: {},            // id -> { completada, mejor, fecha }
   tarjetas: {},             // id -> { f, a, tr, nota, ef, iv, n, vence, m }
   racha: { ultimo: null, dias: 0 },
+  escritura: {},            // curso -> letra -> { repasa, completa, memoria, fecha }: estrellas de cada paso (js/escribir.js)
   ajustes: { audio: true, audioGriego: false, curso: 'hebreo' },
 });
 let E = cargarEstado();
@@ -147,10 +148,11 @@ async function todasLasLecciones(c) {
 
 /* ---------------- Router ---------------- */
 
-const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alfabeto: vistaAlfabeto, alefato: vistaAlfabeto, glosario: vistaGlosario, ajustes: vistaAjustes, cuenta: vistaCuenta, grupo: vistaGrupo };
+const rutas = { '': vistaInicio, leccion: vistaLeccion, repaso: vistaRepaso, alfabeto: vistaAlfabeto, alefato: vistaAlfabeto, glosario: vistaGlosario, ajustes: vistaAjustes, cuenta: vistaCuenta, grupo: vistaGrupo, escribir: vistaEscribir };
 async function router() {
   const [r, arg] = location.hash.replace(/^#\/?/, '').split('/');
-  document.body.classList.toggle('en-leccion', r === 'leccion');
+  document.body.classList.toggle('en-leccion', r === 'leccion' || (r === 'escribir' && !!arg));
+  document.body.classList.toggle('en-taller', r === 'escribir' && !!arg);
   $$('.nav a').forEach(a => a.classList.toggle('activo', a.dataset.r === (r || '')));
   window.scrollTo(0, 0);
   try { await (rutas[r] || vistaInicio)(arg); }
@@ -207,6 +209,7 @@ async function vistaInicio() {
             : `<p>¡Completaste todas las lecciones${disp.length < todas.length ? ' disponibles! Pronto habrá más.' : '!'} Sigue con el repaso diario para no olvidarlas.</p>`}
       ${pend ? `<a class="btn" href="#/repaso">Repasar ${pend} ${pend === 1 ? 'tarjeta' : 'tarjetas'}</a>` : ''}
     </section>
+    <a class="card acceso-escribir" href="#/escribir"><span aria-hidden="true">✎</span><span><b>Escribir</b><small class="muted">Practica las letras a mano, como en un cuaderno</small></span><span class="en-prueba">En prueba</span></a>
     <h2>${esc(curso.titulo)}</h2>
     <div class="modulos">${curso.modulos.map(modulo).join('')}</div>
   `);
@@ -577,8 +580,8 @@ function vistaAjustes() {
     } catch { alert('El archivo no es un respaldo válido de Alef.'); }
   };
   $('#borrar').onclick = () => {
-    if (confirm(`¿Borrar todas tus lecciones completadas y tarjetas${hayGriego() ? ', de hebreo y de griego' : ''}${S ? ', también en tu cuenta y en tus otros dispositivos' : ''}? Esta acción no se puede deshacer.`)) {
-      E = { ...estadoInicial(), desde: Date.now() }; guardar(); location.hash = '#/';
+    if (confirm(`¿Borrar todas tus lecciones completadas, tarjetas y letras escritas${hayGriego() ? ', de hebreo y de griego' : ''}${S ? ', también en tu cuenta y en tus otros dispositivos' : ''}? Esta acción no se puede deshacer.`)) {
+      E = { ...estadoInicial(), desde: Date.now() }; borrarDibujos(); guardar(); location.hash = '#/';
     }
   };
 }

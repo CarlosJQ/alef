@@ -1,0 +1,46 @@
+{
+  "titulo": "Escribir en griego",
+  "intro": "Letras minúsculas, en una forma sencilla para escribir a mano.",
+  "direccion": "ltr",
+  "fuente": { "familia": "Gentium Plus", "tam": 800 },
+  "renglones": [110, 330, 700, 895],
+  "fuentes": [
+    "Harry Foundalis, Greek Handwriting: diagramas con inicio, sentido y número de trazos (https://www.foundalis.com/lan/hw/grkhandw.htm)"
+  ],
+  "letras": [
+    {
+      "id": "g-alfa", "letra": "α", "audio": "α", "nombre": "Alfa", "sonido": "a, como en «casa»",
+      "origen": [284, 700],
+      "consejo": "Un solo trazo, como un pez: baja, da la vuelta y cruza.",
+      "trazos": [
+        { "nombre": "la letra", "puntos": [[672,340],[618,388],[588,480],[545,590],[490,665],[425,688],[362,650],[334,550],[348,430],[400,355],[463,342],[525,385],[562,480],[582,590],[610,680],[672,672]] }
+      ],
+      "palabra": { "he": "ἀγάπη", "tr": "agapē", "es": "amor", "ref": "1 Juan 4:8", "cita": "Dios es amor", "leccion": "g08" }
+    },
+    {
+      "id": "g-beta", "letra": "β", "audio": "β", "nombre": "Beta", "sonido": "b, como en «bueno»",
+      "origen": [289, 700],
+      "consejo": "Empieza abajo, por debajo del renglón, y sube. También puedes hacerla en dos trazos.",
+      "trazos": [
+        { "nombre": "la letra", "puntos": [[374,885],[372,700],[372,500],[378,300],[405,180],[470,117],[540,140],[577,225],[560,310],[505,360],[440,375],[440,375],[530,385],[600,440],[630,530],[610,640],[550,695],[480,690],[415,650],[380,600]] }
+      ],
+      "variantes": [
+        [
+          { "nombre": "el palo", "puntos": [[405,180],[378,300],[372,500],[372,700],[374,885]] },
+          { "nombre": "las dos curvas", "puntos": [[405,180],[470,117],[540,140],[577,225],[560,310],[505,360],[440,375],[440,375],[530,385],[600,440],[630,530],[610,640],[550,695],[480,690],[415,650],[380,600]] }
+        ]
+      ],
+      "palabra": { "he": "βλέπω", "tr": "blepō", "es": "ver, mirar", "ref": "Juan 9:25", "cita": "siendo yo ciego, ahora veo", "leccion": "g25" }
+    },
+    {
+      "id": "g-lambda", "letra": "λ", "audio": "λ", "nombre": "Lambda", "sonido": "l, como en «luz»",
+      "origen": [282, 700],
+      "consejo": "Primero el palo largo, de izquierda a derecha; luego la pierna.",
+      "trazos": [
+        { "nombre": "el palo largo", "puntos": [[337,184],[375,150],[425,148],[468,205],[505,310],[560,480],[606,620],[634,676],[672,684]] },
+        { "nombre": "la pierna", "puntos": [[485,290],[440,430],[385,560],[322,685]] }
+      ],
+      "palabra": { "he": "λόγος", "tr": "logos", "es": "palabra, mensaje", "ref": "Juan 1:1", "cita": "En el principio era el Verbo", "leccion": "g08" }
+    }
+  ]
+}

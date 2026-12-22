@@ -20,6 +20,8 @@ Luego abre <http://localhost:8000>.
 | `contenido/griego/` | El curso de griego, con la misma forma: lecciones `gNN.json` y tarjetas con id `gr:…` |
 | `contenido/hebreo/alfabeto.json` | Tabla de consulta de letras y vocales |
 | `contenido/hebreo/glosario.json` | Glosario del análisis léxico |
+| `contenido/<curso>/trazos.json` | Letras del taller «Escribir»: línea central de cada trazo, en orden, y sus fuentes |
+| `js/trazos.js`, `js/escribir.js` | Revisión de la escritura y taller |
 | `sw.js` | Uso sin conexión. **Al añadir lecciones, sube `VERSION` y ajusta el número de lecciones en `ARCHIVOS`.** |
 
 ## Tipos de paso de una lección
@@ -33,6 +35,10 @@ Luego abre <http://localhost:8000>.
 - `quiz`: genera `n` preguntas a partir de las tarjetas (`ids` opcional)
 
 El texto hebreo o griego se detecta solo y se muestra con la fuente y dirección correctas.
+
+## Escribir (en prueba)
+
+Taller de caligrafía con Apple Pencil, dedo o ratón. Cada letra vive en un cuadro de 1000 × 1000; sus puntos se superponen a la letra impresa (`fuente` y `origen`). Un punto repetido marca una esquina, `"libre": true` acepta los dos sentidos y `variantes` admite otras formas de escribirla. Antes de publicar un cambio: `node herramientas/probar-trazos.mjs`.
 
 ## Progreso
 

@@ -20,8 +20,8 @@ Luego abre <http://localhost:8000>.
 | `contenido/griego/` | El curso de griego, con la misma forma: lecciones `gNN.json` y tarjetas con id `gr:…` |
 | `contenido/hebreo/alfabeto.json` | Tabla de consulta de letras y vocales |
 | `contenido/hebreo/glosario.json` | Glosario del análisis léxico |
-| `contenido/<curso>/trazos.json` | Letras del taller «Escribir»: línea central de cada trazo, en orden, y sus fuentes |
-| `js/trazos.js`, `js/escribir.js` | Revisión de la escritura y taller |
+| `contenido/<curso>/trazos.json` | Letras del taller «Escribir»: línea central de cada trazo, en orden, y sus fuentes; trazos básicos (`ejercicios`) y letras parecidas (`pares`) |
+| `js/trazos.js`, `js/escribir.js`, `js/planas.js` | Revisión de la escritura, taller y planas |
 | `sw.js` | Uso sin conexión. **Al añadir lecciones, sube `VERSION` y ajusta el número de lecciones en `ARCHIVOS`.** |
 
 ## Tipos de paso de una lección
@@ -38,7 +38,12 @@ El texto hebreo o griego se detecta solo y se muestra con la fuente y dirección
 
 ## Escribir (en prueba)
 
-Taller de caligrafía con Apple Pencil, dedo o ratón. Cada letra vive en un cuadro de 1000 × 1000; sus puntos se superponen a la letra impresa (`fuente` y `origen`). Un punto repetido marca una esquina, `"libre": true` acepta los dos sentidos y `variantes` admite otras formas de escribirla. Antes de publicar un cambio: `node herramientas/probar-trazos.mjs`.
+Taller de caligrafía con Apple Pencil, dedo o ratón: 27 letras hebreas (con las finales) y 49 griegas (minúsculas, ς y mayúsculas).
+
+- Cada letra vive en un cuadro de 1000 × 1000; sus puntos se superponen a la letra impresa (`fuente` y `origen`). Si `origen` baja o sube respecto a `base`, los renglones se corren igual. Un punto repetido marca una esquina, `"libre": true` acepta los dos sentidos, `"clave": true` exige ese trazo (sin él sería otra letra) y `variantes` admite otras formas de escribirla.
+- Nivel de exigencia: Suave (por defecto), Normal o Exigente. Los márgenes están en `NIVELES`, en `js/trazos.js`; la elección se guarda en cada dispositivo.
+- Planas: hojas optativas para repetir letras, trazos básicos, letras parecidas, vocales y palabras. No cambian las estrellas. Se guardan en el dispositivo, las 3 últimas de cada práctica.
+- Antes de publicar un cambio: `node herramientas/probar-trazos.mjs` (admite nivel y curso, para lanzar varias pruebas a la vez).
 
 ## Progreso
 

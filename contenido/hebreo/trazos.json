@@ -1,47 +1,267 @@
 {
-  "titulo": "Escribir en hebreo",
-  "intro": "Letra cuadrada, la de las Biblias, en una forma sencilla para escribir a mano.",
-  "direccion": "rtl",
-  "fuente": { "familia": "Noto Serif Hebrew", "tam": 1000 },
-  "renglones": [215, 755],
-  "fuentes": [
-    "2times2.com, Introduction to the Hebrew Alphabet: diagramas de orden de trazos (https://www.2times2.com/hebrew/alefbet.html)",
-    "how-to-write-letters, datos de trazos de letra cuadrada, licencia MIT (https://github.com/motizzle/how-to-write-letters)"
-  ],
-  "letras": [
+ "titulo": "Escribir en hebreo",
+ "intro": "Letra cuadrada, la de las Biblias, en una forma sencilla para escribir a mano.",
+ "direccion": "rtl",
+ "fuente": {
+  "familia": "Noto Serif Hebrew",
+  "tam": 1000
+ },
+ "renglones": [
+  215,
+  755
+ ],
+ "fuentes": [
+  "2times2.com, Introduction to the Hebrew Alphabet: diagramas de orden de trazos (https://www.2times2.com/hebrew/alefbet.html)",
+  "how-to-write-letters, datos de trazos de letra cuadrada, licencia MIT (https://github.com/motizzle/how-to-write-letters)"
+ ],
+ "base": 810,
+ "ejercicios": [
+  {
+   "id": "h-ej-palotes",
+   "nombre": "Palotes",
+   "consejo": "Rectos y de arriba abajo, todos del mismo alto.",
+   "trazos": [
     {
-      "id": "h-alef", "letra": "א", "audio": "אָלֶף", "nombre": "Álef", "sonido": "Muda; sostiene una vocal",
-      "origen": [200, 810],
-      "consejo": "Primero la diagonal larga; luego los dos brazos.",
-      "trazos": [
-        { "nombre": "la diagonal", "puntos": [[283,205],[318,300],[410,412],[600,617],[685,712],[703,775]] },
-        { "nombre": "el brazo derecho", "puntos": [[675,250],[648,350],[610,430],[580,525]] },
-        { "nombre": "la pierna izquierda", "puntos": [[362,412],[328,480],[299,560],[312,630],[338,710],[335,785]] }
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       500,
+       215
       ],
-      "palabra": { "he": "אָב", "tr": "ʾāb", "es": "padre", "ref": "Proverbios 10:1", "cita": "El hijo sabio alegra al padre", "leccion": "l58" },
-      "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una cabeza de buey: ʾálef se relaciona con una palabra para «buey»."
-    },
-    {
-      "id": "h-bet", "letra": "ב", "audio": "בֵּית", "nombre": "Bet", "sonido": "b con punto; v sin punto",
-      "origen": [236, 810],
-      "consejo": "El techo baja en una curva. La base sobresale un poco a la derecha.",
-      "trazos": [
-        { "nombre": "el techo y la pared", "puntos": [[318,270],[450,272],[565,272],[630,308],[653,390],[653,550],[643,752]] },
-        { "nombre": "la base", "libre": true, "puntos": [[708,755],[500,755],[298,755]] }
+      [
+       500,
+       480
       ],
-      "palabra": { "he": "בֵּן", "tr": "bēn", "es": "hijo", "ref": "Isaías 9:6", "cita": "Porque un niño nos es nacido, hijo nos es dado", "leccion": "l28" },
-      "historia": "En la escritura semítica más antigua, esta letra se dibujaba como el plano de una casa: bet significa «casa»."
-    },
-    {
-      "id": "h-shin", "letra": "ש", "audio": "שִׁין", "nombre": "Shin", "sonido": "sh o s, según dónde va su punto",
-      "origen": [132, 810],
-      "consejo": "Empieza por la derecha, recorre la base y sube. El brazo del centro va al final.",
-      "trazos": [
-        { "nombre": "el contorno", "puntos": [[784,240],[784,390],[764,500],[733,600],[675,690],[590,748],[470,757],[340,755],[275,735],[250,640],[240,520],[250,400],[272,240]] },
-        { "nombre": "el brazo del centro", "puntos": [[522,240],[508,350],[480,520],[452,690],[440,750]] }
-      ],
-      "palabra": { "he": "שָׁלוֹם", "tr": "šālôm", "es": "paz, bienestar", "ref": "Números 6:26", "cita": "Jehová alce sobre ti su rostro, y ponga en ti paz", "leccion": "l52" },
-      "historia": "El nombre shin se relaciona con «diente». Qué representaba su dibujo más antiguo se discute: unos dientes o un arco."
+      [
+       500,
+       755
+      ]
+     ]
     }
+   ]
+  },
+  {
+   "id": "h-ej-techos",
+   "nombre": "Techos",
+   "consejo": "Líneas parejas, pegadas al renglón de arriba.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       300,
+       240
+      ],
+      [
+       500,
+       240
+      ],
+      [
+       700,
+       240
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-ej-esquinas",
+   "nombre": "Esquinas",
+   "consejo": "Techo, esquina marcada y pierna.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       320,
+       245
+      ],
+      [
+       680,
+       245
+      ],
+      [
+       680,
+       245
+      ],
+      [
+       680,
+       755
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-ej-curvas",
+   "nombre": "Curvas",
+   "consejo": "La vuelta de כ, sin esquinas.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       330,
+       245
+      ],
+      [
+       560,
+       247
+      ],
+      [
+       650,
+       295
+      ],
+      [
+       690,
+       400
+      ],
+      [
+       690,
+       600
+      ],
+      [
+       650,
+       705
+      ],
+      [
+       560,
+       752
+      ],
+      [
+       330,
+       755
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-ej-diagonales",
+   "nombre": "Diagonales",
+   "consejo": "Como la diagonal de א.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       300,
+       215
+      ],
+      [
+       500,
+       485
+      ],
+      [
+       700,
+       755
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-ej-ganchos",
+   "nombre": "Ganchos",
+   "consejo": "Cabeza corta y cola curva, como י.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       420,
+       250
+      ],
+      [
+       520,
+       252
+      ],
+      [
+       580,
+       295
+      ],
+      [
+       580,
+       370
+      ],
+      [
+       480,
+       520
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pares": [
+  [
+   "h-dalet",
+   "h-resh"
+  ],
+  [
+   "h-bet",
+   "h-kaf"
+  ],
+  [
+   "h-he",
+   "h-jet"
+  ],
+  [
+   "h-jet",
+   "h-tav"
+  ],
+  [
+   "h-waw",
+   "h-zayin"
+  ],
+  [
+   "h-waw",
+   "h-yod"
+  ],
+  [
+   "h-guimel",
+   "h-nun"
+  ],
+  [
+   "h-samej",
+   "h-mem-final"
+  ],
+  [
+   "h-ayin",
+   "h-tsade"
+  ],
+  [
+   "h-waw",
+   "h-nun-final"
   ]
+ ],
+ "letras": [
+  {"id": "h-alef", "letra": "א", "audio": "אָלֶף", "nombre": "Álef", "sonido": "Muda; sostiene una vocal", "origen": [200, 810], "consejo": "Primero la diagonal larga; luego los dos brazos.", "trazos": [{"nombre": "la diagonal", "puntos": [[283, 205], [318, 300], [410, 412], [600, 617], [685, 712], [703, 775]]}, {"nombre": "el brazo derecho", "puntos": [[675, 250], [648, 350], [610, 430], [580, 525]]}, {"nombre": "la pierna izquierda", "puntos": [[362, 412], [328, 480], [299, 560], [312, 630], [338, 710], [335, 785]]}], "palabra": {"he": "אָב", "tr": "ʾāb", "es": "padre", "ref": "Proverbios 10:1", "cita": "El hijo sabio alegra al padre", "leccion": "l58"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una cabeza de buey: ʾálef se relaciona con una palabra para «buey».", "grupo": "letras"},
+  {"id": "h-bet", "letra": "ב", "audio": "בֵּית", "nombre": "Bet", "sonido": "b con punto; v sin punto", "origen": [236, 810], "consejo": "El techo baja en una curva. La base sobresale un poco a la derecha.", "trazos": [{"nombre": "el techo y la pared", "puntos": [[318, 270], [450, 272], [565, 272], [630, 308], [653, 390], [653, 550], [643, 752]]}, {"nombre": "la base", "libre": true, "puntos": [[708, 755], [500, 755], [298, 755]]}], "palabra": {"he": "בֵּן", "tr": "bēn", "es": "hijo", "ref": "Isaías 9:6", "cita": "Porque un niño nos es nacido, hijo nos es dado", "leccion": "l28"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como el plano de una casa: bet significa «casa».", "grupo": "letras"},
+  {"id": "h-guimel", "letra": "ג", "audio": "גִּימֶל", "nombre": "Guímel", "grupo": "letras", "sonido": "g de «gato»", "origen": [316, 810], "consejo": "Baja recto. El pie izquierdo sale del palo.", "trazos": [{"nombre": "el palo", "puntos": [[430, 270], [510, 272], [556, 292], [572, 350], [572, 480], [576, 620], [600, 700], [638, 785]]}, {"nombre": "el pie", "puntos": [[572, 640], [545, 715], [490, 752], [345, 755]]}], "palabra": {"he": "גּוֹי", "tr": "gôy", "es": "nación", "ref": "Proverbios 14:34", "cita": "La justicia engrandece a la nación; mas el pecado es afrenta de las naciones", "leccion": "l53"}, "historia": "Qué representaba su dibujo más antiguo se discute: un camello, por el parecido del nombre, o un palo arrojadizo."},
+  {"id": "h-dalet", "letra": "ד", "audio": "דָּלֶת", "nombre": "Dálet", "grupo": "letras", "sonido": "d", "origen": [273, 810], "consejo": "El techo pasa un poco de la pierna: esa esquina la distingue de resh.", "trazos": [{"nombre": "el techo", "puntos": [[320, 270], [500, 272], [700, 272]]}, {"nombre": "la pierna", "puntos": [[640, 280], [630, 400], [624, 520], [628, 785]]}], "palabra": {"he": "דָּוִד", "tr": "dāwid", "es": "David", "ref": "Proverbios 1:1", "cita": "Los proverbios de Salomón, hijo de David, rey de Israel", "leccion": "l20"}, "historia": "El nombre dálet se relaciona con «puerta». Algunos estudiosos piensan que el dibujo más antiguo era un pez."},
+  {"id": "h-he", "letra": "ה", "audio": "הֵא", "nombre": "He", "grupo": "letras", "sonido": "h aspirada suave", "origen": [205, 810], "consejo": "La pierna izquierda es corta y no toca el techo.", "trazos": [{"nombre": "el techo y la pierna derecha", "puntos": [[300, 270], [500, 272], [692, 272], [692, 272], [688, 350], [681, 480], [685, 785]]}, {"nombre": "la pierna izquierda", "puntos": [[320, 490], [317, 600], [316, 785]]}], "palabra": {"he": "הַר", "tr": "har", "es": "monte, montaña", "ref": "Salmo 2:6", "cita": "sobre Sion, mi santo monte", "leccion": "l21"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una persona con los brazos en alto."},
+  {"id": "h-waw", "letra": "ו", "audio": "וָו", "nombre": "Waw", "grupo": "letras", "sonido": "w; hoy, v", "origen": [355, 810], "consejo": "Una cabeza corta y un palo recto hasta el renglón.", "trazos": [{"nombre": "la letra", "puntos": [[425, 270], [505, 272], [552, 290], [566, 360], [567, 500], [570, 785]]}], "palabra": {"he": "וְאָהַבְתָּ", "tr": "wᵉʾāhabtā", "es": "y amarás", "ref": "Deuteronomio 6:5", "cita": "Y amarás a Jehová tu Dios", "leccion": "l13"}, "historia": "El nombre waw significa «gancho» o «clavija», y su dibujo más antiguo parece un gancho."},
+  {"id": "h-zayin", "letra": "ז", "audio": "זַיִן", "nombre": "Záyin", "grupo": "letras", "sonido": "z sonora", "origen": [344, 810], "consejo": "La cabeza sobresale a los dos lados del palo.", "trazos": [{"nombre": "la cabeza", "puntos": [[420, 262], [500, 275], [588, 288]]}, {"nombre": "el palo", "puntos": [[512, 290], [496, 400], [486, 520], [498, 650], [527, 780]]}], "palabra": {"he": "זֶה", "tr": "zeh", "es": "este, esto", "ref": "Salmo 118:24", "cita": "Este es el día que hizo Jehová", "leccion": "l18"}, "historia": "Su nombre suele relacionarse con un arma, pero qué representaba el dibujo más antiguo no es seguro."},
+  {"id": "h-jet", "letra": "ח", "audio": "חֵית", "nombre": "Jet", "grupo": "letras", "sonido": "j suave, de garganta", "origen": [180, 810], "consejo": "Las dos piernas tocan el techo.", "trazos": [{"nombre": "el techo y la pierna derecha", "puntos": [[295, 270], [500, 272], [706, 272], [706, 272], [700, 350], [696, 500], [698, 785]]}, {"nombre": "la pierna izquierda", "puntos": [[342, 290], [336, 400], [332, 520], [335, 785]]}], "palabra": {"he": "חָדָשׁ", "tr": "ḥādāš", "es": "nuevo", "ref": "Salmo 96:1", "cita": "Cantad a Jehová cántico nuevo", "leccion": "l15"}, "historia": "Su dibujo más antiguo suele explicarse como una cerca o un muro."},
+  {"id": "h-tet", "letra": "ט", "audio": "טֵית", "nombre": "Tet", "grupo": "letras", "sonido": "t", "origen": [184, 810], "consejo": "Empieza por el gancho de adentro, da la vuelta y sube por la izquierda.", "trazos": [{"nombre": "la letra", "puntos": [[512, 385], [550, 300], [625, 262], [700, 305], [737, 430], [722, 580], [670, 710], [600, 752], [480, 755], [345, 755], [345, 755], [325, 640], [314, 500], [336, 360], [325, 275]]}], "variantes": [[{"nombre": "la izquierda y la base", "puntos": [[325, 275], [336, 360], [314, 500], [325, 640], [345, 755], [345, 755], [480, 755], [600, 752]]}, {"nombre": "la derecha", "puntos": [[600, 752], [670, 710], [722, 580], [737, 430], [700, 305], [625, 262], [550, 300], [512, 385]]}], [{"nombre": "la letra", "puntos": [[325, 275], [336, 360], [314, 500], [325, 640], [345, 755], [345, 755], [480, 755], [600, 752], [670, 710], [722, 580], [737, 430], [700, 305], [625, 262], [550, 300], [512, 385]]}]], "palabra": {"he": "טוֹב", "tr": "ṭôb", "es": "bueno", "ref": "Salmo 34:8", "cita": "que es bueno Jehová", "leccion": "l15"}, "historia": "Su forma más antigua era una cruz dentro de un círculo. Qué representaba no es seguro."},
+  {"id": "h-yod", "letra": "י", "audio": "יוֹד", "nombre": "Yod", "grupo": "letras", "sonido": "y de «yo»", "origen": [343, 810], "consejo": "Es la más pequeña: no llega al renglón.", "trazos": [{"nombre": "la letra", "puntos": [[425, 270], [505, 272], [562, 295], [578, 355], [545, 435], [475, 520]]}], "palabra": {"he": "יֵשׁ", "tr": "yēš", "es": "hay, existe", "ref": "Génesis 28:16", "cita": "Jehová está en este lugar", "leccion": "l19"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como un brazo con su mano: yod se relaciona con «mano»."},
+  {"id": "h-kaf", "letra": "כ", "audio": "כַּף", "nombre": "Kaf", "grupo": "letras", "sonido": "k con punto; j sin punto", "origen": [233, 810], "consejo": "Curva por la derecha, sin esquinas. Así se distingue de bet.", "trazos": [{"nombre": "la letra", "puntos": [[330, 270], [560, 272], [650, 310], [688, 400], [691, 520], [680, 620], [640, 710], [560, 752], [320, 755]]}], "palabra": {"he": "כִּי", "tr": "kî", "es": "porque, que", "ref": "Salmo 34:8", "cita": "que es bueno Jehová", "leccion": "l15"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una mano abierta: kaf significa «palma»."},
+  {"id": "h-lamed", "letra": "ל", "audio": "לָמֶד", "nombre": "Lámed", "grupo": "letras", "sonido": "l", "origen": [271, 930], "consejo": "Es la más alta: empieza por encima de las demás.", "trazos": [{"nombre": "el mástil", "puntos": [[378, 110], [358, 220], [338, 310], [338, 385]]}, {"nombre": "el techo y la pierna", "puntos": [[345, 392], [500, 392], [640, 395], [688, 450], [690, 580], [640, 670], [530, 795], [490, 855], [486, 910]]}], "variantes": [[{"nombre": "la letra", "puntos": [[378, 110], [358, 220], [338, 310], [345, 392], [345, 392], [500, 392], [640, 395], [688, 450], [690, 580], [640, 670], [530, 795], [490, 855], [486, 910]]}]], "palabra": {"he": "לֹא", "tr": "lōʾ", "es": "no", "ref": "Éxodo 20:13", "cita": "No matarás", "leccion": "l19"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una vara de pastor: su nombre se relaciona con «aguijada»."},
+  {"id": "h-mem", "letra": "מ", "audio": "מֵם", "nombre": "Mem", "grupo": "letras", "sonido": "m", "origen": [191, 810], "consejo": "Sube, da la vuelta y vuelve por la base sin cerrar: queda una abertura.", "trazos": [{"nombre": "el cuerpo", "puntos": [[280, 795], [300, 660], [325, 530], [385, 395], [460, 300], [550, 265], [650, 305], [715, 410], [737, 550], [728, 680], [712, 752], [712, 752], [430, 755]]}, {"nombre": "la cabeza", "puntos": [[285, 270], [350, 273], [392, 315], [388, 360]]}], "palabra": {"he": "מָה", "tr": "mâ", "es": "¿qué?, ¡cuán!", "ref": "Salmo 119:97", "cita": "¡Oh, cuánto amo yo tu ley!", "leccion": "l28"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como ondas de agua: su nombre se relaciona con «agua»."},
+  {"id": "h-nun", "letra": "נ", "audio": "נוּן", "nombre": "Nun", "grupo": "letras", "sonido": "n", "origen": [337, 810], "consejo": "Estrecha: baja recto y dobla a la izquierda.", "trazos": [{"nombre": "la letra", "puntos": [[480, 270], [550, 275], [598, 310], [612, 400], [612, 640], [595, 720], [540, 753], [385, 755]]}], "palabra": {"he": "נָתַן", "tr": "nātan", "es": "dar", "ref": "Job 1:21", "cita": "Jehová dio, y Jehová quitó", "leccion": "l26"}, "historia": "Su dibujo más antiguo parece una serpiente. El nombre nun, en cambio, significa «pez» en arameo."},
+  {"id": "h-samej", "letra": "ס", "audio": "סָמֶךְ", "nombre": "Sámej", "grupo": "letras", "sonido": "s", "origen": [209, 810], "consejo": "El techo empieza a la izquierda; luego da toda la vuelta y cierra.", "trazos": [{"nombre": "la letra", "puntos": [[300, 270], [560, 272], [650, 305], [700, 400], [710, 500], [690, 620], [620, 725], [490, 762], [370, 720], [305, 620], [291, 500], [312, 390], [345, 310]]}], "palabra": {"he": "סֵפֶר", "tr": "sēper", "es": "libro, escrito, rollo", "leccion": "l53"}, "historia": "Qué representaba su dibujo más antiguo no es seguro; se ha pensado en un soporte o en una espina de pescado."},
+  {"id": "h-ayin", "letra": "ע", "audio": "עַיִן", "nombre": "Áyin", "grupo": "letras", "sonido": "Gutural; hoy, muda", "origen": [236, 810], "consejo": "El brazo derecho baja y cruza hasta la izquierda.", "trazos": [{"nombre": "el brazo derecho", "puntos": [[585, 262], [690, 285], [690, 285], [690, 380], [650, 500], [575, 620], [470, 720], [380, 780], [290, 835]]}, {"nombre": "el brazo izquierdo", "puntos": [[315, 262], [372, 300], [372, 420], [405, 530], [465, 650]]}], "palabra": {"he": "עִמָּנוּ", "tr": "ʿimmānû", "es": "con nosotros", "ref": "Isaías 7:14", "cita": "y llamará su nombre Emanuel", "leccion": "l24"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como un ojo: áyin significa «ojo»."},
+  {"id": "h-pe", "letra": "פ", "audio": "פֵּא", "nombre": "Pe", "grupo": "letras", "sonido": "p con punto; f sin punto", "origen": [223, 810], "consejo": "Es una kaf con un gancho hacia adentro.", "trazos": [{"nombre": "el contorno", "puntos": [[325, 270], [560, 272], [660, 310], [700, 400], [703, 520], [690, 630], [640, 712], [560, 752], [315, 755]]}, {"nombre": "el gancho", "puntos": [[372, 300], [338, 400], [325, 500], [325, 500], [395, 492], [445, 505], [465, 545]]}], "palabra": {"he": "פָּנֶיךָ", "tr": "pāneykā", "es": "tu rostro", "ref": "Salmo 27:8", "cita": "Buscad mi rostro. Tu rostro buscaré, oh Jehová", "leccion": "l41"}, "historia": "Su nombre significa «boca». Que el dibujo más antiguo fuera una boca es probable, pero se discute."},
+  {"id": "h-tsade", "letra": "צ", "audio": "צָדִי", "nombre": "Tsade", "grupo": "letras", "sonido": "ts", "origen": [235, 810], "consejo": "La diagonal cruza a la derecha y la base vuelve a la izquierda.", "trazos": [{"nombre": "la diagonal y la base", "puntos": [[330, 270], [395, 272], [434, 300], [438, 400], [475, 485], [560, 570], [635, 650], [645, 700], [612, 753], [612, 753], [310, 755]]}, {"nombre": "el brazo derecho", "puntos": [[580, 265], [655, 288], [640, 340], [590, 430], [562, 520]]}], "palabra": {"he": "צַדִּיק", "tr": "ṣaddîq", "es": "justo", "ref": "Salmo 119:137", "cita": "Justo eres tú, oh Jehová, y rectos tus juicios", "leccion": "l15"}, "historia": "Qué representaba su dibujo más antiguo no es seguro."},
+  {"id": "h-qof", "letra": "ק", "audio": "קוֹף", "nombre": "Qof", "grupo": "letras", "sonido": "k profunda", "origen": [206, 710], "consejo": "La pierna izquierda baja del renglón y no toca el techo.", "trazos": [{"nombre": "el techo y la curva", "puntos": [[310, 170], [600, 172], [672, 200], [691, 280], [690, 410], [640, 495], [555, 575], [522, 640], [520, 690]]}, {"nombre": "la pierna larga", "puntos": [[322, 385], [322, 650], [326, 930]]}], "palabra": {"he": "קֹדֶשׁ", "tr": "qōdeš", "es": "santidad, cosa santa", "ref": "Éxodo 3:5", "cita": "tierra santa es", "leccion": "l21"}, "historia": "Qué representaba su dibujo más antiguo no es seguro."},
+  {"id": "h-resh", "letra": "ר", "audio": "רֵישׁ", "nombre": "Resh", "grupo": "letras", "sonido": "r suave", "origen": [285, 810], "consejo": "La esquina es redonda: así se distingue de dálet.", "trazos": [{"nombre": "la letra", "puntos": [[335, 270], [580, 272], [640, 295], [663, 370], [665, 550], [668, 785]]}], "palabra": {"he": "רֵאשִׁית", "tr": "rēʾšît", "es": "principio, lo primero", "ref": "Proverbios 1:7", "cita": "El principio de la sabiduría es el temor de Jehová", "leccion": "l21"}, "historia": "En la escritura semítica más antigua, esta letra se dibujaba como una cabeza: resh se relaciona con «cabeza»."},
+  {"id": "h-shin", "letra": "ש", "audio": "שִׁין", "nombre": "Shin", "sonido": "sh o s, según dónde va su punto", "origen": [132, 810], "consejo": "Empieza por la derecha, recorre la base y sube. El brazo del centro va al final.", "trazos": [{"nombre": "el contorno", "puntos": [[784, 240], [784, 390], [764, 500], [733, 600], [675, 690], [590, 748], [470, 757], [340, 755], [275, 735], [250, 640], [240, 520], [250, 400], [272, 240]]}, {"nombre": "el brazo del centro", "puntos": [[522, 240], [508, 350], [480, 520], [452, 690], [440, 750]]}], "palabra": {"he": "שָׁלוֹם", "tr": "šālôm", "es": "paz, bienestar", "ref": "Números 6:26", "cita": "Jehová alce sobre ti su rostro, y ponga en ti paz", "leccion": "l52"}, "historia": "El nombre shin se relaciona con «diente». Qué representaba su dibujo más antiguo se discute: unos dientes o un arco.", "grupo": "letras"},
+  {"id": "h-tav", "letra": "ת", "audio": "תָּו", "nombre": "Tav", "grupo": "letras", "sonido": "t", "origen": [217, 810], "consejo": "La pierna izquierda termina con un pie hacia afuera.", "trazos": [{"nombre": "el techo y la pierna derecha", "puntos": [[335, 270], [620, 272], [690, 305], [717, 380], [720, 600], [722, 785]]}, {"nombre": "la pierna izquierda y el pie", "puntos": [[390, 300], [365, 410], [362, 520], [378, 640], [384, 752], [384, 752], [265, 755]]}], "palabra": {"he": "תּוֹרַת", "tr": "tôrat", "es": "ley de…", "ref": "Salmo 19:7", "cita": "La ley de Jehová es perfecta", "leccion": "l20"}, "historia": "Su nombre significa «marca». En la escritura más antigua era una simple cruz."},
+  {"id": "h-kaf-final", "letra": "ך", "audio": "כַּף", "nombre": "Kaf final", "grupo": "finales", "sonido": "j al final de la palabra", "origen": [281, 710], "consejo": "Como una dálet larga que baja del renglón.", "trazos": [{"nombre": "la letra", "puntos": [[330, 170], [500, 172], [684, 172], [684, 172], [666, 270], [655, 400], [657, 660], [660, 930]]}], "palabra": {"he": "דֶּרֶךְ", "tr": "derek", "es": "camino", "ref": "Salmo 119:30", "cita": "Escogí el camino de la verdad", "leccion": "l47"}},
+  {"id": "h-mem-final", "letra": "ם", "audio": "מֵם", "nombre": "Mem final", "grupo": "finales", "sonido": "m al final de la palabra", "origen": [219, 810], "consejo": "Cerrada y con esquinas. Sámej, en cambio, es redonda.", "trazos": [{"nombre": "el techo y la pared", "puntos": [[325, 270], [600, 272], [675, 300], [700, 380], [702, 690]]}, {"nombre": "la izquierda y la base", "puntos": [[355, 305], [312, 390], [299, 500], [299, 700], [325, 752], [400, 755], [690, 755]]}], "palabra": {"he": "יוֹם", "tr": "yôm", "es": "día", "ref": "Génesis 1:5", "cita": "Y llamó Dios a la luz Día", "leccion": "l04"}},
+  {"id": "h-nun-final", "letra": "ן", "audio": "נוּן", "nombre": "Nun final", "grupo": "finales", "sonido": "n al final de la palabra", "origen": [390, 710], "consejo": "Como una waw larga que baja del renglón.", "trazos": [{"nombre": "la letra", "puntos": [[435, 170], [500, 172], [560, 172], [560, 172], [552, 280], [543, 420], [545, 930]]}], "palabra": {"he": "מָגֵן", "tr": "māgēn", "es": "escudo", "ref": "Génesis 15:1", "cita": "No temas, Abram; yo soy tu escudo", "leccion": "l19"}},
+  {"id": "h-pe-final", "letra": "ף", "audio": "פֵּא", "nombre": "Pe final", "grupo": "finales", "sonido": "f al final de la palabra", "origen": [244, 710], "consejo": "Una pe que, en vez de volver, baja del renglón.", "trazos": [{"nombre": "el techo y la pierna larga", "puntos": [[300, 170], [590, 172], [660, 198], [688, 280], [691, 420], [694, 930]]}, {"nombre": "el gancho", "puntos": [[370, 200], [335, 310], [324, 428], [324, 428], [395, 418], [440, 432], [458, 465]]}], "palabra": {"he": "כֶּסֶף", "tr": "kesep", "es": "plata, dinero", "leccion": "l57"}},
+  {"id": "h-tsade-final", "letra": "ץ", "audio": "צָדִי", "nombre": "Tsade final", "grupo": "finales", "sonido": "ts al final de la palabra", "origen": [232, 710], "consejo": "El palo baja del renglón y el brazo derecho se le une.", "trazos": [{"nombre": "el palo largo", "puntos": [[325, 162], [378, 200], [366, 300], [360, 420], [366, 680], [371, 930]]}, {"nombre": "el brazo derecho", "puntos": [[580, 165], [640, 195], [625, 240], [490, 385], [412, 515], [388, 620]]}], "palabra": {"he": "מֵאֶרֶץ", "tr": "mēʾereṣ", "es": "de la tierra de, de un país", "ref": "Éxodo 20:2", "cita": "Yo soy Jehová tu Dios, que te saqué de la tierra de Egipto", "leccion": "l43"}}
+ ]
 }

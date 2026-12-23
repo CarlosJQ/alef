@@ -1,46 +1,348 @@
 {
-  "titulo": "Escribir en griego",
-  "intro": "Letras minúsculas, en una forma sencilla para escribir a mano.",
-  "direccion": "ltr",
-  "fuente": { "familia": "Gentium Plus", "tam": 800 },
-  "renglones": [110, 330, 700, 895],
-  "fuentes": [
-    "Harry Foundalis, Greek Handwriting: diagramas con inicio, sentido y número de trazos (https://www.foundalis.com/lan/hw/grkhandw.htm)"
-  ],
-  "letras": [
+ "titulo": "Escribir en griego",
+ "intro": "Letras sencillas para escribir a mano: minúsculas, la sigma final y mayúsculas.",
+ "direccion": "ltr",
+ "fuente": {
+  "familia": "Gentium Plus",
+  "tam": 800
+ },
+ "renglones": [
+  110,
+  330,
+  700,
+  895
+ ],
+ "fuentes": [
+  "Harry Foundalis, Greek Handwriting: diagramas con inicio, sentido y número de trazos; en mayúsculas da el orden de Α Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω (https://www.foundalis.com/lan/hw/grkhandw.htm)",
+  "Las demás mayúsculas (Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ) siguen el orden habitual de las mayúsculas latinas iguales; la fuente no lo indica.",
+  "γ y ρ admiten además otra forma, de uno o de dos trazos (variantes); σ se acepta de un solo trazo."
+ ],
+ "base": 700,
+ "ejercicios": [
+  {
+   "id": "g-ej-palotes",
+   "nombre": "Palotes",
+   "consejo": "Rectos y de arriba abajo, todos del mismo alto.",
+   "trazos": [
     {
-      "id": "g-alfa", "letra": "α", "audio": "α", "nombre": "Alfa", "sonido": "a, como en «casa»",
-      "origen": [284, 700],
-      "consejo": "Un solo trazo, como un pez: baja, da la vuelta y cruza.",
-      "trazos": [
-        { "nombre": "la letra", "puntos": [[672,340],[618,388],[588,480],[545,590],[490,665],[425,688],[362,650],[334,550],[348,430],[400,355],[463,342],[525,385],[562,480],[582,590],[610,680],[672,672]] }
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       500,
+       330
       ],
-      "palabra": { "he": "ἀγάπη", "tr": "agapē", "es": "amor", "ref": "1 Juan 4:8", "cita": "Dios es amor", "leccion": "g08" }
-    },
-    {
-      "id": "g-beta", "letra": "β", "audio": "β", "nombre": "Beta", "sonido": "b, como en «bueno»",
-      "origen": [289, 700],
-      "consejo": "Empieza abajo, por debajo del renglón, y sube. También puedes hacerla en dos trazos.",
-      "trazos": [
-        { "nombre": "la letra", "puntos": [[374,885],[372,700],[372,500],[378,300],[405,180],[470,117],[540,140],[577,225],[560,310],[505,360],[440,375],[440,375],[530,385],[600,440],[630,530],[610,640],[550,695],[480,690],[415,650],[380,600]] }
+      [
+       500,
+       515
       ],
-      "variantes": [
-        [
-          { "nombre": "el palo", "puntos": [[405,180],[378,300],[372,500],[372,700],[374,885]] },
-          { "nombre": "las dos curvas", "puntos": [[405,180],[470,117],[540,140],[577,225],[560,310],[505,360],[440,375],[440,375],[530,385],[600,440],[630,530],[610,640],[550,695],[480,690],[415,650],[380,600]] }
-        ]
-      ],
-      "palabra": { "he": "βλέπω", "tr": "blepō", "es": "ver, mirar", "ref": "Juan 9:25", "cita": "siendo yo ciego, ahora veo", "leccion": "g25" }
-    },
-    {
-      "id": "g-lambda", "letra": "λ", "audio": "λ", "nombre": "Lambda", "sonido": "l, como en «luz»",
-      "origen": [282, 700],
-      "consejo": "Primero el palo largo, de izquierda a derecha; luego la pierna.",
-      "trazos": [
-        { "nombre": "el palo largo", "puntos": [[337,184],[375,150],[425,148],[468,205],[505,310],[560,480],[606,620],[634,676],[672,684]] },
-        { "nombre": "la pierna", "puntos": [[485,290],[440,430],[385,560],[322,685]] }
-      ],
-      "palabra": { "he": "λόγος", "tr": "logos", "es": "palabra, mensaje", "ref": "Juan 1:1", "cita": "En el principio era el Verbo", "leccion": "g08" }
+      [
+       500,
+       700
+      ]
+     ]
     }
+   ]
+  },
+  {
+   "id": "g-ej-ovalos",
+   "nombre": "Óvalos",
+   "consejo": "Desde arriba y hacia la izquierda, bien cerrados.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       505,
+       335
+      ],
+      [
+       415,
+       365
+      ],
+      [
+       355,
+       470
+      ],
+      [
+       355,
+       570
+      ],
+      [
+       415,
+       670
+      ],
+      [
+       500,
+       697
+      ],
+      [
+       585,
+       665
+      ],
+      [
+       645,
+       565
+      ],
+      [
+       645,
+       465
+      ],
+      [
+       590,
+       365
+      ],
+      [
+       505,
+       335
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-ej-copas",
+   "nombre": "Copas",
+   "consejo": "La base de υ y ψ.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       345,
+       330
+      ],
+      [
+       348,
+       540
+      ],
+      [
+       400,
+       665
+      ],
+      [
+       500,
+       697
+      ],
+      [
+       600,
+       655
+      ],
+      [
+       650,
+       530
+      ],
+      [
+       655,
+       330
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-ej-arcos",
+   "nombre": "Arcos",
+   "consejo": "La subida y la vuelta de η.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       350,
+       700
+      ],
+      [
+       350,
+       560
+      ],
+      [
+       380,
+       410
+      ],
+      [
+       470,
+       340
+      ],
+      [
+       570,
+       345
+      ],
+      [
+       635,
+       430
+      ],
+      [
+       650,
+       560
+      ],
+      [
+       650,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-ej-diagonales",
+   "nombre": "Diagonales",
+   "consejo": "Como las de χ.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       350,
+       330
+      ],
+      [
+       500,
+       515
+      ],
+      [
+       650,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-ej-lazos",
+   "nombre": "Lazos",
+   "consejo": "Suben, dan la vuelta y siguen, como en α.",
+   "trazos": [
+    {
+     "nombre": "el trazo",
+     "puntos": [
+      [
+       300,
+       690
+      ],
+      [
+       450,
+       620
+      ],
+      [
+       590,
+       470
+      ],
+      [
+       580,
+       360
+      ],
+      [
+       500,
+       335
+      ],
+      [
+       425,
+       400
+      ],
+      [
+       415,
+       560
+      ],
+      [
+       490,
+       680
+      ],
+      [
+       680,
+       660
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pares": [
+  [
+   "g-ny",
+   "g-ipsilon"
+  ],
+  [
+   "g-omicron",
+   "g-sigma"
+  ],
+  [
+   "g-zeta",
+   "g-xi"
+  ],
+  [
+   "g-epsilon",
+   "g-sigma-final"
+  ],
+  [
+   "g-eta",
+   "g-my"
+  ],
+  [
+   "g-phi",
+   "g-psi"
+  ],
+  [
+   "g-gamma",
+   "g-ny"
+  ],
+  [
+   "g-mayus-omicron",
+   "g-mayus-theta"
+  ],
+  [
+   "g-mayus-alfa",
+   "g-mayus-lambda"
   ]
+ ],
+ "letras": [
+  {"id": "g-alfa", "letra": "α", "audio": "α", "nombre": "Alfa", "sonido": "a, como en «casa»", "origen": [284, 700], "consejo": "Un solo trazo, como un pez: baja, da la vuelta y cruza.", "trazos": [{"nombre": "la letra", "puntos": [[672, 340], [618, 388], [588, 480], [545, 590], [490, 665], [425, 688], [362, 650], [334, 550], [348, 430], [400, 355], [463, 342], [525, 385], [562, 480], [582, 590], [610, 680], [672, 672]]}], "palabra": {"he": "ἀγάπη", "tr": "agapē", "es": "amor", "ref": "1 Juan 4:8", "cita": "Dios es amor", "leccion": "g08"}, "grupo": "letras"},
+  {"id": "g-beta", "letra": "β", "audio": "β", "nombre": "Beta", "sonido": "b, como en «bueno»", "origen": [289, 700], "consejo": "Empieza abajo, por debajo del renglón, y sube. También puedes hacerla en dos trazos.", "trazos": [{"nombre": "la letra", "puntos": [[374, 885], [372, 700], [372, 500], [378, 300], [405, 180], [470, 117], [540, 140], [577, 225], [560, 310], [505, 360], [440, 375], [440, 375], [530, 385], [600, 440], [630, 530], [610, 640], [550, 695], [480, 690], [415, 650], [380, 600]]}], "variantes": [[{"nombre": "el palo", "puntos": [[405, 180], [378, 300], [372, 500], [372, 700], [374, 885]]}, {"nombre": "las dos curvas", "puntos": [[405, 180], [470, 117], [540, 140], [577, 225], [560, 310], [505, 360], [440, 375], [440, 375], [530, 385], [600, 440], [630, 530], [610, 640], [550, 695], [480, 690], [415, 650], [380, 600]]}]], "palabra": {"he": "βλέπω", "tr": "blepō", "es": "ver, mirar", "ref": "Juan 9:25", "cita": "siendo yo ciego, ahora veo", "leccion": "g25"}, "grupo": "letras"},
+  {"id": "g-gamma", "letra": "γ", "audio": "γ", "nombre": "Gamma", "grupo": "letras", "sonido": "g, como en «gato»", "origen": [316, 700], "consejo": "Baja, y luego une el brazo derecho. También vale de un solo trazo, con un lazo abajo.", "trazos": [{"nombre": "el palo", "puntos": [[340, 360], [390, 358], [430, 412], [468, 508], [498, 612], [512, 700], [510, 780], [505, 876]]}, {"nombre": "el brazo derecho", "puntos": [[652, 342], [624, 416], [574, 532], [528, 640], [516, 692]]}], "variantes": [[{"nombre": "la letra", "puntos": [[340, 360], [390, 358], [430, 412], [468, 508], [504, 612], [524, 700], [532, 796], [506, 860], [484, 796], [496, 700], [532, 620], [574, 532], [624, 416], [652, 342]]}]], "palabra": {"he": "γινώσκω", "tr": "ginōskō", "es": "conocer, saber", "ref": "Juan 10:14", "cita": "conozco a las mías, y las mías me conocen", "leccion": "g26"}},
+  {"id": "g-delta", "letra": "δ", "audio": "δ", "nombre": "Delta", "grupo": "letras", "sonido": "d, como en «dedo»", "origen": [304, 700], "consejo": "Un solo trazo: empieza arriba, cruza hacia abajo y cierra el círculo.", "trazos": [{"nombre": "la letra", "puntos": [[636, 128], [580, 138], [484, 112], [412, 136], [430, 216], [496, 300], [576, 392], [622, 508], [604, 628], [516, 686], [424, 652], [374, 540], [396, 428], [448, 368], [504, 340]]}], "palabra": {"he": "δίδωμι", "tr": "didōmi", "es": "dar", "ref": "Juan 10:28", "cita": "y yo les doy vida eterna", "leccion": "g49"}},
+  {"id": "g-epsilon", "letra": "ε", "audio": "ε", "nombre": "Épsilon", "grupo": "letras", "sonido": "e breve, como en «mesa»", "origen": [325, 700], "consejo": "Dos curvas que se juntan en el centro, sin levantar el lápiz.", "trazos": [{"nombre": "la letra", "puntos": [[620, 360], [580, 368], [516, 344], [444, 356], [393, 416], [416, 480], [484, 506], [484, 506], [416, 540], [382, 604], [412, 666], [492, 688], [564, 678], [632, 640]]}], "palabra": {"he": "ἐγώ", "tr": "egō", "es": "yo", "ref": "Juan 10:11", "cita": "Yo soy el buen pastor", "leccion": "g15"}},
+  {"id": "g-zeta", "letra": "ζ", "audio": "ζ", "nombre": "Zeta", "grupo": "letras", "sonido": "ds, como en «Edson»", "origen": [326, 700], "consejo": "Una barra arriba, una curva larga y una cola bajo el renglón.", "trazos": [{"nombre": "la letra", "puntos": [[420, 160], [500, 166], [604, 148], [604, 148], [532, 224], [476, 300], [430, 380], [398, 460], [388, 540], [410, 620], [468, 660], [548, 684], [599, 724], [588, 796], [532, 872]]}], "palabra": {"he": "ζωή", "tr": "zōē", "es": "vida", "ref": "Juan 14:6", "cita": "Yo soy el camino, y la verdad, y la vida", "leccion": "g05"}},
+  {"id": "g-eta", "letra": "η", "audio": "η", "nombre": "Eta", "grupo": "letras", "sonido": "e larga", "origen": [297, 700], "consejo": "La pierna derecha baja del renglón.", "trazos": [{"nombre": "la letra", "puntos": [[340, 360], [388, 358], [404, 412], [406, 540], [406, 684], [406, 684], [408, 572], [420, 476], [484, 392], [564, 350], [616, 372], [634, 444], [634, 620], [634, 780], [638, 868]]}], "palabra": {"he": "ἡμεῖς", "tr": "hēmeis", "es": "nosotros", "ref": "1 Juan 4:19", "cita": "Nosotros amamos, porque él nos amó primero", "leccion": "g47"}},
+  {"id": "g-theta", "letra": "θ", "audio": "θ", "nombre": "Theta", "grupo": "letras", "sonido": "como la z de España o la th inglesa de «think»", "origen": [300, 700], "consejo": "Primero el óvalo, hacia la izquierda; luego la barra.", "trazos": [{"nombre": "el óvalo", "puntos": [[504, 157], [436, 192], [384, 292], [366, 420], [384, 556], [436, 656], [496, 688], [564, 656], [616, 556], [632, 420], [616, 292], [572, 192], [504, 157]]}, {"nombre": "la barra", "puntos": [[380, 418], [500, 417], [620, 418]]}], "palabra": {"he": "θεός", "tr": "theos", "es": "Dios", "ref": "Lucas 18:13", "cita": "Dios, ten misericordia de mí, el pecador", "leccion": "g12"}},
+  {"id": "g-iota", "letra": "ι", "audio": "ι", "nombre": "Iota", "grupo": "letras", "sonido": "i", "origen": [374, 700], "consejo": "Baja y termina en un gancho. No lleva punto.", "trazos": [{"nombre": "la letra", "puntos": [[412, 358], [468, 358], [490, 412], [488, 540], [490, 636], [512, 686], [552, 676], [592, 652]]}], "palabra": {"he": "ἵνα", "tr": "hina", "es": "para que, que", "ref": "Juan 3:16", "cita": "para que todo el que cree en él", "leccion": "g38"}},
+  {"id": "g-kappa", "letra": "κ", "audio": "κ", "nombre": "Kappa", "grupo": "letras", "sonido": "k, como en «casa»", "origen": [290, 700], "consejo": "El palo; luego entra el brazo y sale la pierna.", "trazos": [{"nombre": "el palo", "puntos": [[332, 360], [376, 362], [393, 412], [394, 540], [394, 684]]}, {"nombre": "el brazo y la pierna", "puntos": [[648, 350], [612, 368], [548, 436], [484, 514], [428, 562], [428, 562], [468, 518], [516, 504], [560, 576], [598, 656], [624, 686], [684, 656]]}], "palabra": {"he": "κύριος", "tr": "kyrios", "es": "Señor, dueño", "ref": "Efesios 4:5", "cita": "Un Señor, una fe, un bautismo", "leccion": "g22"}},
+  {"id": "g-lambda", "letra": "λ", "audio": "λ", "nombre": "Lambda", "sonido": "l, como en «luz»", "origen": [282, 700], "consejo": "Primero el palo largo, de izquierda a derecha; luego la pierna.", "trazos": [{"nombre": "el palo largo", "puntos": [[337, 184], [375, 150], [425, 148], [468, 205], [505, 310], [560, 480], [606, 620], [634, 676], [672, 684]]}, {"nombre": "la pierna", "puntos": [[485, 290], [440, 430], [385, 560], [322, 685]]}], "palabra": {"he": "λόγος", "tr": "logos", "es": "palabra, mensaje", "ref": "Juan 1:1", "cita": "En el principio era el Verbo", "leccion": "g08"}, "grupo": "letras"},
+  {"id": "g-my", "letra": "μ", "audio": "μ", "nombre": "My", "grupo": "letras", "sonido": "m", "origen": [276, 700], "consejo": "El palo izquierdo baja del renglón.", "trazos": [{"nombre": "el palo largo", "puntos": [[324, 356], [364, 360], [379, 412], [379, 620], [374, 740], [380, 868]]}, {"nombre": "la copa y el palo derecho", "puntos": [[384, 572], [412, 648], [468, 680], [532, 656], [588, 592], [608, 508], [610, 348], [610, 348], [610, 540], [610, 636], [628, 686], [696, 654]]}], "palabra": {"he": "μου", "tr": "mou", "es": "de mí, mi", "ref": "Mateo 3:17", "cita": "Este es mi Hijo amado", "leccion": "g18"}},
+  {"id": "g-ny", "letra": "ν", "audio": "ν", "nombre": "Ny", "grupo": "letras", "sonido": "n", "origen": [310, 700], "consejo": "Una punta abajo, no una curva: así se distingue de ípsilon.", "trazos": [{"nombre": "la letra", "puntos": [[332, 360], [384, 358], [430, 440], [468, 540], [506, 672], [506, 672], [580, 552], [628, 436], [646, 344]]}], "palabra": {"he": "νῦν", "tr": "nyn", "es": "ahora", "ref": "Efesios 5:8", "cita": "Porque antes eran oscuridad, pero ahora son luz en el Señor", "leccion": "g16"}},
+  {"id": "g-xi", "letra": "ξ", "audio": "ξ", "nombre": "Xi", "grupo": "letras", "sonido": "ks, como la x de «examen»", "origen": [314, 700], "consejo": "De arriba abajo sin levantar: barra, curva pequeña, curva grande y cola.", "trazos": [{"nombre": "la letra", "puntos": [[420, 144], [500, 146], [632, 136], [632, 136], [516, 182], [444, 232], [426, 288], [452, 340], [516, 364], [516, 364], [448, 416], [400, 476], [376, 556], [392, 628], [460, 672], [548, 696], [612, 728], [624, 772], [600, 828], [560, 872]]}]},
+  {"id": "g-omicron", "letra": "ο", "audio": "ο", "nombre": "Ómicron", "grupo": "letras", "sonido": "o breve, como en «todo»", "origen": [301, 700], "consejo": "Un óvalo desde arriba hacia la izquierda.", "trazos": [{"nombre": "la letra", "puntos": [[504, 346], [436, 370], [382, 440], [366, 524], [388, 616], [444, 676], [496, 689], [564, 664], [616, 592], [635, 508], [616, 424], [572, 368], [504, 346]]}], "palabra": {"he": "οὐ", "tr": "ou", "es": "no (con indicativo)", "ref": "Juan 10:28", "cita": "y no perecerán jamás", "leccion": "g40"}},
+  {"id": "g-pi", "letra": "π", "audio": "π", "nombre": "Pi", "grupo": "letras", "sonido": "p, como en «pan»", "origen": [290, 700], "consejo": "La barra y luego las dos piernas.", "trazos": [{"nombre": "la barra", "puntos": [[316, 392], [372, 366], [460, 364], [596, 366], [672, 350]]}, {"nombre": "la pierna izquierda", "puntos": [[423, 376], [418, 508], [408, 604], [384, 684]]}, {"nombre": "la pierna derecha", "puntos": [[582, 380], [570, 508], [574, 612], [600, 686], [688, 652]]}], "palabra": {"he": "πίστις", "tr": "pistis", "es": "fe, confianza, fidelidad", "ref": "Efesios 4:5", "cita": "Un Señor, una fe, un bautismo", "leccion": "g22"}},
+  {"id": "g-rho", "letra": "ρ", "audio": "ρ", "nombre": "Rho", "grupo": "letras", "sonido": "r", "origen": [299, 700], "consejo": "Empieza abajo y sube. También puedes hacer primero el palo y luego la curva.", "trazos": [{"nombre": "la letra", "puntos": [[384, 868], [382, 700], [382, 540], [402, 436], [452, 366], [508, 346], [572, 372], [612, 444], [620, 516], [602, 612], [552, 674], [492, 684], [408, 638]]}], "variantes": [[{"nombre": "el palo", "puntos": [[382, 508], [382, 620], [382, 700], [384, 868]]}, {"nombre": "la curva", "puntos": [[382, 540], [402, 436], [452, 366], [508, 346], [572, 372], [612, 444], [620, 516], [602, 612], [552, 674], [492, 684], [408, 638]]}], [{"nombre": "la curva", "puntos": [[408, 638], [492, 684], [552, 674], [602, 612], [620, 516], [612, 444], [572, 372], [508, 346], [452, 366], [402, 436], [382, 540]]}, {"nombre": "el palo", "puntos": [[382, 508], [382, 620], [382, 700], [384, 868]]}]], "palabra": {"he": "ῥῆμα", "tr": "rhēma", "es": "dicho, palabra", "leccion": "g21"}},
+  {"id": "g-sigma", "letra": "σ", "audio": "σ", "nombre": "Sigma", "grupo": "letras", "sonido": "s", "origen": [293, 700], "consejo": "El círculo y luego la barra. También vale de un solo trazo.", "trazos": [{"nombre": "el círculo", "puntos": [[524, 366], [436, 370], [372, 436], [353, 532], [376, 624], [432, 680], [480, 689], [548, 664], [598, 584], [600, 492], [564, 412], [524, 368]]}, {"nombre": "la barra", "clave": true, "libre": true, "puntos": [[552, 365], [612, 366], [668, 346]]}], "palabra": {"he": "σήμερον", "tr": "sēmeron", "es": "hoy", "ref": "Mateo 6:11", "cita": "Danos hoy nuestro pan de cada día", "leccion": "g60"}},
+  {"id": "g-tau", "letra": "τ", "audio": "τ", "nombre": "Tau", "grupo": "letras", "sonido": "t, como en «tierra»", "origen": [322, 700], "consejo": "La barra y luego el palo, con gancho.", "trazos": [{"nombre": "la barra", "puntos": [[352, 384], [408, 364], [516, 364], [612, 366], [656, 348]]}, {"nombre": "el palo", "puntos": [[482, 376], [472, 500], [468, 612], [496, 684], [548, 676], [620, 646]]}], "palabra": {"he": "τί", "tr": "ti", "es": "¿qué?, ¿por qué?", "ref": "Lucas 19:33", "cita": "¿Por qué desatan el pollino?", "leccion": "g25"}},
+  {"id": "g-ipsilon", "letra": "υ", "audio": "υ", "nombre": "Ípsilon", "grupo": "letras", "sonido": "labios de u, sonido i, como la u francesa", "origen": [302, 700], "consejo": "Redonda abajo, sin punta: así se distingue de ny.", "trazos": [{"nombre": "la letra", "puntos": [[348, 356], [390, 354], [407, 404], [402, 540], [422, 636], [484, 688], [564, 656], [624, 572], [650, 468], [634, 388], [600, 344]]}], "palabra": {"he": "υἱός", "tr": "hyios", "es": "hijo", "ref": "Mateo 3:17", "cita": "Este es mi Hijo amado", "leccion": "g18"}},
+  {"id": "g-phi", "letra": "φ", "audio": "φ", "nombre": "Phi", "grupo": "letras", "sonido": "f, como en «fe»", "origen": [245, 700], "consejo": "Un solo trazo: da la vuelta por abajo, sube y termina en el palo.", "trazos": [{"nombre": "la letra", "puntos": [[440, 340], [356, 408], [308, 516], [340, 620], [412, 680], [500, 690], [596, 672], [672, 596], [697, 492], [672, 400], [600, 348], [532, 388], [502, 484], [500, 620], [498, 780], [498, 876]]}], "palabra": {"he": "φῶς", "tr": "phōs", "es": "luz", "ref": "Mateo 5:14", "cita": "Ustedes son la luz del mundo", "leccion": "g16"}},
+  {"id": "g-chi", "letra": "χ", "audio": "χ", "nombre": "Chi", "grupo": "letras", "sonido": "j, como en «hijo»", "origen": [302, 700], "consejo": "Dos diagonales que se cruzan y bajan del renglón.", "trazos": [{"nombre": "la diagonal con gancho", "puntos": [[340, 360], [384, 358], [420, 396], [457, 468], [492, 560], [534, 692], [582, 792], [620, 836], [680, 792]]}, {"nombre": "la otra diagonal", "puntos": [[632, 342], [588, 432], [532, 540], [488, 620], [448, 696], [398, 776], [352, 836]]}], "palabra": {"he": "χάρις", "tr": "charis", "es": "gracia, favor", "ref": "Apocalipsis 22:21", "cita": "La gracia del Señor Jesús sea con todos", "leccion": "g63"}},
+  {"id": "g-psi", "letra": "ψ", "audio": "ψ", "nombre": "Psi", "grupo": "letras", "sonido": "ps, como en «cápsula»", "origen": [244, 700], "consejo": "La copa y luego el palo, de arriba abajo.", "trazos": [{"nombre": "la copa", "puntos": [[292, 356], [338, 353], [359, 396], [354, 500], [362, 604], [412, 668], [508, 692], [596, 672], [668, 612], [705, 516], [696, 412], [664, 350]]}, {"nombre": "el palo", "puntos": [[526, 176], [522, 380], [522, 620], [519, 780], [518, 876]]}], "palabra": {"he": "ψυχή", "tr": "psychē", "es": "alma, vida", "leccion": "g03"}},
+  {"id": "g-omega", "letra": "ω", "audio": "ω", "nombre": "Omega", "grupo": "letras", "sonido": "o larga", "origen": [220, 700], "consejo": "Dos curvas seguidas, de izquierda a derecha.", "trazos": [{"nombre": "la letra", "puntos": [[376, 340], [316, 412], [286, 524], [304, 624], [348, 680], [396, 686], [452, 652], [492, 572], [502, 460], [502, 460], [510, 572], [544, 652], [600, 687], [660, 664], [704, 588], [713, 508], [688, 412], [628, 340]]}], "palabra": {"he": "ὧδε", "tr": "hōde", "es": "aquí, acá", "ref": "Marcos 16:6", "cita": "ha resucitado, no está aquí", "leccion": "g34"}},
+  {"id": "g-sigma-final", "letra": "ς", "audio": "ς", "nombre": "Sigma final", "grupo": "finales", "sonido": "s al final de la palabra", "origen": [325, 700], "consejo": "Empieza arriba a la derecha y termina en una cola bajo el renglón.", "trazos": [{"nombre": "la letra", "puntos": [[620, 356], [580, 372], [524, 348], [468, 358], [416, 412], [386, 500], [390, 580], [424, 638], [492, 672], [564, 702], [594, 744], [576, 808], [532, 872]]}], "palabra": {"he": "λόγος", "tr": "logos", "es": "palabra, mensaje", "ref": "Juan 1:1", "cita": "En el principio era el Verbo", "leccion": "g08"}},
+  {"id": "g-mayus-alfa", "letra": "Α", "audio": "α", "nombre": "Alfa mayúscula", "grupo": "mayusculas", "sonido": "a, como en «casa»", "origen": [266, 700], "consejo": "Dos patas y la barra.", "trazos": [{"nombre": "la pata izquierda", "libre": true, "puntos": [[340, 684], [354, 652], [406, 492], [473, 292], [498, 224]]}, {"nombre": "la pata derecha", "puntos": [[500, 224], [528, 300], [594, 492], [655, 656], [668, 684]]}, {"nombre": "la barra", "puntos": [[408, 510], [500, 510], [596, 510]]}], "palabra": {"he": "ΑΓΑΠΗ", "tr": "agapē", "es": "amor", "ref": "1 Juan 4:8", "cita": "Dios es amor", "leccion": "g08", "audio": "ἀγάπη"}},
+  {"id": "g-mayus-beta", "letra": "Β", "audio": "β", "nombre": "Beta mayúscula", "grupo": "mayusculas", "sonido": "b, como en «bueno»", "origen": [294, 700], "consejo": "El palo y luego las dos curvas.", "trazos": [{"nombre": "el palo", "puntos": [[402, 216], [402, 444], [402, 684]]}, {"nombre": "las dos curvas", "puntos": [[402, 214], [492, 212], [576, 236], [614, 304], [588, 388], [516, 430], [428, 433], [428, 433], [532, 434], [620, 468], [660, 556], [632, 644], [548, 687], [408, 684]]}], "palabra": {"he": "ΒΛΕΠΩ", "tr": "blepō", "es": "ver, mirar", "ref": "Juan 9:25", "cita": "siendo yo ciego, ahora veo", "leccion": "g25", "audio": "βλέπω"}},
+  {"id": "g-mayus-gamma", "letra": "Γ", "audio": "γ", "nombre": "Gamma mayúscula", "grupo": "mayusculas", "sonido": "g, como en «gato»", "origen": [309, 700], "consejo": "El palo y la barra de arriba.", "trazos": [{"nombre": "el palo", "puntos": [[417, 224], [417, 460], [417, 688]]}, {"nombre": "la barra", "puntos": [[417, 224], [540, 224], [652, 225]]}], "palabra": {"he": "ΓΙΝΩΣΚΩ", "tr": "ginōskō", "es": "conocer, saber", "ref": "Juan 10:14", "cita": "conozco a las mías, y las mías me conocen", "leccion": "g26", "audio": "γινώσκω"}},
+  {"id": "g-mayus-delta", "letra": "Δ", "audio": "δ", "nombre": "Delta mayúscula", "grupo": "mayusculas", "sonido": "d, como en «dedo»", "origen": [275, 700], "consejo": "La base y los dos lados. El orden puede variar.", "trazos": [{"nombre": "la base", "libre": true, "puntos": [[332, 678], [500, 678], [668, 678]]}, {"nombre": "el lado izquierdo", "libre": true, "puntos": [[494, 220], [464, 292], [418, 420], [346, 620], [328, 672]]}, {"nombre": "el lado derecho", "libre": true, "puntos": [[494, 220], [522, 292], [570, 420], [646, 620], [668, 672]]}], "palabra": {"he": "ΔΙΔΩΜΙ", "tr": "didōmi", "es": "dar", "ref": "Juan 10:28", "cita": "y yo les doy vida eterna", "leccion": "g49", "audio": "δίδωμι"}},
+  {"id": "g-mayus-epsilon", "letra": "Ε", "audio": "ε", "nombre": "Épsilon mayúscula", "grupo": "mayusculas", "sonido": "e breve, como en «mesa»", "origen": [304, 700], "consejo": "El palo y tres barras.", "trazos": [{"nombre": "el palo", "puntos": [[412, 224], [412, 460], [412, 680]]}, {"nombre": "la barra de arriba", "puntos": [[412, 224], [524, 225], [636, 226]]}, {"nombre": "la barra del centro", "puntos": [[412, 430], [500, 430], [584, 430]]}, {"nombre": "la barra de abajo", "puntos": [[412, 684], [532, 683], [652, 682]]}], "palabra": {"he": "ΕΓΩ", "tr": "egō", "es": "yo", "ref": "Juan 10:11", "cita": "Yo soy el buen pastor", "leccion": "g15", "audio": "ἐγώ"}},
+  {"id": "g-mayus-zeta", "letra": "Ζ", "audio": "ζ", "nombre": "Zeta mayúscula", "grupo": "mayusculas", "sonido": "ds, como en «Edson»", "origen": [295, 700], "consejo": "Un solo trazo: barra, diagonal y barra.", "trazos": [{"nombre": "la letra", "puntos": [[376, 227], [500, 226], [644, 227], [644, 227], [494, 460], [354, 680], [354, 680], [500, 681], [660, 680]]}], "palabra": {"he": "ΖΩΗ", "tr": "zōē", "es": "vida", "ref": "Juan 14:6", "cita": "Yo soy el camino, y la verdad, y la vida", "leccion": "g05", "audio": "ζωή"}},
+  {"id": "g-mayus-eta", "letra": "Η", "audio": "η", "nombre": "Eta mayúscula", "grupo": "mayusculas", "sonido": "e larga", "origen": [242, 700], "consejo": "Suena e larga, no h.", "trazos": [{"nombre": "el palo izquierdo", "puntos": [[350, 224], [350, 460], [350, 684]]}, {"nombre": "el palo derecho", "puntos": [[650, 224], [650, 460], [650, 684]]}, {"nombre": "la barra", "puntos": [[350, 442], [500, 442], [650, 442]]}], "palabra": {"he": "ΗΜΕΙΣ", "tr": "hēmeis", "es": "nosotros", "ref": "1 Juan 4:19", "cita": "Nosotros amamos, porque él nos amó primero", "leccion": "g47", "audio": "ἡμεῖς"}},
+  {"id": "g-mayus-theta", "letra": "Θ", "audio": "θ", "nombre": "Theta mayúscula", "grupo": "mayusculas", "sonido": "como la z de España o la th inglesa de «think»", "origen": [257, 700], "consejo": "El óvalo y la barra del centro.", "trazos": [{"nombre": "el óvalo", "puntos": [[504, 218], [420, 241], [344, 328], [316, 453], [344, 584], [420, 670], [496, 689], [588, 662], [658, 580], [686, 453], [658, 322], [588, 241], [504, 218]]}, {"nombre": "la barra", "puntos": [[408, 445], [500, 445], [596, 445]]}], "palabra": {"he": "ΘΕΟΣ", "tr": "theos", "es": "Dios", "ref": "Lucas 18:13", "cita": "Dios, ten misericordia de mí, el pecador", "leccion": "g12", "audio": "θεός"}},
+  {"id": "g-mayus-iota", "letra": "Ι", "audio": "ι", "nombre": "Iota mayúscula", "grupo": "mayusculas", "sonido": "i", "origen": [377, 700], "consejo": "Un palo recto.", "trazos": [{"nombre": "la letra", "puntos": [[500, 224], [500, 460], [500, 688]]}], "palabra": {"he": "ΙΝΑ", "tr": "hina", "es": "para que, que", "ref": "Juan 3:16", "cita": "para que todo el que cree en él", "leccion": "g38", "audio": "ἵνα"}},
+  {"id": "g-mayus-kappa", "letra": "Κ", "audio": "κ", "nombre": "Kappa mayúscula", "grupo": "mayusculas", "sonido": "k, como en «casa»", "origen": [261, 700], "consejo": "El palo; luego entra el brazo y sale la pierna.", "trazos": [{"nombre": "el palo", "puntos": [[369, 224], [369, 460], [369, 684]]}, {"nombre": "el brazo y la pierna", "puntos": [[616, 228], [520, 340], [428, 446], [428, 446], [516, 540], [585, 620], [632, 676], [696, 678]]}], "palabra": {"he": "ΚΥΡΙΟΣ", "tr": "kyrios", "es": "Señor, dueño", "ref": "Efesios 4:5", "cita": "Un Señor, una fe, un bautismo", "leccion": "g22", "audio": "κύριος"}},
+  {"id": "g-mayus-lambda", "letra": "Λ", "audio": "λ", "nombre": "Lambda mayúscula", "grupo": "mayusculas", "sonido": "l, como en «luz»", "origen": [266, 700], "consejo": "Sube y baja, sin barra.", "trazos": [{"nombre": "la letra", "puntos": [[340, 688], [354, 652], [406, 492], [473, 292], [500, 224], [500, 224], [528, 300], [594, 492], [655, 656], [668, 688]]}], "variantes": [[{"nombre": "la pata izquierda", "libre": true, "puntos": [[500, 224], [473, 292], [406, 492], [354, 652], [340, 688]]}, {"nombre": "la pata derecha", "puntos": [[500, 224], [528, 300], [594, 492], [655, 656], [668, 688]]}]], "palabra": {"he": "ΛΟΓΟΣ", "tr": "logos", "es": "palabra, mensaje", "ref": "Juan 1:1", "cita": "En el principio era el Verbo", "leccion": "g08", "audio": "λόγος"}},
+  {"id": "g-mayus-my", "letra": "Μ", "audio": "μ", "nombre": "My mayúscula", "grupo": "mayusculas", "sonido": "m", "origen": [182, 700], "consejo": "Palo, uve y palo.", "trazos": [{"nombre": "el palo izquierdo", "puntos": [[292, 224], [286, 460], [286, 688]]}, {"nombre": "la uve", "puntos": [[312, 228], [404, 444], [494, 672], [494, 672], [589, 444], [680, 228]]}, {"nombre": "el palo derecho", "puntos": [[702, 228], [703, 460], [706, 688]]}], "palabra": {"he": "ΜΟΥ", "tr": "mou", "es": "de mí, mi", "ref": "Mateo 3:17", "cita": "Este es mi Hijo amado", "leccion": "g18", "audio": "μου"}},
+  {"id": "g-mayus-ny", "letra": "Ν", "audio": "ν", "nombre": "Ny mayúscula", "grupo": "mayusculas", "sonido": "n", "origen": [241, 700], "consejo": "Palo, diagonal y palo.", "trazos": [{"nombre": "el palo izquierdo", "puntos": [[342, 232], [342, 460], [342, 688]]}, {"nombre": "la diagonal", "puntos": [[344, 232], [368, 270], [500, 450], [620, 610], [662, 672]]}, {"nombre": "el palo derecho", "libre": true, "puntos": [[662, 224], [662, 460], [662, 672]]}], "palabra": {"he": "ΝΥΝ", "tr": "nyn", "es": "ahora", "ref": "Efesios 5:8", "cita": "Porque antes eran oscuridad, pero ahora son luz en el Señor", "leccion": "g16", "audio": "νῦν"}},
+  {"id": "g-mayus-xi", "letra": "Ξ", "audio": "ξ", "nombre": "Xi mayúscula", "grupo": "mayusculas", "sonido": "ks, como la x de «examen»", "origen": [298, 700], "consejo": "Tres barras; la del centro es más corta.", "trazos": [{"nombre": "la barra de arriba", "puntos": [[360, 234], [500, 234], [660, 234]]}, {"nombre": "la barra del centro", "puntos": [[416, 445], [500, 445], [584, 445]]}, {"nombre": "la barra de abajo", "puntos": [[340, 674], [500, 674], [660, 674]]}]},
+  {"id": "g-mayus-omicron", "letra": "Ο", "audio": "ο", "nombre": "Ómicron mayúscula", "grupo": "mayusculas", "sonido": "o breve, como en «todo»", "origen": [264, 700], "consejo": "Un óvalo desde arriba hacia la izquierda.", "trazos": [{"nombre": "la letra", "puntos": [[502, 218], [424, 241], [349, 328], [322, 453], [349, 578], [424, 668], [498, 689], [580, 666], [652, 576], [678, 453], [652, 328], [580, 241], [502, 218]]}], "palabra": {"he": "ΟΥ", "tr": "ou", "es": "no (con indicativo)", "ref": "Juan 10:28", "cita": "y no perecerán jamás", "leccion": "g40", "audio": "οὐ"}},
+  {"id": "g-mayus-pi", "letra": "Π", "audio": "π", "nombre": "Pi mayúscula", "grupo": "mayusculas", "sonido": "p, como en «pan»", "origen": [252, 700], "consejo": "La barra y las dos piernas.", "trazos": [{"nombre": "la barra", "puntos": [[296, 224], [500, 224], [708, 224]]}, {"nombre": "la pierna izquierda", "puntos": [[361, 224], [361, 460], [361, 684]]}, {"nombre": "la pierna derecha", "puntos": [[641, 224], [641, 460], [641, 684]]}], "palabra": {"he": "ΠΙΣΤΙΣ", "tr": "pistis", "es": "fe, confianza, fidelidad", "ref": "Efesios 4:5", "cita": "Un Señor, una fe, un bautismo", "leccion": "g22", "audio": "πίστις"}},
+  {"id": "g-mayus-rho", "letra": "Ρ", "audio": "ρ", "nombre": "Rho mayúscula", "grupo": "mayusculas", "sonido": "r", "origen": [300, 700], "consejo": "Suena r. El palo y luego la curva.", "trazos": [{"nombre": "el palo", "puntos": [[409, 220], [409, 460], [409, 688]]}, {"nombre": "la curva", "puntos": [[409, 215], [516, 214], [612, 248], [652, 332], [624, 420], [552, 470], [456, 466]]}], "palabra": {"he": "ΡΗΜΑ", "tr": "rhēma", "es": "dicho, palabra", "leccion": "g21", "audio": "ῥῆμα"}},
+  {"id": "g-mayus-sigma", "letra": "Σ", "audio": "σ", "nombre": "Sigma mayúscula", "grupo": "mayusculas", "sonido": "s", "origen": [291, 700], "consejo": "Un solo trazo, de arriba abajo.", "trazos": [{"nombre": "la letra", "puntos": [[652, 228], [500, 227], [368, 227], [368, 227], [512, 442], [354, 674], [354, 674], [500, 674], [660, 674]]}], "palabra": {"he": "ΣΗΜΕΡΟΝ", "tr": "sēmeron", "es": "hoy", "ref": "Mateo 6:11", "cita": "Danos hoy nuestro pan de cada día", "leccion": "g60", "audio": "σήμερον"}},
+  {"id": "g-mayus-tau", "letra": "Τ", "audio": "τ", "nombre": "Tau mayúscula", "grupo": "mayusculas", "sonido": "t, como en «tierra»", "origen": [286, 700], "consejo": "La barra y el palo.", "trazos": [{"nombre": "la barra", "puntos": [[308, 225], [500, 225], [696, 225]]}, {"nombre": "el palo", "puntos": [[502, 225], [502, 460], [502, 688]]}], "palabra": {"he": "ΤΙ", "tr": "ti", "es": "¿qué?, ¿por qué?", "ref": "Lucas 19:33", "cita": "¿Por qué desatan el pollino?", "leccion": "g25", "audio": "τί"}},
+  {"id": "g-mayus-ipsilon", "letra": "Υ", "audio": "υ", "nombre": "Ípsilon mayúscula", "grupo": "mayusculas", "sonido": "labios de u, sonido i, como la u francesa", "origen": [270, 700], "consejo": "Dos brazos que se juntan en el palo.", "trazos": [{"nombre": "el brazo izquierdo y el palo", "puntos": [[284, 210], [360, 212], [426, 300], [468, 380], [498, 476], [506, 580], [506, 688]]}, {"nombre": "el brazo derecho", "puntos": [[708, 216], [656, 236], [609, 300], [570, 380], [536, 468], [514, 540]]}], "palabra": {"he": "ΥΙΟΣ", "tr": "hyios", "es": "hijo", "ref": "Mateo 3:17", "cita": "Este es mi Hijo amado", "leccion": "g18", "audio": "υἱός"}},
+  {"id": "g-mayus-phi", "letra": "Φ", "audio": "φ", "nombre": "Phi mayúscula", "grupo": "mayusculas", "sonido": "f, como en «fe»", "origen": [242, 700], "consejo": "El palo y el círculo.", "trazos": [{"nombre": "el palo", "puntos": [[500, 224], [500, 460], [500, 688]]}, {"nombre": "el círculo", "puntos": [[504, 290], [404, 307], [328, 378], [307, 453], [328, 528], [404, 599], [500, 616], [596, 599], [672, 528], [693, 453], [672, 378], [596, 307], [504, 290]]}], "palabra": {"he": "ΦΩΣ", "tr": "phōs", "es": "luz", "ref": "Mateo 5:14", "cita": "Ustedes son la luz del mundo", "leccion": "g16", "audio": "φῶς"}},
+  {"id": "g-mayus-chi", "letra": "Χ", "audio": "χ", "nombre": "Chi mayúscula", "grupo": "mayusculas", "sonido": "j, como en «hijo»", "origen": [254, 700], "consejo": "Dos diagonales. Suena j, no equis.", "trazos": [{"nombre": "una diagonal", "puntos": [[344, 220], [362, 248], [500, 442], [644, 652], [668, 684]]}, {"nombre": "la otra diagonal", "puntos": [[660, 220], [622, 248], [500, 444], [362, 652], [332, 684]]}], "palabra": {"he": "ΧΑΡΙΣ", "tr": "charis", "es": "gracia, favor", "ref": "Apocalipsis 22:21", "cita": "La gracia del Señor Jesús sea con todos", "leccion": "g63", "audio": "χάρις"}},
+  {"id": "g-mayus-psi", "letra": "Ψ", "audio": "ψ", "nombre": "Psi mayúscula", "grupo": "mayusculas", "sonido": "ps, como en «cápsula»", "origen": [229, 700], "consejo": "La copa y el palo.", "trazos": [{"nombre": "la copa", "puntos": [[236, 210], [310, 212], [328, 276], [334, 380], [384, 454], [500, 490], [616, 454], [665, 380], [674, 276], [694, 212], [768, 210]]}, {"nombre": "el palo", "puntos": [[502, 224], [502, 460], [502, 688]]}], "palabra": {"he": "ΨΥΧΗ", "tr": "psychē", "es": "alma, vida", "leccion": "g03", "audio": "ψυχή"}},
+  {"id": "g-mayus-omega", "letra": "Ω", "audio": "ω", "nombre": "Omega mayúscula", "grupo": "mayusculas", "sonido": "o larga", "origen": [254, 700], "consejo": "De izquierda a derecha, sin levantar el lápiz.", "trazos": [{"nombre": "la letra", "puntos": [[316, 678], [452, 676], [452, 676], [408, 604], [354, 516], [329, 412], [348, 316], [416, 238], [508, 214], [600, 240], [662, 316], [681, 412], [658, 508], [596, 604], [553, 676], [553, 676], [688, 678]]}], "palabra": {"he": "ΩΔΕ", "tr": "hōde", "es": "aquí, acá", "ref": "Marcos 16:6", "cita": "ha resucitado, no está aquí", "leccion": "g34", "audio": "ὧδε"}}
+ ]
 }

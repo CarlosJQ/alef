@@ -340,7 +340,7 @@ function vistaMiCuenta() {
         <button class="btn" style="color:var(--mal)">Eliminar mi cuenta y mi avance</button>
       </form>
     </div>`);
-  if (g) $('#sumar').onclick = async () => { sumarAvance(g); traerDibujos('alef.v1.dibujos'); localStorage.removeItem('alef.v1'); await sincronizar(); router(); };
+  if (g) $('#sumar').onclick = async () => { sumarAvance(g); traerDibujos('alef.v1.dibujos'); traerPlanas('alef.v1.planas'); localStorage.removeItem('alef.v1'); await sincronizar(); router(); };
   $('#ahora').onclick = sincronizar;
   $('#salir').onclick = async ev => {
     ev.target.disabled = true;
@@ -357,7 +357,7 @@ function vistaMiCuenta() {
       await pedirDatos(`usuarios/${uid}`, { method: 'DELETE' });
       await pedirAuth('delete', { idToken: d.idToken });
     } catch (e) { $('#aviso').textContent = mensaje(e); return; }
-    S = null; ficha = { t: '', hasta: 0 }; clearTimeout(reloj); guardarSesion(); localStorage.removeItem(claveDe(uid)); localStorage.removeItem(`${claveDe(uid)}.dibujos`);
+    S = null; ficha = { t: '', hasta: 0 }; clearTimeout(reloj); guardarSesion(); localStorage.removeItem(claveDe(uid)); localStorage.removeItem(`${claveDe(uid)}.dibujos`); localStorage.removeItem(`${claveDe(uid)}.planas`);
     E = { ...cargarEstado(), ajustes: E.ajustes }; pintarRacha();
     alert('Tu cuenta y tu avance se eliminaron.'); location.hash = '#/';
   };

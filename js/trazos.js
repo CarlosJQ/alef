@@ -7,7 +7,9 @@
    - desvío: a qué distancia del modelo pasa la tinta, y cuánta queda fuera;
    - recorrido: si la tinta avanza a lo largo del trazo sin saltar de una parte a otra (un garabato salta mucho);
    - dirección: si la tinta avanza en el sentido de cada trazo;
-   - orden: solo da un consejo; nunca quita estrellas. */
+   - orden: solo da un consejo; nunca quita estrellas.
+   El nivel (suave, normal, exigente) cambia el margen y lo que se pide para aprobar y para cada estrella.
+   De memoria se compara también con las letras parecidas, para no dar por buena una resh cuando se pedía dálet. */
 
 const Trazos = (() => {
   const PASO = 12;                    // separación entre puntos al comparar
@@ -66,13 +68,21 @@ const Trazos = (() => {
     return tinta.map(t => t.map(p => [m.cx + (p[0] - u.cx) * kx, m.cy + (p[1] - u.cy) * ky]));
   }
 
+  /* radio: margen alrededor del modelo. cob, prec, par y rec son mínimos; hueco, rel y exceso, máximos.
+     duda: cuánto más debe parecerse a otra letra para no aprobar; con menos de eso (desde .2) solo se avisa. e2 y e3: [cobertura, precisión, desvío] para dos y tres estrellas. */
+  const NIVELES = {
+    suave: { radio: 1.3, exceso: 2.2, par: .66, rec: .62, parte: .6, cob: .74, hueco: .17, prec: .74, rel: .72, parecido: 3.05, duda: .9, e2: [.8, .86, .5], e3: [.9, .94, .33] },
+    normal: { radio: 1.15, exceso: 1.9, par: .7, rec: .7, parte: .55, cob: .76, hueco: .16, prec: .78, rel: .65, parecido: 3.25, duda: .5, e2: [.85, .88, .46], e3: [.93, .96, .28] },
+    exigente: { radio: 1, exceso: 1.7, par: .74, rec: .76, parte: .6, cob: .8, hueco: .12, prec: .8, rel: .6, parecido: 3.45, duda: .3, e2: [.88, .9, .42], e3: [.95, .97, .22] },
+  };
+
   const HACIA = { arriba: 'más arriba', abajo: 'más abajo', izq: 'más a la izquierda', der: 'más a la derecha' };
   function hacia(de, a) {
     const dx = a[0] - de[0], dy = a[1] - de[1];
     return Math.abs(dy) >= Math.abs(dx) ? (dy < 0 ? HACIA.arriba : HACIA.abajo) : (dx < 0 ? HACIA.izq : HACIA.der);
   }
 
-  function comparar(tinta, definicion, { radio, encaje }) {
+  function comparar(tinta, definicion, { radio, encaje, N }) {
     const trazos = definicion.map(t => modelo(t.puntos));
     let t = tinta.filter(s => s.length).map(s => muestrear(s)).filter(s => s.length > 2);
     if (!t.length) return { aprobado: false, estrellas: 0, nota: 0, mensajes: ['Escribe la letra completa y toca «Listo».'] };
@@ -120,15 +130,17 @@ const Trazos = (() => {
     const otroOrden = tiempos.some((x, k) => k && x && tiempos[k - 1] && x < tiempos[k - 1]);
 
     const rel = desvio / radio;
-    const garabato = exceso > 1.7 || paralelo < .74 || recorrido < .76;
+    const garabato = exceso > N.exceso || paralelo < N.par || recorrido < N.rec;
     const parecido = cobertura + precision + paralelo + recorrido - rel / 2;   // de 0 a 4; una letra temblorosa pasa de 3,5
-    const falta = parte.findIndex(x => x < .6);
-    const aprobado = !garabato && falta < 0 && cobertura >= .8 && hueco <= .12 && precision >= .8 && rel <= .6 && parecido >= 3.45;
+    const falta = parte.findIndex(x => x < N.parte);
+    const clave = definicion.every((d, k) => !d.clave || parte[k] >= .85);   // un trazo sin el cual sería otra letra
+    const aprobado = !garabato && falta < 0 && clave && cobertura >= N.cob && hueco <= N.hueco && precision >= N.prec && rel <= N.rel && parecido >= N.parecido;
     let estrellas = 0;
     if (aprobado) {
       estrellas = 1;
-      if (cobertura >= .88 && precision >= .9 && rel <= .42) estrellas = 2;
-      if (cobertura >= .95 && precision >= .97 && rel <= .22) estrellas = 3;
+      const llega = ([c, p, d]) => cobertura >= c && precision >= p && rel <= d;
+      if (llega(N.e2)) estrellas = 2;
+      if (llega(N.e3)) estrellas = 3;
       if (alReves.some(Boolean)) estrellas = Math.min(estrellas, 2);
     }
 
@@ -144,14 +156,14 @@ const Trazos = (() => {
         const v = ref.filter(q => q.k === k), w = por[k];
         if (!w.puntos || parte[k] < .25) continue;
         const ini = v.findIndex(cubierto), fin = v.length - 1 - v.map(cubierto).lastIndexOf(true);
-        const sobra = Math.max(3, v.length * .07), cual = uno ? '' : ` en ${definicion[k].nombre}`;
+        const sobra = Math.max(3, v.length * (aprobado ? .07 * N.radio ** 2 : .07)), cual = uno ? '' : ` en ${definicion[k].nombre}`;
         const [a, z] = w.sentido < 0 ? [w.ultimo, w.primero] : [w.primero, w.ultimo];
         if (ini > sobra) m.push(`${alReves[k] ? 'Esa punta va' : 'Empieza'} ${hacia(a, v[0].p)}${cual}.`);
         else if (fin > sobra) m.push(`Llega ${hacia(z, v[v.length - 1].p)}${cual}.`);
-        else if (parte[k] < .8) m.push(`Sigue mejor la forma${uno ? ' de la letra' : ` de ${definicion[k].nombre}`.replace(' de el ', ' del ')}.`);
+        else if (parte[k] < N.cob) m.push(`Sigue mejor la forma${uno ? ' de la letra' : ` de ${definicion[k].nombre}`.replace(' de el ', ' del ')}.`);
       }
       if (!m.length && !aprobado) m.push('Vas cerca, pero todavía se aleja del modelo. Prueba más despacio.');
-      if (!m.length && (precision < .9 || rel > .42)) m.push('Te alejaste un poco del modelo. Prueba más despacio.');
+      if (!m.length && estrellas < 2) m.push('Te alejaste un poco del modelo. Prueba más despacio.');
       const rev = alReves.findIndex(Boolean);
       if (rev >= 0 && m.length < 2) {
         const v = trazos[rev];
@@ -169,17 +181,30 @@ const Trazos = (() => {
   }
 
   /* Revisa un intento. tinta: lista de trazos, cada uno con puntos [x, y]. Prueba el modelo y sus variantes y se queda con la mejor. */
-  function evaluar(tinta, letra, { memoria = false } = {}) {
-    const op = { radio: radioDe(letra) * (memoria ? 1.2 : 1), encaje: memoria };
-    return [letra.trazos, ...(letra.variantes || [])].map(d => comparar(tinta, d, op)).reduce((a, b) => b.nota > a.nota ? b : a);
+  function evaluar(tinta, letra, { memoria = false, nivel = 'exigente', otras = [] } = {}) {
+    const N = NIVELES[nivel] || NIVELES.suave;
+    const probar = l => {
+      const op = { radio: radioDe(l) * (memoria ? Math.max(1.2, N.radio * .95) : N.radio), encaje: memoria, N };
+      return [l.trazos, ...(l.variantes || [])].map(d => comparar(tinta, d, op)).reduce((a, b) => b.nota > a.nota ? b : a);
+    };
+    const r = probar(letra);
+    if (!memoria || !r.aprobado) return r;
+    // ¿Se parece claramente más a otra letra? Se mide con el mismo margen en todas.
+    const calza = l => { const k = { radio: 60, encaje: true, N: NIVELES.exigente }; return Math.max(...[l.trazos, ...(l.variantes || [])].map(d => { const c = comparar(tinta, d, k); return (c.parecido || 0) - c.desvio / 60 + Math.min(...(c.parte || [0])); })); };
+    const mia = calza(letra);
+    let otra = null, mejor = mia + .2;
+    for (const l of otras) if (l !== letra) { const c = calza(l); if (c > mejor) { mejor = c; otra = l; } }
+    if (!otra) return r;
+    if (mejor - mia >= N.duda) return { ...r, aprobado: false, estrellas: 0, otra: otra.id, mensajes: [`Se parece más a ${otra.nombre} (${otra.letra}). Mira en qué se diferencian.`] };
+    return { ...r, estrellas: 1, otra: otra.id, mensajes: [`Cuidado: podría confundirse con ${otra.nombre} (${otra.letra}).`] };
   }
 
   /* Durante el calco: qué trazo toca ahora (el primero que aún no tiene tinta encima). */
   function siguiente(tinta, letra) {
-    const radio = radioDe(letra), t = tinta.flatMap(s => muestrear(s));
+    const radio = radioDe(letra) * NIVELES.normal.radio, t = tinta.flatMap(s => muestrear(s));
     return letra.trazos.findIndex(d => { const v = modelo(d.puntos); return v.filter(p => t.some(q => dist(p, q) <= radio)).length / v.length < .8; });
   }
 
-  return { curva, modelo, muestrear, evaluar, siguiente, rumbo, largo, encajar, caja };
+  return { NIVELES, curva, modelo, muestrear, evaluar, siguiente, rumbo, largo, encajar, caja };
 })();
 if (typeof module !== 'undefined') module.exports = Trazos;
